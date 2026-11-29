@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:45+09:00",
+ "updated": "2026-11-29T17:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-11-29T10:03:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-11-29T16:54:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "mag": "3.3",
+   "maxi": "2",
+   "maxiRank": 2,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-11-29T13:17:00+09:00",
    "place": "沖縄本島近海",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-11-28T11:57:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "mag": "2.4",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -143,10 +143,10 @@
      "at": "2026-11-29T15:14+09:00"
     },
     {
-     "title": "豪州、韓国、次は日本か…原潜保有「阻止」ねらう中国の外交戦(金賢)へのコメント",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUFNkYlhjdmlfeUwwazlKcUVoTXd6T2UyQlNfMDVkR0psUloyZGNtbkNTMnEyeWxvWDlmZHowczNHSVJGazJURlEyM3RvNEJMbWlmZUVjTERuRFh0QUFKaFoza0FhdjFxTldTTlZFUVZFNDdWZ1djSm5kYzFCei1vSXhVV0M5TXNLc0lVOF9B?oc=5",
+     "title": "豪州、韓国、次は日本か…原潜保有「阻止」ねらう中国の外交戦（金賢）のコメント一覧",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVAzMVdhbFlKSTBmc244dVpkZFRjTG1ZZDJRcFVENUJFVTBHRXFhMF82S09XUzhzMmFDVnprVTFUbFd2eHRqT1l0eDY0TDZHclJqd0NOR21xcTV5YnhlSWQwNWpJQzFvc21mMXc2UXpGSWd3Tjg1YjdkTUV3QnA2TjFla21haExZeWQwb3VuWGpXWDd3?oc=5",
      "source": "Yahoo!ニュース",
-     "at": "2026-11-29T07:53+09:00"
+     "at": "2026-11-29T06:10+09:00"
     },
     {
      "title": "【2026統一地方選】統一地方選の前日、中国軍機や艦船が周辺活動 国軍が厳重監視",
@@ -167,10 +167,10 @@
      "at": "2026-11-28T17:17+09:00"
     },
     {
-     "title": "中国艦艇の西太平洋展開を防衛省が相次ぎ公表 中国側は「日本の新軍国主義への抑止」と正当化 #エキスパートトピ",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWXVXQVZHWndJZTdjdmJ0NHlUYTEzOWpocHFGRVQ1UWhuTFg0UlBqQXU2SE1qZGh6cEY1eXBUNkhrNzM2THQxVGtVSURmQTBfYVFrS0NFQS11T2J2UmVWLVhjT3RDYlR0SWdYdUV6Y1NGRVlhbWtMQnlLV2d0TVA2ZHZncHI3eEZlTHRfTmFn?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-11-28T16:55+09:00"
+     "title": "中国、国家機密渡した政府幹部に死刑判決、「エヌビディアスパイ報道に反撃？」と韓国紙",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZDRuUzhxZEx0ZXJaRUtCUE4wa2tnZVh5Y1cyQWRZeGMyR2liMnhQdWVSYjRyejNUdldwYWFhQ1ljSlRxQmNLbW1lcGhIQ055Y0RzYVpNR3I1WEZ2LVBkRk9mZHJ2Ym5xRDFBT3BRZlVqbDZvejFtMHRnR2ZHeEVSZUNydEVjeWRVUllN0gGLAUFVX3lxTFBkNG5TOHFkTHRlclpFS0JQTjBra2dlWHljVzJBZFl4YzJHaWIyeFB1ZVJiNHJ6M1R2V3BhYWFDWWNKVHFCY0ttbWVwaEhDTnljRHNhWk1HcjVYRnYtUGRGT2ZkcnZibnFEMUFPcFFmVWpsNm96MW0wdGdHZkd4RVJlQ3J0RWN5ZFVSWU0?oc=5",
+     "source": "ｄメニューニュース",
+     "at": "2026-11-27T21:00+09:00"
     }
    ]
   },
@@ -183,12 +183,6 @@
      "link": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxPWEt3RWx0dEFjNUZFTDVSZlU1a0hOQzdway10cFByNF9CLUVXQjRvT210Y25iYll3Q1BKdXZ2ekJNNExORVg5VWF6QkVGSGhUanR5M0piamp3eVVsLXZoV0dJZmdWckVNNXh2SHlOUkg5MHJRb1pZdGpKZUxaSTkyY19qeEx2aThrSmIzLWFDYjhITTR5SDZNVHA0QjZXTUlodDlCRk1WWkF4TTZvT3FEX3d2ZmZqbk1sS3Z5RGVpaENRYTZyU0l6TzBvWENYdEltRFAzOENLOXhueE9fbnN1LVBnQ1pTTDBqMGhNLWlFSnpRV3VNUFZodFptaUUtc29rMW16ejY3M1pvdnVpSXBfMTVqcEhlemtQeDYzS1ZmTHFUQ0J5MFFCQnRlZkY3N0ZUeWVkUU9CZlJZZGtaNk8zOWpMcE5mZ2Jhem1QNWF5TFpRcFE2X1AzUjN3Z1h3bnEzOWFUdHoxTlFVVGdDMUhGaVJ4U1pKYVd3alFTdHdIbmVkSE5WQng3b3hpamNpd210VWlRYlNtOGx5VVQyRW5yXy1jWTZ3Y0pVM0JPSUx3eWRVcEVwZ0tDN2NyMXFlWlA0YjU2eHJrMy1hYVlmejRSaUl1UDNpcE42X0RnamIxOFUwaXBkLWJ3SDhoOC1ib3RCbnlVVzNKY2w?oc=5",
      "source": "SmartNews",
      "at": "2026-11-29T13:13+09:00"
-    },
-    {
-     "title": "拉致問題解決へ「高市総理は金正恩総書記と首脳会談を行う覚悟」 木原稔官房長官が福井県の拉致現場視察、石田嵩人知事も同行",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12STVnRmVSeS1MdlIyWWo3aTBZNlpTU05Ca2NmbjlkbVRIQVoyYnY2UGQyZUhWODI4Z3B6Sk5NTmZKRGxWZmNCdFFEM2RtUGhYVEU2dnNlT0F1WDZPbzBsVXRGYkpVaExhOUVhRDln?oc=5",
-     "source": "au Webポータル",
-     "at": "2026-11-29T11:30+09:00"
     },
     {
      "title": "北朝鮮の金正恩（キム·ジョンウン）国務委員長と中国の習近平国家主席が来月上旬ごろ、中国で首脳会談を行う案が提起されたと、共同通信が29日報道した。同日、教徒がある外交筋の話として報じた内容によると、金..",
@@ -213,6 +207,12 @@
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WNUFfTXh4LVh4NHdGM0g2SW9BaVpFZ28yVlU1ZXE2TG42V3FKYjhUdkM0TDAxX1paVElZLXRsOW9YYlV6dHVtS0t2Wjk1eG91NmFfdHpPMA?oc=5",
      "source": "西日本新聞me",
      "at": "2026-11-29T05:00+09:00"
+    },
+    {
+     "title": "電撃訪問からわずか1か月…金正恩総書記“異例の再訪中”観測 トランプ大統領との対話見据え習近平主席と戦略協議か",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HZE5FZkdWYS1xT1B3UV96dXFtRDcyanJab2F2OWt6TGd2U0RubEhFQVRuMVdYTGN1YXJWLXBaLS1zaFhRdm1ZeHRNSVYzR2JKMFNTOWFpMA?oc=5",
+     "source": "TBS NEWS DIG",
+     "at": "2026-11-29T01:33+09:00"
     }
    ]
   },
@@ -303,6 +303,12 @@
  ],
  "nankai": [
   {
+   "title": "南海トラフに備え「トイレカー」導入 狭い避難所にも対応 三重・紀宝町",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YckxZd3F1X3EtTW1fN1BObV96TGtVOXZjUFc4aURfeVlIMTlKSlpPaDhjQk1LYzBMRGJ4emhkUkNxNmNyYjJNbWJ2TmdVVlJSem1GM3F2RTRfU3JPVnVlWWNzMHpoWmhMN19yMU10Vi0?oc=5",
+   "source": "locipo.jp",
+   "at": "2026-11-29T16:47+09:00"
+  },
+  {
    "title": "南海トラフ地震想定の医療訓練 防災庁が主催…災害拠点病院、AIも活用（読売新聞オンライン）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRcmdFS1R0MFpMQWozR2RmYldVNTNKbjZjaXdpcUQ5TzJGaXVkbGZBNTA1WlNDZ1ZQOEF3OHhpYWlKMFUzX1BTWEJyR2FwekNoakpnamFSZ1MwXzVYRF9fOWowTGw5djFpQWRWU2lLMHpUaFpTdkJ4MXUzTFJxMlk?oc=5",
    "source": "Yahoo!ニュース",
@@ -331,29 +337,11 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zbXVEUWNLNjU3cDB3eVhYbTBnVU9RM0NaYnhxVnBDNW1jS0tVVkJCR3BuS2hzbll2RmlIWE1sMjZ3LWJnZnRZaUdrSzhpci1vQWJTcWVuMm42VXlKalNIRzZGRGNOcTRRNVlGVTBKTGpXc1o1YWZ1OE9TdEx5Njg?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-11-28T19:11+09:00"
-  },
-  {
-   "title": "昭和南海地震から８０年、南海トラフ地震を前に何を学ぶ 土佐清水市などで解説パネル展",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WdURaN2lhR0daZ3cwMm5oUV9wRzA0akZaZkVXVUg2NmJWWEtFbVRvREJiMV93TE1ncmt4MXMzcWt5V2NuNE44YTh1QkNsaUJjRXNnREtCd3p0RTllcXJR?oc=5",
-   "source": "高知新聞",
-   "at": "2026-11-28T18:58+09:00"
   }
  ],
  "outage": [],
  "japan": [],
  "cyber": [
-  {
-   "title": "東京コミコンが謝罪 システム不具合でチケット代を過剰請求 「一部手数料」に1万円超誤請求 返金実施へ（スポニチアネックス）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IVmNLZkZyQzB3T29LeHZMZklzN0JlMmlkejYyanRTRGRRUExvOXZHRzR6RkdwemFDVUtybDkwMkh1YVloTTZDSHRfekFDOGlPaFByVk5HSnVwcHNPSW5fcTBnaEk5MXl6ZEpxQ1pBVXdVVXBlSS1EeFlSdU8wSDg?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-11-29T14:41+09:00"
-  },
-  {
-   "title": "東京コミコン　システム不具合でチケット代を過剰請求　利用者へ謝罪　返金対応を実施",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYW53SmZjUjg0U09xNVl1b1doZW5vY1Z2Y2NPUXpMNVdhWEhOdmhldnlEZG9lY3FmNjctOTlEai0wRWtKMm9ZN1FMeGZxcWN6bzg0dzlQNFo4N05NNkdnaUJHUUd1RklaZEVZTHo5MGVxTWNYVEpJcHNuZ2VRcDBZcDNpY3BBa3BESFl1ckNKRzR4UnJMTFFj0gGcAUFVX3lxTE94bnl4X1NHX3BHOVpnRFFQTlpzdHAwdm5BNk1YNklsT0VWWEdHRVZBMjlnMkxCMXNCNUFlQVBtMVhRU1RVTWt0Zi1Kdm1JaXFIUXFSemN0V2Q3ZFlwbFdQV0plOEhIcU5pcmpQVG5nX2E4ZE5ad2JDTWxUUWRkcjVzaWRkVDZSNWhqTDlGSTJpRENfMU44Y2lVNnN2Uw?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-11-29T14:41+09:00"
-  },
   {
    "title": "【ほの暮しの庭】アップデート・不具合情報まとめ",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yQlMzZVdsUk1zaFNIbGxySVRMVEpKMjk5VVRoaVdFR3VQS0J0ODZfVjhtOGt5dVp4Z3FMZ1ZkSHNzbzhNcldRbjZnMzh5b0V2MGc?oc=5",
@@ -373,10 +361,28 @@
    "at": "2026-11-29T07:04+09:00"
   },
   {
-   "title": "相次いだ大規模なシステム障害は、まだ序章にすぎない",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrZ2haVmN4NnZ6OFNEa1J5dVEtVEJvNll0NTNZRHFnNGc0cXRSbF9xZjFZYXZScVVRS1AzYnZuMExLTHFyLXBhLS1XQTZtZ3c5OFZCdzMwQ1hZWG5oaWgw?oc=5",
-   "source": "ライブドアニュース",
-   "at": "2026-11-28T21:04+09:00"
+   "title": "【スマグロ】メンテナンスと不具合・通信エラーまとめ【ドラクエスマッシュグロウ】",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nNmNDTXd0YUJ4bUdHbkRhVlpfRHV5MzZqc1FjVHV3SlpONGFkNWNOT05aUmZXZTZhNVlSajloUkV0MFFEbU9naWZ3eE1zeGxO?oc=5",
+   "source": "GameWith",
+   "at": "2026-11-29T01:57+09:00"
+  },
+  {
+   "title": "フェリシモに不正アクセス メール166万件漏えいか 2005年のカード番号が暗号化されず",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HRWVPbzFvMFhNbFdMSTY1MVlYZzVKSzJ4Y1JDdmpJaDJQX2tkOU9fQ3FnNzc4MXJkV25VQmMzLTRMTGtKaDBzYnVwUVNNS2EyM0Rr?oc=5",
+   "source": "ビジネス+IT",
+   "at": "2026-11-29T16:44+09:00"
+  },
+  {
+   "title": "Hackenの攻撃的セキュリティ部門責任者「監査ですべてのハッキングは防げない」",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQalFMc3pnRlhHRDVST2VxZU12NUp0cWZWUTgzRzFuN2VUMkFmR1RTTkk1Z20wLWtNeS11eWw0MTZCTHI2TVB5SVJYelJ1V09icjR1VndsbmJsTTlRaXFRLTFkV01fMVlKdDN6VmFmTG9fbzg3Ym1ZbFdQdUxIT0pHbmlLR3dGeEY2R3R4OTBBQnM?oc=5",
+   "source": "Traders Union",
+   "at": "2026-11-29T15:55+09:00"
+  },
+  {
+   "title": "フェリシモ、不正アクセスで最大167万件の個人情報漏洩の恐れ",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeEpSS1hlclpwM1prTjZ2aWlHbFBNdllzY3pvZl9pNkQ0WVRqbERHY3Z4MDZHMzBEUGFWSE5YdFc4ZFlMSG8ySFduNU5lYzlNd25Jdkx6eHNhQ2tCTG9HbWhHai1RSWpRdWJxUVQ0VjA4S1U4eHhfNjZHeGlQN0NMd2FMZXBDMDV3QTRKamdaOUZKY2NzU3Iw?oc=5",
+   "source": "Traders Union",
+   "at": "2026-11-29T15:37+09:00"
   },
   {
    "title": "フェリシモ、顧客情報167万件漏洩の恐れ 不正アクセスで",
@@ -391,16 +397,16 @@
    "at": "2026-11-29T14:52+09:00"
   },
   {
+   "title": "AIによるサイバー攻撃で「大規模停電」の脅威、米政府が電力設備を再現し対策を試す",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkVsZW9UYVpjWFRwdzBPeGUzOUNlV1VONmtwd3l1bjdSMlRmaHlRZkt4VEZ5X2FRdEptbEFHTExJTGNOM2NOZ3VMZ05iOTQzanpqQk1sUGdqQjBaV090c2lCZG0xQ2dybjdCYUhKYlNKQkdRQ3lUeDVXS24wZlZqZmdwZF9vMlV0VHQ2djl3?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-11-29T13:48+09:00"
+  },
+  {
    "title": "急増するサイバー攻撃 その実態と対策",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwck1Tczc3SlZjb1BEeHQ1bGxHa20tZnB4X3VyN3VJdXM5ai1INTlhZl9xaVNnR2JodldhWWwtcXIzNHkyb2haZ201bw?oc=5",
    "source": "TVer",
    "at": "2026-11-29T13:24+09:00"
-  },
-  {
-   "title": "AIによるサイバー攻撃で「大規模停電」の脅威、米政府が電力設備を再現し対策を試す",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FX1lDMTNwTGk5LUFwWkt3dVRlNUFxcmR4WDhrQ1ZFeXhJS19NOVFsMkdJX295aUVsTHAwdmdoY2pKVzQ1djVvTjBkaG1vSU1veWJSTXpoVmtwNWFONUozd2dST2tzWTJLeUs4dEZyWDk2SW01TUo2VF9IRGZaQXM?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-11-29T13:00+09:00"
   },
   {
    "title": "沖縄総合事務局のM365に不正アクセス、メール6万8091件に個人情報、住所や電話番号も（ビジネス＋IT）",
@@ -425,12 +431,6 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xS2hyOXNpRU1zMm9DYUFRVUVJVm1qV1lKaXB3Y2c0QUQwY0t2Tk9vZVMxal90T0tUSVl0Ui1zTlY2c1l0OW5yNFhzMGJza2JSXzUtV2lRWEVRajJPTnRNUkVxX3hnNkZreWV2SkhR?oc=5",
    "source": "au Webポータル",
    "at": "2026-11-29T11:11+09:00"
-  },
-  {
-   "title": "沖縄総合事務局 個人情報漏えいの可能性 不正アクセスで マイクロソフト365使用のメール6万8091件",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wWTIwUVhWamM4QjNOTHl2S3JURnlzVWhCWVpjWmRaVW9TYlA2UWtRVnN0bWZjSG13Tk5fOHk4Qkh0NWhRbEJ0Vm1KUQ?oc=5",
-   "source": "47NEWS",
-   "at": "2026-11-29T11:10+09:00"
   }
  ],
  "tokyo": [],
@@ -507,13 +507,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "拉致問題解決へ「高市総理は金正恩総書記と首脳会談を行う覚悟」 木原稔官房長官が福井県の拉致現場視察、石田嵩人知事も同行",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12STVnRmVSeS1MdlIyWWo3aTBZNlpTU05Ca2NmbjlkbVRIQVoyYnY2UGQyZUhWODI4Z3B6Sk5NTmZKRGxWZmNCdFFEM2RtUGhYVEU2dnNlT0F1WDZPbzBsVXRGYkpVaExhOUVhRDln?oc=5",
-   "source": "au Webポータル",
-   "at": "2026-11-29T11:30+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "北朝鮮の金正恩（キム·ジョンウン）国務委員長と中国の習近平国家主席が来月上旬ごろ、中国で首脳会談を行う案が提起されたと、共同通信が29日報道した。同日、教徒がある外交筋の話として報じた内容によると、金..",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IRWZIbHpJbXNlMEZ4dS1VbERMa1Z0RWZzNWlwRWEtOHRMUTZoOEQzT2l4UE95ODRFTFd1dnlIRFczLVczeElMRG12R1N2UjQ?oc=5",
    "source": "매일경제",
@@ -542,18 +535,18 @@
    "topic": "ロシア"
   },
   {
-   "title": "豪州、韓国、次は日本か…原潜保有「阻止」ねらう中国の外交戦(金賢)へのコメント",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUFNkYlhjdmlfeUwwazlKcUVoTXd6T2UyQlNfMDVkR0psUloyZGNtbkNTMnEyeWxvWDlmZHowczNHSVJGazJURlEyM3RvNEJMbWlmZUVjTERuRFh0QUFKaFoza0FhdjFxTldTTlZFUVZFNDdWZ1djSm5kYzFCei1vSXhVV0M5TXNLc0lVOF9B?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-11-29T07:53+09:00",
-   "topic": "中国・台湾"
-  },
-  {
    "title": "ウクライナ・ザポリージャ州、ザポリージャ、クリミア半島 - ロシアのバス無差別攻撃、ウクライナは「人間狩り」と非難 「生活守る」覚悟の運行継続 - 写真・画像(4/4)",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DNzRQQWJoUXUtejdsbVJsaDlONEp4eGp1S3Jadk4zYTQ2V1RPRU9WMWRrNjQ4SDBJR2ZibHRjVTRZeWoyVEpuRHVXSloxSFEtNnVaSW5EWQ?oc=5",
    "source": "西日本新聞me",
    "at": "2026-11-29T06:59+09:00",
    "topic": "ロシア"
+  },
+  {
+   "title": "豪州、韓国、次は日本か…原潜保有「阻止」ねらう中国の外交戦（金賢）のコメント一覧",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVAzMVdhbFlKSTBmc244dVpkZFRjTG1ZZDJRcFVENUJFVTBHRXFhMF82S09XUzhzMmFDVnprVTFUbFd2eHRqT1l0eDY0TDZHclJqd0NOR21xcTV5YnhlSWQwNWpJQzFvc21mMXc2UXpGSWd3Tjg1YjdkTUV3QnA2TjFla21haExZeWQwb3VuWGpXWDd3?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-11-29T06:10+09:00",
+   "topic": "中国・台湾"
   },
   {
    "title": "ジュエ氏の華麗な滑走の裏で…金正恩氏は愛娘を「制裁破り」の象徴にしてしまうのか？（高英起） - エキスパート",
@@ -574,6 +567,13 @@
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WNUFfTXh4LVh4NHdGM0g2SW9BaVpFZ28yVlU1ZXE2TG42V3FKYjhUdkM0TDAxX1paVElZLXRsOW9YYlV6dHVtS0t2Wjk1eG91NmFfdHpPMA?oc=5",
    "source": "西日本新聞me",
    "at": "2026-11-29T05:00+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "電撃訪問からわずか1か月…金正恩総書記“異例の再訪中”観測 トランプ大統領との対話見据え習近平主席と戦略協議か",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HZE5FZkdWYS1xT1B3UV96dXFtRDcyanJab2F2OWt6TGd2U0RubEhFQVRuMVdYTGN1YXJWLXBaLS1zaFhRdm1ZeHRNSVYzR2JKMFNTOWFpMA?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-11-29T01:33+09:00",
    "topic": "北朝鮮"
   }
  ],
@@ -605,10 +605,10 @@
      "at": "2026-11-29T15:17+09:00"
     },
     {
-     "title": "豪州、韓国、次は日本か…原潜保有「阻止」ねらう中国の外交戦(金賢)へのコメント",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUFNkYlhjdmlfeUwwazlKcUVoTXd6T2UyQlNfMDVkR0psUloyZGNtbkNTMnEyeWxvWDlmZHowczNHSVJGazJURlEyM3RvNEJMbWlmZUVjTERuRFh0QUFKaFoza0FhdjFxTldTTlZFUVZFNDdWZ1djSm5kYzFCei1vSXhVV0M5TXNLc0lVOF9B?oc=5",
+     "title": "豪州、韓国、次は日本か…原潜保有「阻止」ねらう中国の外交戦（金賢）のコメント一覧",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVAzMVdhbFlKSTBmc244dVpkZFRjTG1ZZDJRcFVENUJFVTBHRXFhMF82S09XUzhzMmFDVnprVTFUbFd2eHRqT1l0eDY0TDZHclJqd0NOR21xcTV5YnhlSWQwNWpJQzFvc21mMXc2UXpGSWd3Tjg1YjdkTUV3QnA2TjFla21haExZeWQwb3VuWGpXWDd3?oc=5",
      "source": "Yahoo!ニュース",
-     "at": "2026-11-29T07:53+09:00"
+     "at": "2026-11-29T06:10+09:00"
     },
     {
      "title": "ウクライナ北部 ロシアの攻撃で7人死亡 応酬続く",
