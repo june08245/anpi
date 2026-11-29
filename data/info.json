@@ -1,30 +1,11 @@
 {
- "updated": "2026-11-29T10:00+09:00",
+ "updated": "2026-11-29T10:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
-  "items": [
-   {
-    "code": "14",
-    "name": "雷注意報",
-    "level": 2,
-    "status": "発表"
-   },
-   {
-    "code": "15",
-    "name": "強風注意報",
-    "level": 2,
-    "status": "発表"
-   },
-   {
-    "code": "16",
-    "name": "波浪注意報",
-    "level": 2,
-    "status": "発表"
-   }
-  ],
-  "headline": "大阪府では、強風に注意してください。",
-  "reported": "2026-11-28T04:41:00+09:00"
+  "items": [],
+  "headline": "注意報を解除します。",
+  "reported": "2026-11-29T10:03:00+09:00"
  },
  "quakes": [
   {
@@ -114,6 +95,12 @@
    "label": "イラン・アメリカ",
    "items": [
     {
+     "title": "イランがスペースXのスターリンクを米軍攻撃に使用＝ワシントン・ポスト",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Pb0x3VTB6WTRfdGw5X2xkVm1ENVQ4MHhIalJwVE4wQWZLQlJ1cjBfLUFzaFJhTVRReE5fVWhPUlRNNWMzRzRHYlEtTEwzOUNsR0t4OUliRlNITDE5amtWSnJENnM1NXU3UEE?oc=5",
+     "source": "Investing.com - FX",
+     "at": "2026-11-29T09:58+09:00"
+    },
+    {
      "title": "イランがスターリンク利用、中東の米軍基地攻撃で 米報道",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80VGRWOTgwVkxkVnE5N0ZiVXBKbnR0ZkxpSFhTbGh4blNOU3hOaWN5YkppTU94Z3R5TTMzbEl3eFJ6NHIxN3dPLTU3WS1PQW5qQndfWG5wMVAwYm9CVktZc0lxMWdYOW5lTFh5aA?oc=5",
      "source": "日本経済新聞",
@@ -142,12 +129,6 @@
      "link": "https://news.google.com/rss/articles/CBMingRBVV95cUxNMlVnS193ZlMyZlFnbHBGYmFHcHlSdUR2N3labUJSM2s4ZlNjS2hrMTg1OWRHN2FoTDNZdFFwMFU1Und5QlhaQ1hsLTAta1ZOVDhvdDMxX0pTYk1SUFpjSU04aGRiQnhUTmxjenRyZ0V2aFMxUHNfcTFsLXB1Vl9RQnYwOFlpb2Y3YVFwN2FWTXRWQjQ0Y3E4b1diLVhRVXotRmV1ejdSaHotM2lXUlZVTWVBSXZSZWg5Qm8zRWVxdFRZbzBYclBUUll2b2xfSVZxUGlLUDBCOG1OdmZZb09ZS1RiYWg1dHU0WUlxZlk3N1B4blJWdlFkRkVaVnlMZHExcXBjd0JjYjFXUWlCd21sai15SWxCS1hrRDFaaUQyZWNPNmxsSmdwdXAtRF9oMUlqWlcyaVgyaDdEVlExZXpPb3FrTXhLOTBnM2dYVFVkZm1Vbm04cnIzUEhNNWpDRWhRbGMzcXFaeXZqYmhLdk1LQU12WWQteWFvaWNUYWdHTkdlcXNXbWdkWG5LVVVteXFFWk5XQ0E1cFNGczAyOFZiNno5M3hEc1ZPRkE0WldBVU5XMEx5ZDNKYlJLT2VndTlVNDdicWprbDkwVkR6aFVaVHBxU2gxd0lQVEJkOVZsdXczN2lETHFwTXdydlBaMjNyanNvNVlkTmRXSXJuMDl6WWowclY4NnkzZnFUMTBhTDZGcWtGQ2tpN2QzWHo2dw?oc=5",
      "source": "Pars Today",
      "at": "2026-11-29T05:40+09:00"
-    },
-    {
-     "title": "映画上映通じイラン文化を紹介 米軍基地抱える青森・三沢で",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLWk3b21tZWxWWW5wdE9sMWoyQmlzTkFvNnA5VG53ZEQxTkFNUWVzcDRyVHBoS0lwekdOcWtpN1d3QWNwTEFRVmhNcmVpeDhUbEdKNlNuajhFNXhWX2tBMWN2TU1UX0hzVi12VWlUUlctSmJITC1UcXh1WFFnRjZQbXBxRVluUG1X?oc=5",
-     "source": "北海道新聞デジタル",
-     "at": "2026-11-28T20:29+09:00"
     }
    ]
   },
@@ -155,6 +136,12 @@
    "key": "china",
    "label": "中国・台湾",
    "items": [
+    {
+     "title": "豪州、韓国、次は日本か…原潜保有「阻止」ねらう中国の外交戦（金賢）のコメント一覧",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVAzMVdhbFlKSTBmc244dVpkZFRjTG1ZZDJRcFVENUJFVTBHRXFhMF82S09XUzhzMmFDVnprVTFUbFd2eHRqT1l0eDY0TDZHclJqd0NOR21xcTV5YnhlSWQwNWpJQzFvc21mMXc2UXpGSWd3Tjg1YjdkTUV3QnA2TjFla21haExZeWQwb3VuWGpXWDd3?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-11-29T06:10+09:00"
+    },
     {
      "title": "【2026統一地方選】統一地方選の前日、中国軍機や艦船が周辺活動 国軍が厳重監視",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2YW00NUZMRjJYOXNYb0pfYnpVcnI1OW5PTjNReTU3RDFNdG9ET0FsTDJXS2MtLVhMTFplVGJfdGdobHdlbHBvUkRtamwzSnRfVC1kRlB3UEduaF9G?oc=5",
@@ -174,22 +161,16 @@
      "at": "2026-11-28T17:17+09:00"
     },
     {
+     "title": "中国、国家機密渡した政府幹部に死刑判決、「エヌビディアスパイ報道に反撃？」と韓国紙",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZDRuUzhxZEx0ZXJaRUtCUE4wa2tnZVh5Y1cyQWRZeGMyR2liMnhQdWVSYjRyejNUdldwYWFhQ1ljSlRxQmNLbW1lcGhIQ055Y0RzYVpNR3I1WEZ2LVBkRk9mZHJ2Ym5xRDFBT3BRZlVqbDZvejFtMHRnR2ZHeEVSZUNydEVjeWRVUllN0gGLAUFVX3lxTFBkNG5TOHFkTHRlclpFS0JQTjBra2dlWHljVzJBZFl4YzJHaWIyeFB1ZVJiNHJ6M1R2V3BhYWFDWWNKVHFCY0ttbWVwaEhDTnljRHNhWk1HcjVYRnYtUGRGT2ZkcnZibnFEMUFPcFFmVWpsNm96MW0wdGdHZkd4RVJlQ3J0RWN5ZFVSWU0?oc=5",
+     "source": "ｄメニューニュース",
+     "at": "2026-11-27T21:00+09:00"
+    },
+    {
      "title": "米中首脳会談、台湾武器売却問題の行方は？ 協議なら米対台政策転換 揺らぐ「6つの保証」と日本への影響 #エキスパートトピ",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmVNNnJmZTFaaWFPNUlzS0IzQkVQSVhEdHloZzhCTFBBUC10Z0pubXdPemJNWnFrc3dYdURJTFBnS2RHR2ZoNlkyNXJWNzMteTJhWFM3X3NWblRldGd0WU1zeWZmLUljM1pSYk0tQk05TExnNDFIekd0aWRmVHBFSHRaM1hzQ01wTzJ1Ym53?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-11-27T18:29+09:00"
-    },
-    {
-     "title": "中国軍、台湾対岸で民間船舶を使った上陸演習 仮設浮橋の試験を衛星画像で確認",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kakJzU3JBdl9CUUh5UUNaYmdUZDNCSG5NV2pCX1Y3ZVpWY0FuZzc1Qk5OeFBKVzFKRG1wWHYwRHpVU1FCMGNpY0h5LWZLZEl4SzNESUIzU3RCcHhVeVJ5MHFFWGkyMGc?oc=5",
-     "source": "NOVAIST",
-     "at": "2026-11-27T17:30+09:00"
-    },
-    {
-     "title": "中国軍、民間船つなぐ上陸演習 台湾対岸で数週間にわたり実施 (ロイター)",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdjhmc0ZEZHRwYmRla0dPdV9RWkg4ZnBRNE9lREhHUnNDTzB1SUJhQTJhUWFpZzVWVkV6TTltWm9HLW1IeHNRRk9zTVJQLWxUZUt2QkVLeXBvajhrVDZyU0NMd18xZDNlc0Vrak9QX25FSkE3SUVlZEJrdENQX2x6WW5Xc3NPYUVXSjdzNlpR?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-11-27T14:04+09:00"
     }
    ]
   },
@@ -211,9 +192,9 @@
     },
     {
      "title": "電撃訪問からわずか1か月…金正恩総書記“異例の再訪中”観測 トランプ大統領との対話見据え習近平主席と戦略協議か",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5waDY5WkZmclBkd1V4TzlwNDQtdUxIQlhLS29iWDhOSk9PdFlhU0p1dGdVWmo3RVVsM1h3Q2lmOVhQVmRUQTFJYXIwQUN1VVd6bngzTXkyNjZoSG9YMUpnR0lkRWdTT0czRFppRHU2eEYxa0k5eUFmTVZ2MEtIUFU?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-11-29T01:32+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HZE5FZkdWYS1xT1B3UV96dXFtRDcyanJab2F2OWt6TGd2U0RubEhFQVRuMVdYTGN1YXJWLXBaLS1zaFhRdm1ZeHRNSVYzR2JKMFNTOWFpMA?oc=5",
+     "source": "TBS NEWS DIG",
+     "at": "2026-11-29T01:33+09:00"
     },
     {
      "title": "中国の習近平国家主席、北朝鮮の金正恩朝鮮労働党総書記（朝鮮通信＝共同） - 習氏と金氏12月初旬会談か 中国で、複数都市訪問検討 - 写真・画像(1/1)",
@@ -258,6 +239,12 @@
      "at": "2026-11-29T06:00+09:00"
     },
     {
+     "title": "ロシア軍無人機 バスや乗用車を無差別襲撃 ウクライナ側「人間狩りだ」",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BTGl1V1J6NTAtQlJCQ2lNaGVScEFYUmhlVDNCZDhubGk1ME9TUXRneUN6U2xfS3JtYjZPVHJjdmM0QTlfcWJJNnNCSmViWUdVSVlZRkswVi00bUhFMFE?oc=5",
+     "source": "沖縄タイムス社",
+     "at": "2026-11-29T05:40+09:00"
+    },
+    {
      "title": "ウクライナ、ロシア海上輸送網寸断へ領外攻撃 もろ刃の戦線拡大",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOWGRNSmhVRy01MWpRa0M3VjZwZ0pjQi1OUDdteTN5dTlhajY4bDhpM1hMRlFSZFVzdnBScF9wM3ZMRm9CZU5Nb1oyazVkb0FSM0dSWDVDcUV0NnlhYXBHUG1NaW80bURFeURXQg?oc=5",
      "source": "日本経済新聞",
@@ -268,12 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeGdWamtSeG1JQzV2TVJ1Zmw0RmswY3l6Nkw3RXNKNVVIdkxuTFZpajBXZW9Vb3dWczBPcjZ1LXdpWS00QUtsOEtPUGl2R0ZwakRUVVpWUkYzSEhKYjkzTENqVHRlV1dDd0tsVnphcWxmUnVxM1Aza2xaOUt4Ym5ZLTNXSFFxNmNlVUduenlFc0VtbEdsVXZtWW1XblR1eVE?oc=5",
      "source": "Mezha.net",
      "at": "2026-11-28T21:30+09:00"
-    },
-    {
-     "title": "チェルニヒウ州で、救助隊がロシア軍の攻撃後に火災を消し止めた",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVHJmZjNNRzRQeW9rRzByRVJUZ3VnVGJhMTFkNHNOTEw4X2F6c2MxVHhpSGc0MlJPSWhrQ2tSdEEzOFNtMXlpcUcyS1R3YTJNZ0U4Sm5OWFp4YVJZQ0xKT1JOSy1aX19GX2U5eTdJZHlSTGpZOFhIdHpMcmRwWDA2WHZ3ZzF1a3BuRnlCcHBNLU5Hb190SXJRUk93?oc=5",
-     "source": "Mezha.net",
-     "at": "2026-11-28T21:23+09:00"
     }
    ]
   },
@@ -359,14 +340,7 @@
   }
  ],
  "outage": [],
- "japan": [
-  {
-   "title": "弾道ミサイル発射を想定し避難訓練 松阪市の中学校で生徒・住民ら約630人が参加",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhVW5wbi05ZzRHNHRydk00cW5sbTRqRDlwTXJKSWs1UWVNTDV4SVo3ZVRleVVyZEJ3SUJRejZ5MmhKRkJMSEJBN0MzUWFKZ2dFWXNNUWNkaVBLa1c0ZlcxNjVuSzl3TTA4WWk2dEN3?oc=5",
-   "source": "au Webポータル",
-   "at": "2026-11-28T10:05+09:00"
-  }
- ],
+ "japan": [],
  "cyber": [
   {
    "title": "カゴヤ・ジャパン（KAGOYA）でシステム障害、データセンターの電源設備に不具合 一部VPSは起動対応を継続",
@@ -424,8 +398,8 @@
   },
   {
    "title": "成田空港でシステム障害、チェックイン遅延で長蛇の列…ＪＡＬは復旧・午後６時半過ぎに全体復旧見通し",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzVEh6RVZJdHF1aTZnTVh0Smg0MjRPZjM2QmJCOVlGUDc5ZGdhVHFiVVRIekxYS3ItZk8zYkNBd3B2Qk5qQkNMMUpHSTdTZWU2VzJCLTU4UGFPOGxTeDBpeHdHa012Rk1LaHlGUnVFZ28?oc=5",
-   "source": "Infoseek",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTVdpbzBQaFk5eWM3dk9pajdLRFFVM0xVbFZ3c0dETDFaczNFVVRTUWRtX3lTRlcycC1xZGFKZmR3SjRSRG05YlNEdFpxbW1Hd3cyN01iT3kxM0VlS3pkbWNrbi1hcnNTMTNkRVozNWdnS0IwRkMzSWFUUDVjT3JRLWtnaWhZMnRsX3fSAY8BQVVfeXFMTVkxWnJiX2hJa0d6QnV1dW1wT084cldCQjhHd0pYeFROOTl5cDJzallrcUwxLWpTMEdaakJMQTNmMHFoVjhVNkV1ZUpGMFVmamlLVThVdzNCZ0hkREppOFpBbEFzQzJfaVVzZ3h0eU16X2JJUE1FLTlLSnFaNEZYWHZNcnEtYk5lQS1yLVNaRzQ?oc=5",
+   "source": "ｄメニューニュース",
    "at": "2026-11-28T18:05+09:00"
   },
   {
@@ -442,15 +416,15 @@
   },
   {
    "title": "【富岳不正アクセス】スパコン、攻撃で機能不全",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTZU01YjA0b1ExaUdZaU90cUF1dlF3QXFENnI1aEdHV1YyazZxVFpnSUE3M1cwUUlKN1FEOWhGMmNhOVh4emhUSFlfZFI2RUE1QjhCT2tRZDMwR2lSSUJadzRhNA?oc=5",
-   "source": "愛媛新聞",
-   "at": "2026-11-29T09:54+09:00"
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BcEtKdmdTdFlDX1ZYVF9IT3NDZDNUNzM0dXdmYnlrMDBULUpBcTFvX01TTndTT3FmNjI3eXNqZTNkNmtPV3RBNGw3NWJKVWl2b05YamtXZEhCQnc?oc=5",
+   "source": "下野新聞社",
+   "at": "2026-11-29T10:08+09:00"
   },
   {
-   "title": "【富岳不正アクセス】スパコン、攻撃で機能不全 再開未定、研究に影響懸念",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPR0ZyYnRDZmZVeF8weTlmTHYxT2hoZ2FmU1dCOXF3d2Y2OHYzR3J5QTJTbHFyVkRTX0M1clUxOHlhUzVua0xZUHFUVUMtOV9vTGhVTXZn?oc=5",
-   "source": "西日本新聞me",
-   "at": "2026-11-29T09:51+09:00"
+   "title": "【富岳不正アクセス】スパコン、攻撃で機能不全 再開未定、研究に影響懸念（共同通信）",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NcXc4MUJoQjBsY3g4dmlWalBsTUplRGh3dHozWnp6bG9XVXpuMTN4a2NraHZ1azFybS11bHE1bmMyRnV1VXh6a2pITjNwZGc?oc=5",
+   "source": "熊本日日新聞社",
+   "at": "2026-11-29T09:53+09:00"
   },
   {
    "title": "ファンケルの肌測定サービス「スキンチェックスコープ」で8万8,477人の個人情報漏洩-委託先データベースへの不正アクセスで",
@@ -462,6 +436,13 @@
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "イランがスペースXのスターリンクを米軍攻撃に使用＝ワシントン・ポスト",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Pb0x3VTB6WTRfdGw5X2xkVm1ENVQ4MHhIalJwVE4wQWZLQlJ1cjBfLUFzaFJhTVRReE5fVWhPUlRNNWMzRzRHYlEtTEwzOUNsR0t4OUliRlNITDE5amtWSnJENnM1NXU3UEE?oc=5",
+   "source": "Investing.com - FX",
+   "at": "2026-11-29T09:58+09:00",
+   "topic": "イラン・アメリカ"
+  },
   {
    "title": "イランがスターリンク利用、中東の米軍基地攻撃で 米報道",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80VGRWOTgwVkxkVnE5N0ZiVXBKbnR0ZkxpSFhTbGh4blNOU3hOaWN5YkppTU94Z3R5TTMzbEl3eFJ6NHIxN3dPLTU3WS1PQW5qQndfWG5wMVAwYm9CVktZc0lxMWdYOW5lTFh5aA?oc=5",
@@ -512,6 +493,13 @@
    "topic": "ロシア"
   },
   {
+   "title": "豪州、韓国、次は日本か…原潜保有「阻止」ねらう中国の外交戦（金賢）のコメント一覧",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVAzMVdhbFlKSTBmc244dVpkZFRjTG1ZZDJRcFVENUJFVTBHRXFhMF82S09XUzhzMmFDVnprVTFUbFd2eHRqT1l0eDY0TDZHclJqd0NOR21xcTV5YnhlSWQwNWpJQzFvc21mMXc2UXpGSWd3Tjg1YjdkTUV3QnA2TjFla21haExZeWQwb3VuWGpXWDd3?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-11-29T06:10+09:00",
+   "topic": "中国・台湾"
+  },
+  {
    "title": "ロシアのバス無差別攻撃、ウクライナは「人間狩り」と非難 「生活守る」覚悟の運行継続",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxNTBtTEZ1MF9PZENLdWpBWnNTb3p0WEMtODBVUmNvUk1LSDdzeVdvOE44MmNnNWVBOHBtb0JWVmxRTFhCdXh3UWdRMllsM2hZbHlvUXhB?oc=5",
    "source": "西日本新聞me",
@@ -533,6 +521,13 @@
    "topic": "イラン・アメリカ"
   },
   {
+   "title": "ロシア軍無人機 バスや乗用車を無差別襲撃 ウクライナ側「人間狩りだ」",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BTGl1V1J6NTAtQlJCQ2lNaGVScEFYUmhlVDNCZDhubGk1ME9TUXRneUN6U2xfS3JtYjZPVHJjdmM0QTlfcWJJNnNCSmViWUdVSVlZRkswVi00bUhFMFE?oc=5",
+   "source": "沖縄タイムス社",
+   "at": "2026-11-29T05:40+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "ウクライナ、ロシア海上輸送網寸断へ領外攻撃 もろ刃の戦線拡大",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOWGRNSmhVRy01MWpRa0M3VjZwZ0pjQi1OUDdteTN5dTlhajY4bDhpM1hMRlFSZFVzdnBScF9wM3ZMRm9CZU5Nb1oyazVkb0FSM0dSWDVDcUV0NnlhYXBHUG1NaW80bURFeURXQg?oc=5",
    "source": "日本経済新聞",
@@ -541,9 +536,9 @@
   },
   {
    "title": "電撃訪問からわずか1か月…金正恩総書記“異例の再訪中”観測 トランプ大統領との対話見据え習近平主席と戦略協議か",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5waDY5WkZmclBkd1V4TzlwNDQtdUxIQlhLS29iWDhOSk9PdFlhU0p1dGdVWmo3RVVsM1h3Q2lmOVhQVmRUQTFJYXIwQUN1VVd6bngzTXkyNjZoSG9YMUpnR0lkRWdTT0czRFppRHU2eEYxa0k5eUFmTVZ2MEtIUFU?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-11-29T01:32+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HZE5FZkdWYS1xT1B3UV96dXFtRDcyanJab2F2OWt6TGd2U0RubEhFQVRuMVdYTGN1YXJWLXBaLS1zaFhRdm1ZeHRNSVYzR2JKMFNTOWFpMA?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-11-29T01:33+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -559,20 +554,6 @@
    "source": "Mezha.net",
    "at": "2026-11-28T21:30+09:00",
    "topic": "ロシア"
-  },
-  {
-   "title": "チェルニヒウ州で、救助隊がロシア軍の攻撃後に火災を消し止めた",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVHJmZjNNRzRQeW9rRzByRVJUZ3VnVGJhMTFkNHNOTEw4X2F6c2MxVHhpSGc0MlJPSWhrQ2tSdEEzOFNtMXlpcUcyS1R3YTJNZ0U4Sm5OWFp4YVJZQ0xKT1JOSy1aX19GX2U5eTdJZHlSTGpZOFhIdHpMcmRwWDA2WHZ3ZzF1a3BuRnlCcHBNLU5Hb190SXJRUk93?oc=5",
-   "source": "Mezha.net",
-   "at": "2026-11-28T21:23+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "映画上映通じイラン文化を紹介 米軍基地抱える青森・三沢で",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLWk3b21tZWxWWW5wdE9sMWoyQmlzTkFvNnA5VG53ZEQxTkFNUWVzcDRyVHBoS0lwekdOcWtpN1d3QWNwTEFRVmhNcmVpeDhUbEdKNlNuajhFNXhWX2tBMWN2TU1UX0hzVi12VWlUUlctSmJITC1UcXh1WFFnRjZQbXBxRVluUG1X?oc=5",
-   "source": "北海道新聞デジタル",
-   "at": "2026-11-28T20:29+09:00",
-   "topic": "イラン・アメリカ"
   },
   {
    "title": "金正恩氏訪中の可能性と報道 米中露首脳会談について意見交換か 韓国、北朝鮮動向を注視",
@@ -594,13 +575,6 @@
    "source": "ライブドアニュース",
    "at": "2026-11-28T19:07+09:00",
    "topic": "中国・台湾"
-  },
-  {
-   "title": "北朝鮮と中・露を結ぶ「2つの橋」開通の意味 監視困難な陸路を通じ軍事協力を強化 久保田るり子の朝鮮半島ウオッチ",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hdXZzS2JMS3NtNVcxMHFUTDJRVF9jbm9HdTdvSnRFaGw1X0pmb1lhU0ZaeEJ5Y215eS14SEczWHNTdHBybElhRk9SYkxtVzBEZk1IQlc4QmU1eklzUFJBTkJDdFRLVHJEdm8wLXpsX1JpRTZWMGc?oc=5",
-   "source": "産経ニュース",
-   "at": "2026-11-28T19:00+09:00",
-   "topic": "北朝鮮"
   }
  ],
  "status": {
@@ -619,28 +593,29 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」3件",
-    "ロシア：「攻撃」6件",
+    "イラン・アメリカ：「攻撃」4件",
+    "中国・台湾：「交戦」1件",
+    "ロシア：「攻撃」5件",
     "欧州・NATO：「破壊工作」2件"
    ],
    "items": [
     {
-     "title": "イランがスターリンク利用、中東の米軍基地攻撃で 米報道",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80VGRWOTgwVkxkVnE5N0ZiVXBKbnR0ZkxpSFhTbGh4blNOU3hOaWN5YkppTU94Z3R5TTMzbEl3eFJ6NHIxN3dPLTU3WS1PQW5qQndfWG5wMVAwYm9CVktZc0lxMWdYOW5lTFh5aA?oc=5",
-     "source": "日本経済新聞",
-     "at": "2026-11-29T09:57+09:00"
+     "title": "イランがスペースXのスターリンクを米軍攻撃に使用＝ワシントン・ポスト",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Pb0x3VTB6WTRfdGw5X2xkVm1ENVQ4MHhIalJwVE4wQWZLQlJ1cjBfLUFzaFJhTVRReE5fVWhPUlRNNWMzRzRHYlEtTEwzOUNsR0t4OUliRlNITDE5amtWSnJENnM1NXU3UEE?oc=5",
+     "source": "Investing.com - FX",
+     "at": "2026-11-29T09:58+09:00"
+    },
+    {
+     "title": "豪州、韓国、次は日本か…原潜保有「阻止」ねらう中国の外交戦（金賢）のコメント一覧",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVAzMVdhbFlKSTBmc244dVpkZFRjTG1ZZDJRcFVENUJFVTBHRXFhMF82S09XUzhzMmFDVnprVTFUbFd2eHRqT1l0eDY0TDZHclJqd0NOR21xcTV5YnhlSWQwNWpJQzFvc21mMXc2UXpGSWd3Tjg1YjdkTUV3QnA2TjFla21haExZeWQwb3VuWGpXWDd3?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-11-29T06:10+09:00"
     },
     {
      "title": "ウクライナ北部 ロシアの攻撃で7人死亡 応酬続く",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wOHkwZXlXNk04bURrQW5Oa19zdE9vTWtrT1pNcndBUVBNVG1uNVBndTVQdFg1N1lOenM2dEphSnl4ZUJCM2MySy1OODFnM2lUTzctRFk4WXQ2bHYxcGtR?oc=5",
      "source": "NHKニュース",
      "at": "2026-11-29T08:33+09:00"
-    },
-    {
-     "title": "ロシアの対欧州破壊工作、1年で16%増―英IISS「大量死傷の恐れ」と警告",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DbTFmWVNGWjVkeUY3Z2szam9HSHZSODhCVEtSMXV6UVo1STVJcXhycEF2ajRhZXhDcTh4YUtBUUw2amtsaXUyX1ZpTWx4OGl3X212V3gxVVNFaXVDbzBoN21Xd9IBaEFVX3lxTE1uVU1lV1V3RHd0SUppQWR2OGdHdFluamk5d3E0RmgtczBIZlFzeUhONDA5SklnLTJlS3IxUHdEMG8tc1k2R2FieGdTdnZ4ZE9CZUhSX1dVeFhjZzZadm1GOWFydThzTkNa?oc=5",
-     "source": "財経新聞",
-     "at": "2026-11-28T12:58+09:00"
     }
    ]
   }
