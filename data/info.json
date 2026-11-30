@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:30+09:00",
+ "updated": "2026-11-30T12:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-11-29T10:03:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-11-30T12:08:00+09:00",
+   "place": "アリューシャン列島",
+   "mag": "7.5",
+   "maxi": "",
+   "maxiRank": 0,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "遠地地震に関する情報"
+  },
   {
    "at": "2026-11-30T03:28:00+09:00",
    "place": "熊本県熊本地方",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-11-29T08:14:00+09:00",
-   "place": "茨城県沖",
-   "mag": "3.4",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -120,7 +120,7 @@
     },
     {
      "title": "トランプ大統領 イランのスターリンク不正利用「可能性はある」 米軍への攻撃で スペースXは「証拠はない」と主張",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBORktqR1hUblRGMldLOVktb1pmWEtDOTl2X1ZCd29EdGt6XzBBUnl6VU5pX2ZVU2YtVlJQbGhpOXdNLUJsUENLbkpPbWZJOHVMdEw2VV9COFRzNkFoZldaR3NmS0U?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlYmp4d0JPRzg3Qzlxcmxuc0tpbWp4VUo4Y1d6R1ZJek8wcE82Vm4xZXA3MFkzSXRUV3Z6OWZBZlJlbFhQams0RE1heEZrMWxqSkQ5d3Vwdw?oc=5",
      "source": "TBS NEWS DIG",
      "at": "2026-11-30T10:12+09:00"
     },
@@ -155,22 +155,22 @@
      "at": "2026-11-30T07:15+09:00"
     },
     {
-     "title": "画像 | 世界最強なのに潜水艦が｢毎日4隻分｣動かない…｢中国の2.8倍の軍事費｣を誇る米軍が直面している深刻な問題",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MOThZNWpDdDhnU3dsVjdjNTlRN1R5eDVUc25DYWtyUDdOT29QdTBES05pd1BIQUFxQ3Y2WkZIcUtwdW1CX3pBc2h1N1NDa0lDSUF2Y2RLUGdaZms?oc=5",
-     "source": "PRESIDENT Online（プレジ",
-     "at": "2026-11-30T07:13+09:00"
-    },
-    {
-     "title": "NHK『映像の世紀』次回は「中国人民解放軍」【11月30日放送・見どころ】",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2bF9ZUGIzRzEzLVFCVW9NdXV5VmRjWkdObE0zc1Z3S09QUU9wdktNU1hUeGoxem1mQV9ZZDlQSi1JUzBTR3dkb1ItUjNMSlFQa05KeHdlS3RUOEl0REpXMA?oc=5",
-     "source": "Infoseek",
-     "at": "2026-11-29T19:22+09:00"
+     "title": "米中首脳会談、台湾武器売却問題の行方は？ 協議なら米対台政策転換 揺らぐ「6つの保証」と日本への影響 #エキスパートトピ",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWjFuV1hVVVMtU2dMY29mN0pYYVpDT0QwWDNDWjdQaXh3RVNiTHZWUk1BNlg5Q1BmNHp6NWZ4YmNWYTJ6Mms5empEOG9Nd3dUTVF0Mmg1MlFYQnphWmtFWVl5ZmluaFlESS1sLTQ3dWJXS0xVSzJjVHA5dGNIcUVjSjFnRUsyUGkxSFVJOFhR?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-11-29T17:23+09:00"
     },
     {
      "title": "日本人がピンと来ていない中国の「対日警戒度」、日本=危険国家、イラン情勢と同列視される高市政権の「軍国主義」（JBpress）",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9GN3dtcE9Bc2JIUDVjcnNfbUIzV095ckFQRHNDUGxGSUF2QnEtZGgydmRlY1ZHZktVTDN2NnRVR2FuVTZIR2VaOQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5XYkhUTmo3bVV1TmJUUGpaRXdUN3BkZzMtQXVkc2pyY1V4SWRISjlZczl3bVJCSGJYdGl2bFZDeks1dHFYZTE0a2VsbmtQUQ?oc=5",
      "source": "グノシー",
-     "at": "2026-11-29T16:34+09:00"
+     "at": "2026-11-29T15:14+09:00"
+    },
+    {
+     "title": "豪州、韓国、次は日本か…原潜保有「阻止」ねらう中国の外交戦（金賢）のコメント一覧",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVAzMVdhbFlKSTBmc244dVpkZFRjTG1ZZDJRcFVENUJFVTBHRXFhMF82S09XUzhzMmFDVnprVTFUbFd2eHRqT1l0eDY0TDZHclJqd0NOR21xcTV5YnhlSWQwNWpJQzFvc21mMXc2UXpGSWd3Tjg1YjdkTUV3QnA2TjFla21haExZeWQwb3VuWGpXWDd3?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-11-29T06:10+09:00"
     }
    ]
   },
@@ -179,10 +179,10 @@
    "label": "北朝鮮",
    "items": [
     {
-     "title": "北朝鮮・金総書記が中国訪問へ “国賓として初”北京で習主席と会談か（日テレNEWS NNN）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmZW5yS3J2Q094a293NzE2V1RaOERMTnpnTmhBVmRNNVloRGdlemV1WGtCbVRJV3doVE5YblYwN19WOXRud19yb1E0YUpBQ1lhODNOdWJJMk9oQTl0Wnk3Y3RESmpBZ0VmQ1JVVlZUdUNoM3YybmllemZ3c09JeVk?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-11-30T11:36+09:00"
+     "title": "北朝鮮・金総書記が中国訪問へ “国賓として初”北京で習主席と会談か",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZUlBSaEtNbDRmNU9Bd2lCV0hfMk5xcXRDckFHZEtHRUFEdVNrRlJPRllFbkIwdU9JcEF6X3ppV29yeVNvNHV5N055NA?oc=5",
+     "source": "TVer",
+     "at": "2026-11-30T12:21+09:00"
     },
     {
      "title": "北朝鮮の金正恩氏、中国を近く訪問へ－習氏と会談なら1年余りで3回目",
@@ -251,10 +251,10 @@
      "at": "2026-11-30T11:23+09:00"
     },
     {
-     "title": "ウクライナ、ロシア南部の製油所を攻撃と発表-燃料供給に一段の圧力（TBS CROSS DIG with Bloomberg）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pQS1Ua0ZZejRHZVFNNjNOdGx4TVlRRG5YYVp1NGo2UExXeHlPRUJ4bUNuemhlczd3YWRvekp5d1dzSi1aMXJKVWJka3M2M2JhZ0h1VUFfYWVTWEdvZ21VQkVSOWQzNlhlSHhZWS1tdTB3bHJta0Q5ZnJoSEVnODQ?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-11-30T09:02+09:00"
+     "title": "欧州のロシア関連破壊工作が増加 英IISS、ウクライナ支援を支える重要インフラへの脅威を分析",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzaEhRei1iTHA1aVFCdFRqZVFpN2tHUExOdkxRN0l1a2ZfV0tvSmZXUzhaUUx4RFk3eC1HNk9iZUhWakFKNmRLVERlYlpITU10b0x1LXdHbWc2cjdmN1pDek9GNHhyeURfS0E?oc=5",
+     "source": "NOVAIST",
+     "at": "2026-11-30T11:02+09:00"
     }
    ]
   },
@@ -267,6 +267,12 @@
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX3doVzNSOW8wcTNFYWVPcVQxb0Fac3lwRGtNTVE4d0dUbm5nRnpjbUNtNlpsTUVtZldqTFk2ZzV0cGZpdTQzazc4ZVpTNk1BN1FSTVZfX3pIcmtNeHJEc2hLalBJSFZDVm5FWjgzMnRhZ1RGM0FTVGFvc0VaNHlqcUstVS0xdy1SN05mS2VmeDVPaDFoaVYxUm5ob2RtTnZBeXFJZ3Q2REhneG5mM0RQWm15cjk4c0NuVTNKeUkwaFFMZw?oc=5",
      "source": "Laodong.vn",
      "at": "2026-11-30T11:36+09:00"
+    },
+    {
+     "title": "欧州のロシア関連破壊工作が増加 英IISS、ウクライナ支援を支える重要インフラへの脅威を分析",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzaEhRei1iTHA1aVFCdFRqZVFpN2tHUExOdkxRN0l1a2ZfV0tvSmZXUzhaUUx4RFk3eC1HNk9iZUhWakFKNmRLVERlYlpITU10b0x1LXdHbWc2cjdmN1pDek9GNHhyeURfS0E?oc=5",
+     "source": "NOVAIST",
+     "at": "2026-11-30T11:02+09:00"
     },
     {
      "title": "ロシアがバルト三国のいずれかを攻撃した場合、ポーランドは北大西洋条約第5条の発動を待たずに軍事介入する可能性がある。",
@@ -291,12 +297,6 @@
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRjFMcDQtbFJGSUtQM2xzZVF0N0tUTkRaRjQyeVJKcVNtWUNWVHVwMUxDQi1ya3p4V1lFY2N6NHFwVmdMN3BOY0hNazcxS0VnbWxiRTJuNHAyUlVfeGZKZ1Y1Zk12NVEwSEtHbG5fUi1PQno5U3dVMjRzYnFCYWF3cURUMURvdDVaRkFBc3IyQUlwMDVERThtbXNHQTFNLVQtbFVjNkdaRFZoQQ?oc=5",
      "source": "Cryptopolitan",
      "at": "2026-11-28T14:22+09:00"
-    },
-    {
-     "title": "ロシアの対欧州破壊工作、1年で16%増―英IISS「大量死傷の恐れ」と警告",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DbTFmWVNGWjVkeUY3Z2szam9HSHZSODhCVEtSMXV6UVo1STVJcXhycEF2ajRhZXhDcTh4YUtBUUw2amtsaXUyX1ZpTWx4OGl3X212V3gxVVNFaXVDbzBoN21Xd9IBaEFVX3lxTE1uVU1lV1V3RHd0SUppQWR2OGdHdFluamk5d3E0RmgtczBIZlFzeUhONDA5SklnLTJlS3IxUHdEMG8tc1k2R2FieGdTdnZ4ZE9CZUhSX1dVeFhjZzZadm1GOWFydThzTkNa?oc=5",
-     "source": "財経新聞",
-     "at": "2026-11-28T12:58+09:00"
     }
    ]
   }
@@ -321,12 +321,6 @@
    "at": "2026-11-30T00:06+09:00"
   },
   {
-   "title": "南海トラフに備え「トイレカー」導入 狭い避難所にも対応 三重・紀宝町",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YckxZd3F1X3EtTW1fN1BObV96TGtVOXZjUFc4aURfeVlIMTlKSlpPaDhjQk1LYzBMRGJ4emhkUkNxNmNyYjJNbWJ2TmdVVlJSem1GM3F2RTRfU3JPVnVlWWNzMHpoWmhMN19yMU10Vi0?oc=5",
-   "source": "locipo.jp",
-   "at": "2026-11-29T16:47+09:00"
-  },
-  {
    "title": "南海トラフ地震想定の医療訓練 防災庁が主催…災害拠点病院、AIも活用（読売新聞オンライン）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRcmdFS1R0MFpMQWozR2RmYldVNTNKbjZjaXdpcUQ5TzJGaXVkbGZBNTA1WlNDZ1ZQOEF3OHhpYWlKMFUzX1BTWEJyR2FwekNoakpnamFSZ1MwXzVYRF9fOWowTGw5djFpQWRWU2lLMHpUaFpTdkJ4MXUzTFJxMlk?oc=5",
    "source": "Yahoo!ニュース",
@@ -337,16 +331,15 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSzZnajNVYzRFZGl2X2Y3S0hoaExGdGxUZjkyVGotdTAyalVBb0hkVm1iUVFEMkZVQVluOE5VVjZxbTVNWXBKWENnak1xZHlxX1c2LXAyc2tQVEY2Q1gyWHk3cWs1clFKVG1Dc3ZJY09hTG93U3hOVUtLRk1BdU9yeTRwT1ZWR0ljOEFsNXZ3?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-11-29T09:53+09:00"
-  }
- ],
- "outage": [
+  },
   {
-   "title": "県、市町の危機管理職員ら11人、停電時の復旧作業学ぶ 豊岡・関電送配電|但馬",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpX1V2NjRMQXRlTFEyV0NuNzUzNFRoQXJpMF9fOGhVYVYtUXI3cDNhOWRDczJsZk9DdG1hUWZjdFg2VlpaQUZmYUwzM3FSanZsdElNSTVpSDk0d29MdXNwZ2lXY3pNdkNXME5VZHZ3?oc=5",
-   "source": "神戸新聞",
-   "at": "2026-11-30T05:10+09:00"
+   "title": "災害時医療、500人が訓練 南海トラフ想定 県全域で連携確認 ／和歌山",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mQzBIbmxMdnJYQXoxbXoybk9MMHBURThsS0tIUXFBMVFWX0d4NjFmVlk4U1pnbXZqejg2aFFVS2cta0JOZ1VzZlhJRllBLW1DSWowQnB3NFhuaF9aYUVueTNJZjZaSWNK?oc=5",
+   "source": "毎日新聞",
+   "at": "2026-11-29T05:09+09:00"
   }
  ],
+ "outage": [],
  "japan": [],
  "cyber": [
   {
@@ -392,6 +385,12 @@
    "at": "2026-11-30T12:00+09:00"
   },
   {
+   "title": "熊本・肥後銀行本店でサイバー攻撃対策セミナー　専門家4社が登壇",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTFlqVmhTbEpxLXZWdmZMNmZ6QVMyQS1YS1U4aEhRNG42Z0tfV284aTFnVUlsbG5Kci0xenBJQW5Mdk9iOFhVaW5PUV9kVFlzSlQ4WElTaVNTQ3d5OUg3UGU0MDBjOE9yRlpoOG5VOVYtejl1Umk3UlZGUWR5UW0tVXZUdy1ET3FyX2JLQTNJaFgxeFRCZ1B3MFB4amVZcHRLdWFYeEFCRTF6RzJIcWxKOE92OWdFNnNubkhfeExnMTJ0MkNqZ0hqdkM1aVpYOXYwLVdj0gGDAUFVX3lxTE1HUTczRGZLMm5mNFY0NU9xRUlyV0tka0pMTnphNTM5Xy1rMllXeWVqSXBlYld5MU5pSHVPVkczSC01Z2xaYmdpUXpiYzF0Z0dJVkRQb2g1OC1RdDBydmZUSEQtNEhIQTBXOUNSbkNwRkl1dExlXzAxT25hbE96SDdCQmlV?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-11-30T12:00+09:00"
+  },
+  {
    "title": "インソース[6200]：サイバーセキュリティ人材の育成を強化、資格取得を目指す講座を１月から提供開始 ～Top Out Human Capital株式会社と提携 2026年11月30日(適時開示) ：日経会社情報DIGITAL",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Cb0JsWDBsMWdvelpIbjZZR3A1VUVLNEVaaU5GUEZ2Y01obXBjQVR5Vmdqajd4blZ6SXNZU3FGTkJ6QjNHa1MwMHNZZFJkQWliYm1LYlplV19nT2N2Q29WRzB0d1ZLa01GeHc?oc=5",
    "source": "日本経済新聞",
@@ -402,12 +401,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XY29idTRXZXRYc1Q0ZEk4SEo2NzZRNFZ6N09DU3ZYZjQ1ZTZPQ3hmZVZ1N0tuMGVQS1RPcnFZd0REcVRYZWp0OHpDQVZFanFSN2dmWHFOZXExZG9OMWZfY2lGZzVrQQ?oc=5",
    "source": "NOVAIST",
    "at": "2026-11-30T11:48+09:00"
-  },
-  {
-   "title": "「ZOZOTOWN」開発環境に不正アクセス、本番からコピーした過去データ漏えい 最大約594万人分の注文情報など",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CNDhldk1rOElUaElNai1pWjF2a1h3bUV0NTFTd1ZrMzllNVlTaTVNZmt6cUdjMFBKSHpoMTUyZ0FmeElhU3pROWc0bVZoVXB1WTc5UWdVUE44SHNOZXpDR2dSN09KVVJ6b2JJWG9aOElqWkpIbm9sUFhPQWhuUQ?oc=5",
-   "source": "ITmedia",
-   "at": "2026-11-30T11:39+09:00"
   },
   {
    "title": "「ラ・ムー」「ディオ」でクレジットカード決済が11月30日から利用可能に！ JCBなど6ブランドに対応",
@@ -444,6 +437,13 @@
  "osaka": [],
  "world": [
   {
+   "title": "北朝鮮・金総書記が中国訪問へ “国賓として初”北京で習主席と会談か",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZUlBSaEtNbDRmNU9Bd2lCV0hfMk5xcXRDckFHZEtHRUFEdVNrRlJPRllFbkIwdU9JcEF6X3ppV29yeVNvNHV5N055NA?oc=5",
+   "source": "TVer",
+   "at": "2026-11-30T12:21+09:00",
+   "topic": "北朝鮮"
+  },
+  {
    "title": "「ロシア全土をモンゴルに返還」　ベラルーシ大統領、プーチン氏の主張に疑義",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QclBPNzVxYVlqcVdmUFdnaURwN095OVlJZWRHMjdDRWdQUFFhSTdqYUp6TThzNTZrTmYwU1Nxa01TN1JkR1VIVkVWdmVyQkwzSmZsTUsteGNvRlhoUjBwWGZvSHIzelMxTjBPVVM3VHdVRHPSAXhBVV95cUxPbndCWmNUNU9DYUJyUmpOTFdoT0E5cnViOUpmb2ZYV1FRd3VWVEFsZU9XR0RPNktraTJhV1FrUXpIeGZnNXliaWRVYU9mNWlBb3dNaEpxajJWaWgyMDR2ZlBfcmxBOThYNXRrWjZMWnlWSTF0WXJnNWU?oc=5",
    "source": "Infoseek",
@@ -470,13 +470,6 @@
    "source": "GIGAZINE",
    "at": "2026-11-30T11:50+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "北朝鮮・金総書記が中国訪問へ “国賓として初”北京で習主席と会談か（日テレNEWS NNN）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmZW5yS3J2Q094a293NzE2V1RaOERMTnpnTmhBVmRNNVloRGdlemV1WGtCbVRJV3doVE5YblYwN19WOXRud19yb1E0YUpBQ1lhODNOdWJJMk9oQTl0Wnk3Y3RESmpBZ0VmQ1JVVlZUdUNoM3YybmllemZ3c09JeVk?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-11-30T11:36+09:00",
-   "topic": "北朝鮮"
   },
   {
    "title": "ロシア外相、NATOがウクライナに軍隊を派遣した場合、直接対決の危険性を警告",
@@ -535,6 +528,13 @@
    "topic": "イラン・アメリカ"
   },
   {
+   "title": "欧州のロシア関連破壊工作が増加 英IISS、ウクライナ支援を支える重要インフラへの脅威を分析",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzaEhRei1iTHA1aVFCdFRqZVFpN2tHUExOdkxRN0l1a2ZfV0tvSmZXUzhaUUx4RFk3eC1HNk9iZUhWakFKNmRLVERlYlpITU10b0x1LXdHbWc2cjdmN1pDek9GNHhyeURfS0E?oc=5",
+   "source": "NOVAIST",
+   "at": "2026-11-30T11:02+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "SpaceX、イランが米軍標的にスターリンク使用との報道を全面否定 訂正と謝罪を要求",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5YWRhbURFVUZvbEhkQ3VyaUJSOW15eTByZVEtWVdPTG91R0VMdF9QeWQxSDgtWXB4X2tsN1JuaGdfR2NPOS1PeWJoeElEZXhfMVNQY2o0cnZpU1VYY3hkX0I1UlVfVEJqRjkwTWo5eTZJNGY0?oc=5",
    "source": "BigGo ファイナンス",
@@ -564,7 +564,7 @@
   },
   {
    "title": "トランプ大統領 イランのスターリンク不正利用「可能性はある」 米軍への攻撃で スペースXは「証拠はない」と主張",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBORktqR1hUblRGMldLOVktb1pmWEtDOTl2X1ZCd29EdGt6XzBBUnl6VU5pX2ZVU2YtVlJQbGhpOXdNLUJsUENLbkpPbWZJOHVMdEw2VV9COFRzNkFoZldaR3NmS0U?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlYmp4d0JPRzg3Qzlxcmxuc0tpbWp4VUo4Y1d6R1ZJek8wcE82Vm4xZXA3MFkzSXRUV3Z6OWZBZlJlbFhQams0RE1heEZrMWxqSkQ5d3Vwdw?oc=5",
    "source": "TBS NEWS DIG",
    "at": "2026-11-30T10:12+09:00",
    "topic": "イラン・アメリカ"
@@ -575,20 +575,13 @@
    "source": "BigGo ファイナンス",
    "at": "2026-11-30T10:10+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "ウクライナ、ロシア南部の製油所を攻撃と発表-燃料供給に一段の圧力（TBS CROSS DIG with Bloomberg）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pQS1Ua0ZZejRHZVFNNjNOdGx4TVlRRG5YYVp1NGo2UExXeHlPRUJ4bUNuemhlczd3YWRvekp5d1dzSi1aMXJKVWJka3M2M2JhZ0h1VUFfYWVTWEdvZ21VQkVSOWQzNlhlSHhZWS1tdTB3bHJta0Q5ZnJoSEVnODQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-11-30T09:02+09:00",
-   "topic": "ロシア"
   }
  ],
  "status": {
   "osaka": {
-   "level": "yellow",
+   "level": "green",
    "reasons": [
-    "停電の報道（県、市町の危機管理職員ら11人、停電時の復旧作業学ぶ 豊岡・）"
+    "警報なし・大きな揺れや停電の報道なし"
    ]
   },
   "japan": {
@@ -602,7 +595,7 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」3件",
     "ロシア：「攻撃」「爆撃」4件",
-    "欧州・NATO：「攻撃」1件"
+    "欧州・NATO：「攻撃」「破壊工作」2件"
    ],
    "items": [
     {
@@ -618,10 +611,10 @@
      "at": "2026-11-30T11:57+09:00"
     },
     {
-     "title": "ロシアがバルト三国のいずれかを攻撃した場合、ポーランドは北大西洋条約第5条の発動を待たずに軍事介入する可能性がある。",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWVlNMEZZQms0WHNER2hfSWdaRmNFbEh1Z0lvVU1TU25fSzN6X2k4MUllaXd1RjFUZ1h2SXdmRzV2V21hQjF0ako2dTY1TnliTW91OVFyQWVZQ3BQdGlObGdTOElNNFFWaUNFaGNzWVlkUTZJUnhsM3pqRkJ1NGM3amJBQ3VjUlBYaHRNa2p1WHpXY1MzNUNxeXBuNDZoZHFPVlAwYzNUOHFjYUhvNTIyLXhGYnRGNElNNWFWdS1vLVo?oc=5",
-     "source": "Informat.ro",
-     "at": "2026-11-29T22:53+09:00"
+     "title": "欧州のロシア関連破壊工作が増加 英IISS、ウクライナ支援を支える重要インフラへの脅威を分析",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzaEhRei1iTHA1aVFCdFRqZVFpN2tHUExOdkxRN0l1a2ZfV0tvSmZXUzhaUUx4RFk3eC1HNk9iZUhWakFKNmRLVERlYlpITU10b0x1LXdHbWc2cjdmN1pDek9GNHhyeURfS0E?oc=5",
+     "source": "NOVAIST",
+     "at": "2026-11-30T11:02+09:00"
     }
    ]
   }
