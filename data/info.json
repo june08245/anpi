@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:45+09:00",
+ "updated": "2026-12-01T09:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-11-29T10:03:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-01T08:52:00+09:00",
+   "place": "五島列島近海",
+   "mag": "2.1",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-01T05:59:00+09:00",
    "place": "熊本県天草・芦北地方",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-11-29T17:52:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "mag": "2.7",
-   "maxi": "2",
-   "maxiRank": 2,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -94,6 +94,12 @@
    "key": "iran",
    "label": "イラン・アメリカ",
    "items": [
+    {
+     "title": "米軍がイラン出港の貨物船を航行不能に 警告を繰り返し無視し海上封鎖の突破図る→船尾を攻撃の瞬間 イラン側はホルムズ海峡の封鎖維持と“米軍の封鎖網打破”を表明（ABEMA TIMES）",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaURsSG84NGs1MzhCS0JXdnhMYXFJWWN1NnNvWmpDdFZhdXE4ekt1UThUY0dUUVo1dk9MdDd3b3p6WVBCNDRuM3RnOTNwZWEwQWo2bWpPM28xQk9hNTBtLXhtVjRiYlowQlBoRGRkcnRsTTdoZHVZV245enNhZmdfNzR3?oc=5",
+     "source": "ｄメニューニュース",
+     "at": "2026-12-01T08:54+09:00"
+    },
     {
      "title": "イラン「1929年超の大暴落」警告＝戦争再開の現実味",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yZ3Z4V3R1SXp5aFB1NURKNkdnRUtuYzJpbEwyY213YWtfckh1MS1pTVVQaG1NbXlLMmNfS2JGc2VBMm56TmY2LUZaeDJRdTVUbm4ybzZYc1NFbVRZRmdFdExB?oc=5",
@@ -123,12 +129,6 @@
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96cVBTQjlxbExST3VNaEh3N1dxQWdUanQ2ZjAtUTRaV3Ffc2Y0dDlEdU9NejhCaG9qdmM5WXcwekU2TFd1ZXRRVG1TSHpSMzhhWjVtRHV1N0NBbVQzcHdTbHY3NDZoNnpXRGZQeks3SVN0VjlWdElmYW5n?oc=5",
      "source": "テレ朝NEWS",
      "at": "2026-11-30T21:59+09:00"
-    },
-    {
-     "title": "イラン、クウェート攻撃改めて否定 「根拠のない非難」",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOTROQTVNVy1qaElFS2NEQ3VqWHdtc0lINDcwdERCOWVnRnl6YlI4cFNjOW1JLURESGpTaDlMa2N5RmtDVkFCS3huNGg0M2dPeHZZYzFvRTN6Y0RORjltOEljaS1pYl9rTGRhVzZHN3JPQ3U4ZHExTlI4dm9qaXprV0hKWWVwMUE?oc=5",
-     "source": "Reuters",
-     "at": "2026-11-30T21:43+09:00"
     }
    ]
   },
@@ -141,12 +141,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TZGdtRWR5NDU5OE12OFdUMlBWWVAzLUh6Z2RvbWQwRjNjNUEwSllXZEtHSEthbVZJWTVWc3g5Mk43ZTZ3bUdxNmRtQW1OU0ZTcnJFUFRGUDVocS1pRDhZeUp4ZmdOM0pQd1I2em1OaXI5M253MExtMWtIeDIwSGs?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-01T08:17+09:00"
-    },
-    {
-     "title": "中国ががロボット輸出規制を発表、「人型」や「四足歩行」など…「軍事分野に使用可能」理由に",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcDBjenFLdHQ5MlBUVVIyS0hpWWI3d0VJLU9TUlZCb3JYWEVPa01ZNTI3VXN3MjItYWpacGZQUjdtMjR0U05CMWM0bHR2QVZMOXRFQXhiUDBoR0stSWk3Wm5XY0ktZkRsZUVjVFhGdVVySlNTdVhqNnNCU1lMTUt0aVlnV0h5cFNab1I2S9IBkgFBVV95cUxNMl9ZVEdmM1NSVnBKU05jYWs2d28xVnBKTmZSYlc4dmpJN19UVjRFcjlXNTRWLWhTQ0VkaTM4MTFNX19JQjNFaXJ0Mk5UaEdvTDJIVVhEemF6d2JZNFhXdFR2RVNIb1Z0QzFIdXBiSXByNDlURTllWHp2SVBIcDQ0VTl6SnhnMzQ5R2xJVDlMR0RlUQ?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-01T07:44+09:00"
     },
     {
      "title": "豪州、韓国、次は日本か…原潜保有「阻止」ねらう中国の外交戦",
@@ -171,6 +165,12 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SbzVsYjZUV3lIMmt3akxSWVdqa3I0WXJNMzNBcDMwcDhxcHBDUy1pV0szZE1DMldaeFNPcG01Y2F2dUt1RFdyRWJTcThuLXlKYWJDR2pGMjlkUXhvODE0?oc=5",
      "source": "ライブドアニュース",
      "at": "2026-11-30T22:18+09:00"
+    },
+    {
+     "title": "画像 | 世界最強なのに潜水艦が｢毎日4隻分｣動かない…｢中国の2.8倍の軍事費｣を誇る米軍が直面している深刻な問題",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wcG8tdkFYNGNMWVo5Z2JCbGFqSWJVQlV5UVBhSlROWlRnS21fYjdXMWdRZWVsUzBGWi0zOWVYNExVSGZrby1QeGhRVEd6UmZvQmdhM0hIUVl6eXM?oc=5",
+     "source": "PRESIDENT Online（プレジ",
+     "at": "2026-11-30T12:32+09:00"
     }
    ]
   },
@@ -178,6 +178,18 @@
    "key": "nk",
    "label": "北朝鮮",
    "items": [
+    {
+     "title": "「北朝鮮、交渉のハードルを高めている…朝米会談の可能性は低い」 : 政治•社会",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VaFBUdndmUFowRTlQQU9zV0FHNnBMT0J1OTNiblRjYnI5aFljakptQ3p0YjdodTdydU9FbUg5anBpckhqTUJqUEh1OGlEYURSeDJxamNVV2c1R3RHT2c?oc=5",
+     "source": "ハンギョレ新聞",
+     "at": "2026-12-01T08:56+09:00"
+    },
+    {
+     "title": "金正恩氏、専用列車で平壌出発 国賓として訪中、習氏と会談へ",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aU2VVMGFiemdEVWk1TDM4N04xMUlPT2kwT2poem12d284WTYwSDNDU2kyNnp0b1Z3U3FjWWVOM1A0dThEX2JldWV4RmdiN3BLMk5WZ2F4UnRyeV9fUWpwTXJGZUFwT2VU?oc=5",
+     "source": "毎日新聞",
+     "at": "2026-12-01T08:46+09:00"
+    },
     {
      "title": "韓国軍、最前線の鉄柵から約200メートルで脱北女性を発見…北朝鮮に戻ろうとした可能性を調査",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vc2ZpWmdnbjh2THA3OVV2VFNBckRudmRMbDE2M3Mzajh1THZMS254UTZLUVNjeWwxTVFlemZORlRaNUFHdWQ5Xzc3V3BFNjJFTDhRWXBaX1d2OVVhRUZNZFZsSkhSZ25UU25EV2RIRlVHUdIBVEFVX3lxTE8tTUthZGV1eUtlejk5b1hxeUEwQkxRZk5hYVhKendqRS1WVlZ1YlhRUldkVkM0LVpieDI5OUV3NEYtd1BXUEtLZFRpZ2JzRThVVFFwWA?oc=5",
@@ -201,18 +213,6 @@
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IWkFCb2FhZWxBWXpyNF9SeTEtNHZwVmU1OE9vc2FldU5VSW9YcjNISWZKcExDb1pqSlJZTjh4c3BlVG5UMXN6NG9QT3dfd2o5TGtKRndqcEcxS2w1dG1tUl9ESQ?oc=5",
      "source": "時事ドットコム",
      "at": "2026-12-01T07:51+09:00"
-    },
-    {
-     "title": "金正恩氏、専用列車で出発＝習近平氏と会談へ―北朝鮮",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JMWtZWlBHQVpNN01ROWRDR1lwMkp2UUZxNVFzNHdXY1NDTjUxa1dGcEwzT0NEbF9WXzB4Y29yQVFYV091Q2NFUnkyUzcxSHBtd0ZOcg?oc=5",
-     "source": "時事通信ニュース",
-     "at": "2026-12-01T07:51+09:00"
-    },
-    {
-     "title": "金正恩氏、専用列車で平壌出発 国賓として訪中、習氏と会談へ（毎日新聞）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFeFFkVEREWTZMV0FlaFhoTFBvMjlHLVE0cUt1SmJUM3o0TWllWlh3bzRzWmlGMUhZNnlKT2ZrVHZZdzg3ZURjRzJoRkRUa2xoZWdEUXRTd3dManROQS03Qi1FaXA3dENlMEJJZmxoMWQzQmZlcDJDZV9TdUlycGc?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-01T07:48+09:00"
     }
    ]
   },
@@ -239,22 +239,22 @@
      "at": "2026-12-01T07:56+09:00"
     },
     {
-     "title": "エジプト沖でもロシア船が沈没か　水上ドローン攻撃の痕跡も…地中海に戦禍拡大懸念",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQVV3RjFxd0ZSYThEM2o5ZlUzR2xzb0pFSjFIUmJFVHZyU1JFUzZvN1lZY0xkWGVxTm9kTFdraDV0bWxTNlhOU2gtV3hna1FYWFJZVjhJSmE1Qmh1MDQ5SzFxX1luRjVqeUpPOXJNU2o2Z1hkUVctOWRaTmJiZnhsN241aEFpSU1xYmtn0gGLAUFVX3lxTE1BVXdGMXF3RlJhOEQzajlmVTNHbHNvSkVKMUhSYkVUdnJTUkVTNm83WVljTGRYZXFOb2RMV2toNXRtbFM2WE5TaC1XeGdrUVhYUllWOElKYTVCaHUwNDlLMXFfWW5GNWp5Sk85ck1TajZnWGRRVy05ZFpOYmJmeGw3bjVoQWlJTXFia2c?oc=5",
-     "source": "ｄメニューニュース",
+     "title": "ロシア、北朝鮮の軍事支援中断説を一蹴…「両国ともに相互関係を重視」",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkYXJTSDltdTlFS0ZJSThqS3dMcURod240dlN3Y1AtWU44S1dIX245RVdDM2xEQ3l2bWJ0c29zcjdCNnJBVjljOVlNeGFpdTgzc2U1WF9UVGFZZFB3Vm95ZTBEaldZTWfSAWxBVV95cUxOOGJMaVZ4bTBGNmVpdHZHQWptMXZoMXM3Y3V0SlZuSGZLbWczWHZBUWZWVFlNNWVhOThjUWhTT3daSFVDZDJYS2Z4QTJDejZ3bWV1NkREdUZwMnZ6ODZyUklXWnBwbnFnQlp0WDI?oc=5",
+     "source": "Infoseek",
+     "at": "2026-12-01T07:31+09:00"
+    },
+    {
+     "title": "エジプト沖でもロシア船が沈没か 水上ドローン攻撃の痕跡も…地中海に戦禍拡大懸念",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HUEZNTXI0T0l3eWtUWkdibnI2OVBwRUExS3ZER1g1bWJIblk3azEyN2hhNEVmcW4tSmx2UnMxX1NWVGpqNUxRb0hzMzd2Q2Jjc2NVdk9R?oc=5",
+     "source": "KFB福島放送",
      "at": "2026-12-01T07:22+09:00"
     },
     {
-     "title": "ゼレンスキー氏、ロシアの橋梁攻撃計画を警告 エネ施設への攻撃続く（ロイター）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yZ0dYWkUzWktoRmJxMGRCS1U4RGtXVldGNHdBQkxsOHRyd1FvUlNfYUp5bHhOWWU3aE1XZE96MmlqZlV2dUVOdmNkVy11T2VBZnF0azhnNG1lR0xPN1J6NzhwVzdDd3I0SHVreUpjMVEyc0Z4dGZLRDNXTnpxcWc?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-01T05:03+09:00"
-    },
-    {
-     "title": "＜ウクライナ侵攻4年＞増える帰還兵、備えるロシア社会 「アフガン」後の混乱警戒、政府は厚遇策",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNlBIZEc0X0FlbzBCM0cybVpoUWcxNDk5TnJFU3dxVWtMUTBWWjhrWGpCNUN5Sm1wb0k4MG8wSHhseC1nQW8yaDhremRxZ244TG9HNl9GRk8yZFQyYVU5cnFmc2VqU2dnVXJ2azk2YXktRkE4WF9CZUp0bkRjZFd6YTMxN3ViZm9E?oc=5",
-     "source": "北海道新聞デジタル",
-     "at": "2026-12-01T04:01+09:00"
+     "title": "ゼレンスキー氏、ロシアの橋梁攻撃計画を警告 エネ施設への攻撃続く",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSVRQLXlJdnd4ZmZkTjl6SlVLUk5fV2ZhX2xVMzhjWm9KQjdNQWZJZ1IyQ04tdmxNa3VsaHgyOHB3Q1Fhd1Y2VnhZcHpNcWRSNWhGYlhpcW83aExHSnNTOUpqd3BxaVVwYmEyNk9adVhKUTVFajlfTVU5WTVwZkc4YzZiaEFaUQ?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-01T04:51+09:00"
     }
    ]
   },
@@ -263,22 +263,16 @@
    "label": "欧州・NATO",
    "items": [
     {
-     "title": "ゼレンスキー氏、ＮＡＴＯ欧州軍司令官と安全の保証巡り協議",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pbUo1VDBjazJNa29Ua0NOd2FrUlJkR0RVZmpScHNRT1ZNaFlPM0ZoWmM2emFWSEVsZTBGYXdCRDJ5UGFYbzU3b3hpSWlHZ3lOU1haNGFjdXVtVlE3VkdQMzJDeXVucngxMTNQVkl3?oc=5",
-     "source": "Infoseek",
-     "at": "2026-12-01T08:34+09:00"
+     "title": "エストニアがロシアとの国境検問所を閉鎖 防衛企業への「破壊工作」に対抗 鉄道も停止の可能性（FNNプライムオンライン）",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVzIxZS1CQWtSQzc4UXBzbC1PNEFTSzMyYVVYVThLSlR2M2hjTkNYenBSX1lBU1VOVXhEYS1aeXd1VnBxRGlleW11NTR0RGxMbER0aVFrNTdGeHhFZnRlekZmTjhWNnJTb0p2MkRucDZGWEc3UElUa1I4VWx2M1VZZ240U25nYTdIZXB4bGVJVUZJdkx5YVVhbklJcTh0MWllZ3ZPM09JbUtWY0lnVWZ2TDVkaFRfeXJJbmVMeTFHTWtLZVE?oc=5",
+     "source": "ｄメニューニュース",
+     "at": "2026-12-01T08:06+09:00"
     },
     {
-     "title": "エストニアがロシアとの国境検問所を閉鎖 防衛企業への「破壊工作」に対抗 鉄道も停止の可能性",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ya25GYTNUb0VaQXNWRERnMVdMT0l0SFI3cndfdGphb09JQjhaekZMR1RnVzFnQU1NVWhsTVNNWFNqck5IYWpONlFVUklDaEY1NHFHVkxESG9oVmNBVm5B?oc=5",
-     "source": "千葉テレビ放送株式会社",
-     "at": "2026-12-01T07:58+09:00"
-    },
-    {
-     "title": "米欧州軍司令官がキーウ訪問　侵攻後初、安全の保証協議",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MQkk5WjZ2NXpjeDF1Z0JJYlhRSHFfT0EzQjNqcTBuNFRFY3NNVmY4WVcwNGRsUXMyc1loaktIU0IyYVo5TmtPNV9qS2Q5ekFEVllwa3MwNS1DS2VKSmNQRFJ1WlYzTmg2RENFdXNST0g3NUla0gF0QVVfeXFMTUxCSTlaNnY1emN4MXVnQkliWFFIcV9PQTNCM2pxMG40VEVjc01WZjhZVzA0ZGxRczJzWWhqS0hTQjJhWjlOa081X2pLZDl6QURWWXBrczA1LUNLZUpKY1BEUnVaVjNOaDZEQ0V1c1JPSDc1SVo?oc=5",
-     "source": "Infoseek",
-     "at": "2026-12-01T06:20+09:00"
+     "title": "フリードリヒ・メルツ氏、ウクライナに対し、地中海またはバルト海でロシアの船舶を攻撃しないよう要請",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbndqNHNDd2E0RXBoRUw5T2huTWFpa0o0NncwdVViVFp1YUVyVmUwNEpxajBDemVXT2RmT1h1Tm84dms3MlJoN0ZIcjF3c0NjeXdGMnNZNzUtTDNiT2NZTVI5cFl2dEhHRGVGWF9zQ1FqakJiTUZ4Nk40UVhPUEtYdUJOT1d1ajdpMk1Ua2xyMzZWZndVRm1ibGVYWU1WQzkyd3hXTG1tOEJCVGJOSlFyZw?oc=5",
+     "source": "Informat.ro",
+     "at": "2026-12-01T06:05+09:00"
     },
     {
      "title": "エストニア、ロシア国境の道路検問所を閉鎖 破壊工作に対抗",
@@ -293,15 +287,27 @@
      "at": "2026-12-01T00:13+09:00"
     },
     {
-     "title": "ロシア外相がNATO首脳の紛争準備の呼びかけを批判",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNkVFaURWa0E1cm5qdE93SmxhZUY1NlVHRkkyQUFBNTlsbVlxSkZCM1Y1RVAzOEswOEZpNnFyRTFFZjR6cVdtekhhQU5MeU00QXVqamFQRWpvTS1qSzFqcm5ZbzFpcmw1WWZRaURkM2VaQ3Fub2xtUHFXdk9LeWMwRThPMldmbEpzOV9vR21JX3pLa2Y2MC1PejFiQk9NTmlLVktsUXJwOUYyNmI1S1hEQ2NiSjNCMzJWdXJua0JB?oc=5",
-     "source": "Laodong.vn",
-     "at": "2026-11-30T22:51+09:00"
+     "title": "エストニア、月曜日にロシアとの国境を閉鎖／モスクワによるものとされる破壊工作未遂を受けた措置",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRkRQR1Awd3R3NHNzeHM1bXpnajhNSjM2VnhnaXVSOTI4WUZEN3VhdUpIbEhVck50RGxGNk5mWkJ3b01NbndrVU5PT1FJTmRtanBkRW5oMHc2T0c4Tm1XcFBsTlhOUEhlMThlSGFDOHlXdGlESGNHYjlYclFObFZWTEMyVWR3Q1pXVG5VU2ZYaEMtQTZzRnRJc2Zaemo4OV9mUldnNS0yREo0S3VPV0E?oc=5",
+     "source": "Informat.ro",
+     "at": "2026-11-30T18:30+09:00"
+    },
+    {
+     "title": "エストニア、１２月１日からロシア国境６か月閉鎖へ 破壊工作未遂受け",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50M2w3YmprUFROYU5EYWF1LVJPMHlGb0pTUDdBZEU1WDkySzh1blp6dVd1RnN1bmhjVHN2ZlBRNlhZWjVaUWQ4MmVUaHZMU0J0QVVnakhHUjZTRnpsN2Rv?oc=5",
+     "source": "Excite エキサイト",
+     "at": "2026-11-30T18:05+09:00"
     }
    ]
   }
  ],
  "nankai": [
+  {
+   "title": "南海トラフ地震に備え…韓国気象庁、韓国が揺れる前に携帯電話に緊急速報送信へ",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80akIydmpXbkhWNkFpYjNyRWMwSjIwMzNMODJpMlNQajlpT1ZkU2RYV09Bei1DNVJGcUFUdGdTaWRIZTQ5ei1DYXZKTGFTa3Q0V2NqUFZvYkhfSlpEN0tz?oc=5",
+   "source": "ライブドアニュース",
+   "at": "2026-12-01T08:31+09:00"
+  },
   {
    "title": "能登や熊本の教訓を南海トラフ地震に生かす 1月22日に減災シンポ",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xdXVXbUhRa1BPei1uUzFkdlVHMi1wUVV1d1FSUGhIay1Ua2NMQm1SVE12TU1JTmJNUlVJdXJnaVNLWUFjSjhLVmhzRUtFNGs1MFpwUjQzdjVtT2dTdjJFeFE1dGI4clk?oc=5",
@@ -313,12 +319,6 @@
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2SDVudTRyMXJKc3pBMW05U3MwZWpxUjRYbi1lX0pyZTN3ZG53Ml9oYlUwSHpIc2tUUzJYZnhyUDhzVS1tc0FBQldNOWVDMm9mR0draFVlRQ?oc=5",
    "source": "電気新聞ウェブサイト",
    "at": "2026-12-01T05:18+09:00"
-  },
-  {
-   "title": "南海トラフ地震に備え…韓国気象庁、韓国が揺れる前に携帯電話に緊急速報送信へ",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80akIydmpXbkhWNkFpYjNyRWMwSjIwMzNMODJpMlNQajlpT1ZkU2RYV09Bei1DNVJGcUFUdGdTaWRIZTQ5ei1DYXZKTGFTa3Q0V2NqUFZvYkhfSlpEN0tz?oc=5",
-   "source": "ライブドアニュース",
-   "at": "2026-12-01T04:31+09:00"
   },
   {
    "title": "日南市の支援学校で津波避難訓練 南海トラフ巨大地震を想定",
@@ -361,16 +361,10 @@
    "at": "2026-12-01T06:00+09:00"
   },
   {
-   "title": "デジタルレジリエンス：連鎖する障害が不可欠なサービスを脅かす理由 - ニュースと統計",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV2h3MGdjTWxDV1VDTGU1aDY4R2E0d2xGUWRKS1QzRHlYX3l1N1FQSURkWjZXbm9EY3RMU2YwT3FJUko3LU9ka0FlbkVGYlBFMVlSeGJXVWpldGFTXzNOV3F2ZFdyc3RqWF8zLVZlWXBVWXVVRmc4cG1pckpjTVctNVFUeEpLdFdKY2JwemE5M0R5YmtVbWhMVzBzWU5BTHQxdGhVOVo3RGtjUWUtU0E?oc=5",
-   "source": "IndexBox",
-   "at": "2026-12-01T03:41+09:00"
-  },
-  {
-   "title": "【写真・画像】西日本１２８信金でシステム障害 決済、ＡＴＭ利用できず | | 全国のニュース",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GSEtxSl9RbkxpaVVPQ1VaMmZwejhmenQ1dWU5NS1jOUU1eEFWMTFKSDNLeXVkWG9KcUpBV08zdnpaOVdpWmNMZ19KNnRfanJ4bkMyMmx5S05lMDlUcHhGZGpGbkQ?oc=5",
-   "source": "佐賀新聞",
-   "at": "2026-12-01T03:11+09:00"
+   "title": "IIJのISP向けメール基盤に不正アクセス、メールアドレスとパスワード情報最大30万9342件が漏えいの恐れ",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40V1pjMDJoZFFuSmpqTGZvN1g2RHlFZU9mb2hIcHpfSVJNYl9zS1B4bUx6cFAtRWRJLXVtTEVkOEZlRzcwTzVEaDdxYmxZaEp2bzdzaGt5Y09DMThVUmFzU2hwSHB3YU0?oc=5",
+   "source": "テクノエッジ TechnoEdge",
+   "at": "2026-12-01T08:54+09:00"
   },
   {
    "title": "ENEOSホールディングスに不正アクセスによるサイバー攻撃、ファイルサーバから情報漏洩を確認 個人情報漏洩の可能性も",
@@ -421,34 +415,54 @@
    "at": "2026-12-01T07:44+09:00"
   },
   {
-   "title": "「食べチョク」不正アクセス 退会者含む個人情報漏えい 生産者の口座情報なども（画像）（4/5枚目）",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LV0ljTjJ2NkR0R0xndnR6ZHBPMGY3X0dHRWlBaXRmUUNzRHNYUVNackYzb0dndzVZdFpPVHlsaDRsb28xZmtjMjJqU0FUOWo2N2NMUG1QU2pXZTRTdUE3U01hQ2tkSkhQcTdVZDRfVUZrS1ZhUElLTFhtdG1sUQ?oc=5",
-   "source": "ITmedia",
-   "at": "2026-12-01T07:38+09:00"
-  },
-  {
    "title": "IIJのメール基盤にサイバー攻撃、最大30万9,342件のメールアドレス・パスワードなどが情報漏洩の恐れ",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0VmlWRGFvX2lMTHRvMmJnNUgwQzkybnN2aFVySWd2T2lkaDl3dDVpd3ZiVGJBTHdyRXhUZUVoUTBGXzN1QnlWWXBaMFhvWHI3bVAtUHJQRkRfeXEyTnVNMk1Jc2JGOXFncml6OGNncnFGT2pVQUNn?oc=5",
    "source": "合同会社ロケットボーイズ",
    "at": "2026-12-01T07:35+09:00"
+  },
+  {
+   "title": "「食べチョク」不正アクセス 退会者含む個人情報漏えい 生産者の口座情報なども",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xR1ktOGhQRXFBbFplWUpWZ0Q3RDQyWDZEejA1ZWh6dHVzVWJWTEt4cXhsMjZodzhNRnNRZE5Qd3ROS1JXNFJiZ0JHMG1YcHVSNnNZcnZBMy0tQ1lmM1VoTXdOWjNZOTRqcnc?oc=5",
+   "source": "ITmedia",
+   "at": "2026-12-01T07:14+09:00"
+  },
+  {
+   "title": "日本のサイバー被害、米超え 人口当たり、10月以降急増",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05ZnpPQk4zQWJQemh0aWJDOVhtSWpIN3FJNFRDVXYtbEpvN1N6Q3FTRXFEbDlhNlAtVTduZ0lqbjBuTGc5UEtDQVJPTWZ5TGsyX0MzZzRVY3hRdw?oc=5",
+   "source": "北海道新聞デジタル",
+   "at": "2026-12-01T07:10+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
   {
+   "title": "「北朝鮮、交渉のハードルを高めている…朝米会談の可能性は低い」 : 政治•社会",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VaFBUdndmUFowRTlQQU9zV0FHNnBMT0J1OTNiblRjYnI5aFljakptQ3p0YjdodTdydU9FbUg5anBpckhqTUJqUEh1OGlEYURSeDJxamNVV2c1R3RHT2c?oc=5",
+   "source": "ハンギョレ新聞",
+   "at": "2026-12-01T08:56+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "米軍がイラン出港の貨物船を航行不能に 警告を繰り返し無視し海上封鎖の突破図る→船尾を攻撃の瞬間 イラン側はホルムズ海峡の封鎖維持と“米軍の封鎖網打破”を表明（ABEMA TIMES）",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaURsSG84NGs1MzhCS0JXdnhMYXFJWWN1NnNvWmpDdFZhdXE4ekt1UThUY0dUUVo1dk9MdDd3b3p6WVBCNDRuM3RnOTNwZWEwQWo2bWpPM28xQk9hNTBtLXhtVjRiYlowQlBoRGRkcnRsTTdoZHVZV245enNhZmdfNzR3?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-01T08:54+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "金正恩氏、専用列車で平壌出発 国賓として訪中、習氏と会談へ",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aU2VVMGFiemdEVWk1TDM4N04xMUlPT2kwT2poem12d284WTYwSDNDU2kyNnp0b1Z3U3FjWWVOM1A0dThEX2JldWV4RmdiN3BLMk5WZ2F4UnRyeV9fUWpwTXJGZUFwT2VU?oc=5",
+   "source": "毎日新聞",
+   "at": "2026-12-01T08:46+09:00",
+   "topic": "北朝鮮"
+  },
+  {
    "title": "韓国軍、最前線の鉄柵から約200メートルで脱北女性を発見…北朝鮮に戻ろうとした可能性を調査",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vc2ZpWmdnbjh2THA3OVV2VFNBckRudmRMbDE2M3Mzajh1THZMS254UTZLUVNjeWwxTVFlemZORlRaNUFHdWQ5Xzc3V3BFNjJFTDhRWXBaX1d2OVVhRUZNZFZsSkhSZ25UU25EV2RIRlVHUdIBVEFVX3lxTE8tTUthZGV1eUtlejk5b1hxeUEwQkxRZk5hYVhKendqRS1WVlZ1YlhRUldkVkM0LVpieDI5OUV3NEYtd1BXUEtLZFRpZ2JzRThVVFFwWA?oc=5",
    "source": "AFPBB News",
    "at": "2026-12-01T08:37+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "ゼレンスキー氏、ＮＡＴＯ欧州軍司令官と安全の保証巡り協議",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pbUo1VDBjazJNa29Ua0NOd2FrUlJkR0RVZmpScHNRT1ZNaFlPM0ZoWmM2emFWSEVsZTBGYXdCRDJ5UGFYbzU3b3hpSWlHZ3lOU1haNGFjdXVtVlE3VkdQMzJDeXVucngxMTNQVkl3?oc=5",
-   "source": "Infoseek",
-   "at": "2026-12-01T08:34+09:00",
-   "topic": "欧州・NATO"
   },
   {
    "title": "ミサイルでも防衛費でもない…艦艇の数で中国に抜かれた米海軍が､いま日本の造船所に頼り始めた｢意外な仕事｣",
@@ -463,6 +477,13 @@
    "source": "日本経済新聞",
    "at": "2026-12-01T08:12+09:00",
    "topic": "北朝鮮"
+  },
+  {
+   "title": "エストニアがロシアとの国境検問所を閉鎖 防衛企業への「破壊工作」に対抗 鉄道も停止の可能性（FNNプライムオンライン）",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVzIxZS1CQWtSQzc4UXBzbC1PNEFTSzMyYVVYVThLSlR2M2hjTkNYenBSX1lBU1VOVXhEYS1aeXd1VnBxRGlleW11NTR0RGxMbER0aVFrNTdGeHhFZnRlekZmTjhWNnJTb0p2MkRucDZGWEc3UElUa1I4VWx2M1VZZ240U25nYTdIZXB4bGVJVUZJdkx5YVVhbklJcTh0MWllZ3ZPM09JbUtWY0lnVWZ2TDVkaFRfeXJJbmVMeTFHTWtLZVE?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-01T08:06+09:00",
+   "topic": "欧州・NATO"
   },
   {
    "title": "北朝鮮・平壌防衛の北倉飛行場に戦闘機…約3年の改修を経て運用再開か",
@@ -486,13 +507,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "エストニアがロシアとの国境検問所を閉鎖 防衛企業への「破壊工作」に対抗 鉄道も停止の可能性",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ya25GYTNUb0VaQXNWRERnMVdMT0l0SFI3cndfdGphb09JQjhaekZMR1RnVzFnQU1NVWhsTVNNWFNqck5IYWpONlFVUklDaEY1NHFHVkxESG9oVmNBVm5B?oc=5",
-   "source": "千葉テレビ放送株式会社",
-   "at": "2026-12-01T07:58+09:00",
-   "topic": "欧州・NATO"
-  },
-  {
    "title": "ロシア貨物船、エジプト沖で攻撃受け沈没か 乗員15人救助",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObGtfMm5iTU1aRFlFREJMZ3NYNi01YnM0emFEWmxTZVBSZ3YtclBRTW5uQm5aWS11LWMtUmVtREU5MWpyZmQ1Q29fQm1Xc0l4WWJPX0l3UXltVnlfblJKc0ZMTVpLQlNLVnVfR0hheVJpQV9tbWlLcGtNTy1EVTFEVWFfM24yZw?oc=5",
    "source": "Reuters",
@@ -507,27 +521,6 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "金正恩氏、専用列車で出発＝習近平氏と会談へ―北朝鮮",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JMWtZWlBHQVpNN01ROWRDR1lwMkp2UUZxNVFzNHdXY1NDTjUxa1dGcEwzT0NEbF9WXzB4Y29yQVFYV091Q2NFUnkyUzcxSHBtd0ZOcg?oc=5",
-   "source": "時事通信ニュース",
-   "at": "2026-12-01T07:51+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "金正恩氏、専用列車で平壌出発 国賓として訪中、習氏と会談へ（毎日新聞）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFeFFkVEREWTZMV0FlaFhoTFBvMjlHLVE0cUt1SmJUM3o0TWllWlh3bzRzWmlGMUhZNnlKT2ZrVHZZdzg3ZURjRzJoRkRUa2xoZWdEUXRTd3dManROQS03Qi1FaXA3dENlMEJJZmxoMWQzQmZlcDJDZV9TdUlycGc?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-01T07:48+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "中国ががロボット輸出規制を発表、「人型」や「四足歩行」など…「軍事分野に使用可能」理由に",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcDBjenFLdHQ5MlBUVVIyS0hpWWI3d0VJLU9TUlZCb3JYWEVPa01ZNTI3VXN3MjItYWpacGZQUjdtMjR0U05CMWM0bHR2QVZMOXRFQXhiUDBoR0stSWk3Wm5XY0ktZkRsZUVjVFhGdVVySlNTdVhqNnNCU1lMTUt0aVlnV0h5cFNab1I2S9IBkgFBVV95cUxNMl9ZVEdmM1NSVnBKU05jYWs2d28xVnBKTmZSYlc4dmpJN19UVjRFcjlXNTRWLWhTQ0VkaTM4MTFNX19JQjNFaXJ0Mk5UaEdvTDJIVVhEemF6d2JZNFhXdFR2RVNIb1Z0QzFIdXBiSXByNDlURTllWHp2SVBIcDQ0VTl6SnhnMzQ5R2xJVDlMR0RlUQ?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-01T07:44+09:00",
-   "topic": "中国・台湾"
-  },
-  {
    "title": "豪州、韓国、次は日本か…原潜保有「阻止」ねらう中国の外交戦",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NVU9RUmlnWHRmNkI0OFlXSXEzbC1FZ0dXbXNGc0JubC10ZG5SUzJKYzJtUDhWd0NoUmoxaEdlOUppbHhlcTVtVmVMWUs2QnppdEZOQ2NvUGNkZmJLaEtZRWpSSkY0MjQ?oc=5",
    "source": "Infoseek",
@@ -535,17 +528,24 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "エジプト沖でもロシア船が沈没か　水上ドローン攻撃の痕跡も…地中海に戦禍拡大懸念",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQVV3RjFxd0ZSYThEM2o5ZlUzR2xzb0pFSjFIUmJFVHZyU1JFUzZvN1lZY0xkWGVxTm9kTFdraDV0bWxTNlhOU2gtV3hna1FYWFJZVjhJSmE1Qmh1MDQ5SzFxX1luRjVqeUpPOXJNU2o2Z1hkUVctOWRaTmJiZnhsN241aEFpSU1xYmtn0gGLAUFVX3lxTE1BVXdGMXF3RlJhOEQzajlmVTNHbHNvSkVKMUhSYkVUdnJTUkVTNm83WVljTGRYZXFOb2RMV2toNXRtbFM2WE5TaC1XeGdrUVhYUllWOElKYTVCaHUwNDlLMXFfWW5GNWp5Sk85ck1TajZnWGRRVy05ZFpOYmJmeGw3bjVoQWlJTXFia2c?oc=5",
-   "source": "ｄメニューニュース",
+   "title": "ロシア、北朝鮮の軍事支援中断説を一蹴…「両国ともに相互関係を重視」",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkYXJTSDltdTlFS0ZJSThqS3dMcURod240dlN3Y1AtWU44S1dIX245RVdDM2xEQ3l2bWJ0c29zcjdCNnJBVjljOVlNeGFpdTgzc2U1WF9UVGFZZFB3Vm95ZTBEaldZTWfSAWxBVV95cUxOOGJMaVZ4bTBGNmVpdHZHQWptMXZoMXM3Y3V0SlZuSGZLbWczWHZBUWZWVFlNNWVhOThjUWhTT3daSFVDZDJYS2Z4QTJDejZ3bWV1NkREdUZwMnZ6ODZyUklXWnBwbnFnQlp0WDI?oc=5",
+   "source": "Infoseek",
+   "at": "2026-12-01T07:31+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "エジプト沖でもロシア船が沈没か 水上ドローン攻撃の痕跡も…地中海に戦禍拡大懸念",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HUEZNTXI0T0l3eWtUWkdibnI2OVBwRUExS3ZER1g1bWJIblk3azEyN2hhNEVmcW4tSmx2UnMxX1NWVGpqNUxRb0hzMzd2Q2Jjc2NVdk9R?oc=5",
+   "source": "KFB福島放送",
    "at": "2026-12-01T07:22+09:00",
    "topic": "ロシア"
   },
   {
-   "title": "米欧州軍司令官がキーウ訪問　侵攻後初、安全の保証協議",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MQkk5WjZ2NXpjeDF1Z0JJYlhRSHFfT0EzQjNqcTBuNFRFY3NNVmY4WVcwNGRsUXMyc1loaktIU0IyYVo5TmtPNV9qS2Q5ekFEVllwa3MwNS1DS2VKSmNQRFJ1WlYzTmg2RENFdXNST0g3NUla0gF0QVVfeXFMTUxCSTlaNnY1emN4MXVnQkliWFFIcV9PQTNCM2pxMG40VEVjc01WZjhZVzA0ZGxRczJzWWhqS0hTQjJhWjlOa081X2pLZDl6QURWWXBrczA1LUNLZUpKY1BEUnVaVjNOaDZEQ0V1c1JPSDc1SVo?oc=5",
-   "source": "Infoseek",
-   "at": "2026-12-01T06:20+09:00",
+   "title": "フリードリヒ・メルツ氏、ウクライナに対し、地中海またはバルト海でロシアの船舶を攻撃しないよう要請",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbndqNHNDd2E0RXBoRUw5T2huTWFpa0o0NncwdVViVFp1YUVyVmUwNEpxajBDemVXT2RmT1h1Tm84dms3MlJoN0ZIcjF3c0NjeXdGMnNZNzUtTDNiT2NZTVI5cFl2dEhHRGVGWF9zQ1FqakJiTUZ4Nk40UVhPUEtYdUJOT1d1ajdpMk1Ua2xyMzZWZndVRm1ibGVYWU1WQzkyd3hXTG1tOEJCVGJOSlFyZw?oc=5",
+   "source": "Informat.ro",
+   "at": "2026-12-01T06:05+09:00",
    "topic": "欧州・NATO"
   },
   {
@@ -556,13 +556,6 @@
    "topic": "欧州・NATO"
   },
   {
-   "title": "ゼレンスキー氏、ロシアの橋梁攻撃計画を警告 エネ施設への攻撃続く（ロイター）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yZ0dYWkUzWktoRmJxMGRCS1U4RGtXVldGNHdBQkxsOHRyd1FvUlNfYUp5bHhOWWU3aE1XZE96MmlqZlV2dUVOdmNkVy11T2VBZnF0azhnNG1lR0xPN1J6NzhwVzdDd3I0SHVreUpjMVEyc0Z4dGZLRDNXTnpxcWc?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-01T05:03+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "イラン「1929年超の大暴落」警告＝戦争再開の現実味",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yZ3Z4V3R1SXp5aFB1NURKNkdnRUtuYzJpbEwyY213YWtfckh1MS1pTVVQaG1NbXlLMmNfS2JGc2VBMm56TmY2LUZaeDJRdTVUbm4ybzZYc1NFbVRZRmdFdExB?oc=5",
    "source": "BeInCrypto",
@@ -570,11 +563,18 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "＜ウクライナ侵攻4年＞増える帰還兵、備えるロシア社会 「アフガン」後の混乱警戒、政府は厚遇策",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNlBIZEc0X0FlbzBCM0cybVpoUWcxNDk5TnJFU3dxVWtMUTBWWjhrWGpCNUN5Sm1wb0k4MG8wSHhseC1nQW8yaDhremRxZ244TG9HNl9GRk8yZFQyYVU5cnFmc2VqU2dnVXJ2azk2YXktRkE4WF9CZUp0bkRjZFd6YTMxN3ViZm9E?oc=5",
-   "source": "北海道新聞デジタル",
-   "at": "2026-12-01T04:01+09:00",
+   "title": "ゼレンスキー氏、ロシアの橋梁攻撃計画を警告 エネ施設への攻撃続く",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSVRQLXlJdnd4ZmZkTjl6SlVLUk5fV2ZhX2xVMzhjWm9KQjdNQWZJZ1IyQ04tdmxNa3VsaHgyOHB3Q1Fhd1Y2VnhZcHpNcWRSNWhGYlhpcW83aExHSnNTOUpqd3BxaVVwYmEyNk9adVhKUTVFajlfTVU5WTVwZkc4YzZiaEFaUQ?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-01T04:51+09:00",
    "topic": "ロシア"
+  },
+  {
+   "title": "ネタニヤフ首相が「今週中のイラン攻撃」を野党党首に支持要請か",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTSFp2ckFlYk5HZEw2dmtiVE5LNGtnN2xlYjdNdW9vWnR6YXl3cS05TnRyTzZVSUlNZmxsVmhzaDJhSkl5R1lmUExJVnBrcU5iRHBzWWtwaHVOU1JiS1ZDOXZiVFB0WFdpUEktYU9B0gFzQVVfeXFMUEhlWmFBdXI1Zm5zNVo5Zi02RC1ZOXQ1RXdJZWlkSmliMlZNbWk0Q19YN1E5Q2ZEeHlka1lsZWk3REVOai1Mb0lOeTNKVC1sNUV2aW5rZzB6aVBXVHI5Q2xFX3FvaUVWS1pBTWJsRGszeDl2RQ?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-01T02:39+09:00",
+   "topic": "イラン・アメリカ"
   }
  ],
  "status": {
@@ -593,17 +593,17 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」4件",
+    "イラン・アメリカ：「攻撃」「封鎖」4件",
     "中国・台湾：「交戦」「ミサイル」2件",
-    "ロシア：「攻撃」「侵攻」5件",
-    "欧州・NATO：「侵攻」「破壊工作」4件"
+    "ロシア：「攻撃」4件",
+    "欧州・NATO：「攻撃」「破壊工作」6件"
    ],
    "items": [
     {
-     "title": "ネタニヤフ首相が「今週中のイラン攻撃」を野党党首に支持要請か",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTSFp2ckFlYk5HZEw2dmtiVE5LNGtnN2xlYjdNdW9vWnR6YXl3cS05TnRyTzZVSUlNZmxsVmhzaDJhSkl5R1lmUExJVnBrcU5iRHBzWWtwaHVOU1JiS1ZDOXZiVFB0WFdpUEktYU9B0gFzQVVfeXFMUEhlWmFBdXI1Zm5zNVo5Zi02RC1ZOXQ1RXdJZWlkSmliMlZNbWk0Q19YN1E5Q2ZEeHlka1lsZWk3REVOai1Mb0lOeTNKVC1sNUV2aW5rZzB6aVBXVHI5Q2xFX3FvaUVWS1pBTWJsRGszeDl2RQ?oc=5",
+     "title": "米軍がイラン出港の貨物船を航行不能に 警告を繰り返し無視し海上封鎖の突破図る→船尾を攻撃の瞬間 イラン側はホルムズ海峡の封鎖維持と“米軍の封鎖網打破”を表明（ABEMA TIMES）",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaURsSG84NGs1MzhCS0JXdnhMYXFJWWN1NnNvWmpDdFZhdXE4ekt1UThUY0dUUVo1dk9MdDd3b3p6WVBCNDRuM3RnOTNwZWEwQWo2bWpPM28xQk9hNTBtLXhtVjRiYlowQlBoRGRkcnRsTTdoZHVZV245enNhZmdfNzR3?oc=5",
      "source": "ｄメニューニュース",
-     "at": "2026-12-01T02:39+09:00"
+     "at": "2026-12-01T08:54+09:00"
     },
     {
      "title": "ミサイルでも防衛費でもない…艦艇の数で中国に抜かれた米海軍が､いま日本の造船所に頼り始めた｢意外な仕事｣",
