@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:45+09:00",
+ "updated": "2026-12-01T22:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-11-29T10:03:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-01T21:53:00+09:00",
+   "place": "北海道東方沖",
+   "mag": "4.3",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-01T08:52:00+09:00",
    "place": "五島列島近海",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-11-29T18:10:00+09:00",
-   "place": "紀伊水道",
-   "mag": "3.4",
-   "maxi": "2",
-   "maxiRank": 2,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -95,16 +95,16 @@
    "label": "イラン・アメリカ",
    "items": [
     {
-     "title": "SpaceXのスターリンク、イランによるアメリカ攻撃に使われていた？ イーロン・マスクは全否定 (ギズモード・ジャパン)",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbTUyWVk3UnNVdUlIMC1xUjFZdF9uNEdrek41SGF6VmtFb2Rpb21tX3MyOFZNUkJrMDc1bEdLUlYxZ3FEUmhFc2xrX1dZQmVGejFXaW1OVFlXUktxSUJWWjZfeEJGaGp1SzVCM2tvME1Zd3psX2l4a3NNOW9wcXo2OWl0TkQwTVNCamQyUVlR?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-01T20:30+09:00"
+     "title": "SpaceXのスターリンク、イランによるアメリカ攻撃に使われていた？ イーロン・マスクは全否定",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pS1RhaWVNQ1A0aVBxRVpiRXo4R1ozZXNHN1FPQ1VNekJnTFRmcXNYRUREMU1wQ0IwNXRkQ3l3VTA0S0F6Qm1RTlJ1X0tlV3MyRjhiaVlLN1pFWjRtYW85YXNTeXVMamZZQndv?oc=5",
+     "source": "Gizmodo",
+     "at": "2026-12-01T19:45+09:00"
     },
     {
-     "title": "イスラエル 野党党首がトランプ大統領と電話会談 米の呼びかけでイラン対応など協議 (2026年12月1日掲載)",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50WC1mUUFFel9kMncyWFpSOHRHWlVVMVdma2ctSzZia0ljQ0swdkNiVVhOV2lCTTNibTZCT21fRHRzeHo2R3RyTkUwcHJkcTNyUzdFM1V1LXZUeGJrZGc?oc=5",
-     "source": "ライブドアニュース",
-     "at": "2026-12-01T19:22+09:00"
+     "title": "イスラエル 野党党首がトランプ大統領と電話会談 米の呼びかけでイラン対応など協議",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhbUVlNXRxaHd0bzIzVGQxYks0eUloOWltVExPYWhhQ0tSYkFqUncxZHhBVUdtSUxCdlpHd3VqdmxBdzlQZVgxb1MyUVFPSThDanY5VkJtdFMxMlVrbnRXRy1SeE9RdE9mVmFiNzFmUHE5UkU?oc=5",
+     "source": "Excite エキサイト",
+     "at": "2026-12-01T19:24+09:00"
     },
     {
      "title": "米軍がオマーン湾で商船を航行不能に イランは封鎖への対抗姿勢",
@@ -167,9 +167,9 @@
      "at": "2026-12-01T10:00+09:00"
     },
     {
-     "title": "中国、台湾国民党代表団に「統一」訴え 地方選大敗受け会談（ロイター）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aUFN3clc1ekdLQW4yRXZGbERvaFhSNkY3RDhJcEE5Znh4VENQM0g2SDNhcUx6UktxRzZzQWtfQ2xYN19lTnROZmI1ZEZCczA1THZmSjRHV2VhYWxxbmV5TmJ2ZVJiQlhkTlFNVEpKb3pZcTRhdW8wWHFlZlFGeEk?oc=5",
-     "source": "Yahoo!ニュース",
+     "title": "中国、台湾国民党代表団に「統一」訴え 地方選大敗受け会談",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbDU5NVVkSElDbWw5ZWFQRDNYU1NuRF8yNTBPeHRSdndkNGFNR1VqR2dnT0tUQm9LeWczS1hSVFk4cm9EeElIRThpR05qWW5PeHd5MUtwVVRKQTdOSjIwQ2RKanRfSF9vQWxDLThTX3haSm9UVmstaW9fRkZxaEdKNVY3VFU?oc=5",
+     "source": "Reuters",
      "at": "2026-12-01T09:46+09:00"
     }
    ]
@@ -178,6 +178,24 @@
    "key": "nk",
    "label": "北朝鮮",
    "items": [
+    {
+     "title": "金正恩氏が訪中し首脳会談、北朝鮮の最高指導者として４４年ぶり国賓…習近平氏にトランプ氏への伝言託したか",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wbWswY0xvcUFxNGpiT081Z09iZmRJMWk0ZGxFcDlwZEVReGMxaFRIRUJOSTNyOWdfQXlXS3VkQXBERkd5WkFQSXZzVEhiQjVxRjQ2UWhsTmN2ek5TZWVUNlp2NC1lSjltWGZMaHEwcnFGNEtJbnJfNGhUVE82dDA?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-01T21:50+09:00"
+    },
+    {
+     "title": "金正恩氏「中国は最も信頼し頼りにできる隣国」…初の国賓訪中で経済協力や対米対応を協議か",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLN1VyazJaZDM2eVAxZjY4WTVQQnVZTmtPaVplNjc1YkN5TnJsbDJvRDJZMnUwa2s2SUlqQ2dYNmd0OWZxV0QzdmNtSzhoZ1Y2UHJaMm9OVXg3UXhISThjWA?oc=5",
+     "source": "東京新聞",
+     "at": "2026-12-01T21:43+09:00"
+    },
+    {
+     "title": "金正恩氏と習主席が首脳会談 友好確認、対米関係を協議か―厳戒態勢の中、中国を国賓訪問",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ndEJFM0Nwc2RRNG1uY1RHYWZWWWRyRHk2Y3ozLW1SU01fdkVHQTBHR1h5NGtaZlh1UUVPX3ZjSVJRX2xaeFRWRjNvTzR5ZEFSck5hVlRodFRMZzZfZkFKQ3FlTQ?oc=5",
+     "source": "時事ドットコム",
+     "at": "2026-12-01T21:23+09:00"
+    },
     {
      "title": "金正恩氏が初の国賓訪中 習近平氏と会談、対米方針が焦点に",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvLTFORktHZERQa0NqamxBcU44c2o2aC1ubTE0Z0NBR0t1bngxMV93VnlYTUxQM0FfZ0pxbnVqM0ROQ0UxWGZDWWJHbWtaNU1JRk9n?oc=5",
@@ -195,24 +213,6 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oLTc0Mkw3VF9LV1FEb2ZxRlgtQ0FYb2QyS0s5NGNmamdOUzVfWnhNZ1NmUTM0dUp3bDhFTzg0VVFDbkRfQ0FDMmdOaw?oc=5",
      "source": "TVer",
      "at": "2026-12-01T19:16+09:00"
-    },
-    {
-     "title": "国賓訪中の金正恩氏 北京で習氏と会談",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yMjU0Mlp3WURYU04xV0Y5NXFXcmRvWXFrYlN5dzFHdHRtRmtkTXpMd1F4NlhrT21wd3VJY19yNW40SURSdFJLU0JlMXdub3V6ZlpzT3RLTUgzcnFCRHp3R0JUYkNlaVMyeGhEVVJFRzdTZzU3NDlCbnlOdEtYVkU?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-01T19:07+09:00"
-    },
-    {
-     "title": "【速報】北京で中首脳会談が始まる 金正恩総書記が夫人と歩く姿も（FNNプライムオンライン（フジテレビ系））",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nVmUtZ1Z0ZmJhQ2w3Sjg5c2NEak5sS2lNLWlkOXlUODdRTE11Smk2R1EzdDVZSUc1LVdaUmo1Q1pnbkE0TUZfRHJleEhfemxPTkJWZUszaU5OOEJXMm5xY0tnZU14d0kxRndLc3VIcThrazMxUXBVckJmS1owb0k?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-01T19:01+09:00"
-    },
-    {
-     "title": "訪中の金正恩氏、習近平主席と会談 44年ぶり国賓待遇（朝日新聞）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHd0cxUUNGYUN4US1acWtrNjhER2ZqVzNFWGtTVFpFOUUzUFdfRlEzb2Q3UUdzcVJtNGk0R2VaSHM3WGcwYnZKd0pRaVc0eVg3ZnhEM1BVbzFNbTVnZjhVWDdiRnZUdzA1LXY2LWJEaVBkUVBYNzdNelVQc0lwUXM?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-01T19:00+09:00"
     }
    ]
   },
@@ -225,18 +225,6 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObVF0MjNPSjdGNVo1TkpPY294ZlZCZ1hYQldjek1zUFl6Y2lsaHg5OGhmUDFtQTJ3RUR6R1BCUjRZeHZPeEJfeUJGZnhsWXdId0dvdmVlVFI2aXdRdzZKUW85WW0xbkdlOV9rRDd4UFp5N0tpWGZXTEpvb09RSlNQVERETXFZMEMySEtsVXV3?oc=5",
      "source": "Reuters",
      "at": "2026-12-01T21:27+09:00"
-    },
-    {
-     "title": "ロシア側はウクライナがＮＡＴＯ第５条に類する安全の保証を得る可能性を喜んでいない＝ブダーノウ宇大統領府長官",
-     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNUNmb3BxWlUtZWN2SE96MWlBVGhCaUM4WklyNk4wSU1rS2FFdXNIYk5NZFlMeE0wLUczX0xIdzFTSFAzcmp5Y2ExT1hSdnBnaEJNR2VWUUZHSTBVRGhfR0ZCTS1UUnB5b3NmS0dHcm9BdGFZSV9vSHYtdUNNa1pSYjRTcUVVbVA4OVFIRUpkNU04U3VfREpfX2M3OU1wRXhSR3JvTmtSMW5nMkxWbU9wcVRTRU0xQjl0SUV4NVRpYTFscFZTclAzMFFNWkJhZ3c4b0Fld2hBQ1FoRS1jSUg1QjZxaWlUZDZ6ZWp6TEhpSUdXa0VsbkdQME9mVC1zbzdZbExaT2tkZV85eE5f0gGSAkFVX3lxTE44LU9zc1VHdEp3OWpzUFk5SzFWZmdoejhaYXppT19EekozeVhzdXJURDFlcDBJMGRNUVBialZsZFVSLXFPN1hCRTFxZ3hfSzJwZHNKdFc4ZmkxR2JlbHVDR0t3M2FWam1IVmRibW9tc1laNDR4U3pqakduSUw5VkIwNk5wNnVWWG04aFlqVGEwanAxOWhpaElFTXk4ZWZucjYzMTc5TkZ5eFNfSE1rQVM1d3pDQUpjTXMxSVp4WlM3X2kxY0ttTWNXR1NRS2JJS0NYZ1NINlluaU5uZ0RGaC1VOEotaTFuMThDVmpmMy1TU1h0aFo1QUNHYXVKbUR2RVdXN04yMHA2Tk13V3hYV3JHSFE?oc=5",
-     "source": "ウクルインフォルム通信",
-     "at": "2026-12-01T19:49+09:00"
-    },
-    {
-     "title": "ウクライナはリビアの主権を尊重しているが、武器を積んだロシアの艦船は正当な標的＝ゼレンシキー宇大統領",
-     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQeVllRHk1N2U5VGR5OVh3UzdzQXgxdTFNNEptdWVhcm16QmJZVURIdnpNWHZ3WVJodDlQV1hObkRKa0xfTHhOb2xvTlhSeTlhVXczaVVrNnFJd2ZFRWxaSkNITU15SXR3X1h0T2VLOUZKWFBxZk5RZUNKX3hZTlFZS3hZN1ZGMmdZY3VnQk1JTkFKcC1iLUhtYm5tS08zNTJuSmg5ZGhJTG9GeWphUlV1aTlLR19CZHRjcGpIa05EYXJMRktVbmUtVVpWQTF1SzM4cVdwLUtsYUxFYURKUkwtVmtMLWdDbV8wdkNUWU1SNGVQZ0hMTzg2dm9QV3pVVWVPdG5vbU11ZDJvMjDSAZACQVVfeXFMT2M1YUktVkplX2xQV1dmckhDUDNBYlJ0SmpkQWpoUXVPT1JEaWtPRnJQLW9STGFIM0VCZFhHQVhKWWd2a25MNVpQSUhWMnUyZ29YOW5hYTZHNW16QWIyOG1WeWtsa0I2THZINndGakQzNEpjcWk3WW5icGNaRzg5R2FKaXRtRzljbHpSNWtnQk1fNEMwa0E4SW5fU19CM3B2TEt2VUg5N2taYkRPMjRyV0RLS3Rlc1M5M1FacmxuTlNLYjA3SVI5SE9XWEJpQndPU2hBZ0NwMWkyYzI5X0hCU2FwdHM4cVZXZ2l4bmpibkJ0ZS1OS1JXdDBKeFBNeDhSaTNKOXR1akJFa1dSYUg4Sk8?oc=5",
-     "source": "ウクルインフォルム通信",
-     "at": "2026-12-01T19:34+09:00"
     },
     {
      "title": "キーウでロシア軍攻撃により４名死亡、１３名負傷",
@@ -255,6 +243,18 @@
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQekJaMEJJXzZMVTNaRmdxbmJoR0pycWg2VUUzR2V1N3E1R0tta3ZlWUxIVUtXR2tlVk5PMjNySkhHWk95M2dVX3hQUlJWeGtWVEp0YWlwTC11cWdnTG8yNW9VanFObWU3Sl9lWWRjTUxfeDlidTJndXpyRExZN25kbVpNQkFHUQ?oc=5",
      "source": "Reuters",
      "at": "2026-12-01T17:57+09:00"
+    },
+    {
+     "title": "１１月、ロシア軍の兵力損耗６万８１０４名、過去最多＝ウクライナ軍参謀本部",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNGlSZUFwa25Gck5rbEgwRlQzX1hPRUJ1U09GX0FGSXRMUGs1LS1wUW9IdFYtVHV1TU4zdk56LVluMlRCaXp0MUVRM191VVJJc1pTdTcyUzFJRWtHQnc3c21XOUI2WF8zU2J3NkdrdGVBbFVMakhaeFZRZVU0OGdidzNVR0VLNDJicXZqSE5rME1oVDlaRVZjZG0tYWVORzJPMmJiRXNrNXJzOVRIRXFac0hyYnZIUGMyN3QweXNBVnlISG54Wk4wR9IBzgFBVV95cUxPR0plUnFQaHBFZHhTQk1rbl9MSUctVWxhbWJPN0c4M1ljc0UzWnU4MzN6UmY3dUxObmhJbVBnQm9HeTJleUFDcXRNNDczaVRnRGUwTEFza1NaQXA2UjRES2l4VmpsZlhjb0p3QkhDc09rUzY2Vk9QZWxVWlFnbUQ5Q25iMmtGNXlsVVg0VEw0QUNDY2E1NDR6eE9uU2hFcURONW9oak95elJFbTlaeWdNMy11bGxEYUpOaVVIR09xTVRnNExIN3VpLThsa3FEUQ?oc=5",
+     "source": "ウクルインフォルム通信",
+     "at": "2026-12-01T17:32+09:00"
+    },
+    {
+     "title": "ウクライナの子ども3万8601人をロシアに連れ去り ロシア化を強制 軍事訓練も",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11WEhSemI0Njl0OExJcW4zY1kzWE91XzJtTnZsV081NkN4Z05fLWVob0FoRFNkNm5uQTV6Q1pDNkhyVGtUY2xKdFh1UG1IeE1WYkFnc0dYV0ZXUnhTWFVFakZqUzFEd0FLYVg5YVlHQk40dnRYbjd2dEpR?oc=5",
+     "source": "テレ朝NEWS",
+     "at": "2026-12-01T16:47+09:00"
     }
    ]
   },
@@ -303,12 +303,6 @@
  ],
  "nankai": [
   {
-   "title": "熊本地震の現地調査から学ぶ愛媛大が報告会 南海トラフ地震など大規模災害への備えと",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuamlQU2pJX0JrLWVzYmFvcDV5QWs1NjNIdWRGbVh4Q01VaFBRUnEtcHJFSTdWUlhabW5JUW9KRGY5Z1BDdEtjYlRLM1hsY2ZEVnpDQ05nS1RBUXozbEow?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-01T20:00+09:00"
-  },
-  {
    "title": "国難級の災害に備え「水は飲むだけじゃない！お腹も壊しがち！」防災アドバイザーが教える3日分の備蓄【南海トラフ対策】（2026年11月28日放送）",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5Uk5VRm1oUGN6SU1EZS1ULWp4S0FrN09PcGtVSU9ZaGZIOVUzbVM1ekZubWN2dVVMZzJ0R3RPZ1FiZlpRQWZ4VVE4YkZzMUZKMjJvag?oc=5",
    "source": "UMKテレビ宮崎",
@@ -321,22 +315,28 @@
    "at": "2026-12-01T11:30+09:00"
   },
   {
-   "title": "能登や熊本の教訓を南海トラフ地震に生かす 1月22日に減災シンポ",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UQjFlelROZXotYzV5SFhxSHBIbTQ5Xy1NWjVFd0lwQm84VzlaRlFBZGZob1UwbkhzNTg2WWRLZXhSZDdScmNqaHQ5b1NFV3NRM2tjSG5fTXVWRTZKUHVyS3pEUnFXMW82VTh6NDZR?oc=5",
-   "source": "朝日新聞",
-   "at": "2026-12-01T10:27+09:00"
-  },
-  {
    "title": "南海トラフ地震に備え…韓国気象庁、韓国が揺れる前に携帯電話に緊急速報送信へ",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80akIydmpXbkhWNkFpYjNyRWMwSjIwMzNMODJpMlNQajlpT1ZkU2RYV09Bei1DNVJGcUFUdGdTaWRIZTQ5ei1DYXZKTGFTa3Q0V2NqUFZvYkhfSlpEN0tz?oc=5",
    "source": "ライブドアニュース",
    "at": "2026-12-01T08:31+09:00"
   },
   {
+   "title": "能登や熊本の教訓を南海トラフ地震に生かす 1月22日に減災シンポ",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xdXVXbUhRa1BPei1uUzFkdlVHMi1wUVV1d1FSUGhIay1Ua2NMQm1SVE12TU1JTmJNUlVJdXJnaVNLWUFjSjhLVmhzRUtFNGs1MFpwUjQzdjVtT2dTdjJFeFE1dGI4clk?oc=5",
+   "source": "朝日新聞",
+   "at": "2026-12-01T06:00+09:00"
+  },
+  {
    "title": "四電工が全社防災訓練、初動や連絡体制確認／南海トラフを想定 –",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2SDVudTRyMXJKc3pBMW05U3MwZWpxUjRYbi1lX0pyZTN3ZG53Ml9oYlUwSHpIc2tUUzJYZnhyUDhzVS1tc0FBQldNOWVDMm9mR0draFVlRQ?oc=5",
    "source": "電気新聞ウェブサイト",
    "at": "2026-12-01T05:18+09:00"
+  },
+  {
+   "title": "日南市の支援学校で津波避難訓練 南海トラフ巨大地震を想定",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1teFhmY3RsTVhzWWJROTkwWV94bUU1d0h1bHFFT1BmMXBUUy00eWlzMTJyVGY0QTU3b28zRmlhWDdLam5YMEpfWjNTVQ?oc=5",
+   "source": "TVer",
+   "at": "2026-11-30T21:05+09:00"
   }
  ],
  "outage": [
@@ -357,6 +357,12 @@
  ],
  "cyber": [
   {
+   "title": "【ブレイキングダウン】「22」オーディション動画が公開遅延 システム不具合で謝罪",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Wbl9mUVJVZmYyVldlUmtybXBaa2VNTS0tOW1ISzJUQmlMZmZMS3NQc3BsS1lQY0t5ejlKZElCdDExVm5LM1BTUTRzRkFnQjhuRU5aLWZoLUd1N3Q3Z2FXRktJaEkzNFh4YmUzRTFENW9pVnY2ZlE?oc=5",
+   "source": "サンスポ",
+   "at": "2026-12-01T21:55+09:00"
+  },
+  {
    "title": "英国の閣僚、DWP給付金システム障害の原因をAI支援ハッカーのせいにする",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVG9zc1BsblZSbXRWWkdJeEw2Q3kwbmJBX0ZrU1dTQWlYcVNPN2JiRy13RTdFQWZiem9MN21kLWQxSFFaNzhhLWdDM0FrX2g0X1hpNVI3azNySGdad1dJY1FwVWZ0ZW1zeUpiUlVFTUtBV2NJbVVNN3U3RjdzQTRMclVHdkY4blpCZFZ0aGxxTTF0Vk9KU1FpSVVCY2hJMDBJeVlaN1hSM0pvZk91ajlmZUxDOVVpOENjaWdZcTNqVQ?oc=5",
    "source": "news.lavx.hu",
@@ -373,6 +379,12 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsTzZCdC12X05MUE5sdWNUNGY3QVZIVzU5STBMMkxVNjNuSS04cWNVVGZFZEM1OXY3bkJfZDU4bnZTcW5sclgxYW9Zb2IxZzFjOHVHQTJOdUUzblVGYXdF?oc=5",
    "source": "NHKニュース",
    "at": "2026-12-01T17:55+09:00"
+  },
+  {
+   "title": "佐賀県警がサイバー被害の通報窓口を開設 事業者向け、不正アクセスによる個人情報の流出被害の早期把握と迅速な捜査に",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpVFc5LUZSZlM0Sk5PcllXTzhSdFQtRzl2TkRFcmk3SVFjaHpkQS1FV1VmMVN6T1U2Uk5ZVTd0RnNVcXk5N2NMUGNOZE1VV2JSSDVUN19R?oc=5",
+   "source": "佐賀新聞",
+   "at": "2026-12-01T21:30+09:00"
   },
   {
    "title": "『うちのランサムウェアがこんなに可愛いわけがない！？』が日本語対応で2027年に発売予定",
@@ -405,6 +417,12 @@
    "at": "2026-12-01T20:40+09:00"
   },
   {
+   "title": "クラウドストライクのカーツCEO、AIが「破壊を民主化」と警告―サイバー攻撃コストが防御側に不利に転換",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBweXMyWVFEdE5KWkJhRzVHWko1TE9iWmlBSEUzQlkycW5LUHc3bEROVU0zV1daSUFTTG9CT2hKLUw3V01odW9STzBLY2ZyM3VLd0RQVWpiMEVSUQ?oc=5",
+   "source": "BigGo ファイナンス",
+   "at": "2026-12-01T20:09+09:00"
+  },
+  {
    "title": "プレスリリース：Gartner、ランサムウェアからバックアップ・データを守り復旧するために国内企業が今すぐ開始すべき対策を発表",
    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQaW1YYnA2WWo1aFh2ejZxWGNSZlF0S0NVV0Y0bUsya0hTeXlxXzlneHUtdzlFUkN4ajgwSmJjSFFMS0cyLUxJYnZhaEtJbm04dmljZFN5VnNySTZvdjV3TlhmU1FDV3dhUDAyNk9QQ0lyQXVJTkF2N2FpN080clFDd2ZRSjNJVjR5NFVSZ290c0hGRjYxTTlfOEFqVnd2Q2R4X0tkTlNaWmVmVmVZeW9Jd0JrZzhGRkNZVFRGcXFTeFJ4RG5mUXVKMlhGRENmWFhpYV9pZ0lqaHFfNXlKSHBwc3g5ZnBzQ2ptcjM3WmNxc014dDgyZHhtWlRpQXlhZ3JnYkN6b09XU1M?oc=5",
    "source": "Gartner Japan",
@@ -427,35 +445,38 @@
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVdXV2YUpGMXNPQ0JFdi1RQktpbUN0Z04wZzZ3S1lhMS1RM281WWdvUXZrQjVOYVJIUjJUVUFUMmYwQzdXVnJSTXVyTFZXX0FlNC0wcmFPTDVrVDFIZXRFYzR3?oc=5",
    "source": "秋田魁新報電子版",
    "at": "2026-12-01T19:45+09:00"
-  },
-  {
-   "title": "毎日放送（MBS）にサイバー攻撃、放送業務関係者約1,100件の個人情報漏洩の恐れ 映像素材搬入システムへの不正アクセスで|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYTB5MF9OT3k3ZVU1YnJNVTVEM1BvVTNUcmY3dWlwczVIRW96Q18wWEZRRHB6Z1A1SUNuX19sSGZmeW10MFVuQjhGenVuLXZ3QWFaSm5EMFF2Q2s3U1pkanQ2WE5hTTNrU2ZBTDV2elNka2FKSzExOVdkRlFlYld4cS1VbGNxaXItMEZNZXMtM2U4QkowWmExZ3NkU25WQ0E?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-01T19:41+09:00"
-  },
-  {
-   "title": "県のふるさと納税受託業者に不正アクセス 3万超個人情報流出か",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DZ1JIQVRSYk5idS1yVlNYRWZGc1NrMjFLS0dscHdRaHpwR0dWMlZiaW1rbnY5UFN1TndFSUh0S3hQc2VOcEZCZ0VxZkdodGRPeHItMVZ2THlaR255YzJz?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-01T19:32+09:00"
-  },
-  {
-   "title": "デジタル乗車券「スルッとQRtto」に不正アクセス、個人情報漏洩の恐れ ウェルネット提供基盤の設定に問題",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGdrSUVuczR2Nk14TnNoaTB5eEVLWk03TDRTenI2ZDdYeERiMUxheEctRUxWR0s2dldfVTNGblU4ZWNuRWtGZ2dpVldYc0xEczNnZS1LRDlUVVozUXJKZ3d1Z0tPMEpWUkJuY3FPRVQySlFyaDdTWnBRXzltaVQtbnhWcGV3ZTRma3Y0WG5EN0VvemM?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-01T19:31+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
   {
+   "title": "金正恩氏が訪中し首脳会談、北朝鮮の最高指導者として４４年ぶり国賓…習近平氏にトランプ氏への伝言託したか",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wbWswY0xvcUFxNGpiT081Z09iZmRJMWk0ZGxFcDlwZEVReGMxaFRIRUJOSTNyOWdfQXlXS3VkQXBERkd5WkFQSXZzVEhiQjVxRjQ2UWhsTmN2ek5TZWVUNlp2NC1lSjltWGZMaHEwcnFGNEtJbnJfNGhUVE82dDA?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-01T21:50+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "金正恩氏「中国は最も信頼し頼りにできる隣国」…初の国賓訪中で経済協力や対米対応を協議か",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLN1VyazJaZDM2eVAxZjY4WTVQQnVZTmtPaVplNjc1YkN5TnJsbDJvRDJZMnUwa2s2SUlqQ2dYNmd0OWZxV0QzdmNtSzhoZ1Y2UHJaMm9OVXg3UXhISThjWA?oc=5",
+   "source": "東京新聞",
+   "at": "2026-12-01T21:43+09:00",
+   "topic": "北朝鮮"
+  },
+  {
    "title": "ロシアのミサイル・ドローン攻撃、キーウで4人死亡 橋は通行再開",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObVF0MjNPSjdGNVo1TkpPY294ZlZCZ1hYQldjek1zUFl6Y2lsaHg5OGhmUDFtQTJ3RUR6R1BCUjRZeHZPeEJfeUJGZnhsWXdId0dvdmVlVFI2aXdRdzZKUW85WW0xbkdlOV9rRDd4UFp5N0tpWGZXTEpvb09RSlNQVERETXFZMEMySEtsVXV3?oc=5",
    "source": "Reuters",
    "at": "2026-12-01T21:27+09:00",
    "topic": "ロシア"
+  },
+  {
+   "title": "金正恩氏と習主席が首脳会談 友好確認、対米関係を協議か―厳戒態勢の中、中国を国賓訪問",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ndEJFM0Nwc2RRNG1uY1RHYWZWWWRyRHk2Y3ozLW1SU01fdkVHQTBHR1h5NGtaZlh1UUVPX3ZjSVJRX2xaeFRWRjNvTzR5ZEFSck5hVlRodFRMZzZfZkFKQ3FlTQ?oc=5",
+   "source": "時事ドットコム",
+   "at": "2026-12-01T21:23+09:00",
+   "topic": "北朝鮮"
   },
   {
    "title": "金正恩氏が初の国賓訪中 習近平氏と会談、対米方針が焦点に",
@@ -465,18 +486,11 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "SpaceXのスターリンク、イランによるアメリカ攻撃に使われていた？ イーロン・マスクは全否定 (ギズモード・ジャパン)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbTUyWVk3UnNVdUlIMC1xUjFZdF9uNEdrek41SGF6VmtFb2Rpb21tX3MyOFZNUkJrMDc1bEdLUlYxZ3FEUmhFc2xrX1dZQmVGejFXaW1OVFlXUktxSUJWWjZfeEJGaGp1SzVCM2tvME1Zd3psX2l4a3NNOW9wcXo2OWl0TkQwTVNCamQyUVlR?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-01T20:30+09:00",
+   "title": "SpaceXのスターリンク、イランによるアメリカ攻撃に使われていた？ イーロン・マスクは全否定",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pS1RhaWVNQ1A0aVBxRVpiRXo4R1ozZXNHN1FPQ1VNekJnTFRmcXNYRUREMU1wQ0IwNXRkQ3l3VTA0S0F6Qm1RTlJ1X0tlV3MyRjhiaVlLN1pFWjRtYW85YXNTeXVMamZZQndv?oc=5",
+   "source": "Gizmodo",
+   "at": "2026-12-01T19:45+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "ロシア側はウクライナがＮＡＴＯ第５条に類する安全の保証を得る可能性を喜んでいない＝ブダーノウ宇大統領府長官",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNUNmb3BxWlUtZWN2SE96MWlBVGhCaUM4WklyNk4wSU1rS2FFdXNIYk5NZFlMeE0wLUczX0xIdzFTSFAzcmp5Y2ExT1hSdnBnaEJNR2VWUUZHSTBVRGhfR0ZCTS1UUnB5b3NmS0dHcm9BdGFZSV9vSHYtdUNNa1pSYjRTcUVVbVA4OVFIRUpkNU04U3VfREpfX2M3OU1wRXhSR3JvTmtSMW5nMkxWbU9wcVRTRU0xQjl0SUV4NVRpYTFscFZTclAzMFFNWkJhZ3c4b0Fld2hBQ1FoRS1jSUg1QjZxaWlUZDZ6ZWp6TEhpSUdXa0VsbkdQME9mVC1zbzdZbExaT2tkZV85eE5f0gGSAkFVX3lxTE44LU9zc1VHdEp3OWpzUFk5SzFWZmdoejhaYXppT19EekozeVhzdXJURDFlcDBJMGRNUVBialZsZFVSLXFPN1hCRTFxZ3hfSzJwZHNKdFc4ZmkxR2JlbHVDR0t3M2FWam1IVmRibW9tc1laNDR4U3pqakduSUw5VkIwNk5wNnVWWG04aFlqVGEwanAxOWhpaElFTXk4ZWZucjYzMTc5TkZ5eFNfSE1rQVM1d3pDQUpjTXMxSVp4WlM3X2kxY0ttTWNXR1NRS2JJS0NYZ1NINlluaU5uZ0RGaC1VOEotaTFuMThDVmpmMy1TU1h0aFo1QUNHYXVKbUR2RVdXN04yMHA2Tk13V3hYV3JHSFE?oc=5",
-   "source": "ウクルインフォルム通信",
-   "at": "2026-12-01T19:49+09:00",
-   "topic": "ロシア"
   },
   {
    "title": "習近平氏と金正恩氏、北京の人民大会堂で会談 新華社通信が伝える 歓迎式典も開催（産経新聞）",
@@ -486,11 +500,11 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "ウクライナはリビアの主権を尊重しているが、武器を積んだロシアの艦船は正当な標的＝ゼレンシキー宇大統領",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQeVllRHk1N2U5VGR5OVh3UzdzQXgxdTFNNEptdWVhcm16QmJZVURIdnpNWHZ3WVJodDlQV1hObkRKa0xfTHhOb2xvTlhSeTlhVXczaVVrNnFJd2ZFRWxaSkNITU15SXR3X1h0T2VLOUZKWFBxZk5RZUNKX3hZTlFZS3hZN1ZGMmdZY3VnQk1JTkFKcC1iLUhtYm5tS08zNTJuSmg5ZGhJTG9GeWphUlV1aTlLR19CZHRjcGpIa05EYXJMRktVbmUtVVpWQTF1SzM4cVdwLUtsYUxFYURKUkwtVmtMLWdDbV8wdkNUWU1SNGVQZ0hMTzg2dm9QV3pVVWVPdG5vbU11ZDJvMjDSAZACQVVfeXFMT2M1YUktVkplX2xQV1dmckhDUDNBYlJ0SmpkQWpoUXVPT1JEaWtPRnJQLW9STGFIM0VCZFhHQVhKWWd2a25MNVpQSUhWMnUyZ29YOW5hYTZHNW16QWIyOG1WeWtsa0I2THZINndGakQzNEpjcWk3WW5icGNaRzg5R2FKaXRtRzljbHpSNWtnQk1fNEMwa0E4SW5fU19CM3B2TEt2VUg5N2taYkRPMjRyV0RLS3Rlc1M5M1FacmxuTlNLYjA3SVI5SE9XWEJpQndPU2hBZ0NwMWkyYzI5X0hCU2FwdHM4cVZXZ2l4bmpibkJ0ZS1OS1JXdDBKeFBNeDhSaTNKOXR1akJFa1dSYUg4Sk8?oc=5",
-   "source": "ウクルインフォルム通信",
-   "at": "2026-12-01T19:34+09:00",
-   "topic": "ロシア"
+   "title": "イスラエル 野党党首がトランプ大統領と電話会談 米の呼びかけでイラン対応など協議",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhbUVlNXRxaHd0bzIzVGQxYks0eUloOWltVExPYWhhQ0tSYkFqUncxZHhBVUdtSUxCdlpHd3VqdmxBdzlQZVgxb1MyUVFPSThDanY5VkJtdFMxMlVrbnRXRy1SeE9RdE9mVmFiNzFmUHE5UkU?oc=5",
+   "source": "Excite エキサイト",
+   "at": "2026-12-01T19:24+09:00",
+   "topic": "イラン・アメリカ"
   },
   {
    "title": "キーウでロシア軍攻撃により４名死亡、１３名負傷",
@@ -500,38 +514,10 @@
    "topic": "ロシア"
   },
   {
-   "title": "イスラエル 野党党首がトランプ大統領と電話会談 米の呼びかけでイラン対応など協議 (2026年12月1日掲載)",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50WC1mUUFFel9kMncyWFpSOHRHWlVVMVdma2ctSzZia0ljQ0swdkNiVVhOV2lCTTNibTZCT21fRHRzeHo2R3RyTkUwcHJkcTNyUzdFM1V1LXZUeGJrZGc?oc=5",
-   "source": "ライブドアニュース",
-   "at": "2026-12-01T19:22+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
    "title": "【解説】あす首脳会談“狙いとテーマ”は？ 44年ぶり国賓待遇…北朝鮮・金総書記が中国・北京に到着",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oLTc0Mkw3VF9LV1FEb2ZxRlgtQ0FYb2QyS0s5NGNmamdOUzVfWnhNZ1NmUTM0dUp3bDhFTzg0VVFDbkRfQ0FDMmdOaw?oc=5",
    "source": "TVer",
    "at": "2026-12-01T19:16+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "国賓訪中の金正恩氏 北京で習氏と会談",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yMjU0Mlp3WURYU04xV0Y5NXFXcmRvWXFrYlN5dzFHdHRtRmtkTXpMd1F4NlhrT21wd3VJY19yNW40SURSdFJLU0JlMXdub3V6ZlpzT3RLTUgzcnFCRHp3R0JUYkNlaVMyeGhEVVJFRzdTZzU3NDlCbnlOdEtYVkU?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-01T19:07+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "【速報】北京で中首脳会談が始まる 金正恩総書記が夫人と歩く姿も（FNNプライムオンライン（フジテレビ系））",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nVmUtZ1Z0ZmJhQ2w3Sjg5c2NEak5sS2lNLWlkOXlUODdRTE11Smk2R1EzdDVZSUc1LVdaUmo1Q1pnbkE0TUZfRHJleEhfemxPTkJWZUszaU5OOEJXMm5xY0tnZU14d0kxRndLc3VIcThrazMxUXBVckJmS1owb0k?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-01T19:01+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "訪中の金正恩氏、習近平主席と会談 44年ぶり国賓待遇（朝日新聞）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHd0cxUUNGYUN4US1acWtrNjhER2ZqVzNFWGtTVFpFOUUzUFdfRlEzb2Q3UUdzcVJtNGk0R2VaSHM3WGcwYnZKd0pRaVc0eVg3ZnhEM1BVbzFNbTVnZjhVWDdiRnZUdzA1LXY2LWJEaVBkUVBYNzdNelVQc0lwUXM?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-01T19:00+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -556,11 +542,25 @@
    "topic": "ロシア"
   },
   {
+   "title": "１１月、ロシア軍の兵力損耗６万８１０４名、過去最多＝ウクライナ軍参謀本部",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNGlSZUFwa25Gck5rbEgwRlQzX1hPRUJ1U09GX0FGSXRMUGs1LS1wUW9IdFYtVHV1TU4zdk56LVluMlRCaXp0MUVRM191VVJJc1pTdTcyUzFJRWtHQnc3c21XOUI2WF8zU2J3NkdrdGVBbFVMakhaeFZRZVU0OGdidzNVR0VLNDJicXZqSE5rME1oVDlaRVZjZG0tYWVORzJPMmJiRXNrNXJzOVRIRXFac0hyYnZIUGMyN3QweXNBVnlISG54Wk4wR9IBzgFBVV95cUxPR0plUnFQaHBFZHhTQk1rbl9MSUctVWxhbWJPN0c4M1ljc0UzWnU4MzN6UmY3dUxObmhJbVBnQm9HeTJleUFDcXRNNDczaVRnRGUwTEFza1NaQXA2UjRES2l4VmpsZlhjb0p3QkhDc09rUzY2Vk9QZWxVWlFnbUQ5Q25iMmtGNXlsVVg0VEw0QUNDY2E1NDR6eE9uU2hFcURONW9oak95elJFbTlaeWdNMy11bGxEYUpOaVVIR09xTVRnNExIN3VpLThsa3FEUQ?oc=5",
+   "source": "ウクルインフォルム通信",
+   "at": "2026-12-01T17:32+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "中国製「コネクテッドカー」、来年から軍事施設出入り禁止へ",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRWItUFJlSm5fR0E2dUtJZTlqYlp2bUs2V1RzN1gxWjJNZENZV3A5YloxU1lRR2twU0ZiM2lISnhZSzlxU0pSMlBSWnBRQ05pLVhaODd4dnBsUU5rVHdVQ3U3XzMybWRpZmk3V2RHcENyaXp4WmZUdmpwazRZMjFtaEExS0tNV3I0aHlOcnl3?oc=5",
    "source": "조선일보",
    "at": "2026-12-01T17:15+09:00",
    "topic": "中国・台湾"
+  },
+  {
+   "title": "ウクライナの子ども3万8601人をロシアに連れ去り ロシア化を強制 軍事訓練も",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11WEhSemI0Njl0OExJcW4zY1kzWE91XzJtTnZsV081NkN4Z05fLWVob0FoRFNkNm5uQTV6Q1pDNkhyVGtUY2xKdFh1UG1IeE1WYkFnc0dYV0ZXUnhTWFVFakZqUzFEd0FLYVg5YVlHQk40dnRYbjd2dEpR?oc=5",
+   "source": "テレ朝NEWS",
+   "at": "2026-12-01T16:47+09:00",
+   "topic": "ロシア"
   },
   {
    "title": "米軍がオマーン湾で商船を航行不能に イランは封鎖への対抗姿勢",
@@ -613,10 +613,10 @@
    ],
    "items": [
     {
-     "title": "SpaceXのスターリンク、イランによるアメリカ攻撃に使われていた？ イーロン・マスクは全否定 (ギズモード・ジャパン)",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbTUyWVk3UnNVdUlIMC1xUjFZdF9uNEdrek41SGF6VmtFb2Rpb21tX3MyOFZNUkJrMDc1bEdLUlYxZ3FEUmhFc2xrX1dZQmVGejFXaW1OVFlXUktxSUJWWjZfeEJGaGp1SzVCM2tvME1Zd3psX2l4a3NNOW9wcXo2OWl0TkQwTVNCamQyUVlR?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-01T20:30+09:00"
+     "title": "SpaceXのスターリンク、イランによるアメリカ攻撃に使われていた？ イーロン・マスクは全否定",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pS1RhaWVNQ1A0aVBxRVpiRXo4R1ozZXNHN1FPQ1VNekJnTFRmcXNYRUREMU1wQ0IwNXRkQ3l3VTA0S0F6Qm1RTlJ1X0tlV3MyRjhiaVlLN1pFWjRtYW85YXNTeXVMamZZQndv?oc=5",
+     "source": "Gizmodo",
+     "at": "2026-12-01T19:45+09:00"
     },
     {
      "title": "ロシアのミサイル・ドローン攻撃、キーウで4人死亡 橋は通行再開",
