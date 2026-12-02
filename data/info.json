@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:43+09:00",
+ "updated": "2026-12-03T01:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -339,14 +339,7 @@
    "at": "2026-12-01T14:46+09:00"
   }
  ],
- "outage": [
-  {
-   "title": "【速報】近鉄けいはんな線で停電 長田～学研奈良登美ヶ丘の上下線で運転見合わせ 近鉄が原因を調査 (関西テレビ)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTzhMR01qZnNMMk1TYWlnWmlwNGhvNHJDRVEwcUpQWEtDUGRZN2o1T1Q4azV6TDFnVkJraURyQjlRbFk1NWRVTF9QSjhNU21WQ2pmS19qTmFyVURnMGxmU3lmQWxWQXdNQktOYnJnUFhHTUFlLVAxRFNSWmpHdS04RzkwdGhlZE56NjlfMVNB?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-01T05:56+09:00"
-  }
- ],
+ "outage": [],
  "japan": [
   {
    "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
@@ -399,12 +392,6 @@
    "at": "2026-12-02T23:00+09:00"
   },
   {
-   "title": "ＮＺ外務省がサイバー攻撃受ける",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IS0lXbE5kazNOTklzbDQzUXBVNG5rOHNTZVRCN0hfMmdKSFkySmtJSlQ0WndwT09OVWU5ZDdUSGFIeTJhMUFCMElxUlpjcFNPeHNnNl9FQ3RJekE?oc=5",
-   "source": "下野新聞社",
-   "at": "2026-12-02T22:44+09:00"
-  },
-  {
    "title": "NZ外務省がサイバー攻撃受ける 11月に確認",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sbWk1SHh4eDZlVTE5R2ZueDRqcHJlTlVBbF9uRUhwQXZvWEo1UHZXM3RtTHlQUDdmX1pmcU84WC16bW56Q28wRXFXUjhYX1N5X0hmZzQteTZGZw?oc=5",
    "source": "北海道新聞デジタル",
@@ -415,6 +402,12 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NOGZXUUw0ZldXYnAwd2cxMGtGUUpSOVpqMGozSDVqakp0Uy1kZzhLcVVESFBua0NGQ3N3VTNpQVdtMlJqMXdxcm5KLVBNR3YybWNBb0RWakVIU25NcDZHdk1UWHRUYWZNX2ZsVw?oc=5",
    "source": "堺市",
    "at": "2026-12-02T22:42+09:00"
+  },
+  {
+   "title": "ＮＺ外務省がサイバー攻撃受ける",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5M1hXZk1ldDdUUHdMTWxMU3VjLWc4UGc2Qzk5T0xPSlBvOWlNZjNUUXlYbmdNdDdnWHcwNWtOZnBueDhKcWZnd2JqUkRNQU9QY0dPaFV3cm9Fdw?oc=5",
+   "source": "中国新聞デジタル",
+   "at": "2026-12-02T22:35+09:00"
   },
   {
    "title": "109シネマズ オンラインチケット販売の目処立たず 不正アクセス疑いでサービス停止続く（スポニチアネックス）",
