@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:00+09:00",
+ "updated": "2026-12-03T05:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-11-29T10:03:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-03T04:57:00+09:00",
+   "place": "岩手県沖",
+   "mag": "3.9",
+   "maxi": "2",
+   "maxiRank": 2,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-03T04:34:00+09:00",
    "place": "千葉県北東部",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-11-30T19:10:00+09:00",
-   "place": "茨城県北部",
-   "mag": "3.9",
-   "maxi": "2",
-   "maxiRank": 2,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -94,6 +94,12 @@
    "key": "iran",
    "label": "イラン・アメリカ",
    "items": [
+    {
+     "title": "アメリカはなぜイランに勝てないのか？世界一の軍事大国が小国に翻弄される理由…アメリカの元軍人が理解できていないこと",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BdnZaRHF1Wm9iRTNLSkRFaGlIRDZuYXI5emhrelh4S1F1RmNJU2FKdzdsQThtaUJwQWRteGt5dmFNc3VWdG5hVTU4ZWNiQzBYemxV?oc=5",
+     "source": "Wedge ONLINE(ウェッジ・オン",
+     "at": "2026-12-03T04:59+09:00"
+    },
     {
      "title": "対イラン軍事行動「現時点で理由なし」、湾岸の部隊防衛継続＝米国務長官",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbEQ2Z2MtN3Z2SVdlMGtLWThMOWhIRzR1V1FwYjREM3AzLTRSazV4dHd4NzNaby1EM0QwUG9zU0FoVUoyQ3Q5ZkV4M2RSemFQemtRcmtmYUFkdFJVWG1SY2E3b3NfTU05MmRJc2tldVZoQjc1NlpBTEdLekFvZHNfQTdwUU0zeXM?oc=5",
@@ -107,6 +113,12 @@
      "at": "2026-12-02T21:40+09:00"
     },
     {
+     "title": "トランプ氏 イスラエルの野党党首と電話会談 イランめぐる考えが「一致している」",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPUHFPUGQyM2RqS1Fmek5KOWg0LW9KNTNRbWdCa3lVNG9wMmlzQ0JpazlIRDBUbUQwNXNWa2RvWmxYbHMyUW4yc2JhclVHQ1hoUUlLSENWUUJxdXc?oc=5",
+     "source": "ABEMA",
+     "at": "2026-12-02T21:22+09:00"
+    },
+    {
      "title": "トランプ大統領、イランとの合意を望んでいないと発言",
      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPb0hHMHNld0hZdHkzWS1QV0RVOE5uN21zTGZtSEljYU9jbmJTTkE4V1pUME56cDVZc0hkMkNsNnI0SHlJVXliSVRleGRPWHE4LTQyTFFFYXBKeEpCamtIS0hjRmNLa3V6bzBjeHpVNjdDZGZ5Y0RzMl9Fdlg5TG1WVFlqTXZ1dFdDTkMxV0p1cGJIZ2VrR1V0alJQOEFDTUZBQjAyYXhwVTh2NXd0aXRoV2d3RDZhM0RhQ0JZMXA2djhlb3VvUm1QZVd5cEEtMXVQRkpVMy1RN3JBTHh0cUowU0N6VGI0Qmd3UmROSVd0ZWdLUTNWYmlUc1pXazV4QzBoallwcE5FV04xR1lWVHdCakFfTlpYX0hUNEVmOUNTeGd4X1ZwU1VQWTRhOFhWM1R4YzlYbnJxeVh1UENsNVVXWGRPTmp4dXltNlJlNmdWbzE2N1FfNXIyajN5OTFadms5QXlpc0FpZlRxTGdLVGZVSDNFcHRjcjg?oc=5",
      "source": "アラブニュース",
@@ -117,18 +129,6 @@
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMnk4cUp1bm40RUUySmdCbi1TQU1xWXoxSEVUUTRmdzVlUjNGekkzRTg5N19fQ0h6aTN3aXdRcmdOWXVWbVZfWHE2SDlrd1dxRDVKWmZtMlloUnhfVjNkdkEwZ3NSTlF6RDB5Y2RrYm5NS3JobU1ISVFzc3pOUjhRd0M0bUxuV3prWlFHdjBIQ04wZzR4Mmg1VzF5UFI?oc=5",
      "source": "WSJ",
      "at": "2026-12-02T13:37+09:00"
-    },
-    {
-     "title": "米とイラン、覚書締結後初協議へ 米軍は「ホルムズ再封鎖」を否定",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UTHlBUlZQSzJTbHVEX3hGeWpxckt4cEZOSEVZTU1CNTZGS3p2ckJWdER2WXJ4Q3ZabXp4RVVfX0VBWXhPVnFKb3BKMGdlRTRTZFZHSWVKaUV0dw?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-02T11:48+09:00"
-    },
-    {
-     "title": "対イラン戦闘再開「可能性低い」 米大統領、中間選大敗が影響か",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QZ2VLdUZmcVBZVjRNeWFVbGZ6dzRsaHZ5RGJ6d3l0ai1udVhvX1JxSUJoVjVyYlhfUTdXYjhGRGw0TmdwdUN3NFpuN2I2NU51Qi04MjZKaVIyWk5mTUFSZXU5ZXFIdFdzSmg0WTduV2V3bGJnNmNRSmdfVm9TUjA?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-02T10:44+09:00"
     }
    ]
   },
@@ -136,6 +136,12 @@
    "key": "china",
    "label": "中国・台湾",
    "items": [
+    {
+     "title": "中国「台湾の平和統一」なら日本は？ 米軍の防衛ライン後退か",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mWnpLbGVuMmc0VHNYQ2JUb0FvMTZQUU9mX3M2YjFocTVKVHFDY19HZjhHclBwbVpyOThlR3d5a3JMSDRyd1B0XzFPREdVakVhYVlRdms1N1l2RnFReGx0Ym1TSlhyNlRrS3pqMA?oc=5",
+     "source": "日本経済新聞",
+     "at": "2026-12-03T05:00+09:00"
+    },
     {
      "title": "中国軍が東シナ海で警戒活動実施 「日本側の挑発行為に対する必要な対抗措置だ」",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80Q3VacFo3azBpendxZlJOMElrZUllb2wtQng2WGhxSlc0V3RTZ1ZrSVV5bElNd2JyU3VmbHBDaGNSamF0WUlsS1VPQjhWSzBXbUZkaU1fRmdlTnJIdjdNT3dhQ1RmSVVsRWpyOFkzRHFpY3F3dUthWmF3?oc=5",
@@ -165,12 +171,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GQlZELVFXb3JKUVNLR3F5WENhdUZoVHVfRld2RFJBdGxBeHR2V25Ud2xPaGo1WmdyOGFyazZvMlUteGd4enR6WDhpTGZaQU93Y2Fib3NVWlRrdTFBTXRUMVpUeXdMSm1YbTNablp2U29lVThEUFY3SzBZbU5OTW8?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-02T08:41+09:00"
-    },
-    {
-     "title": "中国紙が厳しく批判「住民を紛争の最前線に晒す軍拡は安全保障じゃない」",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nVlVIT25jbHN1d1dOaDNGWHJ0bVc4OXVzbVA0WTZlRGZaR3RrRUsxaENYMjE0RDg1RHRWVjM2dlFTd0MxeXpNRldoM002cnJySXpR?oc=5",
-     "source": "クーリエ・ジャポン",
-     "at": "2026-12-02T06:30+09:00"
     }
    ]
   },
@@ -221,6 +221,12 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "ロシア軍がキーウなど各地を攻撃 24人死亡90人超負傷 (2026年12月3日掲載)",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DY25QMkxuZkFlcXJBdS1KLU1jMmJfUEtwR0p2OFhWZG05T1JiZFRHQ2l2cDZiOEFaT0d0ZmVsaDhKdy11LV9SclFwSVBQdUFoRzdIM2RsXzJqR2hXeEE?oc=5",
+     "source": "ライブドアニュース",
+     "at": "2026-12-03T04:23+09:00"
+    },
+    {
      "title": "ロシア軍がウクライナの首都キーウをドローン攻撃 少なくとも8人死亡 ドイツ大使館も被害（TBS NEWS DIG Powered by JNN）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CclJUT2ZUTTVqaWhvMXRqSXFkUVhldjAzQ3h3YjlBVFVkaE9XQkVCZVFISUNVMU9STlgycm1BQm16S2lJRUFHSjF2Y2pVV2pURXlOWWFMZnpfVkN4RWd2bWRSRUZLdXZBRHdHUUxlY1h3bUN1aGEwWURFRi0yU0U?oc=5",
      "source": "Yahoo!ニュース",
@@ -233,28 +239,22 @@
      "at": "2026-12-03T03:58+09:00"
     },
     {
-     "title": "ルビオ氏、ロシア・ウクライナ戦争の他国波及を警告 ＮＡＴＯ外相会合",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUGxtcmFQSHc3R1JieU1fWlFHMkREVW9RUk5Mc1o0Sk5TVWpuelhxdUpKaWFaaS1mbXBPaENXUjBXbFNySnpyVUtSb3NIYXlSNUE0dUZiQVJVVkVESTVhVzlhelpJUHNjcVFGTWY4M1FZZ2RrN28zS0RxZ3NpNFNJMUZWWDdidw?oc=5",
-     "source": "Reuters",
-     "at": "2026-12-03T02:57+09:00"
+     "title": "ゼレンスキー大統領「ロシアは北朝鮮のミサイルに依存…ウクライナにも武器・技術支援が必要」",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVDE4eDRnOHdYVFpCY2hBRGpVZXkxNzRvNnkzaXA4TWt1NlZ6djlwUEVuelN3MUJJM19xTm1HU3FKWjBjX1JPZWRTVWNUNi00SWEzUjBkWV9yTlhNZmZ0bEE4a3MybkdmMVowMUpGQ0VaQjJpMjhnU2JpMTdPcDlhdWwza2pUa0UxcS04Z3Z1bmXSAYwBQVVfeXFMTm1randiczE1bm9MSnFxWTUxY2t0eUs4VUxqSFBwX0RJWlR3S0tQTFF1MjV3a3RyTk1EMUFIR1NMQmU1b2JsenN4a0wwdVV0SVpHWmlGcVRvRklXdHRiYTFxa2U3NV9FcGtYbkR2elFhR09HdHd3MGpjcTFCd2VhMWxKRzA3NmZPMjRncDg?oc=5",
+     "source": "ｄメニューニュース",
+     "at": "2026-12-03T03:22+09:00"
     },
     {
      "title": "NATO、ロシアのハイブリッド攻撃への対応で温度差",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1FnazRxNUR6cE9zOEkyRzVWOEI5RkVXZHJVbnBNYnctTzgzbHRlcHpZLTR6b2pMUmlhRG9jYWdDc1NVMG1OcXVzd296U05tQkV0aUp3dzhhUGJFQU9SRlU1Si10azB5WUVSQm41ZFFYXzM5bzVhVF96ZDY4Qkl1SU5oVnBwZWFXeUJZeEgzMURTWDJhVmVwclcxZEl1U3dBYXdRN2NCNXktcFFmSU5Tb0NlY0pkU2pq?oc=5",
      "source": "WSJ",
-     "at": "2026-12-03T02:56+09:00"
+     "at": "2026-12-03T02:59+09:00"
     },
     {
-     "title": "ロシアがウクライナ各地攻撃、17人死亡 キーウ独大使館付近に被害（ロイター）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44X2tfdzdQNHR2dU1fVjJrM2duRGRaQWRYbUpFbno0dkd1MlFaRWh6Vi1oRnIyay16SnhNTVdfWnE5ZzBfSnhGanNpZ1JLZVR5aWVIS2ZScmdXbjFoZVZwT1RSc1kyUW52akVlS2xBTThxUE51czlZaGdjS0w4aWs?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-03T02:33+09:00"
-    },
-    {
-     "title": "ロシア軍の攻撃でキーウ市内で8人死亡 前日のイギリス大使公邸に続きドイツ大使館も被害（FNNプライムオンライン）",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yaEZZdWFBaHJCOGpibk9tUzNfSFp4SW5UZEo2bUpZSko5Z0R2aWhZUHhEVFNVM1NWRm5BbDd5bGxyOE9GMEE2amVqMWwxaHQ1d0M3ekszWGkyeG1xVUdjVG45SnFseGg1LWxFZUx3?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-03T02:30+09:00"
+     "title": "ルビオ氏、ロシア・ウクライナ戦争の他国波及を警告 ＮＡＴＯ外相会合",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUGxtcmFQSHc3R1JieU1fWlFHMkREVW9RUk5Mc1o0Sk5TVWpuelhxdUpKaWFaaS1mbXBPaENXUjBXbFNySnpyVUtSb3NIYXlSNUE0dUZiQVJVVkVESTVhVzlhelpJUHNjcVFGTWY4M1FZZ2RrN28zS0RxZ3NpNFNJMUZWWDdidw?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-03T02:57+09:00"
     }
    ]
   },
@@ -264,8 +264,8 @@
    "items": [
     {
      "title": "ルビオ米国務長官が警告、ウクライナでの戦争が欧州全域に拡大の恐れ－NATOが対応協議",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzUXg0NDh3N3VmWWVOQ2U1VzRHazRrRGNzRUVPSXI1RUEwRFRsNThvQXIxMEJvMkNRUmNhU3VwcFBhY1pCMVFqeXdIYWhIcFlPcTI5TEdlel9qSldhYjRKcEU1NNIBaEFVX3lxTE9vMlNVeGxNVEhjNWFqeVV6bWFETE0yeFlHYkNKdll5amk3Unl6ZC1vVFg3OGdfV2FyYTFheS1vMXFoc3p1aDE1Tm5KTWctdVJuWi1TT25wM1h0anpXQjQwMHJQQU8ySkxP?oc=5",
-     "source": "Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rUnQ0RDIyeGpGQnpZbXAySVFUZDlDMUlEcllLU2wtUG9uZm1XTDY2ZEx6MVRIeUw5TlhIS2ExUkFqanpOMU8zVTNRT2NocGdvSXU4dmgtMEVzSmRfNllTdEhvazJ0a2loclhUWXZnR3pHUEVp?oc=5",
+     "source": "TBS NEWS DIG",
      "at": "2026-12-03T03:15+09:00"
     },
     {
@@ -303,50 +303,43 @@
  ],
  "nankai": [
   {
+   "title": "国難級の災害に備え「水は飲むだけじゃない！お腹も壊しがち！」防災アドバイザーが教える3日分の備蓄 【南海トラフ対策】",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9WdWpZWGNVbzFNOHpqUkZRSGpGT290WU5pNkYwMjhSS0ZodDlyM1N5UlZGaXBEREVKMDJ3MXlROXhRVWU4clptMmVfQmZFUQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "at": "2026-12-03T05:00+09:00"
+  },
+  {
+   "title": "愛媛南海トラフ自然災害防災VR、VR部門 特別賞を受賞",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAtWjdlU0R3aUV1SElRbFN1Q3oyM2UxVkhzbXFLT3FGdzZKSExReEVuS3NMVTBlWWxFSXpMeXRucWwxXzRBT0lN?oc=5",
+   "source": "Dellows News",
+   "at": "2026-12-02T18:20+09:00"
+  },
+  {
+   "title": "画像1 / 6＞地上300メートルにヘリが着陸！ 陸上自衛隊が南海トラフ地震を想定し､あべのハルカスで災害対処訓練を実施",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NaHZoeTk0VkhqT0V1bkN4N0pWOGRnUVRncW4ta2pHX0VnbkhBMXgwRGZKZFRDb1k2Nld6UVNNaFlhSDhZMDZKam1CNHlFa3hSVy1ndG5SblZfQWp0eC1TbWxnbGdQUERl?oc=5",
+   "source": "ウォーカープラス",
+   "at": "2026-12-02T14:17+09:00"
+  },
+  {
    "title": "2026年も地震多発 11月までに震度5弱以上は計23回 愛知東部の地震で静岡県内エレベーター1400基停止 専門家が注視する富士川河口の活断層 南海トラフ地震“連動”で巨大地震リスクも（テレビ静岡NEWS）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iRGNReWxGTjVzR0Q4MmRWakdwdWt4UGRaM0JONXFsaF80dVp0Vzg4cGl3dVV3N0N0SV80UWFzRFpkQXdRc09peTF0TEUzYUhYSGVXVkdkb2pGM0dIT050bDlmYURmcXpYUVVaT2w3aVZRQjlfMHQ4Mlh0ZG5OUUk?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-02T13:17+09:00"
   },
   {
+   "title": "巨大地震情報後も備えは進まず 南海トラフ、国の発信に課題",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oanJDVHY4X080NXNmTXkyUkVkRFdRbEl1bzd3Q21LcmRrYUFoMzhSWHhRNDF0R3phaFUzUUl3YkFjNElKcG40N193bjNsQXFFWXlMUm90ZV8wX21xOHktM2dHN1l0TGM?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-02T10:00+09:00"
+  },
+  {
    "title": "【動画】「南海トラフ地震」津波被害を可視化…徳島大教授ら",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZU1gtVUo3UEIwWTJyTG9YbV8xb192dDZ2QUtDVnlhRDJCRXF4OTJmaEFOY3VZS1VPa0ZjLUduaXZOSzZySzcxT1lyZkJqNU80c0lrSVpDNmU4aGs?oc=5",
    "source": "読売新聞",
    "at": "2026-12-02T10:00+09:00"
-  },
-  {
-   "title": "三重県警津署と中電ＰＧ 南海トラフ地震など大規模災害時、ビル利用…覚書交わす：地域ニュース",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rLTRwRDlOUUg5TmdRZ0FIYVFXQlpTTTctZUV6NHQyX1pmcU95aGdwR0ZHNUozRjR5cXhxSFM2YkwtMVNMX29Hem9uUjdwRjVpSWU0dEk2UVhEMVVmT2xsVUdSZTgtNlpaWGdmc2V3MVg?oc=5",
-   "source": "読売新聞",
-   "at": "2026-12-02T09:20+09:00"
-  },
-  {
-   "title": "南海トラフ地震のトイレごみは1日当たりプール1杯超 対策急務",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DN3hRbWhpeUJwYTJ2WUI3UU5lOGR4OTdGZTdNS3d6TGhoYkRiNlVxSlN1dUZyME5zdldfU01lekR3Y3JFRlZJdHktMzcyc3gybHBfdW5yRnBvVFIxTEF1WDllWk1rdWRp?oc=5",
-   "source": "毎日新聞",
-   "at": "2026-12-02T08:45+09:00"
-  },
-  {
-   "title": "宝塚市、疑似体験ゲームで避難所運営を確認 実際の体育館で訓練 南海トラフ地震想定し100人参加",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XUm4xdVd4ZXlfWms5UkQ5YTBsNXhVMEJLa3cxUnJsbDk2Ti16SkRid3gxbC1QcWowdUZROU03OFV3M21VcUpVcTE5bTM2QlBTaFNNaExGOVpnaS1aTk40Wng2azJvRzFCZ0NSYzVB?oc=5",
-   "source": "神戸新聞",
-   "at": "2026-12-02T05:10+09:00"
-  },
-  {
-   "title": "国難級の災害に備え「水は飲むだけじゃない！お腹も壊しがち！」防災アドバイザーが教える3日分の備蓄【南海トラフ対策】（2026年11月28日放送）",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5Uk5VRm1oUGN6SU1EZS1ULWp4S0FrN09PcGtVSU9ZaGZIOVUzbVM1ekZubWN2dVVMZzJ0R3RPZ1FiZlpRQWZ4VVE4YkZzMUZKMjJvag?oc=5",
-   "source": "UMKテレビ宮崎",
-   "at": "2026-12-01T14:46+09:00"
   }
  ],
- "outage": [
-  {
-   "title": "【速報】近鉄けいはんな線で停電 長田～学研奈良登美ヶ丘の上下線で運転見合わせ 近鉄が原因を調査 (関西テレビ)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTzhMR01qZnNMMk1TYWlnWmlwNGhvNHJDRVEwcUpQWEtDUGRZN2o1T1Q4azV6TDFnVkJraURyQjlRbFk1NWRVTF9QSjhNU21WQ2pmS19qTmFyVURnMGxmU3lmQWxWQXdNQktOYnJnUFhHTUFlLVAxRFNSWmpHdS04RzkwdGhlZE56NjlfMVNB?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-01T05:56+09:00"
-  }
- ],
+ "outage": [],
  "japan": [],
  "cyber": [
   {
@@ -360,6 +353,24 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yQlMzZVdsUk1zaFNIbGxySVRMVEpKMjk5VVRoaVdFR3VQS0J0ODZfVjhtOGt5dVp4Z3FMZ1ZkSHNzbzhNcldRbjZnMzh5b0V2MGc?oc=5",
    "source": "AppMedia",
    "at": "2026-12-02T23:41+09:00"
+  },
+  {
+   "title": "日立ソリューションズ・クリエイト、サイバー攻撃時の事業継続を支援 12月15日から",
+   "link": "https://news.google.com/rss/articles/CBMixARBVV95cUxQWGhrYmFXNFlrMXJXYXRDOG5BZ0E5MUV3OVNHMmI2OG16T2JWaE9TREJ4UUZjUkZxNEo0aWRLZUsxVmJ5OHViSmNhU0ZaSl9LSmtvTWRjaDYxLTdGY25PNWRnVUFaZG9JamQ1aFJMVXRTZ1B3cFRsX25oamhjUzhJMnc4VmRXaW5MSnYtQmZsSVNQNzcxTktER0k0TE42WTAzcWF3MEFkYkd6TXhzRWljWWdoanVlTnNVNlAxd0N1eXNSTHZYZlJvQVdacVE2bUZTNFRlWlBqUjAxdFJkZGJYb1RCRDlaUTlQenZuZk11Q3hzZmd5b2RSLV9aNUJTMWlEY1hrUE8zbmJTcnNSTnBPdXRBVTEwcWVXT2NnX2hONzNWYTRHNE1RM016akpvX2hLNFFac0hjYnphNW1rUEYzTWxSb3c4TGYyazdiRTBMTWVSYnRXdHZmcU5pWjloSDAtSUw0c2NMY2ExVHNsV0g3TTZhcUhQODM0VS1lVmtKLThhb3RhdENFakhuSjlnNWd6bDZxd2xqNWZjY01ReTJIN0ZIOEE3anlnZVBpMWdtM3pmTmYtS3ZUYWJhQkVuMzRwcVM1Yzc3TTRyWHVKaGZBUDJ3aUZrY1VwR0NFX3lyakR1VVYzWUQxSTZWMXZzRjRCcFEyeUZaOUs5WGwzWDdtM0NpMXhJeHlQZDY1UmU2ZFJyelRUR0xjSnF3Rk1xZVg3Z3ZDU2QxMGxsdEpZVWdJaEJUVHAxSFNzM3VUN1JUQVhXZmRZ?oc=5",
+   "source": "電波新聞デジタル",
+   "at": "2026-12-03T05:12+09:00"
+  },
+  {
+   "title": "サイバー攻撃 対応確認 県、ＨＰ改ざん想定し訓練",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBybExDMnB3QmdVVmxiWl8yM0JkemFzNXdndElMVDN6dTRKc3NxTVBES25FS1QyamdxeDZuMU5kSGVab3V0dVpwRnEtRDdfQQ?oc=5",
+   "source": "静岡新聞DIGITAL",
+   "at": "2026-12-03T05:00+09:00"
+  },
+  {
+   "title": "スズキはOTA一部制限、スバル「大変脅威」 サイバー攻撃への警戒相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xV05KUHA4a2ctWi1icVkyRHZ3ajFTTGtIZkI5VkptZGVEaWJsTWlONm8tQU43NDI1OC1vX0JqSERWZGhhb1VmMllaTTNzclF1ekJXQzUxS0tYOVpuemEweW1tdGZyS082SzgtRg?oc=5",
+   "source": "日経クロステック",
+   "at": "2026-12-03T05:00+09:00"
   },
   {
    "title": "「証券口座が乗っ取られても半額しか戻らない？」サイバー攻撃で注目される“企業の補償格差”の現実",
@@ -392,12 +403,6 @@
    "at": "2026-12-03T00:49+09:00"
   },
   {
-   "title": "FRUITS ZIPPER・鎮西寿々歌の公式X、不正アクセス確認 公式が発表「現在、復旧に向けて対応を進めております」",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvdC1ScXhUVUdCSnRQdTczWXZZX014OVM3WUhlRkFCeENQTlhtWWVkTDNpcGhaUmdNUmVMVWw2TmF5OFJENEtmS1lXZDF4cUE2Ulp0OHA3SjZUZWRZbGc?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-03T00:21+09:00"
-  },
-  {
    "title": "鴻海がサイバー攻撃被害、攻撃者は身代金24億円要求",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CVTJzeDNRS3ZFU2xqNkx4c2tSbl9ZTUpxME8tTlRvbzlEQmdxT2hnRVg2dmx2bEpMMUhoVFE4Y2RMNHFma3Q0cU0tbmpfTWRTTnNJUVRCcURFWkhuWmpDSFpjZ0h6QUJLcExDWg?oc=5",
    "source": "日本経済新聞",
@@ -426,23 +431,32 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sbWk1SHh4eDZlVTE5R2ZueDRqcHJlTlVBbF9uRUhwQXZvWEo1UHZXM3RtTHlQUDdmX1pmcU84WC16bW56Q28wRXFXUjhYX1N5X0hmZzQteTZGZw?oc=5",
    "source": "北海道新聞デジタル",
    "at": "2026-12-02T22:43+09:00"
-  },
-  {
-   "title": "ＮＺ外務省がサイバー攻撃受ける",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZU3pidWFaNmdpSm00Mnl4S01CRmxadlJfQVhxUE56NndUcWdqSFl2WlpyTVJFd0cyUGsySWd4WG43UWR5SnhlNEtOWnlDaENQUExzRkNIZjlBN0Rva3c?oc=5",
-   "source": "下野新聞社",
-   "at": "2026-12-02T22:35+09:00"
-  },
-  {
-   "title": "109シネマズ オンラインチケット販売の目処立たず 不正アクセス疑いでサービス停止続く（スポニチアネックス）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRUHQ2X1c0Z1Z2YjdvVzlQcEhTUVBPS09sU01OM0tsUEtzVXUtdWxjZGp1SDRhMFJ5SnktRHdtM1QwWXlmOTZFWnBHNkFxelAwUms0Q1U0MUNvMmxlcExaX1FHdzlRdUI0TjFWVTljWUptWnpqNHlyd1d0SEJkSHM?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-02T21:26+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "中国「台湾の平和統一」なら日本は？ 米軍の防衛ライン後退か",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mWnpLbGVuMmc0VHNYQ2JUb0FvMTZQUU9mX3M2YjFocTVKVHFDY19HZjhHclBwbVpyOThlR3d5a3JMSDRyd1B0XzFPREdVakVhYVlRdms1N1l2RnFReGx0Ym1TSlhyNlRrS3pqMA?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-03T05:00+09:00",
+   "topic": "中国・台湾"
+  },
+  {
+   "title": "アメリカはなぜイランに勝てないのか？世界一の軍事大国が小国に翻弄される理由…アメリカの元軍人が理解できていないこと",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BdnZaRHF1Wm9iRTNLSkRFaGlIRDZuYXI5emhrelh4S1F1RmNJU2FKdzdsQThtaUJwQWRteGt5dmFNc3VWdG5hVTU4ZWNiQzBYemxV?oc=5",
+   "source": "Wedge ONLINE(ウェッジ・オン",
+   "at": "2026-12-03T04:59+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "ロシア軍がキーウなど各地を攻撃 24人死亡90人超負傷 (2026年12月3日掲載)",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DY25QMkxuZkFlcXJBdS1KLU1jMmJfUEtwR0p2OFhWZG05T1JiZFRHQ2l2cDZiOEFaT0d0ZmVsaDhKdy11LV9SclFwSVBQdUFoRzdIM2RsXzJqR2hXeEE?oc=5",
+   "source": "ライブドアニュース",
+   "at": "2026-12-03T04:23+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "ロシア軍がウクライナの首都キーウをドローン攻撃 少なくとも8人死亡 ドイツ大使館も被害（TBS NEWS DIG Powered by JNN）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CclJUT2ZUTTVqaWhvMXRqSXFkUVhldjAzQ3h3YjlBVFVkaE9XQkVCZVFISUNVMU9STlgycm1BQm16S2lJRUFHSjF2Y2pVV2pURXlOWWFMZnpfVkN4RWd2bWRSRUZLdXZBRHdHUUxlY1h3bUN1aGEwWURFRi0yU0U?oc=5",
@@ -458,11 +472,25 @@
    "topic": "ロシア"
   },
   {
+   "title": "ゼレンスキー大統領「ロシアは北朝鮮のミサイルに依存…ウクライナにも武器・技術支援が必要」",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVDE4eDRnOHdYVFpCY2hBRGpVZXkxNzRvNnkzaXA4TWt1NlZ6djlwUEVuelN3MUJJM19xTm1HU3FKWjBjX1JPZWRTVWNUNi00SWEzUjBkWV9yTlhNZmZ0bEE4a3MybkdmMVowMUpGQ0VaQjJpMjhnU2JpMTdPcDlhdWwza2pUa0UxcS04Z3Z1bmXSAYwBQVVfeXFMTm1randiczE1bm9MSnFxWTUxY2t0eUs4VUxqSFBwX0RJWlR3S0tQTFF1MjV3a3RyTk1EMUFIR1NMQmU1b2JsenN4a0wwdVV0SVpHWmlGcVRvRklXdHRiYTFxa2U3NV9FcGtYbkR2elFhR09HdHd3MGpjcTFCd2VhMWxKRzA3NmZPMjRncDg?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-03T03:22+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "ルビオ米国務長官が警告、ウクライナでの戦争が欧州全域に拡大の恐れ－NATOが対応協議",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzUXg0NDh3N3VmWWVOQ2U1VzRHazRrRGNzRUVPSXI1RUEwRFRsNThvQXIxMEJvMkNRUmNhU3VwcFBhY1pCMVFqeXdIYWhIcFlPcTI5TEdlel9qSldhYjRKcEU1NNIBaEFVX3lxTE9vMlNVeGxNVEhjNWFqeVV6bWFETE0yeFlHYkNKdll5amk3Unl6ZC1vVFg3OGdfV2FyYTFheS1vMXFoc3p1aDE1Tm5KTWctdVJuWi1TT25wM1h0anpXQjQwMHJQQU8ySkxP?oc=5",
-   "source": "Infoseek",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rUnQ0RDIyeGpGQnpZbXAySVFUZDlDMUlEcllLU2wtUG9uZm1XTDY2ZEx6MVRIeUw5TlhIS2ExUkFqanpOMU8zVTNRT2NocGdvSXU4dmgtMEVzSmRfNllTdEhvazJ0a2loclhUWXZnR3pHUEVp?oc=5",
+   "source": "TBS NEWS DIG",
    "at": "2026-12-03T03:15+09:00",
    "topic": "欧州・NATO"
+  },
+  {
+   "title": "NATO、ロシアのハイブリッド攻撃への対応で温度差",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1FnazRxNUR6cE9zOEkyRzVWOEI5RkVXZHJVbnBNYnctTzgzbHRlcHpZLTR6b2pMUmlhRG9jYWdDc1NVMG1OcXVzd296U05tQkV0aUp3dzhhUGJFQU9SRlU1Si10azB5WUVSQm41ZFFYXzM5bzVhVF96ZDY4Qkl1SU5oVnBwZWFXeUJZeEgzMURTWDJhVmVwclcxZEl1U3dBYXdRN2NCNXktcFFmSU5Tb0NlY0pkU2pq?oc=5",
+   "source": "WSJ",
+   "at": "2026-12-03T02:59+09:00",
+   "topic": "ロシア"
   },
   {
    "title": "ルビオ氏、ロシア・ウクライナ戦争の他国波及を警告 ＮＡＴＯ外相会合",
@@ -472,32 +500,11 @@
    "topic": "ロシア"
   },
   {
-   "title": "NATO、ロシアのハイブリッド攻撃への対応で温度差",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1FnazRxNUR6cE9zOEkyRzVWOEI5RkVXZHJVbnBNYnctTzgzbHRlcHpZLTR6b2pMUmlhRG9jYWdDc1NVMG1OcXVzd296U05tQkV0aUp3dzhhUGJFQU9SRlU1Si10azB5WUVSQm41ZFFYXzM5bzVhVF96ZDY4Qkl1SU5oVnBwZWFXeUJZeEgzMURTWDJhVmVwclcxZEl1U3dBYXdRN2NCNXktcFFmSU5Tb0NlY0pkU2pq?oc=5",
-   "source": "WSJ",
-   "at": "2026-12-03T02:56+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "ニクショル・ダン氏は、ウクライナ戦争の拡大を誰も予測できず、NATOは抑止に重点を置いていると述べた",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcDZ1SXA4bllVRUdZbkZha3BKQnNxaXZyR3lHbXBfYWxWWEw3dDExR2ZYRGxzMGZkSU5RcllRMTN5XzRsWjFXdDFGMzZBbUk2OXlhclNEUVdzenBOMkpQcEU1LXBjWEN6ZFZpWjdfU0poeUxGQjMtLTZyYWhmR0F2NzZhTEVvMWJHOXVjcjNuWExFdkQyVGxSVVJXOHBBVlZ0Vk93VHhsbklmUHZ4ampZM3F0Y3VaUQ?oc=5",
    "source": "Informat.ro",
    "at": "2026-12-03T02:42+09:00",
    "topic": "欧州・NATO"
-  },
-  {
-   "title": "ロシアがウクライナ各地攻撃、17人死亡 キーウ独大使館付近に被害（ロイター）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44X2tfdzdQNHR2dU1fVjJrM2duRGRaQWRYbUpFbno0dkd1MlFaRWh6Vi1oRnIyay16SnhNTVdfWnE5ZzBfSnhGanNpZ1JLZVR5aWVIS2ZScmdXbjFoZVZwT1RSc1kyUW52akVlS2xBTThxUE51czlZaGdjS0w4aWs?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-03T02:33+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "ロシア軍の攻撃でキーウ市内で8人死亡 前日のイギリス大使公邸に続きドイツ大使館も被害（FNNプライムオンライン）",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yaEZZdWFBaHJCOGpibk9tUzNfSFp4SW5UZEo2bUpZSko5Z0R2aWhZUHhEVFNVM1NWRm5BbDd5bGxyOE9GMEE2amVqMWwxaHQ1d0M3ekszWGkyeG1xVUdjVG45SnFseGg1LWxFZUx3?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-03T02:30+09:00",
-   "topic": "ロシア"
   },
   {
    "title": "マーク・ルッテ氏、ウクライナ上空でのロシアのミサイルとドローンの迎撃についてNATOには合意がないと述べる",
@@ -556,32 +563,18 @@
    "topic": "中国・台湾"
   },
   {
+   "title": "トランプ氏 イスラエルの野党党首と電話会談 イランめぐる考えが「一致している」",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPUHFPUGQyM2RqS1Fmek5KOWg0LW9KNTNRbWdCa3lVNG9wMmlzQ0JpazlIRDBUbUQwNXNWa2RvWmxYbHMyUW4yc2JhclVHQ1hoUUlLSENWUUJxdXc?oc=5",
+   "source": "ABEMA",
+   "at": "2026-12-02T21:22+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
    "title": "トランプ大統領、イランとの合意を望んでいないと発言",
    "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPb0hHMHNld0hZdHkzWS1QV0RVOE5uN21zTGZtSEljYU9jbmJTTkE4V1pUME56cDVZc0hkMkNsNnI0SHlJVXliSVRleGRPWHE4LTQyTFFFYXBKeEpCamtIS0hjRmNLa3V6bzBjeHpVNjdDZGZ5Y0RzMl9Fdlg5TG1WVFlqTXZ1dFdDTkMxV0p1cGJIZ2VrR1V0alJQOEFDTUZBQjAyYXhwVTh2NXd0aXRoV2d3RDZhM0RhQ0JZMXA2djhlb3VvUm1QZVd5cEEtMXVQRkpVMy1RN3JBTHh0cUowU0N6VGI0Qmd3UmROSVd0ZWdLUTNWYmlUc1pXazV4QzBoallwcE5FV04xR1lWVHdCakFfTlpYX0hUNEVmOUNTeGd4X1ZwU1VQWTRhOFhWM1R4YzlYbnJxeVh1UENsNVVXWGRPTmp4dXltNlJlNmdWbzE2N1FfNXIyajN5OTFadms5QXlpc0FpZlRxTGdLVGZVSDNFcHRjcjg?oc=5",
    "source": "アラブニュース",
    "at": "2026-12-02T21:04+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "北朝鮮の核保有を黙認、米との対話促したか ジェトロ・アジア経済研究所、中川雅彦氏",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lNENpUjVUMERNcTFjNml0NklRczBVdU5FV1loX1J3T3lmQ0swTEljVG1YN3VGQlhBSldxU0pBTzhGdW9IMk5vZjN2N1hTNlZZZmY1QWR3dFg3aEVxUXF0enBsZTNhTmdGbklwSGZWRlIteHZmX2c?oc=5",
-   "source": "産経ニュース",
-   "at": "2026-12-02T21:04+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "中国が44年ぶりの“国賓待遇”で金正恩氏を迎えた中朝首脳会談 「核開発の黙認にもつながる」と専門家 「中国とロシアが金正恩氏を取り合い? 」会談の裏側にある思惑とは【専門家解説】（FNNプライムオンライン）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zT3Nfckd5c3NjTGNYeGQ4YVNBZFUzUzdJbjlTNVRHYmd4M3BjVHpVaVBVdXZ2OVpZN3J2ODlxcjVLdU9lMDl5TzZUR1NjbjRONk9tbFlLWW80ci04cnVVd0I1SlhTaXZEN2IzMGo3T01Pdm9tdHZWUHQ2T0ZnSjQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-02T21:03+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "北朝鮮の核保有、中国の「黙認」で既成事実化が進んでいる 中朝首脳会談で非核化への言及なし",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44T2xCRFhpVzh1bGg4M0dxZUdHRTlYRFY3enpXOXAxOWJFQ0ZGdTBPY255T2lNUFlBeHJFcF92Y3JRMEZCMnR5dm9yMmkyX2pJTEpr?oc=5",
-   "source": "東京新聞",
-   "at": "2026-12-02T21:00+09:00",
-   "topic": "北朝鮮"
   }
  ],
  "status": {
@@ -600,9 +593,9 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「封鎖」3件",
+    "イラン・アメリカ：「攻撃」「封鎖」2件",
     "中国・台湾：「爆撃」1件",
-    "ロシア：「攻撃」「ハイブリッド攻撃」4件",
+    "ロシア：「攻撃」「ミサイル」4件",
     "欧州・NATO：「攻撃」「ミサイル」3件"
    ],
    "items": [
@@ -619,10 +612,10 @@
      "at": "2026-12-02T19:12+09:00"
     },
     {
-     "title": "ロシア軍がウクライナの首都キーウをドローン攻撃 少なくとも8人死亡 ドイツ大使館も被害（TBS NEWS DIG Powered by JNN）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CclJUT2ZUTTVqaWhvMXRqSXFkUVhldjAzQ3h3YjlBVFVkaE9XQkVCZVFISUNVMU9STlgycm1BQm16S2lJRUFHSjF2Y2pVV2pURXlOWWFMZnpfVkN4RWd2bWRSRUZLdXZBRHdHUUxlY1h3bUN1aGEwWURFRi0yU0U?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-03T04:06+09:00"
+     "title": "ロシア軍がキーウなど各地を攻撃 24人死亡90人超負傷 (2026年12月3日掲載)",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DY25QMkxuZkFlcXJBdS1KLU1jMmJfUEtwR0p2OFhWZG05T1JiZFRHQ2l2cDZiOEFaT0d0ZmVsaDhKdy11LV9SclFwSVBQdUFoRzdIM2RsXzJqR2hXeEE?oc=5",
+     "source": "ライブドアニュース",
+     "at": "2026-12-03T04:23+09:00"
     }
    ]
   }
