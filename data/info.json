@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:00+09:00",
+ "updated": "2026-12-03T00:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-11-29T10:03:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-03T00:01:00+09:00",
+   "place": "伊勢湾",
+   "mag": "2.6",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-02T03:06:00+09:00",
    "place": "青森県東方沖",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "遠地地震に関する情報"
-  },
-  {
-   "at": "2026-11-30T03:28:00+09:00",
-   "place": "熊本県熊本地方",
-   "mag": "2.6",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -137,6 +137,12 @@
    "label": "中国・台湾",
    "items": [
     {
+     "title": "中国軍が東シナ海で警戒活動実施 「日本側の挑発行為に対する必要な対抗措置だ」",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80Q3VacFo3azBpendxZlJOMElrZUllb2wtQng2WGhxSlc0V3RTZ1ZrSVV5bElNd2JyU3VmbHBDaGNSamF0WUlsS1VPQjhWSzBXbUZkaU1fRmdlTnJIdjdNT3dhQ1RmSVVsRWpyOFkzRHFpY3F3dUthWmF3?oc=5",
+     "source": "テレ朝NEWS",
+     "at": "2026-12-02T22:28+09:00"
+    },
+    {
      "title": "中国軍「日本挑発」に対応 東シナ海上空、異例名指し",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xZmtqbmV0TjNqSGFoRTFaQWNUMzl0czY5cE9zREZsY1JnMjU0ZEdUY3oxZHdJOU43cWIzZy1KalptdDFIdnltVVZFdnhLb2cwOEZRYTV2aDNkbTNQSEpoS3lLZnRuSVBHSFIyS256WlU?oc=5",
      "source": "Excite エキサイト",
@@ -165,24 +171,61 @@
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nVlVIT25jbHN1d1dOaDNGWHJ0bVc4OXVzbVA0WTZlRGZaR3RrRUsxaENYMjE0RDg1RHRWVjM2dlFTd0MxeXpNRldoM002cnJySXpR?oc=5",
      "source": "クーリエ・ジャポン",
      "at": "2026-12-02T06:30+09:00"
-    },
-    {
-     "title": "習近平の大誤算…軍事力を高めても将官は次々粛正、中国軍に潜む「意外な弱点」とは",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUdm1oM3FXd0hNUFNRdWJ1cWQ2WlNwYTZ2R3ZYVXJIMExkZVFqa1FVakcxQVhXa25hSEVTTE1HbmtKZWtNTERPUVV5RVZJcGFZdy1ONWVR?oc=5",
-     "source": "ダイヤモンド・オンライン",
-     "at": "2026-12-02T05:00+09:00"
     }
    ]
   },
   {
    "key": "nk",
    "label": "北朝鮮",
-   "items": []
+   "items": [
+    {
+     "title": "北朝鮮キム総書記 訪中 米朝首脳会談の可能性は 専門家に聞く",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WTnlPcU1ybl9sMVUweXhZQkcyME1Yb0pWTzZlVGwwTHM1ZU9mdXR4MnI0SkVhY3BRb2taeUVSTFBzbnUxeENRR2R2WE9wSVVCUi1hb0dYZy1IV3BWOFpF?oc=5",
+     "source": "NHKニュース",
+     "at": "2026-12-02T22:22+09:00"
+    },
+    {
+     "title": "【中朝首脳会談】金正恩氏が44年ぶり「国賓訪中」で習近平氏と対面…厚遇の裏にトランプ政権への思惑と“核保有”の狙いか 日本外交に懸念も【Nスタ解説】（TBS NEWS DIG Powered by JNN）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RQmhEUU14cmdTNVdwRWNrbEE2U2cyaEVGbVZrOWxPbFNjZ3FCOXgwNk5YLV9nUnplTUJmWjFiR0JwTmR6TUlycmZFLUM2U3F4TENtcTA0bkFzNWlfUUd6ekpQSVZWdk5rLWp6WHhudUxyby12WjAxck95YzdPbzQ?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-02T22:11+09:00"
+    },
+    {
+     "title": "北朝鮮の核保有を黙認、米との対話促したか ジェトロ・アジア経済研究所、中川雅彦氏",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lNENpUjVUMERNcTFjNml0NklRczBVdU5FV1loX1J3T3lmQ0swTEljVG1YN3VGQlhBSldxU0pBTzhGdW9IMk5vZjN2N1hTNlZZZmY1QWR3dFg3aEVxUXF0enBsZTNhTmdGbklwSGZWRlIteHZmX2c?oc=5",
+     "source": "産経ニュース",
+     "at": "2026-12-02T21:04+09:00"
+    },
+    {
+     "title": "中国が44年ぶりの“国賓待遇”で金正恩氏を迎えた中朝首脳会談 「核開発の黙認にもつながる」と専門家 「中国とロシアが金正恩氏を取り合い? 」会談の裏側にある思惑とは【専門家解説】（FNNプライムオンライン）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zT3Nfckd5c3NjTGNYeGQ4YVNBZFUzUzdJbjlTNVRHYmd4M3BjVHpVaVBVdXZ2OVpZN3J2ODlxcjVLdU9lMDl5TzZUR1NjbjRONk9tbFlLWW80ci04cnVVd0I1SlhTaXZEN2IzMGo3T01Pdm9tdHZWUHQ2T0ZnSjQ?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-02T21:03+09:00"
+    },
+    {
+     "title": "北朝鮮の核保有、中国の「黙認」で既成事実化が進んでいる 中朝首脳会談で非核化への言及なし",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44T2xCRFhpVzh1bGg4M0dxZUdHRTlYRFY3enpXOXAxOWJFQ0ZGdTBPY255T2lNUFlBeHJFcF92Y3JRMEZCMnR5dm9yMmkyX2pJTEpr?oc=5",
+     "source": "東京新聞",
+     "at": "2026-12-02T21:00+09:00"
+    },
+    {
+     "title": "「金正恩氏の地位高める契機」中朝首脳会談、日韓識者の見方",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84QUJMZkJQWEo4RkYtSWdaM29tX1lLTXU5bHNOV2tMazVaUmw0V1VfWW9ONWgxRm82VzROaVI2RmZabW5oVTc5Z0I1SzV0d2t0R2poSUduVnF3aWhmRXFaSnNjQ2FGRjM5UXBITA?oc=5",
+     "source": "日本経済新聞",
+     "at": "2026-12-02T20:13+09:00"
+    }
+   ]
   },
   {
    "key": "russia",
    "label": "ロシア",
    "items": [
+    {
+     "title": "ロシア・ウクライナ戦争は交渉で終結すべきで、安全の保障を伴う平和が必要＝ルビオ米国務長官",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYmhYQ1lJX2owNy0zRWwtbWZRcVJkOWpUWHd3MkZjNTBSTVRnLVVhNnVjQjlxM2NZTUVXek9Wem1pYkRaYUhLSl9WMkd4c0tqeUVMN1RHZzhkU1puUHQ4WDFVa0c4TG9mWThTeUljdmFiUldhZlR0WjhCWTUzSjdXMlNGNVZoUm9fSUJ3Qm43VWd6ZEhxWFhUeDRuZGNUcExSb0NTNHNaV1U2UG1tWGZjZmpFVHhTTUtyeDFaZFQ1djdhNjA5OWtDVmNVZjdUXzRmVG5teFc4T09HQW5yUnlrYURMUVZYRVM3eGZWZNIB8gFBVV95cUxPcFJZbEFzRVpuQUw1WUY1SDNSOU5wMHZ2eGxLcDJ2M0NBczVFN0xoaldnbl9FNEJaSHNFS1A3N183b25tZzNadjFfVmJHcjlONThyNlBYX1VXdjlzNC1UdVMzcXVvbmEzZU4wYlNqOVphMGNwcnhaS1dScEZObEl2cTdFOFpFa1VjeXdLbmlPd1FQOWN0dDNoUzZLbEwtRUxTYmJlTnFJcTNQcG04Znpic3JlXzBVSzVUZ09FM1RVdFhDcS1kM0gyaHFRYm1xSWhZcUw5d1dJX2Z0TXpmd1VTYVlhRGkyYVd6ai0xbFpvcmpWdw?oc=5",
+     "source": "ウクルインフォルム通信",
+     "at": "2026-12-02T23:28+09:00"
+    },
     {
      "title": "ロシア軍、キーウを日中に無人機攻撃 死者４名、負傷者１７名",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSzUwSVloYUVYVnB3RzluOTZ2Nzlob004RUNPZ1duakVnZDBRcE43VlZONmlIWENuRHRQZ0JzRHFTZE1HVGFqUGctN0tTeWszNlBER3A5eWZtRFEzYWFTem16NnNNUlAyczVqX0d4X2tyYk9lS3F6Wk9wYlY4OHNxOVZ6LXl2SlgzRkNqdVA2b2xvLXVSUVdyUkR1OTJfYTgxQS1ha3dLVnpqelpZdnRFc3I1MG8tX3gzOE8tZ21R0gHDAUFVX3lxTFBrc1JHTjJ0NlhRYXFBYlcyRGpjNlh4WHFTb0l5UHZ0MkVGaFlxTnRsUkI0UVRRNGQwVVc3ekFNRzI0QVJnVzZjQnlsMXVnMjVXR3luNE0wdVk2VFFpVkl5Rk1Id1VaeU12ckFSaEJPSDI2NENBa2JDVkluNmc4a2ppV0hWZU1XUF9ZWEZrYmYwSm41OUc4eVdaeWw3VUdDX2gxa05PZEJQVzVlV0phNEk2eHBNVnNTNGRKVi1xS3RjWGxlZw?oc=5",
@@ -190,34 +233,28 @@
      "at": "2026-12-02T22:45+09:00"
     },
     {
-     "title": "英、対ロ追加制裁発表　ロシア版スターリンク関連企業など",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOWVrazA2LVFrUjhPeDFZWXFla0tUZDhtV3FGa01aUVJGRm1ORkt3YUM3bVZlX1lDU1NwMjFkemhraEJld081T1pjZVVhSFZJOGxqekctOGFuYUtlZTJ4eUR0RVVxclJReUhnZkEzaFlRU2UwNXJHcE9vWnhlanRLa1BmWdIBgwFBVV95cUxQOWVrazA2LVFrUjhPeDFZWXFla0tUZDhtV3FGa01aUVJGRm1ORkt3YUM3bVZlX1lDU1NwMjFkemhraEJld081T1pjZVVhSFZJOGxqekctOGFuYUtlZTJ4eUR0RVVxclJReUhnZkEzaFlRU2UwNXJHcE9vWnhlanRLa1BmWQ?oc=5",
-     "source": "ｄメニューニュース",
+     "title": "ロシア兵2人がドローンに投降…無人ロボットに乗せられ、約19キロ移送される異例の光景",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4taEVTeU5LaU5vc1g3bDdLUDg0WXFpdERpNUFYZ1B1Um5tVTZKVmQtbGtUeVpFTmZ1N3Nad0huVURNYXo2cVlHQkRhOE5iZkNoUmJMMjB5RFF3SXVWZUhB?oc=5",
+     "source": "ニューズウィーク日本版",
+     "at": "2026-12-02T22:07+09:00"
+    },
+    {
+     "title": "英、対ロ追加制裁発表 ロシア版スターリンク関連企業など",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQzV1b0ZqMWJ1QzVUQ1NmTTVxd0wxaG1sWmFZbXJLdXljRC1lc2ZLNDZoRzhveEdpZ01XM2RjVFpLNkpKSkk4ZTM2bmdkYjZXNzE1TU9TV1Qyb2M0TEdURk5uSGk2aGZGNFF4WnhjNG13NE81TnIxeUVFZ0c0RlYyNjJ4OUhUZw?oc=5",
+     "source": "Reuters",
      "at": "2026-12-02T19:49+09:00"
+    },
+    {
+     "title": "ロシア支配地訪問の県議に説明求める方針 県議会はウクライナ侵攻への抗議決議 山梨",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRQ2t0b3F5U0VpT3N5QVpfSHBxTWRPSUVWck1VV3JHSjF2U1BEVjBDQVZ6ZGJud19wSWF6eE43amg3aXkxUVVUQkVwTDlZdVJTR04tNVMxTW5UOWd2RlZMblBkblhUQVc5eVJxREh3?oc=5",
+     "source": "au Webポータル",
+     "at": "2026-12-02T19:43+09:00"
     },
     {
      "title": "ロシア軍、ウクライナ東部ハルキウのバスターミナルをミサイルで攻撃　６名死亡、１２名負傷",
      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdzByelJtY2VISTRyYUl2LUtzQm1sYkdHMm1temRVbWZMV1NGYmxreUtxU1d5S0hyZ1VKQTJOVGIzZFoyeEtPdlpnZGNEZDJodGJDT1htSVBFd3FOVThlcjJyazA5dXFET190cnM1TmJKVEpyRUJNTjhjUHV3d1JMaTB4b2tSNFM1TGtCWEhYRm1janVsdTVNTXlBOFJwWUI0LVJ5Rkp0TGd5eWN2WTlzWkxmWHVBTklQZDlRTHB5V2dmR3JVOTBaNnkzbDc5Mi1jZGpXQkZuMNIB3AFBVV95cUxQU1c1SVlpUVl6QzB2eXRGdTBIMVg4cXI0R3llY05TVnlja3doeXA5MFk1b3EwY2RPVW9pT21WTEhMVExPRlQ5ZjRINzBkRERkU3lFTC1ZcTZsNDFZMVVSeU5Ec2FnMmZ6R3Q5b1N5SVNzTFA5Q0xOSVVXOU9EQ2R2OFVDR282eFluZ3RWREhaNFB0cE1qOGM2UlhJNVViSmJZaVRYcmw2SVpCdUlRVGl3RkYtMy1NWUlscTR5VVhOdHNjNTFiNlc2ZWlIai1YdGxsSkwtOUJra0hiUFgw?oc=5",
      "source": "ウクルインフォルム通信",
      "at": "2026-12-02T18:00+09:00"
-    },
-    {
-     "title": "ウクライナが無人機で大規模攻撃、852機撃墜とロシア発表 3人死亡",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwU1ZWVm1MWDlqdDdvTU94T1VJSjFVN2QyTE1NRmNEVWdHdlRGUTd5eUNlLUlGb1lrMjY5VGUzMm96X0VwSkRWMW1HZ1Y0Vi1BaVHSAVRBVV95cUxOQ3BzRE5MakdfdTdwUlo3TE1ucHNZZEhsOG50LXFiWC1lR3RkWlJrNmRvUTYwdWxkMzdPQ3N2M3g0TmRjcHlvVGlLcTM5QWEwYXFZSVE?oc=5",
-     "source": "AFPBB News",
-     "at": "2026-12-02T17:38+09:00"
-    },
-    {
-     "title": "ゼレンシキー宇大統領、ロシア領への報復攻撃を予告",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc28yYV9zeUo2d3lwUmxPTFBZekVzUFlWOUYwQ3QtMWhyXzJ1T2p4cTFBUWIwcl9ZRFdoRjJhR3U2VUhiQXBBMnJfQjYwajVaLWNfV1dCSFFmNzJLdXlqVy10S3lpY0w3ZmhMbG5maGx3bVlYRGhob0ZRYlQyZFoxWjV4Y1M3eklXQlk5akk3OTlDZDhpaG5mRVlEb2hjUC1ldm12Mmx2LUNzNHZzUTlTRlBjTFllWWNKMUHSAb8BQVVfeXFMTmJsRGZFN2xNaGIyazllWUVaSmptZEt6cnhUYnZ6WEhjOWFEbFpQcjJhZTgxWXdMRnAtY3VyNzZFS2ppM1ZLcHY0bk1fSUdpc2JuejlUNmlOam41aEtHbUp4VmJpTUtXbjF5TXlUYzJIRGRaWEVBOGM3QUxLVHZRSHBIX3lfUUhxZXU0R3NQQTRBRlk1ZE1uWmxSd2RmSHR5Tjl3cEdSdkkxM0JiUkY5QXZrb0JmNm5uLVYya0dUZ0E?oc=5",
-     "source": "ウクルインフォルム通信",
-     "at": "2026-12-02T17:13+09:00"
-    },
-    {
-     "title": "ザポリージャでロシア軍の空爆により3人が負傷、子どもも含まれる",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55N3huT2NJc2pRTVBNUWFjNzNhdHZqV05xS1FZWnl1SWVJMGhOVGlmQXdZMnpDUlRqejhNeFVJd0xFNDhmUXNneHRmbWJ5TmlXUk40RHNlcnFrUU9naFZ3c1FuVXdQQXBE?oc=5",
-     "source": "Mezha.net",
-     "at": "2026-12-02T16:36+09:00"
     }
    ]
   },
@@ -407,6 +444,13 @@
  "osaka": [],
  "world": [
   {
+   "title": "ロシア・ウクライナ戦争は交渉で終結すべきで、安全の保障を伴う平和が必要＝ルビオ米国務長官",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYmhYQ1lJX2owNy0zRWwtbWZRcVJkOWpUWHd3MkZjNTBSTVRnLVVhNnVjQjlxM2NZTUVXek9Wem1pYkRaYUhLSl9WMkd4c0tqeUVMN1RHZzhkU1puUHQ4WDFVa0c4TG9mWThTeUljdmFiUldhZlR0WjhCWTUzSjdXMlNGNVZoUm9fSUJ3Qm43VWd6ZEhxWFhUeDRuZGNUcExSb0NTNHNaV1U2UG1tWGZjZmpFVHhTTUtyeDFaZFQ1djdhNjA5OWtDVmNVZjdUXzRmVG5teFc4T09HQW5yUnlrYURMUVZYRVM3eGZWZNIB8gFBVV95cUxPcFJZbEFzRVpuQUw1WUY1SDNSOU5wMHZ2eGxLcDJ2M0NBczVFN0xoaldnbl9FNEJaSHNFS1A3N183b25tZzNadjFfVmJHcjlONThyNlBYX1VXdjlzNC1UdVMzcXVvbmEzZU4wYlNqOVphMGNwcnhaS1dScEZObEl2cTdFOFpFa1VjeXdLbmlPd1FQOWN0dDNoUzZLbEwtRUxTYmJlTnFJcTNQcG04Znpic3JlXzBVSzVUZ09FM1RVdFhDcS1kM0gyaHFRYm1xSWhZcUw5d1dJX2Z0TXpmd1VTYVlhRGkyYVd6ai0xbFpvcmpWdw?oc=5",
+   "source": "ウクルインフォルム通信",
+   "at": "2026-12-02T23:28+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "対イラン軍事行動「現時点で理由なし」、湾岸の部隊防衛継続＝米国務長官",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbEQ2Z2MtN3Z2SVdlMGtLWThMOWhIRzR1V1FwYjREM3AzLTRSazV4dHd4NzNaby1EM0QwUG9zU0FoVUoyQ3Q5ZkV4M2RSemFQemtRcmtmYUFkdFJVWG1SY2E3b3NfTU05MmRJc2tldVZoQjc1NlpBTEdLekFvZHNfQTdwUU0zeXM?oc=5",
    "source": "Reuters",
@@ -418,6 +462,34 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSzUwSVloYUVYVnB3RzluOTZ2Nzlob004RUNPZ1duakVnZDBRcE43VlZONmlIWENuRHRQZ0JzRHFTZE1HVGFqUGctN0tTeWszNlBER3A5eWZtRFEzYWFTem16NnNNUlAyczVqX0d4X2tyYk9lS3F6Wk9wYlY4OHNxOVZ6LXl2SlgzRkNqdVA2b2xvLXVSUVdyUkR1OTJfYTgxQS1ha3dLVnpqelpZdnRFc3I1MG8tX3gzOE8tZ21R0gHDAUFVX3lxTFBrc1JHTjJ0NlhRYXFBYlcyRGpjNlh4WHFTb0l5UHZ0MkVGaFlxTnRsUkI0UVRRNGQwVVc3ekFNRzI0QVJnVzZjQnlsMXVnMjVXR3luNE0wdVk2VFFpVkl5Rk1Id1VaeU12ckFSaEJPSDI2NENBa2JDVkluNmc4a2ppV0hWZU1XUF9ZWEZrYmYwSm41OUc4eVdaeWw3VUdDX2gxa05PZEJQVzVlV0phNEk2eHBNVnNTNGRKVi1xS3RjWGxlZw?oc=5",
    "source": "ウクルインフォルム通信",
    "at": "2026-12-02T22:45+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "中国軍が東シナ海で警戒活動実施 「日本側の挑発行為に対する必要な対抗措置だ」",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80Q3VacFo3azBpendxZlJOMElrZUllb2wtQng2WGhxSlc0V3RTZ1ZrSVV5bElNd2JyU3VmbHBDaGNSamF0WUlsS1VPQjhWSzBXbUZkaU1fRmdlTnJIdjdNT3dhQ1RmSVVsRWpyOFkzRHFpY3F3dUthWmF3?oc=5",
+   "source": "テレ朝NEWS",
+   "at": "2026-12-02T22:28+09:00",
+   "topic": "中国・台湾"
+  },
+  {
+   "title": "北朝鮮キム総書記 訪中 米朝首脳会談の可能性は 専門家に聞く",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WTnlPcU1ybl9sMVUweXhZQkcyME1Yb0pWTzZlVGwwTHM1ZU9mdXR4MnI0SkVhY3BRb2taeUVSTFBzbnUxeENRR2R2WE9wSVVCUi1hb0dYZy1IV3BWOFpF?oc=5",
+   "source": "NHKニュース",
+   "at": "2026-12-02T22:22+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "【中朝首脳会談】金正恩氏が44年ぶり「国賓訪中」で習近平氏と対面…厚遇の裏にトランプ政権への思惑と“核保有”の狙いか 日本外交に懸念も【Nスタ解説】（TBS NEWS DIG Powered by JNN）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RQmhEUU14cmdTNVdwRWNrbEE2U2cyaEVGbVZrOWxPbFNjZ3FCOXgwNk5YLV9nUnplTUJmWjFiR0JwTmR6TUlycmZFLUM2U3F4TENtcTA0bkFzNWlfUUd6ekpQSVZWdk5rLWp6WHhudUxyby12WjAxck95YzdPbzQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-02T22:11+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "ロシア兵2人がドローンに投降…無人ロボットに乗せられ、約19キロ移送される異例の光景",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4taEVTeU5LaU5vc1g3bDdLUDg0WXFpdERpNUFYZ1B1Um5tVTZKVmQtbGtUeVpFTmZ1N3Nad0huVURNYXo2cVlHQkRhOE5iZkNoUmJMMjB5RFF3SXVWZUhB?oc=5",
+   "source": "ニューズウィーク日本版",
+   "at": "2026-12-02T22:07+09:00",
    "topic": "ロシア"
   },
   {
@@ -449,6 +521,34 @@
    "topic": "イラン・アメリカ"
   },
   {
+   "title": "北朝鮮の核保有を黙認、米との対話促したか ジェトロ・アジア経済研究所、中川雅彦氏",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lNENpUjVUMERNcTFjNml0NklRczBVdU5FV1loX1J3T3lmQ0swTEljVG1YN3VGQlhBSldxU0pBTzhGdW9IMk5vZjN2N1hTNlZZZmY1QWR3dFg3aEVxUXF0enBsZTNhTmdGbklwSGZWRlIteHZmX2c?oc=5",
+   "source": "産経ニュース",
+   "at": "2026-12-02T21:04+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "中国が44年ぶりの“国賓待遇”で金正恩氏を迎えた中朝首脳会談 「核開発の黙認にもつながる」と専門家 「中国とロシアが金正恩氏を取り合い? 」会談の裏側にある思惑とは【専門家解説】（FNNプライムオンライン）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zT3Nfckd5c3NjTGNYeGQ4YVNBZFUzUzdJbjlTNVRHYmd4M3BjVHpVaVBVdXZ2OVpZN3J2ODlxcjVLdU9lMDl5TzZUR1NjbjRONk9tbFlLWW80ci04cnVVd0I1SlhTaXZEN2IzMGo3T01Pdm9tdHZWUHQ2T0ZnSjQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-02T21:03+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "北朝鮮の核保有、中国の「黙認」で既成事実化が進んでいる 中朝首脳会談で非核化への言及なし",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44T2xCRFhpVzh1bGg4M0dxZUdHRTlYRFY3enpXOXAxOWJFQ0ZGdTBPY255T2lNUFlBeHJFcF92Y3JRMEZCMnR5dm9yMmkyX2pJTEpr?oc=5",
+   "source": "東京新聞",
+   "at": "2026-12-02T21:00+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "「金正恩氏の地位高める契機」中朝首脳会談、日韓識者の見方",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84QUJMZkJQWEo4RkYtSWdaM29tX1lLTXU5bHNOV2tMazVaUmw0V1VfWW9ONWgxRm82VzROaVI2RmZabW5oVTc5Z0I1SzV0d2t0R2poSUduVnF3aWhmRXFaSnNjQ2FGRjM5UXBITA?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-02T20:13+09:00",
+   "topic": "北朝鮮"
+  },
+  {
    "title": "【速報】中国軍、東シナ海上空で日本の挑発に対応",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5RZS04UWZCSEdNM3N1ajRfcURDUGk3cmZwV1VwTUVhSTEyVjlKOVQ3eHdRWU5CUzR4ZE1mSzVMOWtOVmN3dWVpak1uaw?oc=5",
    "source": "47NEWS",
@@ -456,10 +556,17 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "英、対ロ追加制裁発表　ロシア版スターリンク関連企業など",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOWVrazA2LVFrUjhPeDFZWXFla0tUZDhtV3FGa01aUVJGRm1ORkt3YUM3bVZlX1lDU1NwMjFkemhraEJld081T1pjZVVhSFZJOGxqekctOGFuYUtlZTJ4eUR0RVVxclJReUhnZkEzaFlRU2UwNXJHcE9vWnhlanRLa1BmWdIBgwFBVV95cUxQOWVrazA2LVFrUjhPeDFZWXFla0tUZDhtV3FGa01aUVJGRm1ORkt3YUM3bVZlX1lDU1NwMjFkemhraEJld081T1pjZVVhSFZJOGxqekctOGFuYUtlZTJ4eUR0RVVxclJReUhnZkEzaFlRU2UwNXJHcE9vWnhlanRLa1BmWQ?oc=5",
-   "source": "ｄメニューニュース",
+   "title": "英、対ロ追加制裁発表 ロシア版スターリンク関連企業など",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQzV1b0ZqMWJ1QzVUQ1NmTTVxd0wxaG1sWmFZbXJLdXljRC1lc2ZLNDZoRzhveEdpZ01XM2RjVFpLNkpKSkk4ZTM2bmdkYjZXNzE1TU9TV1Qyb2M0TEdURk5uSGk2aGZGNFF4WnhjNG13NE81TnIxeUVFZ0c0RlYyNjJ4OUhUZw?oc=5",
+   "source": "Reuters",
    "at": "2026-12-02T19:49+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "ロシア支配地訪問の県議に説明求める方針 県議会はウクライナ侵攻への抗議決議 山梨",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRQ2t0b3F5U0VpT3N5QVpfSHBxTWRPSUVWck1VV3JHSjF2U1BEVjBDQVZ6ZGJud19wSWF6eE43amg3aXkxUVVUQkVwTDlZdVJTR04tNVMxTW5UOWd2RlZMblBkblhUQVc5eVJxREh3?oc=5",
+   "source": "au Webポータル",
+   "at": "2026-12-02T19:43+09:00",
    "topic": "ロシア"
   },
   {
@@ -474,76 +581,6 @@
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQm9DREN3bmo5bGFEWWRLVE5EQU02SmdiQXplbmhkTjhJY1ZNUGFJdVhiSTkwUzhCNHF3Q3hubmZsRjNXdnVadHRzUVdTbjZQY2RsRTBZbDZMby1xNldRcklXQWNIZnNmV2YzMGd3Tjk5bmpqQlZzaG1SbEJQelBGNURkODJ3X09ZUTExY2VsLWgtTy1RN2V0c3dFWlpDUDh2ZU5aSmlxejBielVHcmFZZThmSFZTVG9TX1E3TUpQSnJyWGFxQkctTnhVWjNFbmRM?oc=5",
    "source": "航空万能論GF",
    "at": "2026-12-02T18:52+09:00",
-   "topic": "欧州・NATO"
-  },
-  {
-   "title": "ポーランド軍の戦闘機2機が、バルト海の公海上空でロシアの偵察機を迎撃した",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPak5tVldNa2ZtUGEzdG9pZTRUdVFuaWs0OFItQzhCa1B6UWVKZzF4N1o1SEdPc2RtdXRsM1p6alpjY1VHcXprRURBQk9CcTFZalVHeE81TVpNS2VJaEExMnVvSk1ibkJYQlAyemMySW1KemdPWFlqQjBFM1VpQi03d2ZNR1VMY2V2TEhPNXJEZ3BfZGkwVzlxMmlIcjJ2VXR3TGxPdDhWaw?oc=5",
-   "source": "Informat.ro",
-   "at": "2026-12-02T18:51+09:00",
-   "topic": "欧州・NATO"
-  },
-  {
-   "title": "ロシア軍、ウクライナ東部ハルキウのバスターミナルをミサイルで攻撃　６名死亡、１２名負傷",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdzByelJtY2VISTRyYUl2LUtzQm1sYkdHMm1temRVbWZMV1NGYmxreUtxU1d5S0hyZ1VKQTJOVGIzZFoyeEtPdlpnZGNEZDJodGJDT1htSVBFd3FOVThlcjJyazA5dXFET190cnM1TmJKVEpyRUJNTjhjUHV3d1JMaTB4b2tSNFM1TGtCWEhYRm1janVsdTVNTXlBOFJwWUI0LVJ5Rkp0TGd5eWN2WTlzWkxmWHVBTklQZDlRTHB5V2dmR3JVOTBaNnkzbDc5Mi1jZGpXQkZuMNIB3AFBVV95cUxQU1c1SVlpUVl6QzB2eXRGdTBIMVg4cXI0R3llY05TVnlja3doeXA5MFk1b3EwY2RPVW9pT21WTEhMVExPRlQ5ZjRINzBkRERkU3lFTC1ZcTZsNDFZMVVSeU5Ec2FnMmZ6R3Q5b1N5SVNzTFA5Q0xOSVVXOU9EQ2R2OFVDR282eFluZ3RWREhaNFB0cE1qOGM2UlhJNVViSmJZaVRYcmw2SVpCdUlRVGl3RkYtMy1NWUlscTR5VVhOdHNjNTFiNlc2ZWlIai1YdGxsSkwtOUJra0hiUFgw?oc=5",
-   "source": "ウクルインフォルム通信",
-   "at": "2026-12-02T18:00+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "ウクライナが無人機で大規模攻撃、852機撃墜とロシア発表 3人死亡",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwU1ZWVm1MWDlqdDdvTU94T1VJSjFVN2QyTE1NRmNEVWdHdlRGUTd5eUNlLUlGb1lrMjY5VGUzMm96X0VwSkRWMW1HZ1Y0Vi1BaVHSAVRBVV95cUxOQ3BzRE5MakdfdTdwUlo3TE1ucHNZZEhsOG50LXFiWC1lR3RkWlJrNmRvUTYwdWxkMzdPQ3N2M3g0TmRjcHlvVGlLcTM5QWEwYXFZSVE?oc=5",
-   "source": "AFPBB News",
-   "at": "2026-12-02T17:38+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "ゼレンシキー宇大統領、ロシア領への報復攻撃を予告",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc28yYV9zeUo2d3lwUmxPTFBZekVzUFlWOUYwQ3QtMWhyXzJ1T2p4cTFBUWIwcl9ZRFdoRjJhR3U2VUhiQXBBMnJfQjYwajVaLWNfV1dCSFFmNzJLdXlqVy10S3lpY0w3ZmhMbG5maGx3bVlYRGhob0ZRYlQyZFoxWjV4Y1M3eklXQlk5akk3OTlDZDhpaG5mRVlEb2hjUC1ldm12Mmx2LUNzNHZzUTlTRlBjTFllWWNKMUHSAb8BQVVfeXFMTmJsRGZFN2xNaGIyazllWUVaSmptZEt6cnhUYnZ6WEhjOWFEbFpQcjJhZTgxWXdMRnAtY3VyNzZFS2ppM1ZLcHY0bk1fSUdpc2JuejlUNmlOam41aEtHbUp4VmJpTUtXbjF5TXlUYzJIRGRaWEVBOGM3QUxLVHZRSHBIX3lfUUhxZXU0R3NQQTRBRlk1ZE1uWmxSd2RmSHR5Tjl3cEdSdkkxM0JiUkY5QXZrb0JmNm5uLVYya0dUZ0E?oc=5",
-   "source": "ウクルインフォルム通信",
-   "at": "2026-12-02T17:13+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "ザポリージャでロシア軍の空爆により3人が負傷、子どもも含まれる",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55N3huT2NJc2pRTVBNUWFjNzNhdHZqV05xS1FZWnl1SWVJMGhOVGlmQXdZMnpDUlRqejhNeFVJd0xFNDhmUXNneHRmbWJ5TmlXUk40RHNlcnFrUU9naFZ3c1FuVXdQQXBE?oc=5",
-   "source": "Mezha.net",
-   "at": "2026-12-02T16:36+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "イラン産原油、米のホルムズ封鎖網すり抜け流出",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMnk4cUp1bm40RUUySmdCbi1TQU1xWXoxSEVUUTRmdzVlUjNGekkzRTg5N19fQ0h6aTN3aXdRcmdOWXVWbVZfWHE2SDlrd1dxRDVKWmZtMlloUnhfVjNkdkEwZ3NSTlF6RDB5Y2RrYm5NS3JobU1ISVFzc3pOUjhRd0M0bUxuV3prWlFHdjBIQ04wZzR4Mmg1VzF5UFI?oc=5",
-   "source": "WSJ",
-   "at": "2026-12-02T13:37+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "ドイツ、ウクライナ上空のロシアのミサイル迎撃をNATOに求める声を拒否",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQejY5THZfMFc5Y2Jrb2NWa0dEc3o0TURaM0pCN1V1NzVFUktnWE9ROWRfZWwtSnJwSENDcnNoRE5obTFxbHgxU2hOVnVVQkJBTzFrNjBKOURiQ04zTDVwTFZ1Q05wYkRTeFBzaUNLb0k3cmpoYm9oWFBtQmFKcHkzTDVkTGItRU00azJMdmFleVB0bU0y?oc=5",
-   "source": "Mezha.net",
-   "at": "2026-12-02T12:57+09:00",
-   "topic": "欧州・NATO"
-  },
-  {
-   "title": "米とイラン、覚書締結後初協議へ 米軍は「ホルムズ再封鎖」を否定",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UTHlBUlZQSzJTbHVEX3hGeWpxckt4cEZOSEVZTU1CNTZGS3p2ckJWdER2WXJ4Q3ZabXp4RVVfX0VBWXhPVnFKb3BKMGdlRTRTZFZHSWVKaUV0dw?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-02T11:48+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "ロシア軍の死傷者は月5万人、プーチン氏に「我々の軍は倒せない」―NATOのルッテ事務総長",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wZkFNQ3pOdFZNZ2JuX2xYVVNfNVdCaG5rMFl4YnVKRFowa2dlNmxiTzliRnpQbE1TUWt4Sk11eWdWLTR6dTFhYzZvX180VzNadE81eUt0UG44SDV4V003djFPRk1oWEUw0gFoQVVfeXFMTjBmQU1Dek50Vk1nYm5fbFhVU181V0JobmswWXhidUpEWjBrZ2U2bGJPOWJGelBsTVNRa3hKTXV5Z1YtNHp1MWFjNm9fXzRXM1p0TzV5S3RQbjhINXhXTTd2MU9GTWhYRTA?oc=5",
-   "source": "財経新聞",
-   "at": "2026-12-02T11:08+09:00",
-   "topic": "欧州・NATO"
-  },
-  {
-   "title": "ルッテ氏、NATOに対するロシアのハイブリッド活動は追い詰められている兆候と指摘",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeEY5dmVpOGFKZlRTWGZYMUJ6UFNXUElFQXg2SE1jSEMtMXBOeGdqR0pmaFdGb09xS3lrTnFzVXpUeHhFbFZzYWJYZmZDdmJoTmJNY2tmSXVULTVwanVINnI2QlJ1ZERXVGQzSDNoMzdKczJ1VlFDYmFRTWtja0E5MjZVTC1Rb1pldWZFYlRfMlRNdHNUdWkyRg?oc=5",
-   "source": "Mezha.net",
-   "at": "2026-12-02T10:19+09:00",
    "topic": "欧州・NATO"
   }
  ],
@@ -565,7 +602,7 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」「封鎖」4件",
     "中国・台湾：「爆撃」1件",
-    "ロシア：「攻撃」「空爆」5件",
+    "ロシア：「攻撃」「ミサイル」3件",
     "欧州・NATO：「攻撃」「ミサイル」2件"
    ],
    "items": [
