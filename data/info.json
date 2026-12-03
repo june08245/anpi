@@ -1,8 +1,6 @@
 {
- "updated": "2026-12-04T08:00+09:00",
- "errors": [
-  "osaka"
- ],
+ "updated": "2026-12-04T08:15+09:00",
+ "errors": [],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -223,6 +221,12 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "ドイツ、防空ミサイルをウクライナへ緊急供与 ロシア軍の攻撃で在キーウ独大使館に被害",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ra25yV3RobThXUWRpcnpmOVFUQkp3REhJLUtIM0VEcHFfTUFWa2lPMExkZmJiWjhqc3l4cVdSdV9tLXl3VTQ4RkJCZThLdUw2blJucE9JX3dSRW5rRmp3dUVNNWRFZEZ0N05JVDhRcUY4Ti1nT0E?oc=5",
+     "source": "産経ニュース",
+     "at": "2026-12-04T07:44+09:00"
+    },
+    {
      "title": "ロシア軍、キーウを3日連続で攻撃 新たに少なくとも5人死亡",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oNXB4Zmk2aTJpUXZvZkViLW1jUU1yRi1KNnFVSnlHZGxvOW5XcHdKU1pkcVZ0d1dmdTIyRmNHbTI2dXhoOXBFVEVwOU9mZl82SHBQcXVTelBjQnRZTzJZVHNfckRnX05uZ0pnNVh3?oc=5",
      "source": "Excite エキサイト",
@@ -251,12 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVBCb3VPRk92VVlGd0phOF8tUUI2dHhEUGtmck5YM1ZXSHpJNHQwWHNBSHptNzBNM0VCOUdXREpQU3RvQmZMWUZPc25HZWIwVGZ5eXgtN0lJNng4bG9Hd2wtb1pVbUVCQVdmSmdBaWJMbXY5NTV2WmFkSDhsY1NUMlRSdlRwX2Vw?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-04T06:19+09:00"
-    },
-    {
-     "title": "OSCE閣僚理事会、ウクライナ全面侵攻でロシア非難続出 戦闘の終結求める声相次ぐ",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DQnJKT2Y5X3ZYcXcyeEZjbjdWTU5QY21GaUJ6RTZPTXd5cFNELVNnYkI0eFZPRkNSSHpyb3pKdjZtRlktUHFhekoyUlBFMEc1SEt2alVJT3c4M0o0blh1ckMzM2tqQmlqcW1saDA0UXpwd0pKRHc?oc=5",
-     "source": "産経ニュース",
-     "at": "2026-12-04T05:55+09:00"
     }
    ]
   },
@@ -348,21 +346,9 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aTmdzNGNRM2JmNzROUTRia2pZbGJWR1k1TmZhcTZURFFvckVvMlFocE5MeHVfX0tXZHI4bWhFNFEzMHMxbTlBR0VES3NybVJpZG1hV3NGMWR1a0lFSzdqVkFVRVlTN0o1SVE?oc=5",
    "source": "山陽新聞",
    "at": "2026-12-03T11:39+09:00"
-  },
-  {
-   "title": "北朝鮮が弾道ミサイル発射 ７００キロ飛行、日本ＥＥＺ外に",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BTF9NY1lGVm1CNlVnaUZCRE1sZmZYc05fRDJMUlY4dy15SjBqakNOWTBKQldzd2dvT0VPazZBTWwxY04wZkliTF9ZdmpOd2NaRzc1empwYzRWZk1FMEFJaC1SUlpOSE9yZEtKUTRaMlZPQQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-03T08:11+09:00"
   }
  ],
  "cyber": [
-  {
-   "title": "Elon Musk、「大規模なサイバー攻撃」がXの広範な障害の原因と主張",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcmR2RlRfRkhmbHU2QWItcHh3RWlUdFlWWDNUdmdqN21UTUczdGdfVmI0ZUFHdDBoN1djQTRvbGN2ellUVmVIcEk5aE1pdmU2Y0RxSFFIdXFpcUk1QjRTRkM1WTN3MDVrNlFIR2FGOExOZzg4U1c4bjhkSGtYOGZHdVp2WThQNXozc3dReU1CUjF4Tld2TFRXVGdR?oc=5",
-   "source": "eSecurity Planet",
-   "at": "2026-12-04T06:31+09:00"
-  },
   {
    "title": "マイクロソフト株が2%下落、システム障害で5億ドルの減収見通し、AI投資にも懸念",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PUnZRalZqSGZDU1k0d0x1VjlKTExDNUpFRmdDN20xNHMtb0EyV2hCY3VLZm1OSFhuUWFkX1FHbHhCYXo1cGhrOFh1ZzBVdE1uWm1QdDJQODdhUnBuNFBueTVLZlpqNTNoRUk1NEo1ZTJxbjdEbEhJ?oc=5",
@@ -374,6 +360,36 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yQlMzZVdsUk1zaFNIbGxySVRMVEpKMjk5VVRoaVdFR3VQS0J0ODZfVjhtOGt5dVp4Z3FMZ1ZkSHNzbzhNcldRbjZnMzh5b0V2MGc?oc=5",
    "source": "AppMedia",
    "at": "2026-12-03T22:20+09:00"
+  },
+  {
+   "title": "au PAY（auかんたん決済）、アプリストア利用で1000万Pontaポイント山分け 最大5000ポイント還元も",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sTk5kM3dwcVE4TU5JZnVnLXRJM0ZuWGl4bmdPZlZMa2Zha3BQMUg0UWNMZTJTQUtDWGFzQTBTTE5VQ3paWDc1OGEzSDg1Zw?oc=5",
+   "source": "ポイ探ニュース",
+   "at": "2026-12-04T08:07+09:00"
+  },
+  {
+   "title": "イードのECシステム「marble ASP」に不正アクセス、クレジットカード情報流出の可能性",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RMV9FVG5qYVplMm03RFNpOC1kbjgxZld4X1FOUk5oMXBpSHNxUVZCNmxKellJSjA4cGxjYnVMM3FZcHR4MHBBQzhEbHVTeTVJcXUwT0JpcklOZ3pyUlo2UFUzT3lsa0NnbHBsQQ?oc=5",
+   "source": "ScanNetSecurity",
+   "at": "2026-12-04T08:05+09:00"
+  },
+  {
+   "title": "日本アムウェイ会員向けサイト「amwaylive」に不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLalU1aFp3aE5HQ0pHOVZPcXhHRDk5WlJmSkFGVnc1emhJNVZpRmtIS0JXUTYyX3FoR2N2UmlTU1ExZ1dmWXctei1ZNnV0Q0xoclcxZEhMQ2FDdUNuZE1lYTFOaEJwb253UWZ3aw?oc=5",
+   "source": "ScanNetSecurity",
+   "at": "2026-12-04T08:05+09:00"
+  },
+  {
+   "title": "共立美容外科ホームページに不正アクセス、問い合わせ・予約フォームから連絡した2,736名の個人情報が漏えい",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jd0ZBSl9qaWpQV1BhVnZmNlhid2QtQXJMQ0pNaGFwdHhNTms0SUpacFdFVHdBeEVMT04yU01aRmRNX3QtU2N1a3MtazdiLXRVQ1drdGRLa1NBLUROWk1VUTRfa1otTXFicG5zbA?oc=5",
+   "source": "ScanNetSecurity",
+   "at": "2026-12-04T08:05+09:00"
+  },
+  {
+   "title": "2026年11月のサイバー攻撃の事例｜SaaS・ECへの侵入と委託先から広がる影響|セキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONkcyT2RtbmpDNWRCUEFGMU9lbk9GdFQ0ZFZuMGVqQVotUFpaVTQ0ODFJT3JTV01SYWo1MWlDNHphSU85a0IyRFdxSGJvVGNKQ0o1T29CWjVTN0dCSmJOMzZmZWlCRWhvWXlwVURNeU5TWWluNDNZZExGWWF2TTBsT1hWZFhiREtsWTVsYWRiajU2cF9LandUOEQxUXhBckxnUzd1UVBnWmgzZ1JpNnhycXYwLWk5c2MzZjBNbTFtdzBpSmFRZF9n?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-04T08:00+09:00"
   },
   {
    "title": "ネオスの法人向けAI「OfficeAI社員」「OfficeBot」にサイバー攻撃、BOT識別情報を不正取得 回答生成・資料ダウンロードの痕跡を確認|セキュリティニュースのセキュリティ対策Lab",
@@ -422,30 +438,6 @@
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84NWNBa3VfV0NUaS1lYXZlOWE3YVI2bzFycS1iM2o4N3VuZWRoeW1vcEpmVGp6dTh5cklCbU5hQUdOc2dHVzhody1ISXcwY2drajZOZm1R?oc=5",
    "source": "西日本新聞me",
    "at": "2026-12-04T06:00+09:00"
-  },
-  {
-   "title": "堺市中区・原池公園体育館で22人の個人情報漏えい ミズノのシステムに不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CMXBMX2V4cWtZV2VxZVUzZkpDbG1QeGFrV0lTdU9ad0NjblJjWFFLdlY1bDZpNnJPS3BPRVM2MkVieXNuZmE3aVhkSQ?oc=5",
-   "source": "サカイタイムズ",
-   "at": "2026-12-04T05:50+09:00"
-  },
-  {
-   "title": "北國銀行の来店予約システムに不正アクセス、延べ10,368名の個人情報漏洩 口座番号や手続き内容も流出",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaVJhYkRNeHI0VnFVLUh0ODFKUEIwSTB0ZTRlY3BJalRuNWpETUZxWE9VMlJETEZ6blQzcXVLcUU1STdLYjktWUZHNHc1Q2czc2pxU0g4bldjU20xMkdfcTJoUHFLWV9PWFhhZDB3QktGY1ZBd1MtUHJSMTVxbE5ySkxNOXVOY2tGX0JxLW9SMUpLeVRrS1V2UkdIbmRYei1RdlAzWHNR?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-04T05:30+09:00"
-  },
-  {
-   "title": "サイバー攻撃、AI セキュリティー対策は 専門家が解説「優先度上げて」 加古川商議所がセミナー|東播",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83Uk5icXFCYmkwaXhwdERnNlQyTWViSUpQTXpXNHhfWGpQeGVCWl9iakVWNzhveWRQZC0zOEZXU0dZc2ZiQjRKdko4bU0wV1dqVkZfb0tXQWVyeGs4a3UtckRaQXdLcy03QTNPQU5B?oc=5",
-   "source": "神戸新聞",
-   "at": "2026-12-04T05:10+09:00"
-  },
-  {
-   "title": "政府、サイバー攻撃対策でチーム立ち上げ",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KMFUwN3c3bktXbHhiVV8zbHc0czROZGxpS2c3NVl2RWlDUjRJeDJsNmRUSVJKV3ZSYl9lRDJRSW1KYlB2U2VwODZEOGdOelVBbklv?oc=5",
-   "source": "化学工業日報 電子版",
-   "at": "2026-12-04T05:04+09:00"
   }
  ],
  "tokyo": [],
@@ -464,6 +456,13 @@
    "source": "Reuters",
    "at": "2026-12-04T07:45+09:00",
    "topic": "欧州・NATO"
+  },
+  {
+   "title": "ドイツ、防空ミサイルをウクライナへ緊急供与 ロシア軍の攻撃で在キーウ独大使館に被害",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ra25yV3RobThXUWRpcnpmOVFUQkp3REhJLUtIM0VEcHFfTUFWa2lPMExkZmJiWjhqc3l4cVdSdV9tLXl3VTQ4RkJCZThLdUw2blJucE9JX3dSRW5rRmp3dUVNNWRFZEZ0N05JVDhRcUY4Ti1nT0E?oc=5",
+   "source": "産経ニュース",
+   "at": "2026-12-04T07:44+09:00",
+   "topic": "ロシア"
   },
   {
    "title": "ロシア軍、キーウを3日連続で攻撃 新たに少なくとも5人死亡",
@@ -519,13 +518,6 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVBCb3VPRk92VVlGd0phOF8tUUI2dHhEUGtmck5YM1ZXSHpJNHQwWHNBSHptNzBNM0VCOUdXREpQU3RvQmZMWUZPc25HZWIwVGZ5eXgtN0lJNng4bG9Hd2wtb1pVbUVCQVdmSmdBaWJMbXY5NTV2WmFkSDhsY1NUMlRSdlRwX2Vw?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-04T06:19+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "OSCE閣僚理事会、ウクライナ全面侵攻でロシア非難続出 戦闘の終結求める声相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DQnJKT2Y5X3ZYcXcyeEZjbjdWTU5QY21GaUJ6RTZPTXd5cFNELVNnYkI0eFZPRkNSSHpyb3pKdjZtRlktUHFhekoyUlBFMEc1SEt2alVJT3c4M0o0blh1ckMzM2tqQmlqcW1saDA0UXpwd0pKRHc?oc=5",
-   "source": "産経ニュース",
-   "at": "2026-12-04T05:55+09:00",
    "topic": "ロシア"
   },
   {
@@ -628,10 +620,10 @@
      "at": "2026-12-03T23:35+09:00"
     },
     {
-     "title": "ロシア軍、キーウを3日連続で攻撃 新たに少なくとも5人死亡",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oNXB4Zmk2aTJpUXZvZkViLW1jUU1yRi1KNnFVSnlHZGxvOW5XcHdKU1pkcVZ0d1dmdTIyRmNHbTI2dXhoOXBFVEVwOU9mZl82SHBQcXVTelBjQnRZTzJZVHNfckRnX05uZ0pnNVh3?oc=5",
-     "source": "Excite エキサイト",
-     "at": "2026-12-04T07:35+09:00"
+     "title": "ドイツ、防空ミサイルをウクライナへ緊急供与 ロシア軍の攻撃で在キーウ独大使館に被害",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ra25yV3RobThXUWRpcnpmOVFUQkp3REhJLUtIM0VEcHFfTUFWa2lPMExkZmJiWjhqc3l4cVdSdV9tLXl3VTQ4RkJCZThLdUw2blJucE9JX3dSRW5rRmp3dUVNNWRFZEZ0N05JVDhRcUY4Ti1nT0E?oc=5",
+     "source": "産経ニュース",
+     "at": "2026-12-04T07:44+09:00"
     },
     {
      "title": "ポーランド軍トップ、ＮＡＴＯ首脳に防空態勢拡充訴え ミサイル侵入で",
