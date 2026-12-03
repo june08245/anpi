@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:00+09:00",
+ "updated": "2026-12-03T13:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -15,6 +15,16 @@
   "reported": "2026-12-03T09:52:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-03T13:01:00+09:00",
+   "place": "熊本県熊本地方",
+   "mag": "4.5",
+   "maxi": "4",
+   "maxiRank": 4,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-03T04:57:00+09:00",
    "place": "岩手県沖",
@@ -84,16 +94,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-01T05:59:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "mag": "3.4",
-   "maxi": "3",
-   "maxiRank": 3,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -120,6 +120,12 @@
      "at": "2026-12-02T21:40+09:00"
     },
     {
+     "title": "トランプ氏 イスラエルの野党党首と電話会談 イランめぐる考えが「一致している」",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPUHFPUGQyM2RqS1Fmek5KOWg0LW9KNTNRbWdCa3lVNG9wMmlzQ0JpazlIRDBUbUQwNXNWa2RvWmxYbHMyUW4yc2JhclVHQ1hoUUlLSENWUUJxdXc?oc=5",
+     "source": "ABEMA",
+     "at": "2026-12-02T21:22+09:00"
+    },
+    {
      "title": "トランプ大統領、イランとの合意を望んでいないと発言",
      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPb0hHMHNld0hZdHkzWS1QV0RVOE5uN21zTGZtSEljYU9jbmJTTkE4V1pUME56cDVZc0hkMkNsNnI0SHlJVXliSVRleGRPWHE4LTQyTFFFYXBKeEpCamtIS0hjRmNLa3V6bzBjeHpVNjdDZGZ5Y0RzMl9Fdlg5TG1WVFlqTXZ1dFdDTkMxV0p1cGJIZ2VrR1V0alJQOEFDTUZBQjAyYXhwVTh2NXd0aXRoV2d3RDZhM0RhQ0JZMXA2djhlb3VvUm1QZVd5cEEtMXVQRkpVMy1RN3JBTHh0cUowU0N6VGI0Qmd3UmROSVd0ZWdLUTNWYmlUc1pXazV4QzBoallwcE5FV04xR1lWVHdCakFfTlpYX0hUNEVmOUNTeGd4X1ZwU1VQWTRhOFhWM1R4YzlYbnJxeVh1UENsNVVXWGRPTmp4dXltNlJlNmdWbzE2N1FfNXIyajN5OTFadms5QXlpc0FpZlRxTGdLVGZVSDNFcHRjcjg?oc=5",
      "source": "アラブニュース",
@@ -130,12 +136,6 @@
      "link": "https://news.google.com/rss/articles/CBMi6wRBVV95cUxNYmRkWDZpbjRURmk3bk4zdUZYSnJLbms4MHJLRzdocVAxVGt1bjJRTG5rcVJaSC0zVjJQOWN1RGRRUDNYR2dlX0NFUm5rZ0xwd2VBclFKUFNCV0JTcXdNQlpRa3RkaHpTbXVaMndrdWJJc2FINUt6TFNCalJPcThJSlZhVXQ4YzM1a2VsWjRhOXFHOUVyR3JRSHpMUEpaNDh3bnBpaUYtdEVNMzc3ZkMtUE44eGo5eEdWbFg0Mm54WmtaZEt6VzdtanhZTDdqSXBhVjdhOEVNb0lrb1A2ZTJUSEhhNjd4OUNQNThPdzdhRG43cll1UFZYZ0huMW45eTdwQWppQl9wNjZmZ2hNeUpNSUl5LUJ2RXpncTRSQmJtRVpqZnpxQ0V4M3dtTzRQZVdYSHVyZHJnSGhDTnpPamZUYksyekJMMTNGUDIxQUpOLXZiazJqY2M2bTMzZkgtTXpxTmxZVkg3Z3FlZHMtWndYcUJZOFg4SDBWbVYydEQwelVoSlNlUW5KcnZxbm9yYXhuMXhfTFdoUTg1dlNncTZpWEJvZF9ndU5hYTVURUxaUFI0SDRUSTlRaGRRcWxnR29qdUpuWEhOdDBFQXdzcnpMY0JuZHlqSkFDdF9OUm9EZDJfOWQ0Ul81R1ZEM3htcnItM3pqZEVXY0YxUjRqOTl6MlAxWF96UkxQZ3FSbzQ4eW9QeEVmQU43YURTLTJYM0wzZ3VVNklnM19VT2c4X1A1MndsWkQ5RUhJWjZ6emVsT3RjM0lzbm1nYzNucV9PSEM5Y0FUd2RXUGJycERRdXE3TTlEYWlUZGNJN2FB?oc=5",
      "source": "Pars Today",
      "at": "2026-12-02T18:25+09:00"
-    },
-    {
-     "title": "国連事務総長「米の対イラン攻撃は明らかな誤算」／エジプト、外交的解決策を要求",
-     "link": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxPRjhiVEcwMGUxeWlmNXo0YUxmckpOLUZnYU43UF9DYTVQdmdDZjc5ZUhZSndpaWU0WC03NkNnMmc4WmtIMHhFb1l6T1FXUVVSRm8tMThvM0pZMVB5QW5oUlVmN3JycEVPakdBMV8xVE1uNGpYWEUxOGs5WllEVVdLck10MzJQVXg4SURfWVVQbEVYbDJuUFZIZFFXTnhlY281andBd2xPamJ1bFJhTGhWQ2VPOFdYVjhFRm1FMExERnZtQmIxSkRBNjNGLVczZE05eTA1OEVKdXVKN3lRWEhBdjRGSENiTnVleG1VdUUxOU5PR2o4a1Y0V2dzUEphZjRkVXd4YmVEUkZLR1RreXpXbU0taUFwYkNGSUM0Vzh2Q0hXTzFmNDlyVXBwSGRPSUUtbDhTUkZxRGM4THNoel94YlFVZ1hhcXNFZUQ0dElPN3BXZWNRNXZTSDRuQm14ZUNGT0xOWHA3RlpkQWtDZklteUdWa1dHX0NGVWpJNmF3ellmZy05eTdBenBfTVVhcktjcUNyeHJTc1g2UVMyYTczZENzekF3SXNFWVl3NlFHNXI1cnZkZUlIeFk1UzNudWo2X1dOMXR5NGtQQzZYZHFfOFFkSEZpWU82MElTcmhlalFPbURjMUcwakhlS042LVlR?oc=5",
-     "source": "Pars Today",
-     "at": "2026-12-02T18:05+09:00"
     }
    ]
   },
@@ -148,12 +148,6 @@
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wdUxuTjdncFNocUNiWm5lbWZXaUJCNW1xM05yemZfa0JJQmpjNVhHVW5WVkFhd1V2VU1HQWZkZkRYVTVjemJab1Z6MHlJdW5ueFh4SDFTdmpGWHRSQzJfZUZ2QQ?oc=5",
      "source": "時事ドットコム",
      "at": "2026-12-03T11:41+09:00"
-    },
-    {
-     "title": "防衛省、中国軍の主張に反論 「日本が挑発」受け入れず",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aZHZyOTdUYkI0bkdyLUt1YkVreGVtMDJMNFotYk5SV0xnZTZrUGRCNG44d3dZSUV0TnBGTG10MUtVX3BkRnItblJYdGFoTEVUVHRaak5zcnB3N196Y0E?oc=5",
-     "source": "沖縄タイムス社",
-     "at": "2026-12-03T11:38+09:00"
     },
     {
      "title": "「台湾有事は日本有事」と叫ぶ前に…避難民受け入れや事態認定から逃げず、停滞する日本が選ぶべき“身の丈に合った防衛”",
@@ -178,6 +172,12 @@
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45VXg3Y0ZKZE9POTFqNVhJcXZFemQwN1lHbS1wTGc5cm5NNWNMaWRpb2JwdXp4SmNSY1hNb0w2cjk5cWZYRl9EN3ZoWWItY2FXdk8yd3hMR2NxWHJGUHY1Rm54aU9KejlNanJTcGRnVkY?oc=5",
      "source": "Infoseek",
      "at": "2026-12-03T07:15+09:00"
+    },
+    {
+     "title": "台湾海峡の緊張と日本の安全保障 邦人保護や事態認定の課題",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JSlVLOEV4Z0RNV1Y3NHR5U3pkMjFpMm00dGNCNU9QMDRmb3IyMFhRN3ltYWhfMzRUdzlpVVJyeWQwTnBPenh3bHluUTVwRFdVbWUzRjB6ZjJiWjhodmFkYW1FREk?oc=5",
+     "source": "Dosya Haber",
+     "at": "2026-12-03T05:46+09:00"
     }
    ]
   },
@@ -185,6 +185,18 @@
    "key": "nk",
    "label": "北朝鮮",
    "items": [
+    {
+     "title": "【新着】米国に「核保有国としての地位尊重」を求める金正恩がマイアミG20を前に中国へ（2026年11月）#礒﨑敦仁",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tYndESllmMUZiY3ZlOTZXNmt5YV9kZFZqc24tX240cEdMNXRBMFdFTlNLSTBxaDAwa2dpLVE0OHdmdXAyQ1VPWmUzU0lUSTBP?oc=5",
+     "source": "新潮QUE",
+     "at": "2026-12-03T13:02+09:00"
+    },
+    {
+     "title": "焦点：金正恩氏を国賓歓迎、中朝の融和演出に潜む緊張",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU1JmblQyYUhzUjg0RktmUzMzY2dPN1J0S3dCUE1RMVJicVNCVEk1R0tWRVNEN1pVSV9GZE5KRi1QQXRCeXM0dzRYbHBXZDBIMEpRYXhpa0Z1LXdENDN1ZElvRU9xLW5EaE1hc2FjSUM0aElFN1pDZEplZTR4emk1WjdFaEZzdW5pWUlEVzZmOWFYZw?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-03T12:58+09:00"
+    },
     {
      "title": "米シンクタンク「訪中で高まった金正恩の米朝首脳会談での価値…韓国はスルー」（中央日報日本語版）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55Sm1KcVE1UlBOM3lSZFlKUmpVdF9USEFSeGJlbzRHeXVtZ1BOX2QxSGtjUTlEeXkwT2lNYnM2ZXBmX2tMSl92WHhSakZwMHE1UjFDa2o0a1k3VEFxN3BXSWQ4YkxJZlRMSjhMUVB4TlVGWnY2RmRfXzZEeW5jU0k?oc=5",
@@ -208,18 +220,6 @@
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQlRjY0x6aHR5bXUydDVaaVdDalRnTERQeFhNRU8xY0VxRmswT0lpSjhESVh6YU1FRS1jVUNrZk9EZ2UzRkxKMnZTUmtyRUZiSzlhWEc0emJuRGhTbV93NzBsdkwyVklpY0R2TnBNUVktRUNfT0tFa183Y21fbEJodlVfd0U2X1UzbDJMeA?oc=5",
      "source": "産経ニュース",
      "at": "2026-12-03T11:10+09:00"
-    },
-    {
-     "title": "ロシア、北朝鮮との外交対立否定 ウクライナ軍発表に反論（ロイター）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NRXQ5VkVObGk1dnpVTEJqY2x4NUU3c1hHbGtyM2lTbGQyQ0c4dGZ1WE41MTMwbkdEVElRS2diVFlJeWowdV92YkdzZmd3N0dmVU5qM1hPbGNqX09UbWpoa0p4YU9hM1NnSHZnU29XZDlpelhUWXBBTHpuQlBZa1U?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-03T10:58+09:00"
-    },
-    {
-     "title": "北朝鮮・金正恩総書記の国賓訪中にロシア語通訳が同行…プーチン大統領との電話会談に備えた可能性",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lMzRoYVppclloZ2tWNHNmVWU0TnhpVjdQWWZFS0dwclZfaVp2SFZJMEozZ2tabHc1SmpFcFotU1A2U2FkR1B3Z1V2dGxCVTQ1Qk5zeGUtMDFUZHZhMkp5YUJzZW5pVjVtMndxRkNXd0x0VFVDZEEzb3VmRU55amM?oc=5",
-     "source": "AFPBB News",
-     "at": "2026-12-03T10:48+09:00"
     }
    ]
   },
@@ -317,15 +317,21 @@
   },
   {
    "title": "国難級の災害に備え「水は飲むだけじゃない!お腹も壊しがち!」防災アドバイザーが教える3日分の備蓄 【南海トラフ対策】",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVFZpZUNjUjhSdWlqRy1iaG9RekZZUXEza2QtY3N4NTJlY21HMmUwVmZtRTAzVzNkcFFQc1M5aFczN1FadFRCZHRyX1BqNFJnUXVwT3NIZmJLbU14aWlSWWgyLUZ6YldwVE1kZzNTVXdKOXVndVM3NThaV3lTSFQtRVhfcmNRZmpR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSVdvVWdqMlg1OE1TSVFpRmZzMTU4MFNiSHJJbGd1X2JfTHh2NVpLVTZvWjZkTnBTQ0l5bGt3SmVmNHNxZ3hIRXpPX0hOMDljMVNNRk1xeHVaalgya1Fzb1JqTnJ5eE5mNHFic0Q1eUJDbE1fMUF3RDFHRUQzcW1QclM1SWpGQzJDdTZZd3dR?oc=5",
    "source": "Yahoo!ニュース",
-   "at": "2026-12-03T06:04+09:00"
+   "at": "2026-12-03T05:47+09:00"
   },
   {
-   "title": "南海トラフ、特段変化なし 愛知震度５強「影響せず」",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qSzNjaDB4MjloMWhUenJ1WWFzbkF2cHRQMUZ3c2pNUHZSUFZvWl9YajlVVDAzS09JX1lBR1BTY0lYS0VUM2ZuenN6NVNKV25JOGtwY1VJQV9PbnJFSVRsbDBsQW90TzRlLUpILWpKa1B5alZHSExuWjlB?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-03T01:56+09:00"
+   "title": "愛媛南海トラフ自然災害防災VR、VR部門 特別賞を受賞",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAtWjdlU0R3aUV1SElRbFN1Q3oyM2UxVkhzbXFLT3FGdzZKSExReEVuS3NMVTBlWWxFSXpMeXRucWwxXzRBT0lN?oc=5",
+   "source": "Dellows News",
+   "at": "2026-12-02T18:20+09:00"
+  },
+  {
+   "title": "画像1 / 6＞地上300メートルにヘリが着陸！ 陸上自衛隊が南海トラフ地震を想定し､あべのハルカスで災害対処訓練を実施",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NaHZoeTk0VkhqT0V1bkN4N0pWOGRnUVRncW4ta2pHX0VnbkhBMXgwRGZKZFRDb1k2Nld6UVNNaFlhSDhZMDZKam1CNHlFa3hSVy1ndG5SblZfQWp0eC1TbWxnbGdQUERl?oc=5",
+   "source": "ウォーカープラス",
+   "at": "2026-12-02T14:17+09:00"
   },
   {
    "title": "2026年も地震多発 11月までに震度5弱以上は計23回 愛知東部の地震で静岡県内エレベーター1400基停止 専門家が注視する富士川河口の活断層 南海トラフ地震“連動”で巨大地震リスクも（テレビ静岡NEWS）",
@@ -334,16 +340,10 @@
    "at": "2026-12-02T13:17+09:00"
   },
   {
-   "title": "【動画】「南海トラフ地震」津波被害を可視化…徳島大教授ら",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZU1gtVUo3UEIwWTJyTG9YbV8xb192dDZ2QUtDVnlhRDJCRXF4OTJmaEFOY3VZS1VPa0ZjLUduaXZOSzZySzcxT1lyZkJqNU80c0lrSVpDNmU4aGs?oc=5",
-   "source": "読売新聞",
+   "title": "巨大地震情報後も備えは進まず 南海トラフ、国の発信に課題",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oanJDVHY4X080NXNmTXkyUkVkRFdRbEl1bzd3Q21LcmRrYUFoMzhSWHhRNDF0R3phaFUzUUl3YkFjNElKcG40N193bjNsQXFFWXlMUm90ZV8wX21xOHktM2dHN1l0TGM?oc=5",
+   "source": "山陽新聞",
    "at": "2026-12-02T10:00+09:00"
-  },
-  {
-   "title": "三重県警津署と中電ＰＧ 南海トラフ地震など大規模災害時、ビル利用…覚書交わす：地域ニュース",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rLTRwRDlOUUg5TmdRZ0FIYVFXQlpTTTctZUV6NHQyX1pmcU95aGdwR0ZHNUozRjR5cXhxSFM2YkwtMVNMX29Hem9uUjdwRjVpSWU0dEk2UVhEMVVmT2xsVUdSZTgtNlpaWGdmc2V3MVg?oc=5",
-   "source": "読売新聞",
-   "at": "2026-12-02T09:20+09:00"
   }
  ],
  "outage": [],
@@ -368,10 +368,40 @@
    "at": "2026-12-03T09:00+09:00"
   },
   {
+   "title": "109シネマズ、12月4～6日の新規チケット販売を停止すると発表 不正アクセスの影響",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhRnpzYkhvaTB4bUtmZG9zZm53R0d3eldwcEFyN3VLMTZlQ05iMWRtRzR1TW44V2ZRdnFOaHFwWEJ2WTFLREllRHpMbVlHc0VEZnZMeEZmMHBTTUpHRlN1SA?oc=5",
+   "source": "オリコンニュース",
+   "at": "2026-12-03T13:09+09:00"
+  },
+  {
+   "title": "スパコン富岳への不正アクセス、研究成果の外部流出確認されず 理研",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hOEdUUEhlekp5MTdCcWlsdlIyVWZUNVlMTmFpRG1KRlUwMjRRY1RYUXR0b0JJRWg1ODl2ZHVyMXJRbk82aC02Uy1yTGpCUzJZSWF2Y1FoNVV5MDAwSGRqYU9qdzFiYjEyWkRXbQ?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-03T13:02+09:00"
+  },
+  {
+   "title": "ランサムウェア被害は減るどころか過去最多 不正アクセスが相次ぐ影で1063件を記録：AIを悪用する新興勢力も台頭",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0weERjbktIM2N5cEQ1dG5LaU90SVBOVkwtNmQzWEJRZnQ0WHk3em4wWEIwcGtRMWxtZUw2am9fS1BJZVphcHowdUJsbzBzWjlCdjEwZmxkZ3dmLUJVZUZIaEJHdGt1Q3ZOajA5anJOOUltUQ?oc=5",
+   "source": "ITmedia",
+   "at": "2026-12-03T12:45+09:00"
+  },
+  {
+   "title": "カナダ政府にサイバー攻撃 輸出許可システムで情報流出",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VX05xbGlEQno4Y3hoVGZNZUhmV0ZtSE9EVmZVUkZWd0NNQ2RqZW5Sd3MwSTZUcDZSSWRYbjZKVjgzTG1NZTAwVE5rcE13OWp6WkJrT0R1Umk3MGZFeFNMN01KYw?oc=5",
+   "source": "時事ドットコム",
+   "at": "2026-12-03T12:37+09:00"
+  },
+  {
    "title": "テレビ東京、最大62万件の情報漏洩の恐れ 委託先に不正アクセス",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kdXdLYzNfeHRlU01SdmJLV0otMjhETWt1TEVBbEFkSjJnTTRlT3dUT0VlWUQ1LWFzalo5STV5cDFLQmxBWGFoNE9RSy1uSHBEZmduQlNxVkJTYk9iaWt6azdrNVFfYzJyME0wRw?oc=5",
    "source": "日本経済新聞",
    "at": "2026-12-03T12:17+09:00"
+  },
+  {
+   "title": "不正ログイン対策サービスに不正アクセス AOKIのネット通販で個人情報漏えいか（画像）（1/3枚目）",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjRnFyVkZtSHBqY21yLUJfWnlIeE9ZYnZBSlEwUW9kT1MzRDFOajdSamU3SnljNDBIYmt3cVNpa3BuaW1wQmpBZ3BaT1d1bjMxWkoyVE5aZzJ6Z3pRcHVYcld4a0ZXWkswRUpvNTdYY2MybGZjLTNPamJSdFl3dw?oc=5",
+   "source": "ITmedia",
+   "at": "2026-12-03T12:10+09:00"
   },
   {
    "title": "不正アクセス被害相次ぐ 山口県が中小企業向け相談窓口",
@@ -380,31 +410,13 @@
    "at": "2026-12-03T12:05+09:00"
   },
   {
-   "title": "だまし取った金の大半を“交際費”に充てたか 徳島・阿波前市長を約1800万円だまし取った詐欺の疑いで再逮捕 30万円未満なら課長権限で決済できる“随意契約”制度を悪用し架空発注繰り返したか",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KLVJNTkJKX3lFbnJxUG5HTkU5R3pJZndyYXkzMkp6dXZfS0ZFdWx5djRMRTYtTFROUVo4NjRWWFhhQ2QzamtsSEN3WUNTZVBBbWdZRUNXN3dvTlJDVUpYcW4xVmY3RHI1MG1xaU1R?oc=5",
-   "source": "au Webポータル",
-   "at": "2026-12-03T11:59+09:00"
-  },
-  {
    "title": "保護者アプリ「コドモン」に係る外部サービスへの不正アクセスについて",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13Wk9RVGd6dkpleG9BMkhoaFhhVm9adDhiUzdBczViaXd5U0lvNU8yMC13N3FnSUFWLVAweHBvNVVlR2VpcDltdmhFaUVvRDVldE9WYU9WRkNlM0RMd0ZQTjF3?oc=5",
    "source": "袋井市",
    "at": "2026-12-03T11:57+09:00"
   },
   {
-   "title": "不正ログイン対策サービスに不正アクセス AOKIのネット通販で個人情報漏えいか",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHdjFaMjlaelBnZjN4Q0dwVDBGZGVWU0dNcG9nU0FLRURpM0dXNS1iTndQTG4wWno0b1RFVnlFUnFWTEEwYWFoa09pODA3RDh3anZBbjhVOVlITWVLZzZUQTUwbkQ4d1JiMkE?oc=5",
-   "source": "ITmedia",
-   "at": "2026-12-03T11:46+09:00"
-  },
-  {
-   "title": "京都銀行で１万人あまりの顧客情報漏えい ２６人分の本人確認書類も漏えい 現時点で二次被害は確認されず",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zWDhudFJYWHFnTFpjaXViQjNJbzh0enlMVGRGRlpnd3pOUDAzenpoUUlld2xkb0NTbFQ2UWJhVWpRMXRRSkNVRTJBMWVsY3VzOHkzOTBvdjdKb0hVSjhycWYzX29KMnR0QWY4QlJB?oc=5",
-   "source": "au Webポータル",
-   "at": "2026-12-03T11:35+09:00"
-  },
-  {
-   "title": "服飾雑貨のパル、顧客情報漏洩か 通販サイトに不正アクセス",
+   "title": "「3COINS」のパル、顧客情報漏洩か 通販サイトに不正アクセス",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBSkh3R0tGRkZPQVJobENiSEFTZEZreWl2WFpvN0tDVi1OZGlpYy16ZlRmcXdwYVJyUngyc3JybU1IVzh5NnJjZzFNZUZqVHdSeFJwWHFzTzBEOV9pUDZkaWJYRFBCVHZkT3RqNQ?oc=5",
    "source": "日本経済新聞",
    "at": "2026-12-03T11:31+09:00"
@@ -426,18 +438,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JaFhBNUk2SHdwWkdpcHQ0QzVUcU9PQlh2VDFaa2YyU0VnaGlQNXhPUTdHeDdzbm5DVUtYUk1zS0NGLU1sZDFubHA3S001Z2cz?oc=5",
    "source": "新潮QUE",
    "at": "2026-12-03T11:06+09:00"
-  },
-  {
-   "title": "大阪・八尾の大型商業施設「LINOAS（リノアス）」、最大27,413名の個人情報漏洩の恐れ 利用終了済みのCOMSBIへのサイバー攻撃で|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcS1nV0NhWC1wVHNVWHdQRk9RZFlsb2t4Xy0wWUFPNzdlNmZZV3hPVi1qV0EzMXpIOWNZdVNMemZjVXVnS2lydzk1bERUN29BR3VBMjVTX0tiX3dBTU5PUHBMNkp0aHdxcEUzN0x2OVQyUS1TTldLbTJ1Q1MtSUhOSkc5R3BsQU5TalNXcDJTZkt1SEhWTDVZ?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-03T11:00+09:00"
-  },
-  {
-   "title": "ミズノの「BIZ MANAGER」へのサイバー攻撃、全国80施設・約5万5,000件の個人情報漏洩の恐れ 京都市や滋賀県の公共スポーツ施設にも影響|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNWUdyV1Nmc0EzOEtwR3VFVVNPenVsWkI5cmZUTWduT2RIRVUxanE2QmJ0WFlpclhtN1ZGTGZ1RWh0V0p1VmZnYnhCX3dOelhJblhZUHQ1NWsyQWZpazNRTGxCZ3RVZlhpV09VSDFRLWEyd1dqQVZPUElJYWpfNzdKT3RTUFZRcm9uOTU2dzU0TUluWEJqdFl4bHZZemUtSTN0OUJLblBCeUhSNjR6NzA3NkJzcTRic000dnRnSll3ZzVnbXJneGFVVGxNQlpGTV9tQjczU0ZfRUY5VHFkcVZ1QkVuS3dFQm03VjhURXVBV3lHU3gtWWpNbk1fbTc2d2NkMUo5SzM4Vy1IaExNOHBqZE8zdTRXYUJVUU5VTS1WWklxYjhQMlhSQ1JnVHFGZTQwQmExXzBERy03V25MRmUzaUg0UHR3cVViSUVtcDZvWjZ2R2V4VTVCRzFmS1hISnVx?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-03T10:45+09:00"
   }
  ],
  "tokyo": [],
@@ -450,6 +450,20 @@
   }
  ],
  "world": [
+  {
+   "title": "【新着】米国に「核保有国としての地位尊重」を求める金正恩がマイアミG20を前に中国へ（2026年11月）#礒﨑敦仁",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tYndESllmMUZiY3ZlOTZXNmt5YV9kZFZqc24tX240cEdMNXRBMFdFTlNLSTBxaDAwa2dpLVE0OHdmdXAyQ1VPWmUzU0lUSTBP?oc=5",
+   "source": "新潮QUE",
+   "at": "2026-12-03T13:02+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "焦点：金正恩氏を国賓歓迎、中朝の融和演出に潜む緊張",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU1JmblQyYUhzUjg0RktmUzMzY2dPN1J0S3dCUE1RMVJicVNCVEk1R0tWRVNEN1pVSV9GZE5KRi1QQXRCeXM0dzRYbHBXZDBIMEpRYXhpa0Z1LXdENDN1ZElvRU9xLW5EaE1hc2FjSUM0aElFN1pDZEplZTR4emk1WjdFaEZzdW5pWUlEVzZmOWFYZw?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-03T12:58+09:00",
+   "topic": "北朝鮮"
+  },
   {
    "title": "ロシアのガソリン生産、11月は24%減―ウクライナの無人機攻撃で製油所の停止相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5RFJTLXo1VEQta0hYbUtTM09WTGtvbHFtMGIwdzFsQUY2N2tJanY0LTU3QldGZGY1Rm4tNnVIb19lR3ZhSXoxUE9JQktrRWtkT2lNWkwwRFJvTlpfai1OdzQ3SdIBaEFVX3lxTE1Md3pZa3FkY29wSEpTVG42VVFzZkwxR0VBTUhtYmlWNmFpUHdOazZ5NWJmQlBQVFJ0SXd3QkZCdDFxbjJZU043bHFmMTVLQWVjN2h0S25sbkxKcjVIV0xyVW9PYnNzRVZK?oc=5",
@@ -500,13 +514,6 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "防衛省、中国軍の主張に反論 「日本が挑発」受け入れず",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aZHZyOTdUYkI0bkdyLUt1YkVreGVtMDJMNFotYk5SV0xnZTZrUGRCNG44d3dZSUV0TnBGTG10MUtVX3BkRnItblJYdGFoTEVUVHRaak5zcnB3N196Y0E?oc=5",
-   "source": "沖縄タイムス社",
-   "at": "2026-12-03T11:38+09:00",
-   "topic": "中国・台湾"
-  },
-  {
    "title": "北朝鮮・金与正氏、中朝首脳会談に異例の同席…対米メッセージの調整に関与か",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xNzZJNnloOTRlUTY4cU5GamR4SUh4Qmc4RFFoSmRfOTFManVHdkRNWXd0eGtJd1E0WXdYcmpXYU9tTy0xVjF4U2FBV3ZJaDF2X2tqWk91LTZneU1nMHZMcmF2emMyc3lzRGVjU2dIMnJZZ9IBVEFVX3lxTE15RWNOUm1IVHRMdml5YVdGbUZKVmtjT0Q2NzN2cUgzejRZSFNpcUFPQ2VPUXV2bnJKRFJ3b2hQdFhCUnp0a2N2MDNBa0VPUnBEa0t3dQ?oc=5",
    "source": "AFPBB News",
@@ -532,14 +539,7 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NRXQ5VkVObGk1dnpVTEJqY2x4NUU3c1hHbGtyM2lTbGQyQ0c4dGZ1WE41MTMwbkdEVElRS2diVFlJeWowdV92YkdzZmd3N0dmVU5qM1hPbGNqX09UbWpoa0p4YU9hM1NnSHZnU29XZDlpelhUWXBBTHpuQlBZa1U?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-03T10:58+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "北朝鮮・金正恩総書記の国賓訪中にロシア語通訳が同行…プーチン大統領との電話会談に備えた可能性",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lMzRoYVppclloZ2tWNHNmVWU0TnhpVjdQWWZFS0dwclZfaVp2SFZJMEozZ2tabHc1SmpFcFotU1A2U2FkR1B3Z1V2dGxCVTQ1Qk5zeGUtMDFUZHZhMkp5YUJzZW5pVjVtMndxRkNXd0x0VFVDZEEzb3VmRU55amM?oc=5",
-   "source": "AFPBB News",
-   "at": "2026-12-03T10:48+09:00",
-   "topic": "北朝鮮"
+   "topic": "ロシア"
   },
   {
    "title": "ルビオ米国務長官、ロシア・ウクライナ戦争の他国波及を警告 NATO外相会合",
@@ -595,8 +595,7 @@
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "「【速報】大阪・ミナミ 心斎橋パルコ隣接の道路で漏水 原因は「水道管の老朽化」設置」",
-    "「大阪・八尾の大型商業施設「LINOAS（リノアス）」、最大27,413名の個人情」"
+    "「【速報】大阪・ミナミ 心斎橋パルコ隣接の道路で漏水 原因は「水道管の老朽化」設置」"
    ]
   },
   "japan": {
@@ -608,7 +607,7 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」2件",
+    "イラン・アメリカ：「攻撃」1件",
     "中国・台湾：「攻撃」1件",
     "北朝鮮：「攻撃」「ミサイル」1件",
     "ロシア：「攻撃」「ミサイル」4件",
