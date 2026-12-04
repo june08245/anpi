@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:15+09:00",
+ "updated": "2026-12-05T01:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-03T22:30:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-05T01:25:00+09:00",
+   "place": "茨城県北部",
+   "mag": "3.7",
+   "maxi": "2",
+   "maxiRank": 2,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-04T22:28:00+09:00",
    "place": "熊本県熊本地方",
@@ -72,16 +82,6 @@
    "at": "2026-12-03T04:57:00+09:00",
    "place": "岩手県沖",
    "mag": "3.9",
-   "maxi": "2",
-   "maxiRank": 2,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-03T04:34:00+09:00",
-   "place": "千葉県北東部",
-   "mag": "3.7",
    "maxi": "2",
    "maxiRank": 2,
    "osaka": "",
@@ -179,20 +179,20 @@
    "label": "北朝鮮",
    "items": [
     {
-     "title": "【コラム】「北朝鮮の核は防御用」とは…金正恩氏の胸中を見たのか",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORGE5cGRkeUpMWXBna1VKSzhYenNjSkxZdHBxaTNKSjl1aWRiTU1zbmMtdnJCR1dNN0xJUW5qOGR2VEloRU1uNExMNkJkS3Z4cHM4bW5YN0RON0U3bXhTdmtfSTUwQmFKbjVGYlVvNVh6dkhWLXgzTFBNS1BkQVRmTA?oc=5",
+     "title": "韓国軍「北朝鮮原潜、外形上は建造仕上げ段階」",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNlpSX0dNZ3VISmRUX1VETklxZHdsLTYwMEt1MHhKZ1dTR09PY1JqMzh3Q3cxWWhfWThuLUxjX0JMNkF5dVVNNllobWx2YnVmTzFKNjRPRmxPM0htWTdWZlhCeDRDT2NLNllSUTY3WmIxNWpTbTZhaV9EeDRaTC1PV2tua1JLSHU5Nl9tWUJB?oc=5",
      "source": "조선일보",
-     "at": "2026-12-04T23:55+09:00"
+     "at": "2026-12-05T00:37+09:00"
     },
     {
-     "title": "【速報】トランプ氏、中国・北朝鮮首脳との会談について問われ「会うことになる」",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiZXdCQnhWdlhnNDZ2VUNxMmVCcEFXc01ycWtqQWVtRjBtVjRhbWZmV3BlcWljSnk3Y1lPVlZpb1Z4TjZ6TFVXWG4wV0h0U1E?oc=5",
-     "source": "매일경제",
-     "at": "2026-12-04T22:55+09:00"
+     "title": "北朝鮮の仮想通貨窃取疑惑に関するニュースを伝えるテレビ画面＝4日、韓国・ソウル（ロイター＝共同） - 【北朝鮮サイバー攻撃】英才教育でハッカー量産 AI駆使、核開発資金に - 写真・画像(1/2)",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95alpLSDhrMjRxak53UFJndWZYWm5TNUlkNm1HdDM4Y2lHLVR6TENKTmM1M1lBR0g4QWdKMVlUeGE1TmpvRWxDSDhfN3hVQi1EUVdrMmJhZw?oc=5",
+     "source": "西日本新聞me",
+     "at": "2026-12-04T22:07+09:00"
     },
     {
      "title": "中国はなぜ北朝鮮を核保有国と認めないのか―仏メディア",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU3dzUHA2dWhqZ2w1aC0xaDJUb210MnNFdUpoc2JGUlpRNmJBbWVMR1FhRmNkN3FHb3JnaXhDVExjZEJkUDVwVTE4bF9RVmEwZTBUbTZmaFc1bl9TMkptMDRwNFhURnpKT3RlblNUdUJBNnFVdXJMX2FBVE9QYzFMdDlQSnM1ZW_SAYwBQVVfeXFMTVZNN3I5eVZsWGE2LUYxQjdnNGxMem8wSXV1WkpkbnBrODlzR1VqR2FLSHYwTmJDZlRITFJFTWh5MWlCV1IwMlphZVJ6ZmlqbDctZ1RhWnp0Zk1DQWw4X1NtV0NOc1pDYUtQdzRzeEw5WFlHSDUtQlVFcXh0amFZRnlISGJaMC1MbnoyVTg?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVk03cjl5VmxYYTYtRjFCN2c0bEx6bzBJdXVaSmRucGs4OXNHVWpHYUtIdjBOYkNmVEhMUkVNaHkxaUJXUjAyWmFlUnpmaWpsNy1nVGFaenRmTUNBbDhfU21XQ05zWkNhS1B3NHN4TDlYWUdINS1CVUVxeHRqYVlGeUhIYlowLUxuejJVONIBjAFBVV95cUxNVk03cjl5VmxYYTYtRjFCN2c0bEx6bzBJdXVaSmRucGs4OXNHVWpHYUtIdjBOYkNmVEhMUkVNaHkxaUJXUjAyWmFlUnpmaWpsNy1nVGFaenRmTUNBbDhfU21XQ05zWkNhS1B3NHN4TDlYWUdINS1CVUVxeHRqYVlGeUhIYlowLUxuejJVOA?oc=5",
      "source": "ｄメニューニュース",
      "at": "2026-12-04T21:00+09:00"
     },
@@ -227,6 +227,12 @@
      "at": "2026-12-05T01:07+09:00"
     },
     {
+     "title": "ロシア核研究施設で5人死亡、火薬が自然発火・爆発（ロイター）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rVVNyUXEtSV9wUGZvb0o2WXlEREFOUWJEbUhrRUhUMnRrZWhCYVZHZnFtZGYxendZSU5sakROQnNfUWhrYndPd3ZBWUpCdmpkUFZNNEJIZzhTWm1TamM3X1B6bHpaUXBueW1QTC1BRU1hVXFNNmtsdGFWMWpvaU0?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-05T00:58+09:00"
+    },
+    {
      "title": "ウクライナ、ロシア最大級の爆薬工場や軍需関連施設攻撃＝ゼレンスキー氏",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmJJWlBpOTg0cjdGRXdkckxOUTMzY0VQRzNPc1N0YUdKQTEwTTlMNHY2MWtORjk1YXVjNjdjcHQ4RXFrMU9fQVVrbVhNbk44RW9uMDQzbDVKanFXVTZrLXpQZElFTlRKbWtnajBiN3cwanoxaW9qVDN1TmkxYWdpajcxMkhKUQ?oc=5",
      "source": "Reuters",
@@ -249,12 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUTlPcXEwMzdvLUJhM2xXZlVTSVN5c09DOEdoeWU3Rlh5Z0dDMkt0dlk2YTNJSG1JMFgydlM3SzcyUV80NklPbExfc1FoZVVaUW1aSmdXWktPWWdTYXhYeU1qWXJFRzZRS1pGRGtrV29BTFlBSEU3d3hxLUY3RGpkVzl3M0dxSnJ6Y3ZhUXlYMGlSeDU3TnJQXzdJdVR3cTR0dlk4MVVWOXpUUU1Zd19mQVk2RlZvNld10gG-AUFVX3lxTE1aMU5xY25oZEhsQmEzbk43YVVoQmxtOG1oVU5zUENkVUtBTG1LQV9janJ3Ri1vdUVIWk54dWlTREdoekNmalQ2Y2xwR3JvczhOZ2xtbmhEQ2N6dEZmdFFIYWw4S0pjemdIbjI4XzdWM2hGN3VxdERCX1dpVmVXN3NPaHVNeDAtOFcwSTVYRzJ0MUVCblJQOUF6YWp6STVmSExFMjEtRlA1MjNpb1QwaWxiMU1nQzdxM3g5c1NlWlE?oc=5",
      "source": "ウクルインフォルム通信",
      "at": "2026-12-04T23:07+09:00"
-    },
-    {
-     "title": "「放火の報酬80万円」“ロシア発注”の攻撃 欧州で増加（ABEMA TIMES）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wMUJPbWRXamdyQnJnSmphdVFSYTVTQ2RFdHFJZFM1dnlZNlFCM2VLa1hISGU0VXBkZkx0WTZTUUhLS29QTG01cm1vVF9BLXVidzFqcXFHQjNsYXlDZFQ0MHpsOElOMnFONWlQS2pPOEZxZmpDR3Z3d0xDSUZIRHM?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-04T21:48+09:00"
     }
    ]
   },
@@ -262,6 +262,12 @@
    "key": "europe",
    "label": "欧州・NATO",
    "items": [
+    {
+     "title": "まるで闇バイト「放火の報酬80万円」 \"ロシア発注\"の破壊工作が欧州で増加",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qSVZjVUMzSGpmSWVqUmRkNUpkck5tZ01qZng0VFNFSVQxOGhYWEtJQllFcDZXWmh5Nkh0NHczR3VYYTFVN2xHT3ZCLVBSYVo0aFFfc3MtZ0phUVJNa21LelkzbmwzaUJtdDJObjhlUW1MN09OWWpUZlNB?oc=5",
+     "source": "テレ朝NEWS",
+     "at": "2026-12-05T01:22+09:00"
+    },
     {
      "title": "「放火の報酬80万円」闇バイト型ハイブリッド攻撃 欧州で増加するロシアの破壊工作",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrYXRFNGVDeGU2T2ZsSmdubHlsMXdUa2k3aC1xQkcwMlk0azAzSEViR3owQXRzOGcyVGhndlRrTVYwQXJaSXlsTkh5d1N6OFg1c2dJbWg2NVgzVHc?oc=5",
@@ -291,17 +297,17 @@
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTUVFaWpWTFprbkpNN3N6ZnFXazhmQkNKNEFXZGR3aEZibGxoVnJ6MW9CYkZZVUEtMzRHQUdoS0o2YzQ2X00wMno4RTBweW8wYTBVMnQyZUNiNGw2MkFvSDNhZW92ZHVvWEI3eEZKVWV1bnZfRlRxOWJqU2J0MjVBR2R2elVXWEZDT0pwZU5wckx3ODJIOFZvZFU4eV9pdEQyYzdHMFNsZ0FVOGlpeTVaOU11RQ?oc=5",
      "source": "Informat.ro",
      "at": "2026-12-04T18:22+09:00"
-    },
-    {
-     "title": "「放火の報酬80万円」まるで闇バイト “ロシア発注” のハイブリッド攻撃 欧州で増加（テレビ朝日系（ANN））",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9falliYjdycU9iMExxc183YXlWUDlkdlFhTmwtUDZ1QUUtSzI5anZhaEhfZlFYakduc1lLdU1sU2hiQ3pKZHZvQlZKLTREbjBkcEpBcmZGUk1NckF2Wm5DY3ZaMXNsVnhPOTJ0SmNyaXlSdWlWY3ItWHk0WlM1ZWc?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-04T16:28+09:00"
     }
    ]
   }
  ],
  "nankai": [
+  {
+   "title": "改めて考える！「南海トラフ地震」に企業はどう備えるべきか ～ BCP・サプライチェーン管理の最新実務 ～",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YaWhDeU56cjFOR3p1QWNsOUt1YWhMYlI4cTJsRHlUUEg3NWVpUG5Dc0doUmMyZGJoVEJueGliSkx5ZC1LR0FpcUFnSTA3UQ?oc=5",
+   "source": "スペクティ",
+   "at": "2026-12-05T01:18+09:00"
+  },
   {
    "title": "南海トラフ地震の津波被害を可視化…町を襲う流れの向きや速さ、建物の水没や引き波の動きも一目瞭然",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ucmFCeXhyaWdVRzdwT2JvVmhhMUJiWFRRTEl4ZFZ4ekFXeGNwYVFPc1NXZTR3cGxfSkZRS3JCWThMVkJoYzlIWl94YnBhc3JPSW42N3JoNTRPZG1NWkVSa0xaTDg?oc=5",
@@ -309,10 +315,10 @@
    "at": "2026-12-04T11:00+09:00"
   },
   {
-   "title": "南海トラフ、特段変化なし 愛知震度５強「影響せず」",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YcVZBb0tOZTIyM3R5d3VHaVRYMWRqU3J1Y3lGUUJOYzFnQ2dDaG5RVWFnWEtIWGFGRTlqNVVsQThOc0lUMmkweUtiNUlyUUs2R1pjVUQwbGVlUQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-04T07:05+09:00"
+   "title": "南海トラフ地震、愛知県の最大死者想定は2万7,000人。「防災を知識から行動へ」創業119年の専門商社が実践型防災教育を発信",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaUkxxU29pcFY0YzFfTTZyUU4tRFBiNU5heHMyZ2pEczJBUE5LdGNPdkhKbmd2VkNabGxwWHJFMEhCYk81UEpIZGZWLTR0dF9LaDk5T0J0UXJuc29kM3RhVl9oSVdoOUxvYnc?oc=5",
+   "source": "PR TIMES",
+   "at": "2026-12-04T10:00+09:00"
   },
   {
    "title": "南海トラフ津波想定 警察と消防が訓練 ボートやヘリで取り残された人を救助 大分川河川敷で（ＯＡＢ大分朝日放送）",
@@ -331,24 +337,17 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qZ1c5eFRfeGd3UFA1bFJXWW9CQktkLVRnajdiZ1p6Y0lMNU12bWF2VU9kNFdQWmdiQjZYeDhtcl9zVDFaZjlIcmJ3d2FTMzFmbGlGcEYxWkVQVU04M3hwWmhyTm9lQmNFVlAtdjVIS2pkQVlNdEE?oc=5",
    "source": "tenki.jp",
    "at": "2026-12-03T15:38+09:00"
-  },
-  {
-   "title": "防災は「社会における貯金」南海トラフ地震への備え 山陰でも液状化被害が甚大…避難者受け入れなど課題山積",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGZ1JaSjFmZk90cE5LMUtzWXhLaExzd1ZKaEdaU2tKOGNPRXhobm1UZWNZUW94NHRpWFhjUlg0eHBBSFhqbE1TaWw5QXRYcFdMMVVXWmUxaVFqei1Wd2d2bWcyZzAwaEhQMDdKZUZ6WTRBQjNDUnc?oc=5",
-   "source": "tenki.jp",
-   "at": "2026-12-03T15:36+09:00"
   }
  ],
  "outage": [],
- "japan": [
-  {
-   "title": "北朝鮮が弾道ミサイル発射 ７００キロ飛行、日本ＥＥＺ外に",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CTVhSQjRaM0pmSjJ6LS1RdVE4TXVwb2VHWlFLdE1hdWpWRzlWcXdVb0NWZGlxdS03b3dDWEdFN0ViSk5haXhlTXgzSzAwcUJfSlRoaE1DLWhvZ1hSTWdGVzY0UzZrT0gyZWRKbTNmSnJ4RXlPNFhB?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-04T18:28+09:00"
-  }
- ],
+ "japan": [],
  "cyber": [
+  {
+   "title": "通信障害情報｜リアルタイム障害マップ・障害報告・各社の障害情報窓口",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YODFkRHhvZmhDZjZEcU1NUGZWMHFqVWRzUmlEOFpsamcweUNaZ2hleENlcnVSOXNYNkdiQWhZOEFhOWxOTEZmeVF4a2tOXzRUR1E?oc=5",
+   "source": "セレクトラ",
+   "at": "2026-12-05T00:16+09:00"
+  },
   {
    "title": "【ほの暮しの庭】アップデート・不具合情報まとめ",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yQlMzZVdsUk1zaFNIbGxySVRMVEpKMjk5VVRoaVdFR3VQS0J0ODZfVjhtOGt5dVp4Z3FMZ1ZkSHNzbzhNcldRbjZnMzh5b0V2MGc?oc=5",
@@ -360,6 +359,18 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ETkhVZExTV0F6dVN5NEx6YVdYdDc1NkxLb05tTjdXUE1YU0ItVUZpUER4WWV3Vlg5ejBhenc4MXhITmhMNzFCWVRzenFMUEZTa2dDWHJVRWdrUQ?oc=5",
    "source": "中国新聞デジタル",
    "at": "2026-12-04T19:14+09:00"
+  },
+  {
+   "title": "家事代行のベアーズ、氏名や住所など18万人分漏洩 不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yQ1hRMG84blM2VmxHamtsRk5jVldWYnRMV1llR1I1ZUtoVmxydFVZUWM5Q1REMi1FQ3lVODdWN1Z1N1hJOGVabTdlN2ZWcEhoRUdObWJEUkI3U1EzSkFxZ1RKX1F2dXhwSXp3Nw?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-05T00:38+09:00"
+  },
+  {
+   "title": "「ミスド福袋2027」先行予約を中止 「ミスドネットオーダー」不正アクセスの影響（オトナンサー）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRNVYzWUQzYzhRLXJqNTJZQ2Y5aEloOUFGOHZvSVVYc1VUZjc1TC1EenIxeEhyVkdIcnZzaHpVMTF2cHA4bWh2RXBTUXVhdTJMMUtnNTdzeWhtSEx2clpSdkc5TGVQZU9acWJtUS1tUzEtMUJWclBLeHZ3YmxmSzQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-05T00:04+09:00"
   },
   {
    "title": "「109シネマズ」 不正アクセス調査のため今月7日休館へ",
@@ -405,7 +416,7 @@
   },
   {
    "title": "中部電に不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9taUxoUE5QdEM3cXZIUDhYdFVZYVJkbHdvT0t3TUxYLS1pdVdFM1BIMmkwUjJoYUtjUEZwYkxFd0JRbmZ6WFRlcW9VTkFIaS1uejh1Q28zTHdwaDg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HZEZxbHJ6cjJBcFRzVjllTGs5WDRXNWtFNEpBci1oWXFMMXRHSnBKUkFMVDZWc292Rlc0d0FQRnJydG9KeVlSVFBsR2FpMWp1ZjYxQ3R0ZTVDQ05vd3c?oc=5",
    "source": "下野新聞社",
    "at": "2026-12-04T21:44+09:00"
   },
@@ -420,39 +431,27 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DV3NJTFZBUFZEUkl6SmtwVGlnNHN3RlRzRTgtcGw4YWpadzJEVDFfREFpSVVUR09BNkM0ZV9ycy1KSXRFaGdURk9VYzFEWmdWaVFrOUNOQU5XRmFRcjRzdWhvTDlQbFpTVGhNOGY1V2RURnRvR0JvLVk2S29HNTQ?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-04T21:35+09:00"
-  },
-  {
-   "title": "大阪ガスに不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2bnpWTU5FY0pOSWsxLUZobWpmVk9LWVg1UjQ0Q19abDQxaHVhSWM0MkRmdmVQSUlNZHBQRGhFQUpUbUFYa040ejl1clpYOTFoN0dqYmtySFhoc3p4SWxESmhrTGk1am91ZXZGbV9rRlBCb2ZRaDhIQdIBhAFBVV95cUxOWU9VbnpHNTFsT05GbS1sYmwxV0NUYUNxb242eTVLQUJfWUNBUDBDanJGeERNZWNSNWxPdDI1OHRqMnJIVXdqYzJROUR3TmpmYWJ6cDF4VVZpMHV5djFLWEhkVVhpREl3VnFDZlZ4emNJVFpPWVZTSHlxSFA4VGotcVBQWmE?oc=5",
-   "source": "大分合同新聞",
-   "at": "2026-12-04T21:22+09:00"
-  },
-  {
-   "title": "北陸電力の会員サービス「ほくリンク」関連システムに不正アクセス疑い ポイント消失確認",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5veF8zV2F6XzdjMEJlWnF2MTQ4QTJpRnNxa0N3ejFSRjB4dHFCTV96RVVyZ1paa0p3T2UweWNTU3hSdVV4Yi0zelVOVnNPX3BWcFR6Wg?oc=5",
-   "source": "中日新聞Web",
-   "at": "2026-12-04T21:21+09:00"
-  },
-  {
-   "title": "大阪ガスに不正アクセス、「マイ大阪ガス」など家庭・業務向けの9サービスを停止 (ビジネス＋IT)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb2p6SUxnZEJsbmJVYm5Dai1HQ2ZXaTFvNVU0WEhvWnE5b082cFd6S1dWRnZFRTFqYXk3Zkt6dTN5a0lJaTNYQV9JZFlPX1B3WmcyTFNOTzRmc2hEX0FVN3FFWF94eDhvYWx3M2d1R1ZGeGVZTGpuek9WclRjb0VYT29KTGh0NWVvLU5fSTZ3?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-04T21:10+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [
   {
-   "title": "「大量の火の粉も…」 大阪・藤井寺の大規模火災 約3時間後に鎮圧、けが人情報なし",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50MFJyZ3RQaERDRjVVOW8xcGxQQmJ3N19RZGR0WjNScEViN1N0TGZJWGYyVEhxcVRTZFhuSFkxdzVMdWxhcE1HNFNrQUlOMVNGaEw5SWtOZDZlODlYei1WWE9wcG5JeVp1QWZOYjl1UkpaU1ItRnc?oc=5",
-   "source": "産経ニュース",
-   "at": "2026-12-04T20:23+09:00"
+   "title": "「大量の火の粉も…」 大阪・藤井寺の大規模火災 約3時間後に鎮圧、けが人情報なし (産経新聞)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcjJxYUJBbGRkUVJfZ2pLQXVVckxPX0VraTgtTEkwek5BeGpLTEJHMDVzcEFRX1dMTlBfekdmTXotY0x3T3FkTXBmcGVzV01KT3pDNzFMaUg0ZGhGWmFHeDhEeWRoYUJlQWxTeWRmY2FHa0ZRYktJNUxmdk5lZHhsWl9rN011WS03VVkxemxR?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-04T20:24+09:00"
   },
   {
    "title": "【中継】大阪・藤井寺市の火事 逃げ遅れやけが人は確認されず 住宅街での大規模火災 現在も消火活動 近くには古墳も",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44by1vbVZwVW9sczdXOEZzTExPSVMxVkFZSEloQ3RLc2t6aXI1dFlsRWpuNjlsNWdUUGtJaFhwdFoxV3JMYWl2WWJnTkVHU18zcTI4QVZJaGtLN3dZLXBBcTNpbXcwckFOZzdHdThYY3c0OEJya2dXc1RsODJYMXM?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-04T19:37+09:00"
+  },
+  {
+   "title": "大阪・藤井寺市の住宅街で火災　周囲の建物に延焼し住民に避難呼びかけ　消防車10台出動し消火活動中",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWmZqZ09VRF9RbUwwS0J3U0t1aEJfOGdLcVpmMlRpQzVGSXdRM04wYjNfM3Rib1dtREI0VzZjVVZGMzNBSEc0T1JfbzZvd2l1dVdXdVJ4Um9YeVNNOFpaSUphb1czS3ZuSGRNM3RrOXRiS2hfa1BlREpXQzJibFE3S9IBgAFBVV95cUxPWmZqZ09VRF9RbUwwS0J3U0t1aEJfOGdLcVpmMlRpQzVGSXdRM04wYjNfM3Rib1dtREI0VzZjVVZGMzNBSEc0T1JfbzZvd2l1dVdXdVJ4Um9YeVNNOFpaSUphb1czS3ZuSGRNM3RrOXRiS2hfa1BlREpXQzJibFE3Sw?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-04T18:43+09:00"
   },
   {
    "title": "大阪・藤井寺の住宅密集地で大規模火災、消防車15台が出動",
@@ -468,12 +467,19 @@
   },
   {
    "title": "【速報】住宅密集地で大規模火災 集合住宅など複数の建物が燃える 消火活動続く 大阪・藤井寺市",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBscGhoQVl0QTgtMnE4azhFOWpPUmVIWExqZ3p0NGIzaFB6NTFwUzFndXNvaUQ4cTY3bG5QQTJBMm56WUFkVm5IM2JQR192cE1lVmZRWFJwUzF6aTA4VFYtMTBR?oc=5",
-   "source": "朝日放送",
-   "at": "2026-12-04T17:04+09:00"
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40ZUFmVVgzZnBfV21lRmo1ZFFVdld0Tm1yeHR2Q1hzb1BCY3FZaW5VaXRCeWVtMC1zMHp3N1RPcFlqa0NlN2kxN25HSXlCR21WU1FpeF80NEs4Y3hKN3lVbGlmRGhQR3NnekFGazBSX29SeUxqQUJwczlodXVhR3M?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-04T16:42+09:00"
   }
  ],
  "world": [
+  {
+   "title": "まるで闇バイト「放火の報酬80万円」 \"ロシア発注\"の破壊工作が欧州で増加",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qSVZjVUMzSGpmSWVqUmRkNUpkck5tZ01qZng0VFNFSVQxOGhYWEtJQllFcDZXWmh5Nkh0NHczR3VYYTFVN2xHT3ZCLVBSYVo0aFFfc3MtZ0phUVJNa21LelkzbmwzaUJtdDJObjhlUW1MN09OWWpUZlNB?oc=5",
+   "source": "テレ朝NEWS",
+   "at": "2026-12-05T01:22+09:00",
+   "topic": "欧州・NATO"
+  },
   {
    "title": "核施設5人死亡 ロシア「自然に爆発」発表 ウクライナは重要施設攻撃主張 関連不明",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMDdwbGVfREY4cjUyek82OV9SYTl6eEh3aWk2dUxVd1BIWXk2VC1qRE9mSW1WZ29FdVY0X29WTVRGNUNFT3otVjc4NVM0QkFLZTFEU1c1NHZKNnNVQ3g1NXBLVTh1c1J5N3pjdjI4UmJwVWZUUDViOW9aRllQeklnU0s1bC1JWDdNdHYwR180V00tcmsxaWxEa0RqeVRkZWQydHB4VkdHaVRERXdkbVNfeXM4eXU?oc=5",
@@ -482,18 +488,25 @@
    "topic": "ロシア"
   },
   {
+   "title": "ロシア核研究施設で5人死亡、火薬が自然発火・爆発（ロイター）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rVVNyUXEtSV9wUGZvb0o2WXlEREFOUWJEbUhrRUhUMnRrZWhCYVZHZnFtZGYxendZSU5sakROQnNfUWhrYndPd3ZBWUpCdmpkUFZNNEJIZzhTWm1TamM3X1B6bHpaUXBueW1QTC1BRU1hVXFNNmtsdGFWMWpvaU0?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-05T00:58+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "韓国軍「北朝鮮原潜、外形上は建造仕上げ段階」",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNlpSX0dNZ3VISmRUX1VETklxZHdsLTYwMEt1MHhKZ1dTR09PY1JqMzh3Q3cxWWhfWThuLUxjX0JMNkF5dVVNNllobWx2YnVmTzFKNjRPRmxPM0htWTdWZlhCeDRDT2NLNllSUTY3WmIxNWpTbTZhaV9EeDRaTC1PV2tua1JLSHU5Nl9tWUJB?oc=5",
+   "source": "조선일보",
+   "at": "2026-12-05T00:37+09:00",
+   "topic": "北朝鮮"
+  },
+  {
    "title": "ウクライナ、ロシア最大級の爆薬工場や軍需関連施設攻撃＝ゼレンスキー氏",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmJJWlBpOTg0cjdGRXdkckxOUTMzY0VQRzNPc1N0YUdKQTEwTTlMNHY2MWtORjk1YXVjNjdjcHQ4RXFrMU9fQVVrbVhNbk44RW9uMDQzbDVKanFXVTZrLXpQZElFTlRKbWtnajBiN3cwanoxaW9qVDN1TmkxYWdpajcxMkhKUQ?oc=5",
    "source": "Reuters",
    "at": "2026-12-04T23:56+09:00",
    "topic": "ロシア"
-  },
-  {
-   "title": "【コラム】「北朝鮮の核は防御用」とは…金正恩氏の胸中を見たのか",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORGE5cGRkeUpMWXBna1VKSzhYenNjSkxZdHBxaTNKSjl1aWRiTU1zbmMtdnJCR1dNN0xJUW5qOGR2VEloRU1uNExMNkJkS3Z4cHM4bW5YN0RON0U3bXhTdmtfSTUwQmFKbjVGYlVvNVh6dkhWLXgzTFBNS1BkQVRmTA?oc=5",
-   "source": "조선일보",
-   "at": "2026-12-04T23:55+09:00",
-   "topic": "北朝鮮"
   },
   {
    "title": "ロシア艦艇が尖閣付近航行 ヘリ離陸も、防衛省公表",
@@ -517,10 +530,10 @@
    "topic": "ロシア"
   },
   {
-   "title": "【速報】トランプ氏、中国・北朝鮮首脳との会談について問われ「会うことになる」",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiZXdCQnhWdlhnNDZ2VUNxMmVCcEFXc01ycWtqQWVtRjBtVjRhbWZmV3BlcWljSnk3Y1lPVlZpb1Z4TjZ6TFVXWG4wV0h0U1E?oc=5",
-   "source": "매일경제",
-   "at": "2026-12-04T22:55+09:00",
+   "title": "北朝鮮の仮想通貨窃取疑惑に関するニュースを伝えるテレビ画面＝4日、韓国・ソウル（ロイター＝共同） - 【北朝鮮サイバー攻撃】英才教育でハッカー量産 AI駆使、核開発資金に - 写真・画像(1/2)",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95alpLSDhrMjRxak53UFJndWZYWm5TNUlkNm1HdDM4Y2lHLVR6TENKTmM1M1lBR0g4QWdKMVlUeGE1TmpvRWxDSDhfN3hVQi1EUVdrMmJhZw?oc=5",
+   "source": "西日本新聞me",
+   "at": "2026-12-04T22:07+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -535,7 +548,7 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wMUJPbWRXamdyQnJnSmphdVFSYTVTQ2RFdHFJZFM1dnlZNlFCM2VLa1hISGU0VXBkZkx0WTZTUUhLS29QTG01cm1vVF9BLXVidzFqcXFHQjNsYXlDZFQ0MHpsOElOMnFONWlQS2pPOEZxZmpDR3Z3d0xDSUZIRHM?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-04T21:48+09:00",
-   "topic": "ロシア"
+   "topic": "欧州・NATO"
   },
   {
    "title": "放火1件で報酬80万円 欧州に広がるロシア発の破壊工作 (2026年12月4日掲載)",
@@ -546,7 +559,7 @@
   },
   {
    "title": "中国はなぜ北朝鮮を核保有国と認めないのか―仏メディア",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU3dzUHA2dWhqZ2w1aC0xaDJUb210MnNFdUpoc2JGUlpRNmJBbWVMR1FhRmNkN3FHb3JnaXhDVExjZEJkUDVwVTE4bF9RVmEwZTBUbTZmaFc1bl9TMkptMDRwNFhURnpKT3RlblNUdUJBNnFVdXJMX2FBVE9QYzFMdDlQSnM1ZW_SAYwBQVVfeXFMTVZNN3I5eVZsWGE2LUYxQjdnNGxMem8wSXV1WkpkbnBrODlzR1VqR2FLSHYwTmJDZlRITFJFTWh5MWlCV1IwMlphZVJ6ZmlqbDctZ1RhWnp0Zk1DQWw4X1NtV0NOc1pDYUtQdzRzeEw5WFlHSDUtQlVFcXh0amFZRnlISGJaMC1MbnoyVTg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVk03cjl5VmxYYTYtRjFCN2c0bEx6bzBJdXVaSmRucGs4OXNHVWpHYUtIdjBOYkNmVEhMUkVNaHkxaUJXUjAyWmFlUnpmaWpsNy1nVGFaenRmTUNBbDhfU21XQ05zWkNhS1B3NHN4TDlYWUdINS1CVUVxeHRqYVlGeUhIYlowLUxuejJVONIBjAFBVV95cUxNVk03cjl5VmxYYTYtRjFCN2c0bEx6bzBJdXVaSmRucGs4OXNHVWpHYUtIdjBOYkNmVEhMUkVNaHkxaUJXUjAyWmFlUnpmaWpsNy1nVGFaenRmTUNBbDhfU21XQ05zWkNhS1B3NHN4TDlYWUdINS1CVUVxeHRqYVlGeUhIYlowLUxuejJVOA?oc=5",
    "source": "ｄメニューニュース",
    "at": "2026-12-04T21:00+09:00",
    "topic": "北朝鮮"
@@ -599,20 +612,6 @@
    "source": "ライブドアニュース",
    "at": "2026-12-04T17:00+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "「放火の報酬80万円」まるで闇バイト “ロシア発注” のハイブリッド攻撃 欧州で増加（テレビ朝日系（ANN））",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9falliYjdycU9iMExxc183YXlWUDlkdlFhTmwtUDZ1QUUtSzI5anZhaEhfZlFYakduc1lLdU1sU2hiQ3pKZHZvQlZKLTREbjBkcEpBcmZGUk1NckF2Wm5DY3ZaMXNsVnhPOTJ0SmNyaXlSdWlWY3ItWHk0WlM1ZWc?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-04T16:28+09:00",
-   "topic": "欧州・NATO"
-  },
-  {
-   "title": "米とイラン、覚書締結後初協議へ 米軍は「ホルムズ再封鎖」を否定",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BRzZzVUI0cXpUcDEyQjBwb21hU1BUcTdYY3h2TElTVHhtczI1ckZDSHJRMzhnUGE2YVQ0UlFiMTFJa3hRUW83V3A1UjE5Smk1SnF1eEJENDZ1Tkk?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-04T15:33+09:00",
-   "topic": "イラン・アメリカ"
   }
  ],
  "status": {
@@ -623,9 +622,9 @@
    ]
   },
   "japan": {
-   "level": "yellow",
+   "level": "green",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 ７００キロ飛行、日本ＥＥＺ外に）"
+    "大きな地震やミサイルの報道なし"
    ]
   },
   "world": {
@@ -633,7 +632,8 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」「封鎖」3件",
     "中国・台湾：「攻撃」「爆撃」2件",
-    "ロシア：「攻撃」4件",
+    "北朝鮮：「攻撃」1件",
+    "ロシア：「攻撃」3件",
     "欧州・NATO：「攻撃」「破壊工作」4件"
    ],
    "items": [
@@ -650,10 +650,10 @@
      "at": "2026-12-04T13:30+09:00"
     },
     {
-     "title": "核施設5人死亡 ロシア「自然に爆発」発表 ウクライナは重要施設攻撃主張 関連不明",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMDdwbGVfREY4cjUyek82OV9SYTl6eEh3aWk2dUxVd1BIWXk2VC1qRE9mSW1WZ29FdVY0X29WTVRGNUNFT3otVjc4NVM0QkFLZTFEU1c1NHZKNnNVQ3g1NXBLVTh1c1J5N3pjdjI4UmJwVWZUUDViOW9aRllQeklnU0s1bC1JWDdNdHYwR180V00tcmsxaWxEa0RqeVRkZWQydHB4VkdHaVRERXdkbVNfeXM4eXU?oc=5",
-     "source": "ABEMA",
-     "at": "2026-12-05T01:07+09:00"
+     "title": "北朝鮮の仮想通貨窃取疑惑に関するニュースを伝えるテレビ画面＝4日、韓国・ソウル（ロイター＝共同） - 【北朝鮮サイバー攻撃】英才教育でハッカー量産 AI駆使、核開発資金に - 写真・画像(1/2)",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95alpLSDhrMjRxak53UFJndWZYWm5TNUlkNm1HdDM4Y2lHLVR6TENKTmM1M1lBR0g4QWdKMVlUeGE1TmpvRWxDSDhfN3hVQi1EUVdrMmJhZw?oc=5",
+     "source": "西日本新聞me",
+     "at": "2026-12-04T22:07+09:00"
     }
    ]
   }
