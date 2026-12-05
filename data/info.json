@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:45+09:00",
+ "updated": "2026-12-06T07:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -229,7 +229,7 @@
     },
     {
      "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yVndibFBoUXc2Tzh2eGJVTWNTYTZRZ2hEbkFJOXE2OHlMamVLSUtXRzJtNjBlY0tzVTJBdFNZZWs0OWRNMlVGaWFudHhYcFlQUFZyUUdOSXJXM1NJV0lHMTNWRVpsa21PYnNN?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fSTB0Zld5MmVObGNoSzN3WnAzcXNOQXZCaHM1MUhxdUxWUFhUOVhJVjQzWEdkbWFRZk92c1IwTjdMSDlxeHVJQnJMV0Mxa1dKQ2QxV3FVVGVSY0owSG52LWhfSQ?oc=5",
      "source": "山陽新聞",
      "at": "2026-12-05T07:18+09:00"
     }
@@ -239,6 +239,12 @@
    "key": "russia",
    "label": "ロシア",
    "items": [
+    {
+     "title": "イギリス対外情報機関の長官“ロシア軍の死者数 60万人以上”",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEU2dlN0N6OVNVbWw0RG1XQXFQdHFkb3o2Q0c2YThiN3dzdTlUaXpmMHQyZlZhd1RETm1RTWNCR2hUR3Z0cXNlTlZLR3hhTzRFRFVnOUJ4c0tqSm5uSldZ?oc=5",
+     "source": "NHKニュース",
+     "at": "2026-12-06T06:45+09:00"
+    },
     {
      "title": "ウクライナ公共放送が被害 ロシア軍攻撃、建物損傷",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uSWJfWkZPN2VHNmpfQ0pyRWZKYldpWTRJZkRDOTl6Vm1VSnljeVJuem5RUkY5eXhtcENocndCbmhLRkJOOC1BVVNXRkdMdWJnQ0xyTzd0MGZ5d3Ji?oc=5",
@@ -268,12 +274,6 @@
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wZ0gzV0NORW9GTDhTU25vVk9YY3FCZmNqSURtQk05WmtTd1RJRTgwX1VrTzl4a2FjYUNlTnRwUk5RUWp4TkZucWt4bHZGQXZCbU80TlU0UVdYZ2g4SllJdHFoTzcxZmlKcTJrX0daSkw4Tzhjb3JsQWRmMkg?oc=5",
      "source": "TBS NEWS DIG",
      "at": "2026-12-05T23:24+09:00"
-    },
-    {
-     "title": "ロシアが実効支配するウクライナ東部ルハンスク州で戦闘訓練をするロシア軍の兵士ら＝1日（タス＝共同） - ロシア兵の死者60万人超か ウクライナ侵攻で、英推計 - 写真・画像(2/2)",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3b1RwaDk5NXBXQ3RHVkxMZFFVd1RleW1OUXM3TDM5REViNDUyNEM4MXBkSHVqU2ZxWHNhRzlaU3g1OUstY1NJUGlsbHlqd01zVU1jTjdHYw?oc=5",
-     "source": "西日本新聞me",
-     "at": "2026-12-05T23:01+09:00"
     }
    ]
   },
@@ -362,7 +362,7 @@
  "japan": [
   {
    "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yVndibFBoUXc2Tzh2eGJVTWNTYTZRZ2hEbkFJOXE2OHlMamVLSUtXRzJtNjBlY0tzVTJBdFNZZWs0OWRNMlVGaWFudHhYcFlQUFZyUUdOSXJXM1NJV0lHMTNWRVpsa21PYnNN?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fSTB0Zld5MmVObGNoSzN3WnAzcXNOQXZCaHM1MUhxdUxWUFhUOVhJVjQzWEdkbWFRZk92c1IwTjdMSDlxeHVJQnJMV0Mxa1dKQ2QxV3FVVGVSY0owSG52LWhfSQ?oc=5",
    "source": "山陽新聞",
    "at": "2026-12-05T07:18+09:00"
   }
@@ -384,6 +384,12 @@
    "title": "【ポケモンチャンピオンズ】不具合・バグ報告掲示板",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xYWpxRkc1NUh2dXlacGs4MXFfX3dtNWhUOEh1MURKc1VkUWZreE5YN1FGSUhSOGo2Z3dEUjdkaWJzRkhVblBPajUzZjVKMnhzY0dCRGpvTWU?oc=5",
    "source": "AppMedia",
+   "at": "2026-12-06T01:01+09:00"
+  },
+  {
+   "title": "日本テレビ・水卜麻美アナ、マイクロソフトのシステム障害伝える",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDVTU0b29yaEhETVhoREhSbmRCN0YwWGhPYzd4MmwzeEh2SktRbTRrSWhCWHlWYWtBT0xKbnpYOTlwRnZYM1BmN2F1VGRMQWxFeTVBQ1VBVzhyZzNCRlE?oc=5",
+   "source": "山陽新聞",
    "at": "2026-12-06T01:01+09:00"
   },
   {
@@ -451,12 +457,6 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GbTl5N1FGeS03SWFDTF8tUVEwU0wtNDVxVndIcDJzcVE4Vm9SME02eDVtbER6LU5LV3lQRGc0SklmS3I3RjBJVW9wSFA0RFFxQk8ydk5nNG1QSnM?oc=5",
    "source": "山陰中央新報デジタル",
    "at": "2026-12-06T04:00+09:00"
-  },
-  {
-   "title": "109シネマズ 8・9日全休館 不正アクセス受け",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NcHFwanlwRy0wR3dJNmhHcE1RNF8yY3FMZERNQzRSb3NTTVZ1Tmlnd2dGMkFlNk1vOVJfQkpOcEhFenF5aXM2b1lCVW1scm56RlBvdFlMbC1wZkNTaXc?oc=5",
-   "source": "沖縄タイムス社",
-   "at": "2026-12-06T03:57+09:00"
   }
  ],
  "tokyo": [],
@@ -481,6 +481,13 @@
   }
  ],
  "world": [
+  {
+   "title": "イギリス対外情報機関の長官“ロシア軍の死者数 60万人以上”",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEU2dlN0N6OVNVbWw0RG1XQXFQdHFkb3o2Q0c2YThiN3dzdTlUaXpmMHQyZlZhd1RETm1RTWNCR2hUR3Z0cXNlTlZLR3hhTzRFRFVnOUJ4c0tqSm5uSldZ?oc=5",
+   "source": "NHKニュース",
+   "at": "2026-12-06T06:45+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "北朝鮮最新写真＞中国が制裁違反の車両輸出 現場撮った！（2）BYDやトヨタ車も 「平壌や咸興など大都市へ運ばれる」（11枚）（アジアプレス・ネットワーク）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RUVpxZWpoaGpZWm1xZTMtSzc3ejVqTTc1N3ZmNjJQbWgzSWU3a3VGMkE0UWZjZl9vcDZ1ak5rWmJYaXJzelU2WXNoTnNFR0k5YVVvSllaRkkzejFSbEk0Mk9BR0k3eFNjdm4tcXNRa1MzOUJKaFV3ZTZTc2hsVVU?oc=5",
@@ -566,13 +573,6 @@
    "topic": "欧州・NATO"
   },
   {
-   "title": "ロシアが実効支配するウクライナ東部ルハンスク州で戦闘訓練をするロシア軍の兵士ら＝1日（タス＝共同） - ロシア兵の死者60万人超か ウクライナ侵攻で、英推計 - 写真・画像(2/2)",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3b1RwaDk5NXBXQ3RHVkxMZFFVd1RleW1OUXM3TDM5REViNDUyNEM4MXBkSHVqU2ZxWHNhRzlaU3g1OUstY1NJUGlsbHlqd01zVU1jTjdHYw?oc=5",
-   "source": "西日本新聞me",
-   "at": "2026-12-05T23:01+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "米軍Ｆ１６戦闘機の墜落、イラン軍報道官「別のＦ１６による誤射」と発表…情報が錯綜",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91bUY1blgydlEyVl9wRzVRS01DXy1ucXVrQmgxOG1LYWJ6TU9UQWR2Z1VlWV9kdnFBZjJoX0lPbWlJMjNFb1VualVieWNHUDJwdDN2UlhLVDNNZUE5VzJ2b0p3?oc=5",
    "source": "読売新聞",
@@ -627,7 +627,7 @@
    "level": "yellow",
    "reasons": [
     "「【独自】大阪・藤井寺市で大規模火災 長屋が全焼 発生直後の映像入手 (テレビ朝日」",
-    "「マイクロソフトでシステム障害 佐賀県庁や西部ガス、西鉄にも影響 | TBS NE」"
+    "「日本テレビ・水卜麻美アナ、マイクロソフトのシステム障害伝える」"
    ]
   },
   "japan": {
@@ -641,7 +641,7 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」2件",
     "北朝鮮：「攻撃」「ミサイル」3件",
-    "ロシア：「攻撃」「侵攻」4件",
+    "ロシア：「攻撃」「侵攻」3件",
     "欧州・NATO：「攻撃」「爆破予告」2件"
    ],
    "items": [
