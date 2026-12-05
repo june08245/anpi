@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:00+09:00",
+ "updated": "2026-12-06T08:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -27,6 +27,16 @@
   "reported": "2026-12-05T19:46:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-06T08:08:00+09:00",
+   "place": "熊本県熊本地方",
+   "mag": "3.4",
+   "maxi": "2",
+   "maxiRank": 2,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-06T05:28:00+09:00",
    "place": "奄美大島北東沖",
@@ -96,16 +106,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-03T18:59:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "mag": "2.5",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -114,10 +114,16 @@
    "label": "イラン・アメリカ",
    "items": [
     {
+     "title": "元CIA職員が語るイラン、アルカイダ、アメリカの対テロ戦争｜Tracy Walder｜FO597 Raj Shamani",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kRkFDcjJhd29zOWk0ZG4weEpsRnZjblh5Z0xxdHc5aUZIVFV1MHRRU2owVUVsT0xJLUh0RTRWdlltVXI3anlvLUNmNm9oZi1zLUpzajA1WUlnWW1Temc?oc=5",
+     "source": "BigGo ファイナンス",
+     "at": "2026-12-06T06:37+09:00"
+    },
+    {
      "title": "イランのハタム・アル・アンビヤ中央司令部、米軍F-16戦闘機が味方機の「誤射」で墜落と発表",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qSE5WWUhnRnU0bFQ2N3dGYmg0ZjFTYXl5RmtjX18zQ3pNeHgxVGIxaFVqZm1GTlZ1TU1JYjVxMUdVVDhXenNPdVd3SzczQVMyU0hSUUt0NHhPN2JGMF9Z?oc=5",
-     "source": "ライブドアニュース",
-     "at": "2026-12-06T05:00+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfaHlSUDNVc1AxbVRWVm1rLUF2UjVpYVN2NTFvckZxTW5ZVEFwY1RfWDRiUzRQX0hWOE81RkRHcVlaWndZZjJmWEhUMzJlMDdaQzdYNW12MHdDdkpYbEE?oc=5",
+     "source": "Record China",
+     "at": "2026-12-06T06:25+09:00"
     },
     {
      "title": "米軍Ｆ１６戦闘機墜落 ホルムズ付近、操縦士無事 イラン撃墜否定",
@@ -142,12 +148,6 @@
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91bUY1blgydlEyVl9wRzVRS01DXy1ucXVrQmgxOG1LYWJ6TU9UQWR2Z1VlWV9kdnFBZjJoX0lPbWlJMjNFb1VualVieWNHUDJwdDN2UlhLVDNNZUE5VzJ2b0p3?oc=5",
      "source": "読売新聞",
      "at": "2026-12-05T20:36+09:00"
-    },
-    {
-     "title": "イラン軍は、ホルムズ海峡付近で墜落したアメリカ軍機が、別のアメリカ軍機に誤って撃墜された可能性があると主張している",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeDFOczdySEg0U0tlNnphemZpWFY3b2VyLTNBWXVoZWJfTWs3OEpxN1BncFJSeDgwcms1aXQ2QjBZV0tSTExBWHhZN3YybVh5QU9fNlM0Yk9jaXNEa3NiZmlaVEZqNkJYR05acmswRXRSdUp6cXgxU2NFYXBDTXBCVURNMlJHa243bkNBSlFhN29IRllGVU15SDFCclZoaV9xQUFET0w1Umh1ci1hZkpN?oc=5",
-     "source": "Informat.ro",
-     "at": "2026-12-05T20:17+09:00"
     }
    ]
   },
@@ -162,16 +162,22 @@
      "at": "2026-12-05T08:56+09:00"
     },
     {
-     "title": "まるでSF映画の世界…中国が「人型ロボット兵士」を公開、新型攻撃ドローンも登場（ニューズウィーク日本版）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Na2kwWnBIaF9LUS1SQlpvUGljUGlxemRZUTNER2Rha3h0eU9jTlFNOTdhc01uT1NhNjQ1eWZkb0NYd2d0dnkyU3kwa3ZUcDExMUVQU0xlTnBNTjlvYlYwSWgzQzdaNGhnclliNWpJRmc1MUFDRms1VjcyV20zZGs?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-04T19:50+09:00"
+     "title": "まるでSF映画の世界…中国が「人型ロボット兵士」を公開、新型攻撃ドローンも登場 | ニューズウィーク日本版 オフィシャルサイト",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UbUZJMms1QkNnT0dZcGhsSjYxaW9jRjhla0dWb21CQVppSkJzLXNGVVdrTU8yMUxXS0RyZUVXdGlUUk1ja3M5aEpvaTRFeXV2MmY3SmM4THQwc1hPXzRR?oc=5",
+     "source": "ニューズウィーク日本版",
+     "at": "2026-12-04T23:19+09:00"
     },
     {
      "title": "エヌビディアAI半導体、中国経由でイラン軍事利用か",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQWVseVBwRVhmM1hNTTJkTFZUVkhDd1d0T3pzM1o5UFdMSC03Z0NPNUVRWUh1ZWxEMjZqNkhTM0ZVd0JNdFYtQ1hpcmlXRENJZDh2TzRfbDRwWDJwdC1wLVlYS3FZLXdlejlfMVpIeFNGOU45MFlKUlV6aV9JNkZ6eQ?oc=5",
      "source": "조선일보",
      "at": "2026-12-04T13:54+09:00"
+    },
+    {
+     "title": "中国爆撃機が日本から約150キロに接近、自衛隊機がスクランブル 中国外務省、日本に「権益侵害」停止を要求",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FRHU3NkZmVXJlc2h6bXk3UTdWQ3ZrU2ZmYU5IZVVRTUh3ZGxJMGlESGRHNGZ3dFVtUm45MHdmMjNVSjhWc0w2cHkxZEMtd0ZnOU9GZ0c4ajlGWGQtS0Y1LWpWUUdTV0xQLXZZYVRaRU5SSklROTE3cWxDY1Nidw?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-04T13:42+09:00"
     },
     {
      "title": "中国軍偵察／攻撃型無人機1機が与那国島と台湾の間を飛行（12月3日、TB-001）",
@@ -184,12 +190,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12VFRBNldXMm1PZWp2cTNKZHhzVi1xZjhSMHdGTU1tQ0pnRUZzRUxRRlhPbG9nb1FHU05sWFUtYm5jbzF3ZGgxclFQcXl4b0wyTlVHeTJselRVeUVX?oc=5",
      "source": "Rti 中央廣播電臺",
      "at": "2026-12-04T13:11+09:00"
-    },
-    {
-     "title": "中国軍はなぜ日本を名指ししたのか 東シナ海で異例のパトロール発表 #エキスパートトピ(高橋浩祐)へのコメント",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONHpXVFQ2Vzk4NUxSLWlfSzBvSFBWaXBBQURWM1gzMExObXRaSEpkbWtGWkdSZExuaDRkS3NXY2U2a2FHbmtvcXpmWDFtYnJvd25KUHF0eTh2YzE1LWtiY2JoVWR4YWpad2RaVkRjSnNLYnB0TklsUmluOWNiU2pDMWJYUnljcFBNNTRPbjRn?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-04T12:06+09:00"
     }
    ]
   },
@@ -210,12 +210,6 @@
      "at": "2026-12-06T05:52+09:00"
     },
     {
-     "title": "＜北朝鮮最新写真＞中国が制裁違反の車両輸出 現場撮った！（１）夜間に乗用車やトラック約75台がずらり 隠蔽目的か 長白―恵山で（8枚）",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13a0hqTG9HN01IRGc3aTR3ZmV4RG1mUXBFTDJtNVZ5S2U1T1dYTlI5ZFpuUmp4X2RLS3hQbk9RNm5VMHVtbzJwQmJrNUtCSGV0cEtvR0FlX08yNlNIaVVIOE4yQnRhWXNCQi1keFdsWQ?oc=5",
-     "source": "アジアプレス・インターナショナル",
-     "at": "2026-12-05T16:40+09:00"
-    },
-    {
      "title": "北朝鮮、相次ぎ弾道弾を発射 韓国の極超音速弾成功に対抗か",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NalBJcE5VYndYQ0pUdEkza1lMcl9FcXRIRHd1V3NOQW5xZ2RzbkFqQjJJc21OMGhmXzRaVUh5dDFVeUhMVmhXS1JXSUtlWFFnWFRmNFN3RS00elRvRWxXdDhjQkdncVpIZDBQeGtXNA?oc=5",
      "source": "山陽新聞",
@@ -232,6 +226,12 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV2tmd2VxUEJ0YldadG9mb2VCeVdtaUVLTzdvZ2JhVVRUOUQ5bXNoR2x6Y2c0Z1c2cmV5OHRwV2xYWnBNR2hTMnZfT3ZDVXA2RktWbU95dm5sbTBUQkZFQlBaeTJWMUtMbnV0dE5PMW5jUWV4UUdVcUtSVUhCZlpvUy1zZjE1Zkhr?oc=5",
      "source": "山陽新聞",
      "at": "2026-12-05T08:25+09:00"
+    },
+    {
+     "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yVndibFBoUXc2Tzh2eGJVTWNTYTZRZ2hEbkFJOXE2OHlMamVLSUtXRzJtNjBlY0tzVTJBdFNZZWs0OWRNMlVGaWFudHhYcFlQUFZyUUdOSXJXM1NJV0lHMTNWRVpsa21PYnNN?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-05T07:18+09:00"
     }
    ]
   },
@@ -322,6 +322,12 @@
  ],
  "nankai": [
   {
+   "title": "南海トラフ県内学校日誌に記録 報道管制、新聞は「被害僅少」 隠された地震実態伝え 識者「重要な意義持つ史料」 発生８０年超経過、切迫性高く 県内「震度５強」も",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tQ01wTm9iOGlCVFo0T2Fnb1pYUHVpYWVRWmZfbTFvaWxBancxYUZ5Qnl0XzNZWUhIMDBybG1ubHd2a1dyVl95d0RXSGpLd3AxdDBka3BYd1ctZEhna3c?oc=5",
+   "source": "福井新聞社",
+   "at": "2026-12-06T05:00+09:00"
+  },
+  {
    "title": "「メカニズムが異なる…」愛知県東部震源の地震と「南海トラフ地震」の関連を専門家が指摘…その上で「巨大地震に備えが必要」 | TBS NEWS DIG",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lNkVvbTAzMlZjejRmSmlqbnQ1bEo0ZGRmOEl3NFVTTTUyZFRuajFkNWpydnFkZzU2WnU5QVp1TGZOVmQzMWdDZmFkS0U2M29GcF9lc0ZJLUJtTTRH?oc=5",
    "source": "TBS NEWS DIG",
@@ -350,12 +356,6 @@
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSkdXdGtnZ1ZfZlBoWmRqSU8wWG5nWFRJSmU4NkJwZmxSV08xZnM1SzRSVU43aHBRRTB5WEpGRlB5XzRYeXpqbkRCVjV5SWtLQzR1WFgwQWJGN2V0enllRFU3Z0U0N2YzOUxuSS1wSndtMlhBbWtxY1hDVXd6a2VNQ1ZJaWhSWFQ0LWRYMzNZTXJaQ293akVRNFpiSV9WX1ZKX25XM2NxTlMwbFFJZkRMNjNkVXFRSjVNUkNBV0F2Nm5uazVhZk5KVDZHMy0yZWFDRkF6S3ZBblN5NUgwVk9JSjFteVU3cENDWVViRVJIYTVzSFA3OGc?oc=5",
    "source": "TBS NEWS DIG",
    "at": "2026-12-05T18:30+09:00"
-  },
-  {
-   "title": "プレスリリース：南海トラフ地震、愛知県の最大死者想定は2万7,000人。「防災を知識から行動へ」創業119年の専門商社が実践型防災教育を発信（PR TIMES）",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZZ2txLWQwLXRwNm5JRjFxNkJoVWE3cmhkcGxqVkZZTU0tRm95ZUdoT1o3WURPZUJsblNhX1NqV2o4RHFUci1hN1R4dWNlN0psWUt2ZmVFV3RNeGNzYkxxOVhkNUVrazRG?oc=5",
-   "source": "毎日新聞",
-   "at": "2026-12-05T16:52+09:00"
   }
  ],
  "outage": [],
@@ -377,12 +377,6 @@
    "title": "【ポケモンチャンピオンズ】不具合・バグ報告掲示板",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xYWpxRkc1NUh2dXlacGs4MXFfX3dtNWhUOEh1MURKc1VkUWZreE5YN1FGSUhSOGo2Z3dEUjdkaWJzRkhVblBPajUzZjVKMnhzY0dCRGpvTWU?oc=5",
    "source": "AppMedia",
-   "at": "2026-12-06T01:01+09:00"
-  },
-  {
-   "title": "日本テレビ・水卜麻美アナ、マイクロソフトのシステム障害伝える",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDVTU0b29yaEhETVhoREhSbmRCN0YwWGhPYzd4MmwzeEh2SktRbTRrSWhCWHlWYWtBT0xKbnpYOTlwRnZYM1BmN2F1VGRMQWxFeTVBQ1VBVzhyZzNCRlE?oc=5",
-   "source": "山陽新聞",
    "at": "2026-12-06T01:01+09:00"
   },
   {
@@ -408,12 +402,6 @@
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jNmZqaWExTmozc3NQeFQ0SHBPbWxtQXZnclBJWHZvUTBSVnRtZzBJMWJZUDBtUElwU1VIZU1YbzNRaXpWbW9rRHA4NjF2Rjc4MUVV?oc=5",
    "source": "クーリエ・ジャポン",
    "at": "2026-12-06T06:50+09:00"
-  },
-  {
-   "title": "ミンカブに不正アクセス、個人情報漏洩15万件超と判明―金融機関連携情報は当初の19,000件から48,867件に拡大 1枚目の写真・画像",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSZXRPdi1VUEE3ZUNYUWc5aTdZeUdtbVE2eGZDTm12VDFqeG1kZEZ6M1lZRFlGZDl4SWhRTEcyTWVaNnBRS0tUaU1BWklCOUs4Yjl1YjJjeEt4LXJHcVZTX2xITzFFcE1mR3lkN1R1bzZoN044VG1B?oc=5",
-   "source": "GameBusiness.jp",
-   "at": "2026-12-06T06:45+09:00"
   },
   {
    "title": "韓国・郵便局にサイバー攻撃…書留の差出機関も流出、配達員かたる詐欺に警戒",
@@ -450,6 +438,18 @@
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xT0UzN1k3TTZQcHJ1clB0MVFWNDgyUjRibzkxNS1GbEVHaFFwUno2LThxQl83RXhpZ09STDlEem5KV19HTFNLc0J0dFhSM3U5UnJR?oc=5",
    "source": "東京新聞",
    "at": "2026-12-06T05:00+09:00"
+  },
+  {
+   "title": "１０９シネマズ１７０万件流出か 不正アクセス 全国１９館を休館へ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lXzRCV3NGVHhHRTZSbXNWSTVzbFlFVlMyT2JIbmhwUy1SQm80R0RfYmptUkJxTTdjeTZiYldEQ05HRFVpbDJZSDlhbzZ6VXphVUFib25lVmZ3WW56QWFzaV9Kaw?oc=5",
+   "source": "読売新聞",
+   "at": "2026-12-06T05:00+09:00"
+  },
+  {
+   "title": "高松でサイバー攻撃対策講座 ＰＣ・スマホ更新重要 不審メール、開く前に確認",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMU9hZHRlS19UT1JEVDVUMGV2WWlfTUlkVXdvUDN5M2xocE1vS1R6dW5lUE14OTAzeU92OEo1c1FJREJWc0VXRFA1aDNTZ3VWaU9JMXJFNDYzTWc2aHBLMW4zWDAxZUc4a20xM2N2SmI4Ull4cWpMNlFBWWdFSFNoMXZBTmhMTXk1?oc=5",
+   "source": "四国新聞",
+   "at": "2026-12-06T04:28+09:00"
   }
  ],
  "tokyo": [],
@@ -489,18 +489,25 @@
    "topic": "ロシア"
   },
   {
+   "title": "元CIA職員が語るイラン、アルカイダ、アメリカの対テロ戦争｜Tracy Walder｜FO597 Raj Shamani",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kRkFDcjJhd29zOWk0ZG4weEpsRnZjblh5Z0xxdHc5aUZIVFV1MHRRU2owVUVsT0xJLUh0RTRWdlltVXI3anlvLUNmNm9oZi1zLUpzajA1WUlnWW1Temc?oc=5",
+   "source": "BigGo ファイナンス",
+   "at": "2026-12-06T06:37+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "イランのハタム・アル・アンビヤ中央司令部、米軍F-16戦闘機が味方機の「誤射」で墜落と発表",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfaHlSUDNVc1AxbVRWVm1rLUF2UjVpYVN2NTFvckZxTW5ZVEFwY1RfWDRiUzRQX0hWOE81RkRHcVlaWndZZjJmWEhUMzJlMDdaQzdYNW12MHdDdkpYbEE?oc=5",
+   "source": "Record China",
+   "at": "2026-12-06T06:25+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
    "title": "北朝鮮最新写真＞中国が制裁違反の車両輸出 現場撮った！（2）BYDやトヨタ車も 「平壌や咸興など大都市へ運ばれる」（11枚）（アジアプレス・ネットワーク）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RUVpxZWpoaGpZWm1xZTMtSzc3ejVqTTc1N3ZmNjJQbWgzSWU3a3VGMkE0UWZjZl9vcDZ1ak5rWmJYaXJzelU2WXNoTnNFR0k5YVVvSllaRkkzejFSbEk0Mk9BR0k3eFNjdm4tcXNRa1MzOUJKaFV3ZTZTc2hsVVU?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-06T05:52+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "イランのハタム・アル・アンビヤ中央司令部、米軍F-16戦闘機が味方機の「誤射」で墜落と発表",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qSE5WWUhnRnU0bFQ2N3dGYmg0ZjFTYXl5RmtjX18zQ3pNeHgxVGIxaFVqZm1GTlZ1TU1JYjVxMUdVVDhXenNPdVd3SzczQVMyU0hSUUt0NHhPN2JGMF9Z?oc=5",
-   "source": "ライブドアニュース",
-   "at": "2026-12-06T05:00+09:00",
-   "topic": "イラン・アメリカ"
   },
   {
    "title": "ウクライナ公共放送が被害 ロシア軍攻撃、建物損傷",
@@ -580,20 +587,6 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "イラン軍は、ホルムズ海峡付近で墜落したアメリカ軍機が、別のアメリカ軍機に誤って撃墜された可能性があると主張している",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeDFOczdySEg0U0tlNnphemZpWFY3b2VyLTNBWXVoZWJfTWs3OEpxN1BncFJSeDgwcms1aXQ2QjBZV0tSTExBWHhZN3YybVh5QU9fNlM0Yk9jaXNEa3NiZmlaVEZqNkJYR05acmswRXRSdUp6cXgxU2NFYXBDTXBCVURNMlJHa243bkNBSlFhN29IRllGVU15SDFCclZoaV9xQUFET0w1Umh1ci1hZkpN?oc=5",
-   "source": "Informat.ro",
-   "at": "2026-12-05T20:17+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "＜北朝鮮最新写真＞中国が制裁違反の車両輸出 現場撮った！（１）夜間に乗用車やトラック約75台がずらり 隠蔽目的か 長白―恵山で（8枚）",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13a0hqTG9HN01IRGc3aTR3ZmV4RG1mUXBFTDJtNVZ5S2U1T1dYTlI5ZFpuUmp4X2RLS3hQbk9RNm5VMHVtbzJwQmJrNUtCSGV0cEtvR0FlX08yNlNIaVVIOE4yQnRhWXNCQi1keFdsWQ?oc=5",
-   "source": "アジアプレス・インターナショナル",
-   "at": "2026-12-05T16:40+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "成田空港会社、中間期の旅客数が歴代３位…中国線は減少も近隣アジアや欧州線が好調",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLSjFDMjdSdTM3UnhQbGd0c3d4dDk1bjlkU0VhYkx0T3VuM3ltdU5TTlpjSzMwUTYxZUFsVkx0Q1Q2ZmlZVFpySS0zc2VLRnV3MTgzb2wyYkRxbGpDYUd3bHVIejQ?oc=5",
    "source": "読売新聞",
@@ -613,6 +606,13 @@
    "source": "Laodong.vn",
    "at": "2026-12-05T11:48+09:00",
    "topic": "欧州・NATO"
+  },
+  {
+   "title": "ロシアの潜水艦を追え…NATO演習で密着取材したイギリス空軍「P-8ポセイドン」の緊迫の任務（海外）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mVFVvSGN0cGlFM2c0bkI2VUp2SlR6NVlLbHJiOFV1MUdWOUJYNy11RkRhYmoyR0l2OEtoVUhuT0gtczBBTFV2cW5IM0pUajZYM3RwSHFnOXhFV0diZzVtX24tUTI5SmZmTVB5M0RpSzJSN0pfRWoxMUItRklrbGM?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-05T11:10+09:00",
+   "topic": "欧州・NATO"
   }
  ],
  "status": {
@@ -620,7 +620,7 @@
    "level": "yellow",
    "reasons": [
     "「【独自】大阪・藤井寺市で大規模火災 長屋が全焼 発生直後の映像入手 (テレビ朝日」",
-    "「日本テレビ・水卜麻美アナ、マイクロソフトのシステム障害伝える」"
+    "「マイクロソフトでシステム障害 佐賀県庁や西部ガス、西鉄にも影響 | TBS NE」"
    ]
   },
   "japan": {
