@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T04:30+09:00",
+ "updated": "2026-12-06T04:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -417,6 +417,12 @@
    "at": "2026-12-06T03:57+09:00"
   },
   {
+   "title": "ミンカブのアセプラで不正アクセス、15万2,924会員の情報漏えいを確認",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VSC1FNTBFRmNhYWJHYXpsNmstaXMydGhBVXhNSVNjUlRCenNwNkRsWFFJclV6NWFlYTFmNmpPSzN6VVRsQUpHSDhCNEpkYlFlSFNoVk16bUxDc00?oc=5",
+   "source": "ベンチャー・ソリューション株式会社",
+   "at": "2026-12-06T03:03+09:00"
+  },
+  {
    "title": "映画館「109シネマズ」全劇場休館へ。不正アクセスで、新規チケット販売は既に停止",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkUVhEM2FWY0Q1NGpwYm10SUVISEI0eTFzeThEREtWOW9JeC14Z00teGp6a2hvcFN6X0VkT3NWV0tvY25YSnFCY3RNaDhNVFhkWEpqT0hwRVFySWw1OXc?oc=5",
    "source": "https://kawariyuku-m",
@@ -457,21 +463,15 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2bDNfd0J3N3RvRFJ0UGhHdVNRdFpfQTNxa1JtTklGMlc3UHo5MWNuYWJHYlgyZFBLQ0szTXZPWXlQVjJPbzZiaVB3WG9EQW5pb3VvVTEyMWNVT25Y?oc=5",
    "source": "TBS NEWS DIG",
    "at": "2026-12-05T22:35+09:00"
-  },
-  {
-   "title": "サイバー攻撃、AIツール利用の痕跡相次ぎ発覚－GMO系などが調査 フォトギャラリー | TBS CROSS DIG with Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QYWhoLVRMMVF1TGhfY0J0M0VlMElyTUhCeVpHMTRnWHhPWlBvM1RMb0l0NWdZSDdFSFZHSkwxQjdrRkg0VjduVHhZeVdValhjMHpRbFZxdlNLN21YbFN4Sl9iZUJkQkI0UWM0ZVQ3ZTd5T09mcllzeG5hNGo?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-05T21:51+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [
   {
-   "title": "【独自】大阪・藤井寺市で大規模火災 長屋が全焼 発生直後の映像入手（テレビ朝日系（ANN））",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nT05IV2Y2QUpSM3RFVFBRUFpmM3lXeUdfLUo2anhQLVVnMnNhMFpFemlrcjRGRk1IeVpBVFJOdEgtd2p5YW5LUkpyWkN4b2ItM0RjYWx3VVVKV2RJLWxneVM3MzY4Yl9GcUdnZkhyMlcwU3REVHdHVXNmRUhZaDg?oc=5",
+   "title": "【独自】大阪・藤井寺市で大規模火災 長屋が全焼 発生直後の映像入手 (テレビ朝日系（ANN）)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUjNwQldtSGJHVlJxMHl2ckk1N05MOHpCZ2VTUGhYY3EyQ0NRREcxVHcyVVRGdjEwZndHR1h3SkVBR3JISGVIdkI5YllJb093WGtkdUNCTGtFSS0ydnpVUGVza2ZUVVNRczg4VUtKN1d3b0phd1FaQkZtb3hlM0lvNG4wNnJGd210S1VQa0lB?oc=5",
    "source": "Yahoo!ニュース",
-   "at": "2026-12-06T00:59+09:00"
+   "at": "2026-12-06T01:18+09:00"
   },
   {
    "title": "大阪・藤井寺市の大規模火災 延べ約2400平方メートル木造長屋が全焼 鎮火まで9時間 住民は避難しけが人なし",
@@ -632,7 +632,7 @@
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "「【独自】大阪・藤井寺市で大規模火災 長屋が全焼 発生直後の映像入手（テレビ朝日系」",
+    "「【独自】大阪・藤井寺市で大規模火災 長屋が全焼 発生直後の映像入手 (テレビ朝日」",
     "「マイクロソフトでシステム障害 佐賀県庁や西部ガス、西鉄にも影響 | TBS NE」"
    ]
   },
