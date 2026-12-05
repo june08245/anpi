@@ -1,11 +1,30 @@
 {
- "updated": "2026-12-05T19:45+09:00",
+ "updated": "2026-12-05T20:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
-  "items": [],
-  "headline": "注意報を解除します。",
-  "reported": "2026-12-03T22:30:00+09:00"
+  "items": [
+   {
+    "code": "14",
+    "name": "雷注意報",
+    "level": 2,
+    "status": "発表"
+   },
+   {
+    "code": "15",
+    "name": "強風注意報",
+    "level": 2,
+    "status": "発表"
+   },
+   {
+    "code": "16",
+    "name": "波浪注意報",
+    "level": 2,
+    "status": "発表"
+   }
+  ],
+  "headline": "大阪府では、強風に注意してください。",
+  "reported": "2026-12-05T19:46:00+09:00"
  },
  "quakes": [
   {
@@ -95,9 +114,9 @@
    "label": "イラン・アメリカ",
    "items": [
     {
-     "title": "イランの地対空ミサイルの可能性も　ホルムズ海峡の米戦闘機墜落",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcWhRTXRRRndsMkZQSVBUcVBDb2RTR2xSSTltcV8zeHJmeFVNQ2NqVFBteWd0V0N4TEZKanBac0dpcGhKS0ZjMEVpWF9rSURRYjJaa0xWNjU1YTN3dVYyeEYyaVJxTzNBNUo5RWU0d25VYWEyUkwzSzRBNUJ4MVliSHBJTG92UXJNV1BvQzVjcmYtd9IBlwFBVV95cUxNYTZMdXpoOUlVNVBuaW9XaXMtTTRJakpWLWcwelh6ZXN3bWNMX3k3SXVFZGk0eVJFX0d0VkpiMHNiUEg3Ui1OY2xicExSdXlOcGNuYjZ6OUY0ZWp1dm44UThpZFlDejdPU2JWbmZWX0dGSktSZHNHcU9EdzV2aWY1cTRuaWJubnZtaWMtTW9mUlZEN3RacHhV?oc=5",
-     "source": "ｄメニューニュース",
+     "title": "イランの地対空ミサイルの可能性も ホルムズ海峡の米戦闘機墜落（毎日新聞）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1aWlTNFFOemp1VUctMS12bGhTbW5rQktmMDNsX2h4aGM4UjdpT0RNdm8yMEthZUtmNWp1T1JRbG1NT0tyTHNmdk1zZ1BVQTItbTh4VmZoNll5Z2J5MDlBbWlLeEFsdDlJS242SnlNSU1qWFFmWWJhdG9ocVRyZk0?oc=5",
+     "source": "Yahoo!ニュース",
      "at": "2026-12-05T19:24+09:00"
     },
     {
@@ -203,16 +222,16 @@
      "at": "2026-12-05T11:01+09:00"
     },
     {
-     "title": "北朝鮮製ミサイル使用か ロシア軍、ウクライナに",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV2tmd2VxUEJ0YldadG9mb2VCeVdtaUVLTzdvZ2JhVVRUOUQ5bXNoR2x6Y2c0Z1c2cmV5OHRwV2xYWnBNR2hTMnZfT3ZDVXA2RktWbU95dm5sbTBUQkZFQlBaeTJWMUtMbnV0dE5PMW5jUWV4UUdVcUtSVUhCZlpvUy1zZjE1Zkhr?oc=5",
+     "title": "北朝鮮、相次ぎ弾道弾を発射 韓国の極超音速弾成功に対抗か",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NalBJcE5VYndYQ0pUdEkza1lMcl9FcXRIRHd1V3NOQW5xZ2RzbkFqQjJJc21OMGhmXzRaVUh5dDFVeUhMVmhXS1JXSUtlWFFnWFRmNFN3RS00elRvRWxXdDhjQkdncVpIZDBQeGtXNA?oc=5",
      "source": "山陽新聞",
-     "at": "2026-12-05T08:25+09:00"
+     "at": "2026-12-05T09:52+09:00"
     },
     {
-     "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yVndibFBoUXc2Tzh2eGJVTWNTYTZRZ2hEbkFJOXE2OHlMamVLSUtXRzJtNjBlY0tzVTJBdFNZZWs0OWRNMlVGaWFudHhYcFlQUFZyUUdOSXJXM1NJV0lHMTNWRVpsa21PYnNN?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-05T07:18+09:00"
+     "title": "尹前大統領「平壌無人機」控訴審で懲役２３年…「北朝鮮の挑発を誘おうとしたもの」（ハンギョレ新聞）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uZjZqUFpBRnJGSG5oVDRUbjhjT1c4RHAyT2ZHZThfaWQ4TlNoSnp2WmNXbzhmWFFYNjR0Q290N2tSbWtySFpwTnBQek5YZ2Iwd3dEb1I0VWc4T1U4RG9zbHJia01pY1pWSG1WM3diTXRzZlVTVVU4dHYwTjFlVzg?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-05T06:49+09:00"
     }
    ]
   },
@@ -303,16 +322,16 @@
  ],
  "nankai": [
   {
+   "title": "南海トラフ地震を想定した訓練と対策本部会議 被害状況の把握手順や今後の災害対応方針を確認",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSkdXdGtnZ1ZfZlBoWmRqSU8wWG5nWFRJSmU4NkJwZmxSV08xZnM1SzRSVU43aHBRRTB5WEpGRlB5XzRYeXpqbkRCVjV5SWtLQzR1WFgwQWJGN2V0enllRFU3Z0U0N2YzOUxuSS1wSndtMlhBbWtxY1hDVXd6a2VNQ1ZJaWhSWFQ0LWRYMzNZTXJaQ293akVRNFpiSV9WX1ZKX25XM2NxTlMwbFFJZkRMNjNkVXFRSjVNUkNBV0F2Nm5uazVhZk5KVDZHMy0yZWFDRkF6S3ZBblN5NUgwVk9JSjFteVU3cENDWVViRVJIYTVzSFA3OGc?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-05T18:30+09:00"
+  },
+  {
    "title": "プレスリリース：南海トラフ地震、愛知県の最大死者想定は2万7,000人。「防災を知識から行動へ」創業119年の専門商社が実践型防災教育を発信（PR TIMES）",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZZ2txLWQwLXRwNm5JRjFxNkJoVWE3cmhkcGxqVkZZTU0tRm95ZUdoT1o3WURPZUJsblNhX1NqV2o4RHFUci1hN1R4dWNlN0psWUt2ZmVFV3RNeGNzYkxxOVhkNUVrazRG?oc=5",
    "source": "毎日新聞",
    "at": "2026-12-05T16:52+09:00"
-  },
-  {
-   "title": "南海トラフ地震を想定した訓練と対策本部会議 被害状況の把握手順や今後の災害対応方針を確認 | TBS NEWS DIG",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85elA2MmJha29MelFXT0U1aU9zUkhLT0tMWmtJeDQzbHBDUmxSOXhEZVVqMzZ2YTlUNnU5RkFyU2JjUzFEMkdPQzhBZWNxeVkxUExQbTZDVGZtSDRa?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-05T13:29+09:00"
   },
   {
    "title": "愛知で最大震度5強の地震 南海トラフ地震の想定震源域の中で発生もプレート状態に目立った変化なし 気象庁",
@@ -342,15 +361,9 @@
  "outage": [],
  "japan": [
   {
-   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fSTB0Zld5MmVObGNoSzN3WnAzcXNOQXZCaHM1MUhxdUxWUFhUOVhJVjQzWEdkbWFRZk92c1IwTjdMSDlxeHVJQnJMV0Mxa1dKQ2QxV3FVVGVSY0owSG52LWhfSQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-05T07:18+09:00"
-  },
-  {
    "title": "ウクライナ首都キーウにロシアの弾道ミサイル、連日の攻撃続く",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OZzJNUlJWSDBpMC16cEtodHF2WUJ5Q1RHLXZvaHV1c3diRmEzbTg0VGw3LVRwNHRTYy1QeFk3V3dUY0wtRW5rVTZYZXFnS0k2MzNrU2JJaldWUQ?oc=5",
-   "source": "ニューズウィーク日本版",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTNpSUhSenotR2dKUWpHbWlkLW9MREw5QzVsNjdrT2EtY0RaN01iTnRWdGczbTRIZk9XZTlzWVAtWmN2MlMzd2RKVXozUTdkUWVJNkRtT2R6VWYtWHNjT3Q2NmFJaTN5cDNucDFmcElldkZLWjdEY0ZoRmlPY3VheWxXRWFDZw?oc=5",
+   "source": "Reuters",
    "at": "2026-12-05T06:06+09:00"
   }
  ],
@@ -428,6 +441,12 @@
    "at": "2026-12-05T18:23+09:00"
   },
   {
+   "title": "画像・写真 | 109シネマズ、不正アクセスの影響で8・9日を全劇場休館 約170万件の個人情報漏えいの可能性 10日以降のチケット販売も見合わせ 1枚目",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGWTUwYzZFUldTSTJBaVhSOUJ5RkV3OEVoWGI3RVFnbDgybkdHNV9FS3NUNmdhdFpaU2pzVWFhZjNNYkdkTm5ZTVNHSnJTcjJ6YzRad3pkNmZLQQ?oc=5",
+   "source": "オリコンニュース",
+   "at": "2026-12-05T18:23+09:00"
+  },
+  {
    "title": "109シネマズ、不正アクセスの影響で8・9日を全劇場休館　約170万件の個人情報漏えいの可能性　10日以降のチケット販売も見合わせ",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmMxNlRkd01NWThMQUU4SHRKSEx4VkVOMmNfbVNiUG1qQzJocllXSWs4XzI0VlJFckF6UWRuWG1samhybWQ4ZElhLXdHYXJzX0FCbDRseEc5MnJtejA5cWJoNjZ6VlU1ZEV2OFFSX1FXdFotMTZuWEk1dGpVRmdma9IBhgFBVV95cUxNc0RKSVhtblpNQ29qd3hiSUpGV0Q5bmxLQmoydmdqVHlxLVJaNWJLV3hkZXllbk1TNXRnSUFjd0hORUhDWUUwVGZ2VndhNVBncGItQlZBOFVWQlh3ZkpEX3lvZGtqLXh0NWZZQU9naGtObVZuTVhUNFNvWkNHTDVDb3lpdWt5dw?oc=5",
    "source": "ｄメニューニュース",
@@ -438,12 +457,6 @@
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pR2NlN190VFdUZ1ppeFFPZWpmbTJFZjlxLXYtZHVuLVRiZE1oZERXUXFWeWRRT0ktMHd1bDNUNC0tYV9HZGZpek9acGE1NTgyMDM3NGZZbUh2M0NXWjRxVHpTb1hma3NfcmJN?oc=5",
    "source": "Infoseek",
    "at": "2026-12-05T17:10+09:00"
-  },
-  {
-   "title": "警察が法人専用の不正アクセス相談窓口を設置",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16WGZKTm9yeEdGa3JzSy1neGo5NEk2MlR4MXJxdmM4N1VhdWhHODVFSWZaOWJlbWJCeklFa0x6bXFyRTBFOGFNX1ZTMzZqS0RtdlRGTHRkZTBRbW1xaGdR?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-05T16:52+09:00"
   }
  ],
  "tokyo": [],
@@ -469,9 +482,9 @@
  ],
  "world": [
   {
-   "title": "イランの地対空ミサイルの可能性も　ホルムズ海峡の米戦闘機墜落",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcWhRTXRRRndsMkZQSVBUcVBDb2RTR2xSSTltcV8zeHJmeFVNQ2NqVFBteWd0V0N4TEZKanBac0dpcGhKS0ZjMEVpWF9rSURRYjJaa0xWNjU1YTN3dVYyeEYyaVJxTzNBNUo5RWU0d25VYWEyUkwzSzRBNUJ4MVliSHBJTG92UXJNV1BvQzVjcmYtd9IBlwFBVV95cUxNYTZMdXpoOUlVNVBuaW9XaXMtTTRJakpWLWcwelh6ZXN3bWNMX3k3SXVFZGk0eVJFX0d0VkpiMHNiUEg3Ui1OY2xicExSdXlOcGNuYjZ6OUY0ZWp1dm44UThpZFlDejdPU2JWbmZWX0dGSktSZHNHcU9EdzV2aWY1cTRuaWJubnZtaWMtTW9mUlZEN3RacHhV?oc=5",
-   "source": "ｄメニューニュース",
+   "title": "イランの地対空ミサイルの可能性も ホルムズ海峡の米戦闘機墜落（毎日新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1aWlTNFFOemp1VUctMS12bGhTbW5rQktmMDNsX2h4aGM4UjdpT0RNdm8yMEthZUtmNWp1T1JRbG1NT0tyTHNmdk1zZ1BVQTItbTh4VmZoNll5Z2J5MDlBbWlLeEFsdDlJS242SnlNSU1qWFFmWWJhdG9ocVRyZk0?oc=5",
+   "source": "Yahoo!ニュース",
    "at": "2026-12-05T19:24+09:00",
    "topic": "イラン・アメリカ"
   },
@@ -618,38 +631,37 @@
    ]
   },
   "japan": {
-   "level": "yellow",
+   "level": "green",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か）"
+    "大きな地震やミサイルの報道なし"
    ]
   },
   "world": {
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「ミサイル」1件",
-    "中国・台湾：「攻撃」1件",
-    "北朝鮮：「攻撃」「ミサイル」4件",
+    "北朝鮮：「攻撃」「ミサイル」2件",
     "ロシア：「攻撃」「侵攻」3件",
     "欧州・NATO：「爆破予告」「破壊工作」3件"
    ],
    "items": [
     {
-     "title": "イランの地対空ミサイルの可能性も　ホルムズ海峡の米戦闘機墜落",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcWhRTXRRRndsMkZQSVBUcVBDb2RTR2xSSTltcV8zeHJmeFVNQ2NqVFBteWd0V0N4TEZKanBac0dpcGhKS0ZjMEVpWF9rSURRYjJaa0xWNjU1YTN3dVYyeEYyaVJxTzNBNUo5RWU0d25VYWEyUkwzSzRBNUJ4MVliSHBJTG92UXJNV1BvQzVjcmYtd9IBlwFBVV95cUxNYTZMdXpoOUlVNVBuaW9XaXMtTTRJakpWLWcwelh6ZXN3bWNMX3k3SXVFZGk0eVJFX0d0VkpiMHNiUEg3Ui1OY2xicExSdXlOcGNuYjZ6OUY0ZWp1dm44UThpZFlDejdPU2JWbmZWX0dGSktSZHNHcU9EdzV2aWY1cTRuaWJubnZtaWMtTW9mUlZEN3RacHhV?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-05T19:24+09:00"
-    },
-    {
-     "title": "まるでSF映画の世界…中国が「人型ロボット兵士」を公開、新型攻撃ドローンも登場（ニューズウィーク日本版）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Na2kwWnBIaF9LUS1SQlpvUGljUGlxemRZUTNER2Rha3h0eU9jTlFNOTdhc01uT1NhNjQ1eWZkb0NYd2d0dnkyU3kwa3ZUcDExMUVQU0xlTnBNTjlvYlYwSWgzQzdaNGhnclliNWpJRmc1MUFDRms1VjcyV20zZGs?oc=5",
+     "title": "イランの地対空ミサイルの可能性も ホルムズ海峡の米戦闘機墜落（毎日新聞）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1aWlTNFFOemp1VUctMS12bGhTbW5rQktmMDNsX2h4aGM4UjdpT0RNdm8yMEthZUtmNWp1T1JRbG1NT0tyTHNmdk1zZ1BVQTItbTh4VmZoNll5Z2J5MDlBbWlLeEFsdDlJS242SnlNSU1qWFFmWWJhdG9ocVRyZk0?oc=5",
      "source": "Yahoo!ニュース",
-     "at": "2026-12-04T19:50+09:00"
+     "at": "2026-12-05T19:24+09:00"
     },
     {
      "title": "北朝鮮ハッカー集団 規模約8000人か 育成に関わった脱北者男性が語る実態 成績優秀な子どもを強制選抜 攻撃成功でボーナス支給も",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KMUs0RjlIYWhnempYaEh1YlVxci02dmpXRmZGaGVMempUalJLSkZQRXI3NDhfZk9fdnA1VnpEZTBfZ091aXVRZWExYmNyVHp5NjRPQ1lkX2RRVXNr?oc=5",
      "source": "TBS NEWS DIG",
      "at": "2026-12-05T14:38+09:00"
+    },
+    {
+     "title": "ウクライナの公共放送にも被害 ロシアによるキーウ攻撃続く",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lY1hLT3JQbFVVODBQNk9ENFFtcldPcV9JTDVnMFdaNV9WUUpHRVZ5WDBPNWFCeHZQdC1CcVFyRWl1UUZzcHB2QTQ1d3hOT0xxT1lNU05vc0RNNDlKX2V3?oc=5",
+     "source": "NHKニュース",
+     "at": "2026-12-05T16:28+09:00"
     }
    ]
   }
