@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:15+09:00",
+ "updated": "2026-12-06T02:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -114,6 +114,12 @@
    "label": "イラン・アメリカ",
    "items": [
     {
+     "title": "中東情勢：ホルムズ海峡で米軍戦闘機墜落 イラン攻撃否定",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSZTA1VTBwTi11ZWllaW9FV01QLTIzZ0d4aklKbDZWVFZVTktzM1BhZHNPZnQ3bmNrU3l1YmdRUlk1NzJYUXltU082UGxGMHg4OU9PRC1RU0NYM1lsRjg0ejE2WS01Q2Rs?oc=5",
+     "source": "毎日新聞",
+     "at": "2026-12-06T02:01+09:00"
+    },
+    {
      "title": "ホルムズ海峡付近で米戦闘機が墜落か トランプ大統領「攻撃を受けた可能性も」 イランは関与を否定",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5bklUT3JfTmRqUXFNVi16aEY1eWhGbHhWNHh5RG1IZWRhcGc1SGZMUzBJanJranVxaE5zQzh2Y09EVXVpNkwxdmwxVGhwS2VKdHozUTNCb1pybnVJQnJxelNDRm9nZWxOVVh2aWVR?oc=5",
      "source": "au Webポータル",
@@ -142,12 +148,6 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uSWdEdEQ4OTZ5bEdscVdSQXI0cDMxc1EtQmlCYXVhVHQzMHdnOTVITkE1R05GYnNmN21vaXdycy1QeGVFMHZ6Y2h6UQ?oc=5",
      "source": "TVer",
      "at": "2026-12-05T19:43+09:00"
-    },
-    {
-     "title": "イランの地対空ミサイルの可能性も ホルムズ海峡の米戦闘機墜落",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sN3VDeVNkTDVZbmZsbjZlQXFUcUtQVzh5UHUzN1hqNy1kSm9well5alUxODZMbGtvRWtuM2w4NHdnZjkwTlhtT2lldi1pUktKZ0hxc0R0WjJaV1dFY0tBNnBUd09TZDA1?oc=5",
-     "source": "毎日新聞",
-     "at": "2026-12-05T19:24+09:00"
     }
    ]
   },
@@ -488,6 +488,13 @@
  ],
  "world": [
   {
+   "title": "中東情勢：ホルムズ海峡で米軍戦闘機墜落 イラン攻撃否定",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSZTA1VTBwTi11ZWllaW9FV01QLTIzZ0d4aklKbDZWVFZVTktzM1BhZHNPZnQ3bmNrU3l1YmdRUlk1NzJYUXltU082UGxGMHg4OU9PRC1RU0NYM1lsRjg0ejE2WS01Q2Rs?oc=5",
+   "source": "毎日新聞",
+   "at": "2026-12-06T02:01+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
    "title": "ホルムズ海峡付近で米戦闘機が墜落か トランプ大統領「攻撃を受けた可能性も」 イランは関与を否定",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5bklUT3JfTmRqUXFNVi16aEY1eWhGbHhWNHh5RG1IZWRhcGc1SGZMUzBJanJranVxaE5zQzh2Y09EVXVpNkwxdmwxVGhwS2VKdHozUTNCb1pybnVJQnJxelNDRm9nZWxOVVh2aWVR?oc=5",
    "source": "au Webポータル",
@@ -579,13 +586,6 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "イランの地対空ミサイルの可能性も ホルムズ海峡の米戦闘機墜落",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sN3VDeVNkTDVZbmZsbjZlQXFUcUtQVzh5UHUzN1hqNy1kSm9well5alUxODZMbGtvRWtuM2w4NHdnZjkwTlhtT2lldi1pUktKZ0hxc0R0WjJaV1dFY0tBNnBUd09TZDA1?oc=5",
-   "source": "毎日新聞",
-   "at": "2026-12-05T19:24+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
    "title": "＜北朝鮮最新写真＞中国が制裁違反の車両輸出 現場撮った！（１）夜間に乗用車やトラック約75台がずらり 隠蔽目的か 長白―恵山で（8枚）",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13a0hqTG9HN01IRGc3aTR3ZmV4RG1mUXBFTDJtNVZ5S2U1T1dYTlI5ZFpuUmp4X2RLS3hQbk9RNm5VMHVtbzJwQmJrNUtCSGV0cEtvR0FlX08yNlNIaVVIOE4yQnRhWXNCQi1keFdsWQ?oc=5",
    "source": "アジアプレス・インターナショナル",
@@ -645,17 +645,17 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「ミサイル」2件",
+    "イラン・アメリカ：「攻撃」2件",
     "北朝鮮：「攻撃」「ミサイル」3件",
     "ロシア：「攻撃」「侵攻」5件",
     "欧州・NATO：「攻撃」「爆破予告」2件"
    ],
    "items": [
     {
-     "title": "ホルムズ海峡付近で米戦闘機が墜落か トランプ大統領「攻撃を受けた可能性も」 イランは関与を否定",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5bklUT3JfTmRqUXFNVi16aEY1eWhGbHhWNHh5RG1IZWRhcGc1SGZMUzBJanJranVxaE5zQzh2Y09EVXVpNkwxdmwxVGhwS2VKdHozUTNCb1pybnVJQnJxelNDRm9nZWxOVVh2aWVR?oc=5",
-     "source": "au Webポータル",
-     "at": "2026-12-06T01:13+09:00"
+     "title": "中東情勢：ホルムズ海峡で米軍戦闘機墜落 イラン攻撃否定",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSZTA1VTBwTi11ZWllaW9FV01QLTIzZ0d4aklKbDZWVFZVTktzM1BhZHNPZnQ3bmNrU3l1YmdRUlk1NzJYUXltU082UGxGMHg4OU9PRC1RU0NYM1lsRjg0ejE2WS01Q2Rs?oc=5",
+     "source": "毎日新聞",
+     "at": "2026-12-06T02:01+09:00"
     },
     {
      "title": "【独自】ＧＭＯ攻撃、北朝鮮ハッカーか 複数の痕跡、政府に報告",
