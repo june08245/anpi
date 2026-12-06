@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:30+09:00",
+ "updated": "2026-12-06T14:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -15,6 +15,16 @@
   "reported": "2026-12-06T11:49:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-06T14:40:00+09:00",
+   "place": "長野県南部",
+   "mag": "3.7",
+   "maxi": "2",
+   "maxiRank": 2,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-06T11:16:00+09:00",
    "place": "大阪府南部",
@@ -84,16 +94,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-04T22:28:00+09:00",
-   "place": "熊本県熊本地方",
-   "mag": "2.8",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -114,6 +114,12 @@
      "at": "2026-12-06T11:09+09:00"
     },
     {
+     "title": "【独自】イラン、対米再攻撃辞さず ４５日内の港湾封鎖解除を要求",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qcmlCN0o4NlJoMjBad1JWcnAtZk80MEYza21DQkpYZlE3Y1dfVlhGMV9vamw4d2R2TUtFNVJTZ0lVZHlJVzVtODEtT3pWLVp3M2ZoRTJ6cnV5OEMzOFhvbWd1bC1fQ0FRemNfZjZzVQ?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-06T10:22+09:00"
+    },
+    {
      "title": "ホルムズ海峡でタンカー5隻が爆発・炎上 イラン革命防衛隊発表（ＡＦＰ＝時事）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WUG5vNUNlT29CeUlFOXExVzFrU2RTSXNOZGlTZVNVbmlKVy1Kc05JM2p4aGlIUV9sdnY1RzFQSzFIOWNuaV9sS3pYOE5JdXpCeDNwVXFBdGMwSVVINENzWlNhcmRQeGlsdm5QbnRkVkc3VXI4eUM4eXpnbEdIM28?oc=5",
      "source": "Yahoo!ニュース",
@@ -124,12 +130,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13UkRCWVVtWDJNamN2ZWZCSkFDVkZMamxDYm01VnczREZrMEhuWDI2VHFSQzBTbUlibEpfSExDTU9KUGJmYk1YSU82OXBqTV9nMl8tcUFpcF9RMzZqOFJadVJLckNKb1FERno5bVV4MkpwYzZMSEh4VC1iS1JCRkk?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-06T09:25+09:00"
-    },
-    {
-     "title": "米がイランに報復、応酬再燃か ヨルダン基地への奇襲に対し攻撃",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jTzY3NDY2VkFWV3dualZ1bHdqZktQTFZyZDg1LUJ0V29HSm5oQTVaTTJRSU0zeExyV2Vhd3ZqNHdkQ3JKZGgwNEo5QmhjUmp5OVdMN0tSd1EyTlJkUVZzZ0M3OS1CWGFob3U0bV9TWDFmZ1ly?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-06T06:52+09:00"
     },
     {
      "title": "元CIA職員が語るイラン、アルカイダ、アメリカの対テロ戦争｜Tracy Walder｜FO597 Raj Shamani",
@@ -252,16 +252,16 @@
      "at": "2026-12-06T10:34+09:00"
     },
     {
-     "title": "写真：［ウクライナ侵攻］新たな人道支援提案 ロシア ウクライナは警戒",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzNlp0eV9jWVRzWWpMbFlZaWEyX3VoVHdxNzJveWFyUlhiV05tXzFJN3NlcGN3YlBkaXM1bkxBOTJ2U2JCcWt3ZjhXaXFIT1ZGc0c1c01BMkZHMUN6VHhRN2xEOGxudw?oc=5",
-     "source": "沖縄タイムス社",
-     "at": "2026-12-06T10:14+09:00"
-    },
-    {
      "title": "ロシア軍、ウクライナの広場を攻撃　幼児ら5人負傷",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbkRxMUYwa2VYbjZSUVVtamlieUtWbmxGNmNxT2NJZkRjWjFmWUg3VGdFNUhhdXloSmN0WmQwMmtvUUN0QXNxNWZCbkpaZXBGdF95WDZYaUl5ZTN2cF9sSVZ6UzZTUUhpLTBxb29mVXRvQnpIa1VEZkYwRDZhSndVMFVNa19ZNzRRLXlCSnprM2JyalRUQzBlN0RxQU7SAZwBQVVfeXFMT25EcTFGMGtlWG42UlFVbWppYnlLVm5sRjZjcU9jSWZEY1oxZllIN1RnRTVIYXV5aEpjdFpkMDJrb1FDdEFzcTVmQm5KWmVwRnRfeVg2WGlJeWUzdnBfbElWelM2U1FIaS0wcW9vZlV0b0J6SGtVRGZGMEQ2YUp3VTBVTWtfWTc0US15Qkp6azNicmpUVEMwZTdEcUFO?oc=5",
      "source": "Chosunbiz",
      "at": "2026-12-06T09:24+09:00"
+    },
+    {
+     "title": "「戦争犯罪に当たる可能性」 EU、ロシアの民間施設攻撃を強く非難",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VS2szU25HN0Qtb2VhMmhKMmR6czhQWEwxWlZqU2U4dXMtYVUyOTU3UEVJT2FRc0tXQVZZaW1tRHhoMG9HRUt3VXJTTlpsNG9naEHSAVRBVV95cUxNMUxGWWYzaTdoU1ZaLTBtVzBadVRhLWJWVjJhYkE3eHdfbnphTXF5YzlPZkJ0ZUZzLWNvSXoxYWl2NFlPUEJuRFdCb0tvRTFLLWRkcC0?oc=5",
+     "source": "AFPBB News",
+     "at": "2026-12-06T09:13+09:00"
     }
    ]
   },
@@ -528,11 +528,11 @@
    "topic": "ロシア"
   },
   {
-   "title": "写真：［ウクライナ侵攻］新たな人道支援提案 ロシア ウクライナは警戒",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzNlp0eV9jWVRzWWpMbFlZaWEyX3VoVHdxNzJveWFyUlhiV05tXzFJN3NlcGN3YlBkaXM1bkxBOTJ2U2JCcWt3ZjhXaXFIT1ZGc0c1c01BMkZHMUN6VHhRN2xEOGxudw?oc=5",
-   "source": "沖縄タイムス社",
-   "at": "2026-12-06T10:14+09:00",
-   "topic": "ロシア"
+   "title": "【独自】イラン、対米再攻撃辞さず ４５日内の港湾封鎖解除を要求",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qcmlCN0o4NlJoMjBad1JWcnAtZk80MEYza21DQkpYZlE3Y1dfVlhGMV9vamw4d2R2TUtFNVJTZ0lVZHlJVzVtODEtT3pWLVp3M2ZoRTJ6cnV5OEMzOFhvbWd1bC1fQ0FRemNfZjZzVQ?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-06T10:22+09:00",
+   "topic": "イラン・アメリカ"
   },
   {
    "title": "ホルムズ海峡でタンカー5隻が爆発・炎上 イラン革命防衛隊発表（ＡＦＰ＝時事）",
@@ -556,6 +556,13 @@
    "topic": "ロシア"
   },
   {
+   "title": "「戦争犯罪に当たる可能性」 EU、ロシアの民間施設攻撃を強く非難",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VS2szU25HN0Qtb2VhMmhKMmR6czhQWEwxWlZqU2U4dXMtYVUyOTU3UEVJT2FRc0tXQVZZaW1tRHhoMG9HRUt3VXJTTlpsNG9naEHSAVRBVV95cUxNMUxGWWYzaTdoU1ZaLTBtVzBadVRhLWJWVjJhYkE3eHdfbnphTXF5YzlPZkJ0ZUZzLWNvSXoxYWl2NFlPUEJuRFdCb0tvRTFLLWRkcC0?oc=5",
+   "source": "AFPBB News",
+   "at": "2026-12-06T09:13+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "防衛予算縮小→「中国ほくそ笑む」「自衛隊強化最優先」新潮・櫻井よしこ氏警鐘 花田紀凱",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPSHFTTTB0dmUtWlNpWS0tcDVJb0VVLUFGY0Z1NWluc3c3TWdHNlJjaTBwc0p4b2MwMkF2N01mNmNhZGlvVGxGcUdCdVZjVXB4RTJwMTJ2cWsxSWpTQ3NaT0FMMXlDVnNjWmNzZ1R4Qks4aWg5RVE?oc=5",
    "source": "産経ニュース",
@@ -568,13 +575,6 @@
    "source": "AFPBB News",
    "at": "2026-12-06T08:47+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "米がイランに報復、応酬再燃か ヨルダン基地への奇襲に対し攻撃",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jTzY3NDY2VkFWV3dualZ1bHdqZktQTFZyZDg1LUJ0V29HSm5oQTVaTTJRSU0zeExyV2Vhd3ZqNHdkQ3JKZGgwNEo5QmhjUmp5OVdMN0tSd1EyTlJkUVZzZ0M3OS1CWGFob3U0bV9TWDFmZ1ly?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-06T06:52+09:00",
-   "topic": "イラン・アメリカ"
   },
   {
    "title": "元CIA職員が語るイラン、アルカイダ、アメリカの対テロ戦争｜Tracy Walder｜FO597 Raj Shamani",
@@ -615,7 +615,7 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「報復」3件",
+    "イラン・アメリカ：「攻撃」「封鎖」3件",
     "ロシア：「攻撃」「侵攻」4件",
     "欧州・NATO：「攻撃」「ハイブリッド攻撃」1件"
    ],
