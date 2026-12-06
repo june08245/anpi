@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-06T21:00+09:00",
- "errors": [
-  "world_topics",
-  "nankai",
-  "outage",
-  "japan",
-  "cyber",
-  "osaka"
- ],
+ "updated": "2026-12-06T21:15+09:00",
+ "errors": [],
  "warnings": {
   "area": "大阪市",
   "items": [
@@ -122,8 +115,8 @@
     },
     {
      "title": "ホルムズ海峡付近で米F16戦闘機墜落 攻撃受けた可能性も イラン側「米軍の誤射原因」",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iZnFPbmRTV2lQcFpRZW5nQmpvTHVIV0dNOHh5aWJZXzRLbGRoVU91d2JOcXlzN3cxTlF5YTVSbEswV28xcHpyOWFwbnZyeTQ?oc=5",
-     "source": "khb東日本放送",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lQm53MGFoakoxWV9oOVJwTmFCQl9ESjBzcllXSHoxNzhfdDg1MGRORFZOYUlqdnRVM05qUHFfMHB5T1V0OV94N3ZHdUxKRXFHZUMtZXA1MmJiVzdYS2pLY3JXWHhWZVJ1Q3NWNWIxb3R0dk42R1N1WmNB?oc=5",
+     "source": "テレ朝NEWS",
      "at": "2026-12-06T11:09+09:00"
     },
     {
@@ -169,16 +162,16 @@
      "at": "2026-12-06T10:47+09:00"
     },
     {
-     "title": "中国軍、太平洋での活動拡大 ロシアとの連携強化に重大懸念",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96bVZEQTF0VlhMeDBTUUpkTktqVEtrd0F6M2I0dU03UDh2Zkp1clo1MHhlWHpFeTNrTVhLQm9zZEJYVW9JdURsZFNIbHEzcFFnOUI5LUprZEpQbGd2T1hDbXk1a1B4Zw?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-06T10:22+09:00"
-    },
-    {
      "title": "防衛予算縮小→「中国ほくそ笑む」「自衛隊強化最優先」新潮・櫻井よしこ氏警鐘 花田紀凱",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPSHFTTTB0dmUtWlNpWS0tcDVJb0VVLUFGY0Z1NWluc3c3TWdHNlJjaTBwc0p4b2MwMkF2N01mNmNhZGlvVGxGcUdCdVZjVXB4RTJwMTJ2cWsxSWpTQ3NaT0FMMXlDVnNjWmNzZ1R4Qks4aWg5RVE?oc=5",
      "source": "産経ニュース",
      "at": "2026-12-06T09:00+09:00"
+    },
+    {
+     "title": "中国軍、太平洋での活動拡大 ロシアとの連携強化に重大懸念",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSTNvT0duckEtODNmZk9ON1BneFU3WGNvNVVDRWE2WDZLbENZR21zbEhtbXhTM0p1VURZVEVKdUxtUFpWTDZuWjNuVC11QTlFNjRUcXpEWEhrYW1lQ1hpaElxZzZPTFZ6TEFXM205VGpGNFBta2g4dXpzRlZzUi1yamlvcnNzakJa?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-05T08:56+09:00"
     },
     {
      "title": "エヌビディア提携先、中国政府が一部出資か 軍と関係も＝報道",
@@ -364,12 +357,6 @@
  ],
  "cyber": [
   {
-   "title": "ドコモ、全国で通信障害 高速サービス通話しづらく",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53dTBzYUFaVHlVb3JTTTVVZ2dkcnVhTlhaU25yTE5kQTNMNUI3M3FxV0JIc3lhai1UN3l1MGZtZXYxa0JSYzFkUk1aVmdnQmF6dUhJLWxKOHJiZw?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-06T17:05+09:00"
-  },
-  {
    "title": "【ポケモンチャンピオンズ】不具合・バグ報告掲示板",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xYWpxRkc1NUh2dXlacGs4MXFfX3dtNWhUOEh1MURKc1VkUWZreE5YN1FGSUhSOGo2Z3dEUjdkaWJzRkhVblBPajUzZjVKMnhzY0dCRGpvTWU?oc=5",
    "source": "AppMedia",
@@ -382,16 +369,16 @@
    "at": "2026-12-06T12:01+09:00"
   },
   {
-   "title": "【パワプロ2026】バグ・不具合報告掲示板",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tUFpNNzF3Mm93UVBGbXpyQ2k1Nlh6TWdGdXBDdi1aek12WjRja0ltWkFRR1NFcVdQcktOMGQ1V1Q2aWJqaDloY2pXN0RSUnVKYy1ZMXh5SUxvdw?oc=5",
-   "source": "AppMedia",
-   "at": "2026-12-06T08:48+09:00"
-  },
-  {
    "title": "映画館「109シネマズ」全劇場休館へ。不正アクセスで、新規チケット販売は既に停止",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkUVhEM2FWY0Q1NGpwYm10SUVISEI0eTFzeThEREtWOW9JeC14Z00teGp6a2hvcFN6X0VkT3NWV0tvY25YSnFCY3RNaDhNVFhkWEpqT0hwRVFySWw1OXc?oc=5",
    "source": "https://kawariyuku-m",
    "at": "2026-12-06T19:58+09:00"
+  },
+  {
+   "title": "【情報漏えい対策】「結局アナログが一番安全？」クレカ解約・現金払い回帰や二段階認証など個人の防衛策まとめ",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBnZjVNbDZjTUpZVFgta25pYUJOLU5ORkdXSnZTV1NubmJ4SllvQWM2Tk9NZW1fMVBzNWRuRXZ4Mm4zRTY4eHc?oc=5",
+   "source": "lasisa.net",
+   "at": "2026-12-06T19:04+09:00"
   },
   {
    "title": "パレスホテル東京、Cendynへの不正アクセスによる個人情報漏洩の恐れを5,569件に訂正",
@@ -418,10 +405,22 @@
    "at": "2026-12-06T16:45+09:00"
   },
   {
-   "title": "ＭＳ＆ＡＤ、漏えい１００万件 不正アクセスで、顧客情報",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xbzZsRlVQOXRwVGhTU3l6endocFhGcGUyVFR0TzVyUms0cnBIRDREMzFxaks2U1MwcnBiajhub0lXYm1lay1ZSWRpOWZ2RGtHWXpDdFlYc2p5bXdTX3BEaXV2a2E?oc=5",
+   "title": "ローソン２１５万件の情報漏えい 不正アクセス、第一興商も",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FWld2ZnZ0MUZRR0RQdE9KbVZfVkI1OE5KV3JXQnBLc1JvRDdwOG8yaG83Szc3LWFkdG5Ba3otMENCV2trR2g0WWY4VXZYU29NekhpSWpqRkxrZUdfWWVNZUwzVTFKYTNQWGphMjhhdnA0SnVfM3g2c0xzU0Y?oc=5",
    "source": "山陽新聞",
-   "at": "2026-12-06T16:17+09:00"
+   "at": "2026-12-06T16:03+09:00"
+  },
+  {
+   "title": "金融相、不正アクセスで注意喚起 情報漏えい受け",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdmpBT2J4TkxMZ1JjS0lSUW1pajRueE9SM01JdUVNSGVRTE01ZzJIWjB5eDA2VVItR3NWOUNXZFVpMUdVTXp4MzJ2NTdrUE9Qcm9MNTZLclhxMHB4eUFoMlFUUzhPSDhabzVKZ3FsYnlIQllqMFloOWZBWk5SejJhNzF3S3Q?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-06T15:56+09:00"
+  },
+  {
+   "title": "サイバー攻撃に官民チーム 企業へ派遣、初動対応支援",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QWXRGM3Q4SmFoaksyTzFyZEFHajFRZW1RX1FKTGttWU5raklObjBJTWxXQXZSY0lUZ3Q4eUkySEExTzFzVDdnWEZOVUo3MjNkU0s0aklrdFA4N0tGN3hNRkVoMXpVWm54UXVOa01ycw?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-06T15:41+09:00"
   },
   {
    "title": "公訴庁の職員サイトに不正アクセス、約1万4000人の情報流出",
@@ -444,12 +443,6 @@
   {
    "title": "サイバーセキュリティクラウドの不正アクセス第二報 契約企業担当者の情報漏えいのおそれ",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91WjY1UXZlaGhnZ1lFOFJOZy1kTWR5NFN6RUJYVkJyUlBTbExTQUtVN3BRbVBDRTJ2MDJDdlc4cWxWeWtXcWVyY2JZamZYc0pOcVE?oc=5",
-   "source": "サイバーセキュリティ.com",
-   "at": "2026-12-06T13:56+09:00"
-  },
-  {
-   "title": "じゃんぱらが通販サイトへの不正アクセスを公表し最大16名の氏名が漏えいの可能性",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zcEZRWUM3Qnhiejg2UG96MWFyS28tR0Q4Unczd1k4QnQ0Q3lRaTUxOFRsMDgzMEhaNGFzVUJRbVVVbnlTUndKWkdza1l5R3FxTWc?oc=5",
    "source": "サイバーセキュリティ.com",
    "at": "2026-12-06T13:56+09:00"
   }
@@ -571,8 +564,8 @@
   },
   {
    "title": "ホルムズ海峡付近で米F16戦闘機墜落 攻撃受けた可能性も イラン側「米軍の誤射原因」",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iZnFPbmRTV2lQcFpRZW5nQmpvTHVIV0dNOHh5aWJZXzRLbGRoVU91d2JOcXlzN3cxTlF5YTVSbEswV28xcHpyOWFwbnZyeTQ?oc=5",
-   "source": "khb東日本放送",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lQm53MGFoakoxWV9oOVJwTmFCQl9ESjBzcllXSHoxNzhfdDg1MGRORFZOYUlqdnRVM05qUHFfMHB5T1V0OV94N3ZHdUxKRXFHZUMtZXA1MmJiVzdYS2pLY3JXWHhWZVJ1Q3NWNWIxb3R0dk42R1N1WmNB?oc=5",
+   "source": "テレ朝NEWS",
    "at": "2026-12-06T11:09+09:00",
    "topic": "イラン・アメリカ"
   },
@@ -591,17 +584,17 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "中国軍、太平洋での活動拡大 ロシアとの連携強化に重大懸念",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96bVZEQTF0VlhMeDBTUUpkTktqVEtrd0F6M2I0dU03UDh2Zkp1clo1MHhlWHpFeTNrTVhLQm9zZEJYVW9JdURsZFNIbHEzcFFnOUI5LUprZEpQbGd2T1hDbXk1a1B4Zw?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-06T10:22+09:00",
-   "topic": "中国・台湾"
-  },
-  {
    "title": "ホルムズ海峡でタンカー5隻が爆発・炎上 イラン革命防衛隊発表（ＡＦＰ＝時事）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WUG5vNUNlT29CeUlFOXExVzFrU2RTSXNOZGlTZVNVbmlKVy1Kc05JM2p4aGlIUV9sdnY1RzFQSzFIOWNuaV9sS3pYOE5JdXpCeDNwVXFBdGMwSVVINENzWlNhcmRQeGlsdm5QbnRkVkc3VXI4eUM4eXpnbEdIM28?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-06T09:52+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "イラン軍、「米軍のF16が別のF16を撃墜」…米軍の誤認射撃を主張（中央日報日本語版）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13UkRCWVVtWDJNamN2ZWZCSkFDVkZMamxDYm01VnczREZrMEhuWDI2VHFSQzBTbUlibEpfSExDTU9KUGJmYk1YSU82OXBqTV9nMl8tcUFpcF9RMzZqOFJadVJLckNKb1FERno5bVV4MkpwYzZMSEh4VC1iS1JCRkk?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-06T09:25+09:00",
    "topic": "イラン・アメリカ"
   }
  ],
@@ -609,8 +602,7 @@
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "「【独自】大阪・藤井寺市で大規模火災 長屋が全焼 発生直後の映像入手（テレビ朝日系」",
-    "「ドコモ、全国で通信障害 高速サービス通話しづらく」"
+    "「【独自】大阪・藤井寺市で大規模火災 長屋が全焼 発生直後の映像入手（テレビ朝日系」"
    ]
   },
   "japan": {
@@ -629,8 +621,8 @@
    "items": [
     {
      "title": "ホルムズ海峡付近で米F16戦闘機墜落 攻撃受けた可能性も イラン側「米軍の誤射原因」",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iZnFPbmRTV2lQcFpRZW5nQmpvTHVIV0dNOHh5aWJZXzRLbGRoVU91d2JOcXlzN3cxTlF5YTVSbEswV28xcHpyOWFwbnZyeTQ?oc=5",
-     "source": "khb東日本放送",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lQm53MGFoakoxWV9oOVJwTmFCQl9ESjBzcllXSHoxNzhfdDg1MGRORFZOYUlqdnRVM05qUHFfMHB5T1V0OV94N3ZHdUxKRXFHZUMtZXA1MmJiVzdYS2pLY3JXWHhWZVJ1Q3NWNWIxb3R0dk42R1N1WmNB?oc=5",
+     "source": "テレ朝NEWS",
      "at": "2026-12-06T11:09+09:00"
     },
     {
