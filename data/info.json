@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:00+09:00",
+ "updated": "2026-12-06T22:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -132,8 +132,8 @@
      "at": "2026-12-06T09:52+09:00"
     },
     {
-     "title": "イラン軍、「米軍のF16が別のF16を撃墜」…米軍の誤認射撃を主張 (中央日報日本語版)",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbkJETGtURXZPTGt5dUlQVU5MR29DVlFSMVNHMFRJSlRVUmJLMFlFZUZMZ3NWM01BODN0VUF1NXdfUjI5S0QwLWg0UzBPQzhGeTV5bURGYVozT0c3M1h1QXRJOVRWdUM0dGRjV1lFdlROa3BDTmhuaVYtRG5QajBDSG1abk1zc2R6Y3I0SDVB?oc=5",
+     "title": "イラン軍、「米軍のF16が別のF16を撃墜」…米軍の誤認射撃を主張（中央日報日本語版）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13UkRCWVVtWDJNamN2ZWZCSkFDVkZMamxDYm01VnczREZrMEhuWDI2VHFSQzBTbUlibEpfSExDTU9KUGJmYk1YSU82OXBqTV9nMl8tcUFpcF9RMzZqOFJadVJLckNKb1FERno5bVV4MkpwYzZMSEh4VC1iS1JCRkk?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-06T09:25+09:00"
     }
@@ -322,6 +322,12 @@
    "at": "2026-12-06T17:02+09:00"
   },
   {
+   "title": "愛媛南海トラフ自然災害防災VR、VR部門 特別賞を受賞",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAtWjdlU0R3aUV1SElRbFN1Q3oyM2UxVkhzbXFLT3FGdzZKSExReEVuS3NMVTBlWWxFSXpMeXRucWwxXzRBT0lN?oc=5",
+   "source": "Dellows News",
+   "at": "2026-12-06T12:28+09:00"
+  },
+  {
    "title": "南海トラフ県内学校日誌に記録 報道管制、新聞は「被害僅少」 隠された地震実態伝え 識者「重要な意義持つ史料」 発生８０年超経過、切迫性高く 県内「震度５強」も",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tQ01wTm9iOGlCVFo0T2Fnb1pYUHVpYWVRWmZfbTFvaWxBancxYUZ5Qnl0XzNZWUhIMDBybG1ubHd2a1dyVl95d0RXSGpLd3AxdDBka3BYd1ctZEhna3c?oc=5",
    "source": "福井新聞社",
@@ -338,16 +344,17 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42S2ZBNzJFYzdwOHdvZzlIc2Qxel9LcW9TT0JfWXhXUncwZVl2N2VxSTBHcnVWY2NLbEZoRVBFMU1MVmNvVlFkUDJfYjZBWlZINXhqekRLT1NqdUdw?oc=5",
    "source": "TBS NEWS DIG",
    "at": "2026-12-05T22:45+09:00"
-  },
-  {
-   "title": "南海トラフ巨大地震の想定震源域でM5.7 愛知で最大震度5強 関連は？専門家“プレート境界型とは違うメカニズム”",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13dEVwdVFtbVRxdGFvemd4aG5BQl83QWVkNlZPLXdsUkplTkI4eDhUaVI2RzRKUVFrWW12Zi13WjU1QkpkUXNyOUQ5SVlJMlg5N3EtY1lJQVVkWU1o?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-05T22:39+09:00"
   }
  ],
  "outage": [],
- "japan": [],
+ "japan": [
+  {
+   "title": "イランが再びトルコに向けて弾道ミサイルを発射、同じように米イージス艦がSM-3迎撃ミサイルで撃墜(JSF)へのコメント",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUERrcWVzYUVxZFlZYjJtRHRUYWlnbnlrMWg0OHRyS2pxeHA2dloyX20wZjNEX0s5aEtaYWQ5eDVmR3FhdkNZdGFXaHRtU0FoQ0xWZnB4Rll3Y1pkVjJfaGNSWXlvNHhsdDJtN2JDb0h5NVJiRkVTVmlHLTVxbnpJbmhZWG5WTUhhbmJNdkR3?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-06T00:25+09:00"
+  }
+ ],
  "cyber": [
   {
    "title": "【ポケモンチャンピオンズ】不具合・バグ報告掲示板",
@@ -356,16 +363,16 @@
    "at": "2026-12-06T16:43+09:00"
   },
   {
-   "title": "ドコモ、全国で通信障害 高速サービス通話しづらく",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wQldMbktOMzZZTGl6NWhaR0tkZS1JLVV0X3lyQndla2VGbWZua3lwcDJpZElQTG9ueWQ0VTA1a2xJRlkzRHRGV001ek9VcDFpa1RqZHNDeFUwc2NHSnZlZHM4LUFZSHVYbllqbEMzalZmU2Zf?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-06T16:43+09:00"
-  },
-  {
    "title": "JR北海道、輸送障害時の「えきねっと」予約変更が便利に！12月9日から対象拡大",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CTjlrRExPVEJ2Mk0tT2F1b3NhRGtSZzFBNlVoWk9VeXNvdEdpZ09TajBKZjMtVGwxRHdPM3Bsd0gybjV5cW9pcms1bzJrQQ?oc=5",
    "source": "レイルラボ",
    "at": "2026-12-06T12:01+09:00"
+  },
+  {
+   "title": "ジョーシス（Josys）にサイバー攻撃、外部SaaSのAPIアクセスキー窃取のおそれ 全機能停止を58時間に延長、利用企業が取るべき対策|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONEpmZ1FfTGIyTzNKSXE4UlRLMDctMDBqeGFZZVhOd3o3N1Buam8yWXR2YmlPdGZxY2dGNDE0Rmd3QmZOblFRV3FqSF9HNk5HSURPSWprcE9fenBNWGFwUnF5WGgtZGFIZ3JtQ2J4XzdOWUhiRUE3OUU4NENTSi1RZ0FOZ2tKVEZxa0w0VEpqaXBxZEt4d0l3X2dyVjdSdzE2eVhZT2o3NHN3SkhR?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-06T22:00+09:00"
   },
   {
    "title": "北陸電力「ほくリンク」に不正アクセスの疑い、9件・計18,000ポイントの減少を確認 会員サイトとアプリを停止、個人情報漏洩の有無を調査|セキュリティニュースのセキュリティ対策Lab",
@@ -398,22 +405,16 @@
    "at": "2026-12-06T19:58+09:00"
   },
   {
+   "title": "ＮＴＴへサイバー攻撃７倍 前年１０月比、ＡＩ防御強化へ",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wYlRwYnF5YXYya25lTnNrdVN6QlROOVFiR1QxNkZxOW04Y290QTREaEc5ZDI2WkNocTdqei1NcTIyaXFjNjRVM1BoQThTOUxKU3kwU2s2ZWstUQ?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-06T19:49+09:00"
+  },
+  {
    "title": "【情報漏えい対策】「結局アナログが一番安全？」クレカ解約・現金払い回帰や二段階認証など個人の防衛策まとめ",
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBnZjVNbDZjTUpZVFgta25pYUJOLU5ORkdXSnZTV1NubmJ4SllvQWM2Tk9NZW1fMVBzNWRuRXZ4Mm4zRTY4eHc?oc=5",
    "source": "lasisa.net",
    "at": "2026-12-06T19:04+09:00"
-  },
-  {
-   "title": "日本もサイバー攻撃に耐性を 台湾通信大手トップ",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rb1AzMHVFNjRxMXR4NXZjQzdxUVpNcFA2YWpDbi0wanNsSVgyRUFOc3ZITktfbTBBRFhqYWZCTmh0Q2hqVEQ1eXkybkcxWUoxczFadmFZS05DQ1VTc3daeElGaTVndjJNd1JzV3BpTQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-06T18:26+09:00"
-  },
-  {
-   "title": "パレスホテル東京、Cendynへの不正アクセスによる個人情報漏洩の恐れを5,569件に訂正",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUUItNVNydHl3MXo5VkwxdVdHc3FUc3BOWkJOQ3Nxbm9mSnNFQUd5dFRFbXo3RWJnUUxpbzNfU2VSYlBWcExJVVNUZFc1MGthVmdUcVRpMHFkb1YzRV93bWNHZXFubXVYODgzZVJJYTFIYTcwR2tLeWpGZkFZRDhobUFoTmRTZlJpWFBOVnA0R1hWeGJZMTNxT0hJYmxsS01ITHNHUGVGa0RFTnV3RVE?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-06T18:00+09:00"
   },
   {
    "title": "サイバー攻撃対策学ぶ 経産局主催ワークショップに道内企業担当者ら１６０人",
@@ -428,10 +429,16 @@
    "at": "2026-12-06T17:25+09:00"
   },
   {
-   "title": "ＭＳ＆ＡＤ、漏えい１００万件 不正アクセスで、顧客情報",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xbzZsRlVQOXRwVGhTU3l6endocFhGcGUyVFR0TzVyUms0cnBIRDREMzFxaks2U1MwcnBiajhub0lXYm1lay1ZSWRpOWZ2RGtHWXpDdFlYc2p5bXdTX3BEaXV2a2E?oc=5",
+   "title": "ローソン２１５万件の情報漏えい 不正アクセス、第一興商も",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FWld2ZnZ0MUZRR0RQdE9KbVZfVkI1OE5KV3JXQnBLc1JvRDdwOG8yaG83Szc3LWFkdG5Ba3otMENCV2trR2g0WWY4VXZYU29NekhpSWpqRkxrZUdfWWVNZUwzVTFKYTNQWGphMjhhdnA0SnVfM3g2c0xzU0Y?oc=5",
    "source": "山陽新聞",
-   "at": "2026-12-06T16:17+09:00"
+   "at": "2026-12-06T16:03+09:00"
+  },
+  {
+   "title": "金融相、不正アクセスで注意喚起 情報漏えい受け",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdmpBT2J4TkxMZ1JjS0lSUW1pajRueE9SM01JdUVNSGVRTE01ZzJIWjB5eDA2VVItR3NWOUNXZFVpMUdVTXp4MzJ2NTdrUE9Qcm9MNTZLclhxMHB4eUFoMlFUUzhPSDhabzVKZ3FsYnlIQllqMFloOWZBWk5SejJhNzF3S3Q?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-06T15:56+09:00"
   },
   {
    "title": "公訴庁の職員サイトに不正アクセス、約1万4000人の情報流出",
@@ -595,8 +602,7 @@
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "「【独自】大阪・藤井寺市で大規模火災 長屋が全焼 発生直後の映像入手（テレビ朝日系」",
-    "「ドコモ、全国で通信障害 高速サービス通話しづらく」"
+    "「【独自】大阪・藤井寺市で大規模火災 長屋が全焼 発生直後の映像入手（テレビ朝日系」"
    ]
   },
   "japan": {
