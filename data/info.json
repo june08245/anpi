@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:00+09:00",
+ "updated": "2026-12-06T23:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -15,6 +15,16 @@
   "reported": "2026-12-06T15:46:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-06T23:03:00+09:00",
+   "place": "長野県南部",
+   "mag": "2.5",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-06T18:08:00+09:00",
    "place": "熊本県天草・芦北地方",
@@ -84,16 +94,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-05T22:11:00+09:00",
-   "place": "青森県東方沖",
-   "mag": "3.4",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -114,28 +114,28 @@
      "at": "2026-12-06T16:55+09:00"
     },
     {
+     "title": "米軍のF－15戦闘機、イランで初めて撃墜か…「搭乗者1人救助」",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CQ1VxdmpjVDZhZ05OVXRORzlUZjJ1ZVZadHh0VFZzNEVTb2hDdkxjNFBxbi1DaUc3bXBfQjBfNG1YXzlFelBxRW9VVmdlWUxoUTlBdHFoc09pcTMxWDVzRlc2VQ?oc=5",
+     "source": "中央日報",
+     "at": "2026-12-06T13:52+09:00"
+    },
+    {
      "title": "機雷を敷設しようとしたイラン「海の刺客」が木っ端みじんに 攻撃の瞬間を捉えた映像が公開（乗りものニュース）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xMWtzTGZCTGh3bVhtX3o0clRmZVBUa2otSkJ1QTlmcjdVUG1TWll4VFFDcTNIWGRvRmE5dm9lTlBWRzZqa3d2blkxQWs4cFZYRy1peTdzZTBuQkV3QVBRMmFPR2d6cGRfRk5LNzRtWXYxX3c5c3hsb1Q5SGxOd28?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-06T13:17+09:00"
     },
     {
+     "title": "米、イラン港湾「再封鎖」宣言 覚書機能不全、３夜連続攻撃",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zTnc5LVZxTWEwNmJQUEZKay1MMkg4UUUxd3ZXbzJBSTBKcXhVZFVLclpFTFlFSlVYZFhrOGlMZDBFMFJVcHhqdUFuS2VCemN0NWs4cW1DX0FuN1FmbzJhMTM3NVJzUXJEb0s0amtpdEx4SDQ?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-06T13:00+09:00"
+    },
+    {
      "title": "ホルムズ海峡付近で米F16戦闘機墜落 攻撃受けた可能性も イラン側「米軍の誤射原因」",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lQm53MGFoakoxWV9oOVJwTmFCQl9ESjBzcllXSHoxNzhfdDg1MGRORFZOYUlqdnRVM05qUHFfMHB5T1V0OV94N3ZHdUxKRXFHZUMtZXA1MmJiVzdYS2pLY3JXWHhWZVJ1Q3NWNWIxb3R0dk42R1N1WmNB?oc=5",
      "source": "テレ朝NEWS",
      "at": "2026-12-06T11:09+09:00"
-    },
-    {
-     "title": "【独自】イラン、対米再攻撃辞さず ４５日内の港湾封鎖解除を要求",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qcmlCN0o4NlJoMjBad1JWcnAtZk80MEYza21DQkpYZlE3Y1dfVlhGMV9vamw4d2R2TUtFNVJTZ0lVZHlJVzVtODEtT3pWLVp3M2ZoRTJ6cnV5OEMzOFhvbWd1bC1fQ0FRemNfZjZzVQ?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-06T10:22+09:00"
-    },
-    {
-     "title": "ホルムズ海峡でタンカー5隻が爆発・炎上 イラン革命防衛隊発表（ＡＦＰ＝時事）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WUG5vNUNlT29CeUlFOXExVzFrU2RTSXNOZGlTZVNVbmlKVy1Kc05JM2p4aGlIUV9sdnY1RzFQSzFIOWNuaV9sS3pYOE5JdXpCeDNwVXFBdGMwSVVINENzWlNhcmRQeGlsdm5QbnRkVkc3VXI4eUM4eXpnbEdIM28?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-06T09:52+09:00"
     }
    ]
   },
@@ -210,16 +210,16 @@
      "at": "2026-12-06T12:11+09:00"
     },
     {
+     "title": "＜北朝鮮最新写真＞中国が制裁違反の車両輸出 現場撮った！（2）BYDやトヨタ車も 「平壌や咸興など大都市へ運ばれる」（11枚）",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XeGlBb29OZlZURW9CSXNBVWhSc1FIN0dlelBnbEprV21WalNKemgwVi1fbEV5RC1QR2lmRHI1bTRRVjd4Rm0zb0N2WGVERDNvSy0tM0dYLXJkUTVoby03V2lBaUtWdlBnODJlNGc5NjFDQQ?oc=5",
+     "source": "アジアプレス・インターナショナル",
+     "at": "2026-12-06T09:46+09:00"
+    },
+    {
      "title": "北朝鮮の「実戦運用可能な核弾頭が大幅に増加」…韓国の研究機関が分析",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HUE9Mc3hqRmM0aXNGalNBWk9hTnExM0Q5SDZoV0RocGdpNnhhM1NyZXFmbmdTSG1OR1hubFlJbk83QlJLbnN1UjRWbzBIX1JHNkJ6Z1AzY3dQZGhvZGxITEhzVC01U0hkS1BwVW0xdzgwZ9IBVEFVX3lxTFBfYWNKZDNNdkY3V0JwTnl0MXd2OWFHOU1zTFVMMVBzWkpCX3FBNXMtWVBIa3Q1N3U4R1RsRDNQejBUYnhFOXVTYzRhRjZETFJkWWNaaA?oc=5",
      "source": "AFPBB News",
      "at": "2026-12-06T08:47+09:00"
-    },
-    {
-     "title": "北朝鮮最新写真＞中国が制裁違反の車両輸出 現場撮った！（2）BYDやトヨタ車も 「平壌や咸興など大都市へ運ばれる」（11枚） (アジアプレス・ネットワーク)",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNXzRHSHZBRUlHWjdrSHJ1QkRaS284QmZVT3F2aWFrRmxLdllkU3puMDM2QWsxeGhmQVZwYWgzUl9fanpja1V2SUI3ZVh1T0tSV3VSTXo2Z2pFc0RNaUJYbVBnbkJLVEcydXNRMkpEcmFZQTk2bk9XbGItbnE4Nk44ckVzUW5zeEV6Y2JCenJR?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-06T06:21+09:00"
     }
    ]
   },
@@ -229,7 +229,7 @@
    "items": [
     {
      "title": "ロシア軍将校、日本に再入国か",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6UVpGUF9PZjhlSGdudlhYWVdIaGRsVENzX1l5US1DdWUtMWlaMkdvSlhpRE9ZUTJIci13amo2eE9NVUVxOVRBQnROaWJqSUR5ZC1CVGYyeGpoQlFzV1E?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DVTZUNVVVQTJWR0ZLNGo2Tlk3dG5FQnZVRzlXaG95S2pLNVdWM2hvWHpfaGJDbU9MM0xkZnZaYVMwVjJnSDFYWm9VdjdWS1Q2TUhyZ0ZRSU42STg?oc=5",
      "source": "下野新聞社",
      "at": "2026-12-06T21:26+09:00"
     },
@@ -357,6 +357,12 @@
  ],
  "cyber": [
   {
+   "title": "ドコモ、全国で通信障害 高速サービス通話しづらく",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53dTBzYUFaVHlVb3JTTTVVZ2dkcnVhTlhaU25yTE5kQTNMNUI3M3FxV0JIc3lhai1UN3l1MGZtZXYxa0JSYzFkUk1aVmdnQmF6dUhJLWxKOHJiZw?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-06T17:05+09:00"
+  },
+  {
    "title": "【ポケモンチャンピオンズ】不具合・バグ報告掲示板",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xYWpxRkc1NUh2dXlacGs4MXFfX3dtNWhUOEh1MURKc1VkUWZreE5YN1FGSUhSOGo2Z3dEUjdkaWJzRkhVblBPajUzZjVKMnhzY0dCRGpvTWU?oc=5",
    "source": "AppMedia",
@@ -367,6 +373,12 @@
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CTjlrRExPVEJ2Mk0tT2F1b3NhRGtSZzFBNlVoWk9VeXNvdEdpZ09TajBKZjMtVGwxRHdPM3Bsd0gybjV5cW9pcms1bzJrQQ?oc=5",
    "source": "レイルラボ",
    "at": "2026-12-06T12:01+09:00"
+  },
+  {
+   "title": "映画館「109シネマズ」全劇場休館へ。不正アクセスで、新規チケット販売は既に停止",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkUVhEM2FWY0Q1NGpwYm10SUVISEI0eTFzeThEREtWOW9JeC14Z00teGp6a2hvcFN6X0VkT3NWV0tvY25YSnFCY3RNaDhNVFhkWEpqT0hwRVFySWw1OXc?oc=5",
+   "source": "https://kawariyuku-m",
+   "at": "2026-12-06T23:00+09:00"
   },
   {
    "title": "ジョーシス（Josys）にサイバー攻撃、外部SaaSのAPIアクセスキー窃取のおそれ 全機能停止を58時間に延長、利用企業が取るべき対策|セキュリティニュースのセキュリティ対策Lab",
@@ -399,22 +411,16 @@
    "at": "2026-12-06T20:43+09:00"
   },
   {
-   "title": "映画館「109シネマズ」全劇場休館へ。不正アクセスで、新規チケット販売は既に停止",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkUVhEM2FWY0Q1NGpwYm10SUVISEI0eTFzeThEREtWOW9JeC14Z00teGp6a2hvcFN6X0VkT3NWV0tvY25YSnFCY3RNaDhNVFhkWEpqT0hwRVFySWw1OXc?oc=5",
-   "source": "https://kawariyuku-m",
-   "at": "2026-12-06T19:58+09:00"
-  },
-  {
-   "title": "ＮＴＴへサイバー攻撃７倍 前年１０月比、ＡＩ防御強化へ",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wYlRwYnF5YXYya25lTnNrdVN6QlROOVFiR1QxNkZxOW04Y290QTREaEc5ZDI2WkNocTdqei1NcTIyaXFjNjRVM1BoQThTOUxKU3kwU2s2ZWstUQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-06T19:49+09:00"
-  },
-  {
    "title": "【情報漏えい対策】「結局アナログが一番安全？」クレカ解約・現金払い回帰や二段階認証など個人の防衛策まとめ",
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBnZjVNbDZjTUpZVFgta25pYUJOLU5ORkdXSnZTV1NubmJ4SllvQWM2Tk9NZW1fMVBzNWRuRXZ4Mm4zRTY4eHc?oc=5",
    "source": "lasisa.net",
    "at": "2026-12-06T19:04+09:00"
+  },
+  {
+   "title": "ヤマト運輸で顧客情報流出か 不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mN1p0QTctNUR1YXZMUXQwMnNsREFHTjRIUW9mM2RaTXpqR3FWQkVFYjl0RmpnR2JVYjRnX0ViZjBOcW1HZkg0SnRzbndJdGtMZWRudVRTU0cwVzNa?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-06T18:04+09:00"
   },
   {
    "title": "京王電鉄、情報漏えいの補償検討 サイバー攻撃、悪用確認で",
@@ -435,12 +441,6 @@
    "at": "2026-12-06T17:25+09:00"
   },
   {
-   "title": "国内 の 不正アクセス、最多ペース 相次ぐ個人情報漏えい、対策急務",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zSVZWd2FUdlhhQ3FlNkJwLWxyU2kxcV9MV0VxcjFxdVMzZXVFVjhmejF1dXhYRkFSeTYzOWgyWWY1eUpRQnNsTEtBOGF0eGtZSGhiRVFUTHpudXdRRlBaQ0dFTQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-06T15:49+09:00"
-  },
-  {
    "title": "公訴庁の職員サイトに不正アクセス、約1万4000人の情報流出",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0xsWkdnRmhqQnJRN0FDNEN5b1lJLTBrcjNfMDVaNzAwYXFrWVlQSURtek9VdEhJV1NHZURtZW1Sdy1MNXcxN1IxOXo3Q2NieHZWSUFXYjJrOFExcFROR3lITXdhVlF3dHV5d2N3dkc5aWlyWVdBTzhialZPNGdYVNIBlAFBVV95cUxOaVRPemdqdVdPSXJmaHlaRXRNbm5EcEZlZXFxcXJxZWtUWWhobTU3WFhENlFNOFdPaTBwVVVpU3g3Z21tXzlCZ2N4RV8wQm1Hdnl5NnBoWmdRaWloTU1vemNXUjdkdlJUZm8zMHRPSjJvZWpJWmFDZThadDNCbjFBVWJrQjdfTHFabGM5cExfdlMzNHdC?oc=5",
    "source": "Chosunbiz",
@@ -459,7 +459,7 @@
  "world": [
   {
    "title": "ロシア軍将校、日本に再入国か",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6UVpGUF9PZjhlSGdudlhYWVdIaGRsVENzX1l5US1DdWUtMWlaMkdvSlhpRE9ZUTJIci13amo2eE9NVUVxOVRBQnROaWJqSUR5ZC1CVGYyeGpoQlFzV1E?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DVTZUNVVVQTJWR0ZLNGo2Tlk3dG5FQnZVRzlXaG95S2pLNVdWM2hvWHpfaGJDbU9MM0xkZnZaYVMwVjJnSDFYWm9VdjdWS1Q2TUhyZ0ZRSU42STg?oc=5",
    "source": "下野新聞社",
    "at": "2026-12-06T21:26+09:00",
    "topic": "ロシア"
@@ -549,6 +549,13 @@
    "topic": "北朝鮮"
   },
   {
+   "title": "米軍のF－15戦闘機、イランで初めて撃墜か…「搭乗者1人救助」",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CQ1VxdmpjVDZhZ05OVXRORzlUZjJ1ZVZadHh0VFZzNEVTb2hDdkxjNFBxbi1DaUc3bXBfQjBfNG1YXzlFelBxRW9VVmdlWUxoUTlBdHFoc09pcTMxWDVzRlc2VQ?oc=5",
+   "source": "中央日報",
+   "at": "2026-12-06T13:52+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
    "title": "機雷を敷設しようとしたイラン「海の刺客」が木っ端みじんに 攻撃の瞬間を捉えた映像が公開（乗りものニュース）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xMWtzTGZCTGh3bVhtX3o0clRmZVBUa2otSkJ1QTlmcjdVUG1TWll4VFFDcTNIWGRvRmE5dm9lTlBWRzZqa3d2blkxQWs4cFZYRy1peTdzZTBuQkV3QVBRMmFPR2d6cGRfRk5LNzRtWXYxX3c5c3hsb1Q5SGxOd28?oc=5",
    "source": "Yahoo!ニュース",
@@ -561,6 +568,13 @@
    "source": "AFPBB News",
    "at": "2026-12-06T13:15+09:00",
    "topic": "北朝鮮"
+  },
+  {
+   "title": "米、イラン港湾「再封鎖」宣言 覚書機能不全、３夜連続攻撃",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zTnc5LVZxTWEwNmJQUEZKay1MMkg4UUUxd3ZXbzJBSTBKcXhVZFVLclpFTFlFSlVYZFhrOGlMZDBFMFJVcHhqdUFuS2VCemN0NWs4cW1DX0FuN1FmbzJhMTM3NVJzUXJEb0s0amtpdEx4SDQ?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-06T13:00+09:00",
+   "topic": "イラン・アメリカ"
   },
   {
    "title": "中国共産党軍の戦備用穀物に不足　兵器すり替えも　習近平は実情知らず",
@@ -582,27 +596,14 @@
    "source": "テレ朝NEWS",
    "at": "2026-12-06T11:09+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "台湾有事「28年が危ない」 岩田元陸幕長「核を使わせない」ため「持ち込ませず」削除を",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeXo5c0VnUHZBVVJxWVpHT1FiS25MUWs5X3BlcXVBbEN5Uk5Ucml5V2ZSY3dhNWI3WmlrSlZmNnVienFfYzczZ2FFRnB6YXUtU0FvS3dROHAwYmpIYzlNa2xmT1Yxdl9NTDhocjczOUlpaWhlZWZmbkxldXk4TGZfYVlhczUteElTN0QyWA?oc=5",
-   "source": "産経ニュース",
-   "at": "2026-12-06T10:47+09:00",
-   "topic": "中国・台湾"
-  },
-  {
-   "title": "【独自】イラン、対米再攻撃辞さず ４５日内の港湾封鎖解除を要求",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qcmlCN0o4NlJoMjBad1JWcnAtZk80MEYza21DQkpYZlE3Y1dfVlhGMV9vamw4d2R2TUtFNVJTZ0lVZHlJVzVtODEtT3pWLVp3M2ZoRTJ6cnV5OEMzOFhvbWd1bC1fQ0FRemNfZjZzVQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-06T10:22+09:00",
-   "topic": "イラン・アメリカ"
   }
  ],
  "status": {
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "「【独自】大阪・藤井寺市で大規模火災 長屋が全焼 発生直後の映像入手（テレビ朝日系」"
+    "「【独自】大阪・藤井寺市で大規模火災 長屋が全焼 発生直後の映像入手（テレビ朝日系」",
+    "「ドコモ、全国で通信障害 高速サービス通話しづらく」"
    ]
   },
   "japan": {
