@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:15+09:00",
+ "updated": "2026-12-07T06:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -116,8 +116,14 @@
     {
      "title": "米軍の弾薬在庫、補充・増強に450億ドル必要－イラン戦争で減少、追加歳出巡り議会協議",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FVFNnTVI2X1N4ZjFqeWduSXJKenQ2cERPekE4ZEg1MnRJem5xUFpUU2FUUE9hYTM4azNSTmJNQnRuTUdXOGp5UVE5VFVqQU1tNkYwcXMwWERrTkoxNmRFQVNpcmNTVVQxMC1uMFJPRkl5V01ZcTdz?oc=5",
-     "source": "Bloomberg.com",
+     "source": "Bloomberg",
      "at": "2026-12-06T16:55+09:00"
+    },
+    {
+     "title": "米とイラン、覚書締結後初協議へ 米軍は「ホルムズ再封鎖」を否定",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMlFSWjFrb3M4S0ZyNjk3OVMyWXliTjQ3VUVuMk5qOEF1RVlhT1lNWWFRTHpHTkF2S0pzWVRpQ0RiOE9NX3Z5dlJaVzlXbnZvTEJ1dHl1YXFqVkMwNVEzdWo2LVd0NjVYRGRPeHNSYW9qbE5xbmU4U3NYSmJtbmJDSk9RMHdxNUhH?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-06T15:24+09:00"
     },
     {
      "title": "ホルムズ海峡付近で米F16戦闘機墜落攻撃受けた可能性もイラン側「米軍の誤射原因」",
@@ -130,12 +136,6 @@
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qYW42NzctczlZOHJocUJYS0x3Nzc4dzRDWnR2MVhoTHRQX2xzcmU3TDVhVTZ2SEZELVFnaG1IZXJhU2pZVXZ0RnhkOEZqVjVUX2k1aVZ3cWNxLTQ?oc=5",
      "source": "下野新聞社",
      "at": "2026-12-06T14:12+09:00"
-    },
-    {
-     "title": "米軍のF－15戦闘機、イランで初めて撃墜か…「搭乗者1人救助」",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CQ1VxdmpjVDZhZ05OVXRORzlUZjJ1ZVZadHh0VFZzNEVTb2hDdkxjNFBxbi1DaUc3bXBfQjBfNG1YXzlFelBxRW9VVmdlWUxoUTlBdHFoc09pcTMxWDVzRlc2VQ?oc=5",
-     "source": "中央日報",
-     "at": "2026-12-06T13:52+09:00"
     }
    ]
   },
@@ -258,10 +258,10 @@
      "at": "2026-12-06T21:13+09:00"
     },
     {
-     "title": "ウクライナのドローンがロシアの工場を攻撃、越境攻撃が激化",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OOTRfNmhPd0JUaW5GMVZLMVJJdURSRllkRzJjTWlRQ2NsdHNYNHY3NDJHaG1sTldxMlZfQXAyQ25faEt5dEQwcE9vV1pUVHp0Ujktc1dOZnJlMXVVT013QVJCcFJPSk8zRUE?oc=5",
-     "source": "Investing.com - FX",
-     "at": "2026-12-06T19:20+09:00"
+     "title": "ロシア軍の攻撃で死亡した元税関総監に、キエフが別れを告げる",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDk1cllGZV9VdFJIa3FrOElFQWZQeE1Fb000M1Nrc2RHTUdjVWtxd3RzalNrY1p1bWtMQi16LVNYMGJEN0ZvSmg4SlpRQmFfYVRRWGFjVmZEZ2pyVzdsOVdpM2FCUGoxTVUtR3c4MEx2dlNaa2lVcTNlSU1ydGpVM3RNemlYY3J0SE01WkZ5cjNZRlNUWS1walhGSE1MazhKS1B6NjZfZE1KQkFkN09Z?oc=5",
+     "source": "Kyiv1",
+     "at": "2026-12-06T19:30+09:00"
     }
    ]
   },
@@ -350,6 +350,12 @@
  "japan": [],
  "cyber": [
   {
+   "title": "カゴヤ・ジャパン（KAGOYA）のシステム障害で一部顧客のデータが消失、復旧困難に データセンターの電源設備障害でサーバー初期化を個別案内|システム障害のニュース-セキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNblhFenZBSUdVQlExS3h6dzVaY0U1WEliLU9vcGMzUFZ1MWtubDFuS0Zvek5NUzZad3dZRV9LS1NsRFVrV3YydGtwTmZEZmxfd1BFWFBCd2dDbnNhOEY3MWZublFaU2NqNU1IbmRkbGl3RzdoNE9jTnRXdVBMNUVZNWlzNTMyZzBLR0l1clptUExFamVaRnNKWl9xYnU?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-07T06:15+09:00"
+  },
+  {
    "title": "ドコモ・バイクシェアが「NOLL」に刷新、障害と延期を経て信頼回復なるか",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kLTRNVUVaZjl2aTFValNLRTN3c2xaWXJ0aDlwRU1aVGRpYXVtdnRWUlJIeGpVdzRpYl8wRHo2VldOZXQ4cnY3bHFCN1luQTZaMGJGRWJ5TGtfVGgyeWdpQ2lIZU1sakE?oc=5",
    "source": "日経クロステック",
@@ -360,6 +366,12 @@
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nNmNDTXd0YUJ4bUdHbkRhVlpfRHV5MzZqc1FjVHV3SlpONGFkNWNOT05aUmZXZTZhNVlSajloUkV0MFFEbU9naWZ3eE1zeGxO?oc=5",
    "source": "GameWith",
    "at": "2026-12-07T01:10+09:00"
+  },
+  {
+   "title": "【令和8年熊本地震】“アイラップ炊飯”公式が紹介 通信障害などの可能性も踏まえ「各自、画像を保存しておいて下さい」",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4taUZyLXJ1TWJtcXBFMHJmSldSVWdpSmc3dEJmeTBFS2pYWWxHOFVLSzNJcTlmZU9ZLUNSbF85TFBtUXQwZFhlZUdMQUtwU09iZjV0TTY1WFlkYzYxd3c?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-07T01:08+09:00"
   },
   {
    "title": "【ほの暮しの庭】アップデート・不具合情報まとめ",
@@ -380,16 +392,28 @@
    "at": "2026-12-06T20:37+09:00"
   },
   {
+   "title": "ドコモ、全国で通信障害 高速サービス通話しづらく",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11UTRoV1JXSENiZGRpTVBWLUNZVXNrSHAxa2hKaUw4enhManBmMHh0a1VtVS1YRzI0RW5VOWlzSnI1aWJVZlQya19TZkdlNHZHY0g1cDFCUXM?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-06T19:51+09:00"
+  },
+  {
    "title": "Standard Charteredのシステム障害、6市場の銀行サービスに影響",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQzBXNTRIQklSSEIzdHFxNm44QmR5UkxMenAtNnp1ODFiQnJnakdub3FWcjZROWtDcHduTEZybU9yNkZKeHRNdFBSRFlQVWhGa2xtZnBGdi1Va0dlWXBCVGlpSGx4RE1mNEVxYXR2TE9PNXVOZk9WZlozTk56VjlKdVBWa1Nnb1EtMGluWS1qU0JaRDQzelNYMg?oc=5",
    "source": "Traders Union",
    "at": "2026-12-06T19:05+09:00"
   },
   {
-   "title": "【パワプロ2026】バグ・不具合報告掲示板",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tUFpNNzF3Mm93UVBGbXpyQ2k1Nlh6TWdGdXBDdi1aek12WjRja0ltWkFRR1NFcVdQcktOMGQ1V1Q2aWJqaDloY2pXN0RSUnVKYy1ZMXh5SUxvdw?oc=5",
-   "source": "AppMedia",
-   "at": "2026-12-06T16:46+09:00"
+   "title": "脆弱性を見つけてから攻撃まで「わずか90秒」…AIが変えたサイバーセキュリティの常識にAWSはどう対抗するのか",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tVkZadlEwZFUwUC1ZbG5ScFU3NVlMa2hvcFhNU1JlV2RXWUdsVGs5Z2h5NmZhMmQ1ZF9mWjlQN3BEb0owTUR2YmYyU0VCRHlmcjB4dHB6UGd5ZnM0aUNBSEN4T1VTbURwYlpRTmhPbXZlS252TlVmWUJrdS1MeFE?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-07T06:25+09:00"
+  },
+  {
+   "title": "特に警戒が必要なのは水道事業…サイバーパンデミックで電力施設、原子力発電所はどうなるか（デイリー新潮）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04WXNmdUxKb19tVnRlQmlBR25jeTRqUmNDYWt4ZmF0c3pwYVBpakR2RXQxZzVhZWZacUU3cnZLaTd4RjJWU0t2dFZBV3lRNFN1Z2VkWnZSejQtdVdKbE5pa2VfaXZyVFZCeGtFMTZPY2lacEVFa3FzQkgxbGh1SWc?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-07T06:12+09:00"
   },
   {
    "title": "【AIがもたらすサイバー脅威の新局面・続報】富士通・日立、AI脆弱性診断を事業化 オープンAIとサイバー防御で連携 悪用リスクを見極め",
@@ -414,30 +438,6 @@
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkUVhEM2FWY0Q1NGpwYm10SUVISEI0eTFzeThEREtWOW9JeC14Z00teGp6a2hvcFN6X0VkT3NWV0tvY25YSnFCY3RNaDhNVFhkWEpqT0hwRVFySWw1OXc?oc=5",
    "source": "https://kawariyuku-m",
    "at": "2026-12-07T05:04+09:00"
-  },
-  {
-   "title": "政府、サイバー攻撃対応の残業上限規制に例外適用へ指針検討 海外調査では1日12時間超の勤務も、インシデント隠しと現場の疲弊を防ぐには|セキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmRSMHJFZnBLSzk3YjdpUVdtYVZaSEd3Tnk0aTNyWS1LWUFqZFQ2ZGZFTW1HRU04N1JXNmVBeG5UTTZfYldxb2l2RHh2bFlxMkNfWXZvN2lOLWtDYzllRmtiRWlUVHI5Zmt5d0dPMHVWRTYzLUNvVDhyNTJIbkNRbjhtV1hUNlVuS3VoX1VrZXFBeEsxR3J4MnNMZVROVmhFblI1Y0NRUnVfUQ?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-07T05:00+09:00"
-  },
-  {
-   "title": "車へのサイバー攻撃を警戒 スズキはOTA制限、有線対応",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QZjNRMGZhbzEzQVpMandWM1UtSGViTjFmcGtHaWJDNG1PeVE0eFNjWHRvNnR2LW51dUNERnFlTi1uNW8tdTZTOWN4UTNvZ3Q3cWhiMlduaXpCWng1TlhGSmgwbU5IRlB5NDgwb1FxV1VFa1I3bWZtLXd2RVRtanc?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-07T05:00+09:00"
-  },
-  {
-   "title": "県警、専用ダイヤル開設 法人のサイバー攻撃相談",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jYVllcmVnam16a09OaGFuMjFSQWNHVEhRdFFlbFFHT0Z4ZXR6WmRNNS1NZmdkZnlJMFdkQUFuNTc0NUNHelZkcFNLUmNubVk2aVE2WmVR?oc=5",
-   "source": "徳島新聞デジタル",
-   "at": "2026-12-07T05:00+09:00"
-  },
-  {
-   "title": "SaaS統合管理「ジョーシス」に不正アクセス 利用企業のアクセスキー窃取のおそれ 発覚まで2日半",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6RVl1Sm1pVUNPWTI1a3dvbmtrSnVZTE5NM0d1QjdrRXIwT0dTR1IwbE5NZHV6Q3ZhMmpRU2tzbXRkM0RLMVBvQTN3Nm5HWDByR3F0dlJadWEzXzV1bmtYUnBvUnplNFh1S2c?oc=5",
-   "source": "ITmedia",
-   "at": "2026-12-07T05:00+09:00"
   }
  ],
  "tokyo": [],
@@ -535,10 +535,10 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "ウクライナのドローンがロシアの工場を攻撃、越境攻撃が激化",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OOTRfNmhPd0JUaW5GMVZLMVJJdURSRllkRzJjTWlRQ2NsdHNYNHY3NDJHaG1sTldxMlZfQXAyQ25faEt5dEQwcE9vV1pUVHp0Ujktc1dOZnJlMXVVT013QVJCcFJPSk8zRUE?oc=5",
-   "source": "Investing.com - FX",
-   "at": "2026-12-06T19:20+09:00",
+   "title": "ロシア軍の攻撃で死亡した元税関総監に、キエフが別れを告げる",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDk1cllGZV9VdFJIa3FrOElFQWZQeE1Fb000M1Nrc2RHTUdjVWtxd3RzalNrY1p1bWtMQi16LVNYMGJEN0ZvSmg4SlpRQmFfYVRRWGFjVmZEZ2pyVzdsOVdpM2FCUGoxTVUtR3c4MEx2dlNaa2lVcTNlSU1ydGpVM3RNemlYY3J0SE01WkZ5cjNZRlNUWS1walhGSE1MazhKS1B6NjZfZE1KQkFkN09Z?oc=5",
+   "source": "Kyiv1",
+   "at": "2026-12-06T19:30+09:00",
    "topic": "ロシア"
   },
   {
@@ -558,7 +558,7 @@
   {
    "title": "米軍の弾薬在庫、補充・増強に450億ドル必要－イラン戦争で減少、追加歳出巡り議会協議",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FVFNnTVI2X1N4ZjFqeWduSXJKenQ2cERPekE4ZEg1MnRJem5xUFpUU2FUUE9hYTM4azNSTmJNQnRuTUdXOGp5UVE5VFVqQU1tNkYwcXMwWERrTkoxNmRFQVNpcmNTVVQxMC1uMFJPRkl5V01ZcTdz?oc=5",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "at": "2026-12-06T16:55+09:00",
    "topic": "イラン・アメリカ"
   },
@@ -568,6 +568,13 @@
    "source": "AFPBB News",
    "at": "2026-12-06T16:05+09:00",
    "topic": "北朝鮮"
+  },
+  {
+   "title": "米とイラン、覚書締結後初協議へ 米軍は「ホルムズ再封鎖」を否定",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMlFSWjFrb3M4S0ZyNjk3OVMyWXliTjQ3VUVuMk5qOEF1RVlhT1lNWWFRTHpHTkF2S0pzWVRpQ0RiOE9NX3Z5dlJaVzlXbnZvTEJ1dHl1YXFqVkMwNVEzdWo2LVd0NjVYRGRPeHNSYW9qbE5xbmU4U3NYSmJtbmJDSk9RMHdxNUhH?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-06T15:24+09:00",
+   "topic": "イラン・アメリカ"
   },
   {
    "title": "初の国賓訪中…金正恩総書記に透ける米朝会談への思惑 「核保有国」承認求める北朝鮮にトランプ氏は譲歩するか 中国発表から消えた「非核化」【サンデーモーニング】（TBS NEWS DIG Powered by JNN）",
@@ -581,13 +588,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pX256aFc0QTF5Z3dnR0JzVTJUb2VKUUpoOHhRR0JYZHFfZE95aFRwLVJtY1Vwdi1ncERpYzIwQWVBUlZOMVR6OEY2LXpSdElIMmREWWFmVHI0NU9NVUxqVEgtSXFRZ2c?oc=5",
    "source": "朝日放送",
    "at": "2026-12-06T14:16+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "米軍Ｆ１６戦闘機墜落 ホルムズ付近、操縦士無事 イランは撃墜否定｜朝刊・夕刊ニュース｜下野新聞デジタル",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qYW42NzctczlZOHJocUJYS0x3Nzc4dzRDWnR2MVhoTHRQX2xzcmU3TDVhVTZ2SEZELVFnaG1IZXJhU2pZVXZ0RnhkOEZqVjVUX2k1aVZ3cWNxLTQ?oc=5",
-   "source": "下野新聞社",
-   "at": "2026-12-06T14:12+09:00",
    "topic": "イラン・アメリカ"
   }
  ],
@@ -608,16 +608,16 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」1件",
+    "イラン・アメリカ：「攻撃」「封鎖」2件",
     "北朝鮮：「ミサイル」1件",
     "ロシア：「攻撃」3件"
    ],
    "items": [
     {
-     "title": "ホルムズ海峡付近で米F16戦闘機墜落攻撃受けた可能性もイラン側「米軍の誤射原因」",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pX256aFc0QTF5Z3dnR0JzVTJUb2VKUUpoOHhRR0JYZHFfZE95aFRwLVJtY1Vwdi1ncERpYzIwQWVBUlZOMVR6OEY2LXpSdElIMmREWWFmVHI0NU9NVUxqVEgtSXFRZ2c?oc=5",
-     "source": "朝日放送",
-     "at": "2026-12-06T14:16+09:00"
+     "title": "米とイラン、覚書締結後初協議へ 米軍は「ホルムズ再封鎖」を否定",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMlFSWjFrb3M4S0ZyNjk3OVMyWXliTjQ3VUVuMk5qOEF1RVlhT1lNWWFRTHpHTkF2S0pzWVRpQ0RiOE9NX3Z5dlJaVzlXbnZvTEJ1dHl1YXFqVkMwNVEzdWo2LVd0NjVYRGRPeHNSYW9qbE5xbmU4U3NYSmJtbmJDSk9RMHdxNUhH?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-06T15:24+09:00"
     },
     {
      "title": "【独自】北朝鮮のミサイル、精度向上 ウクライナ「誤差数メートルに」",
