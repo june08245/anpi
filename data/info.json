@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:30+09:00",
+ "updated": "2026-12-06T09:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -27,6 +27,26 @@
   "reported": "2026-12-05T19:46:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-06T09:31:00+09:00",
+   "place": "熊本県熊本地方",
+   "mag": "3.1",
+   "maxi": "2",
+   "maxiRank": 2,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
+  {
+   "at": "2026-12-06T09:29:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "mag": "2.1",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-06T08:08:00+09:00",
    "place": "熊本県熊本地方",
@@ -86,26 +106,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-04T14:57:00+09:00",
-   "place": "沖縄本島近海",
-   "mag": "3.6",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-04T04:51:00+09:00",
-   "place": "東京都多摩東部",
-   "mag": "3.9",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -114,6 +114,18 @@
    "label": "イラン・アメリカ",
    "items": [
     {
+     "title": "イラン軍、「米軍のF16が別のF16を撃墜」…米軍の誤認射撃を主張",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tcnZJeTMybjNmVTVYOFpPTGZfM0ZrdzdFem9xa3lWM1pWaHphdUk3eTdxMjY5ZkVxWFYzNzVJcDJBZS1Hc2xrakN6WXJHMVdoUlVLQzNLX0wzY012SmVjRWhXS2Rxdw?oc=5",
+     "source": "Infoseek",
+     "at": "2026-12-06T09:26+09:00"
+    },
+    {
+     "title": "米がイランに報復、応酬再燃か ヨルダン基地への奇襲に対し攻撃",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jTzY3NDY2VkFWV3dualZ1bHdqZktQTFZyZDg1LUJ0V29HSm5oQTVaTTJRSU0zeExyV2Vhd3ZqNHdkQ3JKZGgwNEo5QmhjUmp5OVdMN0tSd1EyTlJkUVZzZ0M3OS1CWGFob3U0bV9TWDFmZ1ly?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-06T06:52+09:00"
+    },
+    {
      "title": "元CIA職員が語るイラン、アルカイダ、アメリカの対テロ戦争｜Tracy Walder｜FO597 Raj Shamani",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kRkFDcjJhd29zOWk0ZG4weEpsRnZjblh5Z0xxdHc5aUZIVFV1MHRRU2owVUVsT0xJLUh0RTRWdlltVXI3anlvLUNmNm9oZi1zLUpzajA1WUlnWW1Temc?oc=5",
      "source": "BigGo ファイナンス",
@@ -121,9 +133,9 @@
     },
     {
      "title": "イランのハタム・アル・アンビヤ中央司令部、米軍F-16戦闘機が味方機の「誤射」で墜落と発表",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfaHlSUDNVc1AxbVRWVm1rLUF2UjVpYVN2NTFvckZxTW5ZVEFwY1RfWDRiUzRQX0hWOE81RkRHcVlaWndZZjJmWEhUMzJlMDdaQzdYNW12MHdDdkpYbEE?oc=5",
-     "source": "Record China",
-     "at": "2026-12-06T06:25+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qSE5WWUhnRnU0bFQ2N3dGYmg0ZjFTYXl5RmtjX18zQ3pNeHgxVGIxaFVqZm1GTlZ1TU1JYjVxMUdVVDhXenNPdVd3SzczQVMyU0hSUUt0NHhPN2JGMF9Z?oc=5",
+     "source": "ライブドアニュース",
+     "at": "2026-12-06T05:00+09:00"
     },
     {
      "title": "米軍Ｆ１６戦闘機墜落 ホルムズ付近、操縦士無事 イラン撃墜否定",
@@ -136,18 +148,6 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSZTA1VTBwTi11ZWllaW9FV01QLTIzZ0d4aklKbDZWVFZVTktzM1BhZHNPZnQ3bmNrU3l1YmdRUlk1NzJYUXltU082UGxGMHg4OU9PRC1RU0NYM1lsRjg0ejE2WS01Q2Rs?oc=5",
      "source": "毎日新聞",
      "at": "2026-12-06T02:01+09:00"
-    },
-    {
-     "title": "ホルムズ海峡付近で米戦闘機が墜落か トランプ大統領「攻撃を受けた可能性も」 イランは関与を否定",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5bklUT3JfTmRqUXFNVi16aEY1eWhGbHhWNHh5RG1IZWRhcGc1SGZMUzBJanJranVxaE5zQzh2Y09EVXVpNkwxdmwxVGhwS2VKdHozUTNCb1pybnVJQnJxelNDRm9nZWxOVVh2aWVR?oc=5",
-     "source": "au Webポータル",
-     "at": "2026-12-06T01:13+09:00"
-    },
-    {
-     "title": "米軍Ｆ１６戦闘機の墜落、イラン軍報道官「別のＦ１６による誤射」と発表…情報が錯綜",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91bUY1blgydlEyVl9wRzVRS01DXy1ucXVrQmgxOG1LYWJ6TU9UQWR2Z1VlWV9kdnFBZjJoX0lPbWlJMjNFb1VualVieWNHUDJwdDN2UlhLVDNNZUE5VzJ2b0p3?oc=5",
-     "source": "読売新聞",
-     "at": "2026-12-05T20:36+09:00"
     }
    ]
   },
@@ -168,6 +168,12 @@
      "at": "2026-12-04T13:54+09:00"
     },
     {
+     "title": "中国爆撃機が日本から約150キロに接近、自衛隊機がスクランブル 中国外務省、日本に「権益侵害」停止を要求",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FRHU3NkZmVXJlc2h6bXk3UTdWQ3ZrU2ZmYU5IZVVRTUh3ZGxJMGlESGRHNGZ3dFVtUm45MHdmMjNVSjhWc0w2cHkxZEMtd0ZnOU9GZ0c4ajlGWGQtS0Y1LWpWUUdTV0xQLXZZYVRaRU5SSklROTE3cWxDY1Nidw?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-04T13:42+09:00"
+    },
+    {
      "title": "中国軍偵察／攻撃型無人機1機が与那国島と台湾の間を飛行（12月3日、TB-001）",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuUzU1SGJpMG1RLW9YeENRdjBzbFBjLWZOcHVtODJiajVoWlNWYUpMajk2NWFBSFFWUllQRWFrRjBQVFVRdW9tYmpiR0VMdFF3NG5YMTdUSXB3UXhN?oc=5",
      "source": "J ディフェンス ニュース",
@@ -184,12 +190,6 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONHpXVFQ2Vzk4NUxSLWlfSzBvSFBWaXBBQURWM1gzMExObXRaSEpkbWtGWkdSZExuaDRkS3NXY2U2a2FHbmtvcXpmWDFtYnJvd25KUHF0eTh2YzE1LWtiY2JoVWR4YWpad2RaVkRjSnNLYnB0TklsUmluOWNiU2pDMWJYUnljcFBNNTRPbjRn?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-04T12:06+09:00"
-    },
-    {
-     "title": "中国爆撃機が日本から約150キロに接近、自衛隊機がスクランブル　中国外務省、日本に「権益侵害」停止を要求",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQ1ktRDlGVzhhdjY4Wm90X1RKTkY1WTlUQ2hfaHZTTkgyb29mbVlvQXJHVWNZTC1mMXowS0IxaHJVbEM5bXBjTHFWLUo1S0Vmc1plRkZxckhYb1pVaHlYbXY1eHdseGQxSWJXYTZ4ajAzaW10T25kTU1QOVNXbjRLNVpDRDFla0dZaExsQ2Nad1hZSk8wS1J6LUl2UDBYay1ZY0NKMDgwRTl5ODk5WG5WYlRpZHVWemdJcDBMRjhOa0NMblpEYnJSRnJ2dS1jbzMxZUpvN3Y5QW1kZm5oWHl0UmNRdHhzQdIB5gFBVV95cUxPQ1ktRDlGVzhhdjY4Wm90X1RKTkY1WTlUQ2hfaHZTTkgyb29mbVlvQXJHVWNZTC1mMXowS0IxaHJVbEM5bXBjTHFWLUo1S0Vmc1plRkZxckhYb1pVaHlYbXY1eHdseGQxSWJXYTZ4ajAzaW10T25kTU1QOVNXbjRLNVpDRDFla0dZaExsQ2Nad1hZSk8wS1J6LUl2UDBYay1ZY0NKMDgwRTl5ODk5WG5WYlRpZHVWemdJcDBMRjhOa0NMblpEYnJSRnJ2dS1jbzMxZUpvN3Y5QW1kZm5oWHl0UmNRdHhzQQ?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-04T12:04+09:00"
     }
    ]
   },
@@ -210,16 +210,16 @@
      "at": "2026-12-06T05:52+09:00"
     },
     {
-     "title": "北朝鮮、相次ぎ弾道弾を発射 韓国の極超音速弾成功に対抗か",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NalBJcE5VYndYQ0pUdEkza1lMcl9FcXRIRHd1V3NOQW5xZ2RzbkFqQjJJc21OMGhmXzRaVUh5dDFVeUhMVmhXS1JXSUtlWFFnWFRmNFN3RS00elRvRWxXdDhjQkdncVpIZDBQeGtXNA?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-05T09:52+09:00"
-    },
-    {
      "title": "北朝鮮製ミサイル使用か ロシア軍、ウクライナに",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV2tmd2VxUEJ0YldadG9mb2VCeVdtaUVLTzdvZ2JhVVRUOUQ5bXNoR2x6Y2c0Z1c2cmV5OHRwV2xYWnBNR2hTMnZfT3ZDVXA2RktWbU95dm5sbTBUQkZFQlBaeTJWMUtMbnV0dE5PMW5jUWV4UUdVcUtSVUhCZlpvUy1zZjE1Zkhr?oc=5",
      "source": "山陽新聞",
      "at": "2026-12-05T08:25+09:00"
+    },
+    {
+     "title": "北朝鮮、相次ぎ弾道弾を発射 韓国の極超音速弾成功に対抗か",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QeGVpeTJGUXhtWG1lX0VTVVZZN2NiNnJzVGdySVJwNjIxMHpxUHVDUGVIY2U1NG5ibnB1RUpmelVTV05jMEQ3Njd1OU5KVmpneDczdVpaenBjbjVRVVpEZXd5c1REUUxESU10ZjhfSlVMajQ1Z0dyVTJna3g?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-05T07:22+09:00"
     },
     {
      "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
@@ -246,10 +246,10 @@
      "at": "2026-12-06T09:24+09:00"
     },
     {
-     "title": "「戦争犯罪に当たる可能性」 EU、ロシアの民間施設攻撃を強く非難",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VS2szU25HN0Qtb2VhMmhKMmR6czhQWEwxWlZqU2U4dXMtYVUyOTU3UEVJT2FRc0tXQVZZaW1tRHhoMG9HRUt3VXJTTlpsNG9naEHSAVRBVV95cUxNMUxGWWYzaTdoU1ZaLTBtVzBadVRhLWJWVjJhYkE3eHdfbnphTXF5YzlPZkJ0ZUZzLWNvSXoxYWl2NFlPUEJuRFdCb0tvRTFLLWRkcC0?oc=5",
-     "source": "AFPBB News",
-     "at": "2026-12-06T09:13+09:00"
+     "title": "「戦争犯罪に当たる可能性」 EU、ロシアの民間施設攻撃を強く非難（ＡＦＰ＝時事）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vd1BPTWM4bVRsYzVmaDhIYjJIdWtiUUZfOXRDVktDSWdzRVpoVkxGcjRrUFRJQ0drUHplOVA2YVdjQXl0WlhPWlRXTFJ3eVl6cXliNU9mTmtpamt0cnQzMmluNjJxeWdDTmduc2ZRTnNWTUtkUThkOHZ4TXhEY2c?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-06T09:22+09:00"
     },
     {
      "title": "イギリス対外情報機関の長官“ロシア軍の死者数 60万人以上”",
@@ -386,10 +386,28 @@
    "at": "2026-12-05T23:25+09:00"
   },
   {
+   "title": "不正アクセスで休館へ 109シネマズが全19劇場で 個人情報170万件漏洩か",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1RWhYOUZ1X2dsNjhhVUthZkFrOE10cmE3YXNGOWMwR0NYQXNqTTZ3cTI2ZUhpa24zVDlvZ2Ixd2hTVTJndjFZazJyM1J2ck9CYjFzNXpGdDdoaEJ5MkI3N241SWkyaExHbG5MN284UEVWZw?oc=5",
+   "source": "テレ朝NEWS",
+   "at": "2026-12-06T09:39+09:00"
+  },
+  {
+   "title": "家事代行のベアーズにサイバー攻撃、18万3,886人の個人情報漏洩を確認 住所・口座情報・鍵管理情報も流出、利用者が取るべき対策は|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUDZZbFhvM0xfTXZaWXZNZk1HVGVMX3Ixb0EyeWtVcVdoSmpGMzhqSmFIWnpBU29Ddkhsa0ZZX1ZZYS01NUwyekdxRlV1akd3OGV4UXpwUUx1QlBTSzRpTGtjVXdTTC1TZUVod1YwZ29PbW9FZ0pXQ0hPNGFoSEFGT0dJTWlCUnN2WEgxeXFlMGxSTWNwd1ZodWtHNVQxZUhjYXRTX0ZGUm9XU0Y2dC1PQ21ZclQtN1lWTXc?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-06T09:31+09:00"
+  },
+  {
    "title": "映画館「109シネマズ」全劇場休館へ。不正アクセスで、新規チケット販売は既に停止",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkUVhEM2FWY0Q1NGpwYm10SUVISEI0eTFzeThEREtWOW9JeC14Z00teGp6a2hvcFN6X0VkT3NWV0tvY25YSnFCY3RNaDhNVFhkWEpqT0hwRVFySWw1OXc?oc=5",
    "source": "https://kawariyuku-m",
    "at": "2026-12-06T07:54+09:00"
+  },
+  {
+   "title": "総務省、相次ぐ不正アクセスによる情報漏えいに注意喚起「サイバーセキュリティ対策の一層の強化に取り組んでいただくよう」",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aa1JsTlZIRzBQVUhiZmhpN1djOEFzZl9GbWN3MnExWGxtT1RXM2hBeHJkc0xtV3ZqMTVmamN2N1daWUVHZ2tkWHdsTXphbnVGbVRFTm04UHBQZFl6MDQyNkt4U1JIc2pKbzNwLXpIUQ?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-06T07:42+09:00"
   },
   {
    "title": "【図解】外部サービスからの漏えい急増＝サイバー攻撃、11月は全体の2割に―集積情報狙い撃ち・民間調査（時事通信）",
@@ -416,6 +434,12 @@
    "at": "2026-12-06T06:45+09:00"
   },
   {
+   "title": "防災情報に不正アクセス メールアドレス３１３万件流出か",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMDhyOUVUOER0NFJXWFFyNkpoM2FDMUhDVTQ2SzZESWNBQlA2WFJGaE5mQjBsUG81dmhENXJyajZqYkVmbnNhTjJVU2ZZcG5MRFNYcHlWaFZoOGU2bzFUaVBhZnAybDdrdHR3ckNvMm9aWTVMb0hpWkNFR0V5R19wZkhZNV82b2Zz?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-06T06:43+09:00"
+  },
+  {
    "title": "韓国・郵便局にサイバー攻撃…書留の差出機関も流出、配達員かたる詐欺に警戒",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJT0FtYm9CdVBUU3dqZWw1NHdBMjZwRFUwN0ZiNlNtN3dsVzZOUWdScXliMHY3UzVSRC1OelZscnk0Z3phMUZTc2RISFFESldjeGZZedIBVEFVX3lxTE9LV3NPNGNKcEVtemx6Z2ZGVURVMmVIalpodjFmdzA1cjhUMXdzRTl1UDRaYkF1RndOZTJkYkQxZEVBZDI3ME5QYm94bU9LU0JZTFIzMw?oc=5",
    "source": "AFPBB News",
@@ -426,30 +450,6 @@
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjY29nbGhNbUtLa2FNdWY3ZkFBZGpnaDZxTVg0Rks5Ry1PSmJpaW9Oa1gtdnRibEJycDVLY2dSbU02WGFTR2xWaTlxajhxUdIBU0FVX3lxTE0zeU53VjUyanRYUFJhVk1zelNreV9ia0RES1RaakdfemNwLTdZV1RkUU1nMmYybndjaTRFYW03a09vQm1OTnR2ak84dV9XUWlRZlUw?oc=5",
    "source": "iPhone Mania",
    "at": "2026-12-06T06:30+09:00"
-  },
-  {
-   "title": "【お知らせ】TiiiKiii MEMBERSHIP (JP) 自動決済追加のお知",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93UWpmY2pNRGUyeEtQN29iQWhORkZPNTdzVFpnZ0hLRVdINEdJVTV1dWV3QURfSjdlN1RCaVNzdm56TGVFREVVaHFha1V0RG8yY3ViR2JlYlpIUQ?oc=5",
-   "source": "Weverse",
-   "at": "2026-12-06T06:12+09:00"
-  },
-  {
-   "title": "サイバー攻撃被害 取引先経由が高リスク 民間調査 供給網で拡散恐れ",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mVkViSVJabmViMEc1UUJGdE93bzJxNmlpQV9QZ0V6U0RWNlAtVHFzNEJlbmZ3b2FBZ3JGd09ubll2YkEyR0tsRnB4QzduZ3gzYVhnaGJpSVJ6azJNTFE?oc=5",
-   "source": "福井新聞社",
-   "at": "2026-12-06T06:07+09:00"
-  },
-  {
-   "title": "取引先経由に最大リスク サイバー攻撃、大手企業１４％で被害",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13aHpBUV8wbVpkcGk5MU1pRTVZMngxV0R3aXN6dDZmcklvZm5ob3NuekdkNGxub2prcTQ4b2RVVzhqSjNwVng0dDY4cw?oc=5",
-   "source": "北日本新聞webunプラス",
-   "at": "2026-12-06T05:00+09:00"
-  },
-  {
-   "title": "1社への不正アクセスから2200社の顧客情報が流出…プレイド「KARTE」にみる外部連携のリスク",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xT0UzN1k3TTZQcHJ1clB0MVFWNDgyUjRibzkxNS1GbEVHaFFwUno2LThxQl83RXhpZ09STDlEem5KV19HTFNLc0J0dFhSM3U5UnJR?oc=5",
-   "source": "東京新聞",
-   "at": "2026-12-06T05:00+09:00"
   }
  ],
  "tokyo": [],
@@ -475,6 +475,13 @@
  ],
  "world": [
   {
+   "title": "イラン軍、「米軍のF16が別のF16を撃墜」…米軍の誤認射撃を主張",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tcnZJeTMybjNmVTVYOFpPTGZfM0ZrdzdFem9xa3lWM1pWaHphdUk3eTdxMjY5ZkVxWFYzNzVJcDJBZS1Hc2xrakN6WXJHMVdoUlVLQzNLX0wzY012SmVjRWhXS2Rxdw?oc=5",
+   "source": "Infoseek",
+   "at": "2026-12-06T09:26+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
    "title": "ロシア軍、ウクライナの広場を攻撃　幼児ら5人負傷",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOG1TU2hieFItYlUtWEp0bzVPeGpjb0FPTzhqaGZDdWVyMm1sMHVqRzFsMkZEUWdxcm5hMTVIbmhlQmtEZThHbTF1QXNfR2N0YmNCZkI0eVdaWmpqRlY5Y0xNS0NxVGxVMDhjdG0xLVh1WjBpeGhWdFB4VllwT296dS1YWVpHUVNZ0gGcAUFVX3lxTE9uRHExRjBrZVhuNlJRVW1qaWJ5S1ZubEY2Y3FPY0lmRGNaMWZZSDdUZ0U1SGF1eWhKY3RaZDAya29RQ3RBc3E1ZkJuSlplcEZ0X3lYNlhpSXllM3ZwX2xJVnpTNlNRSGktMHFvb2ZVdG9CekhrVURmRjBENmFKd1UwVU1rX1k3NFEteUJKemszYnJqVFRDMGU3RHFBTg?oc=5",
    "source": "Chosunbiz",
@@ -482,10 +489,10 @@
    "topic": "ロシア"
   },
   {
-   "title": "「戦争犯罪に当たる可能性」 EU、ロシアの民間施設攻撃を強く非難",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VS2szU25HN0Qtb2VhMmhKMmR6czhQWEwxWlZqU2U4dXMtYVUyOTU3UEVJT2FRc0tXQVZZaW1tRHhoMG9HRUt3VXJTTlpsNG9naEHSAVRBVV95cUxNMUxGWWYzaTdoU1ZaLTBtVzBadVRhLWJWVjJhYkE3eHdfbnphTXF5YzlPZkJ0ZUZzLWNvSXoxYWl2NFlPUEJuRFdCb0tvRTFLLWRkcC0?oc=5",
-   "source": "AFPBB News",
-   "at": "2026-12-06T09:13+09:00",
+   "title": "「戦争犯罪に当たる可能性」 EU、ロシアの民間施設攻撃を強く非難（ＡＦＰ＝時事）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vd1BPTWM4bVRsYzVmaDhIYjJIdWtiUUZfOXRDVktDSWdzRVpoVkxGcjRrUFRJQ0drUHplOVA2YVdjQXl0WlhPWlRXTFJ3eVl6cXliNU9mTmtpamt0cnQzMmluNjJxeWdDTmduc2ZRTnNWTUtkUThkOHZ4TXhEY2c?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-06T09:22+09:00",
    "topic": "ロシア"
   },
   {
@@ -494,6 +501,13 @@
    "source": "AFPBB News",
    "at": "2026-12-06T08:47+09:00",
    "topic": "北朝鮮"
+  },
+  {
+   "title": "米がイランに報復、応酬再燃か ヨルダン基地への奇襲に対し攻撃",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jTzY3NDY2VkFWV3dualZ1bHdqZktQTFZyZDg1LUJ0V29HSm5oQTVaTTJRSU0zeExyV2Vhd3ZqNHdkQ3JKZGgwNEo5QmhjUmp5OVdMN0tSd1EyTlJkUVZzZ0M3OS1CWGFob3U0bV9TWDFmZ1ly?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-06T06:52+09:00",
+   "topic": "イラン・アメリカ"
   },
   {
    "title": "イギリス対外情報機関の長官“ロシア軍の死者数 60万人以上”",
@@ -510,18 +524,18 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "イランのハタム・アル・アンビヤ中央司令部、米軍F-16戦闘機が味方機の「誤射」で墜落と発表",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfaHlSUDNVc1AxbVRWVm1rLUF2UjVpYVN2NTFvckZxTW5ZVEFwY1RfWDRiUzRQX0hWOE81RkRHcVlaWndZZjJmWEhUMzJlMDdaQzdYNW12MHdDdkpYbEE?oc=5",
-   "source": "Record China",
-   "at": "2026-12-06T06:25+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
    "title": "北朝鮮最新写真＞中国が制裁違反の車両輸出 現場撮った！（2）BYDやトヨタ車も 「平壌や咸興など大都市へ運ばれる」（11枚）（アジアプレス・ネットワーク）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RUVpxZWpoaGpZWm1xZTMtSzc3ejVqTTc1N3ZmNjJQbWgzSWU3a3VGMkE0UWZjZl9vcDZ1ak5rWmJYaXJzelU2WXNoTnNFR0k5YVVvSllaRkkzejFSbEk0Mk9BR0k3eFNjdm4tcXNRa1MzOUJKaFV3ZTZTc2hsVVU?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-06T05:52+09:00",
    "topic": "北朝鮮"
+  },
+  {
+   "title": "イランのハタム・アル・アンビヤ中央司令部、米軍F-16戦闘機が味方機の「誤射」で墜落と発表",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qSE5WWUhnRnU0bFQ2N3dGYmg0ZjFTYXl5RmtjX18zQ3pNeHgxVGIxaFVqZm1GTlZ1TU1JYjVxMUdVVDhXenNPdVd3SzczQVMyU0hSUUt0NHhPN2JGMF9Z?oc=5",
+   "source": "ライブドアニュース",
+   "at": "2026-12-06T05:00+09:00",
+   "topic": "イラン・アメリカ"
   },
   {
    "title": "ウクライナ公共放送が被害 ロシア軍攻撃、建物損傷",
@@ -559,13 +573,6 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "ホルムズ海峡付近で米戦闘機が墜落か トランプ大統領「攻撃を受けた可能性も」 イランは関与を否定",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5bklUT3JfTmRqUXFNVi16aEY1eWhGbHhWNHh5RG1IZWRhcGc1SGZMUzBJanJranVxaE5zQzh2Y09EVXVpNkwxdmwxVGhwS2VKdHozUTNCb1pybnVJQnJxelNDRm9nZWxOVVh2aWVR?oc=5",
-   "source": "au Webポータル",
-   "at": "2026-12-06T01:13+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
    "title": "クレムリンは欧州側と協議する用意があると伝えているが、欧州側は招待に応じていない",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZVc1UzdmSTdwOTE5MHVEd0pjbWd2NUIzbkdtOWZobENhbEZXQ0VTNmg2UXVPUk00bmtZZVQtSUxpd1E5ZEk2TGdxUzFGbVNKTFUxOHUzd0tKX05xWDREeFZ1ZzdzTWM5dEVDcTRUNGNuaWRXQUtBMHlGcTVhQ2RQS21Jam5pcGFIdmlWSFFDbFZOS3ZMc1RfTFdIU1hhamJ4bUNvLUkwdmFGV2hkWHJtQkhibWc?oc=5",
    "source": "Informat.ro",
@@ -578,13 +585,6 @@
    "source": "Informat.ro",
    "at": "2026-12-05T23:24+09:00",
    "topic": "欧州・NATO"
-  },
-  {
-   "title": "米軍Ｆ１６戦闘機の墜落、イラン軍報道官「別のＦ１６による誤射」と発表…情報が錯綜",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91bUY1blgydlEyVl9wRzVRS01DXy1ucXVrQmgxOG1LYWJ6TU9UQWR2Z1VlWV9kdnFBZjJoX0lPbWlJMjNFb1VualVieWNHUDJwdDN2UlhLVDNNZUE5VzJ2b0p3?oc=5",
-   "source": "読売新聞",
-   "at": "2026-12-05T20:36+09:00",
-   "topic": "イラン・アメリカ"
   },
   {
    "title": "成田空港会社、中間期の旅客数が歴代３位…中国線は減少も近隣アジアや欧州線が好調",
@@ -632,16 +632,16 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」2件",
+    "イラン・アメリカ：「攻撃」「報復」2件",
     "ロシア：「攻撃」「侵攻」4件",
     "欧州・NATO：「攻撃」「爆破予告」2件"
    ],
    "items": [
     {
-     "title": "中東情勢：ホルムズ海峡で米軍戦闘機墜落 イラン攻撃否定",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSZTA1VTBwTi11ZWllaW9FV01QLTIzZ0d4aklKbDZWVFZVTktzM1BhZHNPZnQ3bmNrU3l1YmdRUlk1NzJYUXltU082UGxGMHg4OU9PRC1RU0NYM1lsRjg0ejE2WS01Q2Rs?oc=5",
-     "source": "毎日新聞",
-     "at": "2026-12-06T02:01+09:00"
+     "title": "米がイランに報復、応酬再燃か ヨルダン基地への奇襲に対し攻撃",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jTzY3NDY2VkFWV3dualZ1bHdqZktQTFZyZDg1LUJ0V29HSm5oQTVaTTJRSU0zeExyV2Vhd3ZqNHdkQ3JKZGgwNEo5QmhjUmp5OVdMN0tSd1EyTlJkUVZzZ0M3OS1CWGFob3U0bV9TWDFmZ1ly?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-06T06:52+09:00"
     },
     {
      "title": "ロシア軍、ウクライナの広場を攻撃　幼児ら5人負傷",
