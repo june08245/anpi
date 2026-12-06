@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T04:30+09:00",
+ "updated": "2026-12-07T04:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -11,10 +11,20 @@
     "status": "継続"
    }
   ],
-  "headline": "大阪府では、急な強い雨や落雷に注意してください。",
-  "reported": "2026-12-06T15:46:00+09:00"
+  "headline": "大阪府では、竜巻などの激しい突風や急な強い雨、落雷に注意してください。",
+  "reported": "2026-12-07T04:32:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-07T04:34:00+09:00",
+   "place": "熊本県熊本地方",
+   "mag": "2.4",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-07T03:48:00+09:00",
    "place": "熊本県天草・芦北地方",
@@ -84,16 +94,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-06T09:29:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "mag": "2.1",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -120,22 +120,22 @@
      "at": "2026-12-06T14:12+09:00"
     },
     {
-     "title": "米軍のF－15戦闘機、イランで初めて撃墜か…「搭乗者1人救助」",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CQ1VxdmpjVDZhZ05OVXRORzlUZjJ1ZVZadHh0VFZzNEVTb2hDdkxjNFBxbi1DaUc3bXBfQjBfNG1YXzlFelBxRW9VVmdlWUxoUTlBdHFoc09pcTMxWDVzRlc2VQ?oc=5",
-     "source": "中央日報",
-     "at": "2026-12-06T13:52+09:00"
-    },
-    {
      "title": "機雷を敷設しようとしたイラン「海の刺客」が木っ端みじんに 攻撃の瞬間を捉えた映像が公開",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xMWtzTGZCTGh3bVhtX3o0clRmZVBUa2otSkJ1QTlmcjdVUG1TWll4VFFDcTNIWGRvRmE5dm9lTlBWRzZqa3d2blkxQWs4cFZYRy1peTdzZTBuQkV3QVBRMmFPR2d6cGRfRk5LNzRtWXYxX3c5c3hsb1Q5SGxOd28?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-06T13:17+09:00"
     },
     {
-     "title": "米、イラン港湾「再封鎖」宣言 覚書機能不全、３夜連続攻撃",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zTnc5LVZxTWEwNmJQUEZKay1MMkg4UUUxd3ZXbzJBSTBKcXhVZFVLclpFTFlFSlVYZFhrOGlMZDBFMFJVcHhqdUFuS2VCemN0NWs4cW1DX0FuN1FmbzJhMTM3NVJzUXJEb0s0amtpdEx4SDQ?oc=5",
+     "title": "ホルムズ海峡付近で米F16戦闘機墜落 攻撃受けた可能性も イラン側「米軍の誤射原因」",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lQm53MGFoakoxWV9oOVJwTmFCQl9ESjBzcllXSHoxNzhfdDg1MGRORFZOYUlqdnRVM05qUHFfMHB5T1V0OV94N3ZHdUxKRXFHZUMtZXA1MmJiVzdYS2pLY3JXWHhWZVJ1Q3NWNWIxb3R0dk42R1N1WmNB?oc=5",
+     "source": "テレ朝NEWS",
+     "at": "2026-12-06T11:09+09:00"
+    },
+    {
+     "title": "【独自】イラン、対米再攻撃辞さず ４５日内の港湾封鎖解除を要求",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qcmlCN0o4NlJoMjBad1JWcnAtZk80MEYza21DQkpYZlE3Y1dfVlhGMV9vamw4d2R2TUtFNVJTZ0lVZHlJVzVtODEtT3pWLVp3M2ZoRTJ6cnV5OEMzOFhvbWd1bC1fQ0FRemNfZjZzVQ?oc=5",
      "source": "山陽新聞",
-     "at": "2026-12-06T13:00+09:00"
+     "at": "2026-12-06T10:22+09:00"
     }
    ]
   },
@@ -204,12 +204,6 @@
      "at": "2026-12-06T13:15+09:00"
     },
     {
-     "title": "【独自】北朝鮮のミサイル、精度向上 ウクライナ「誤差数メートルに」",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oekwzdXBiTmw3ZmQwRC1CZ3VubEZhNnhQaHRDT3VFNnRLcmZlLVo3bFpFX0NzMXZHVmRpUTJyY2JZTC0tZk5QUk1QTzVKckJ0SkF1N3kzZkdheVRQYV9HMG1WMA?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-06T12:41+09:00"
-    },
-    {
      "title": "＜北朝鮮動画＞現場で撮った！ 中国が安保理制裁違反の車両輸出 約75台が夜間にぞろぞろ北朝鮮へ",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yRkNrNFBadlBkd1JKWk1WWnZ1aTQyZnhCRWpnT2pRdURnLXNmM3BFVUp3NTRhVXlGeXctWkhYenZLd3VCVGpvMlBRVmk0WDNaWGFJbUUzVmx4d21oR0cyS2FOdzhaSXppMXZVemJMYkxBVS11VXFKQzZaODY5WUk?oc=5",
      "source": "Yahoo!ニュース",
@@ -220,6 +214,12 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XeGlBb29OZlZURW9CSXNBVWhSc1FIN0dlelBnbEprV21WalNKemgwVi1fbEV5RC1QR2lmRHI1bTRRVjd4Rm0zb0N2WGVERDNvSy0tM0dYLXJkUTVoby03V2lBaUtWdlBnODJlNGc5NjFDQQ?oc=5",
      "source": "アジアプレス・インターナショナル",
      "at": "2026-12-06T09:46+09:00"
+    },
+    {
+     "title": "北朝鮮の「実戦運用可能な核弾頭が大幅に増加」…韓国の研究機関が分析",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HUE9Mc3hqRmM0aXNGalNBWk9hTnExM0Q5SDZoV0RocGdpNnhhM1NyZXFmbmdTSG1OR1hubFlJbk83QlJLbnN1UjRWbzBIX1JHNkJ6Z1AzY3dQZGhvZGxITEhzVC01U0hkS1BwVW0xdzgwZ9IBVEFVX3lxTFBfYWNKZDNNdkY3V0JwTnl0MXd2OWFHOU1zTFVMMVBzWkpCX3FBNXMtWVBIa3Q1N3U4R1RsRDNQejBUYnhFOXVTYzRhRjZETFJkWWNaaA?oc=5",
+     "source": "AFPBB News",
+     "at": "2026-12-06T08:47+09:00"
     }
    ]
   },
@@ -235,15 +235,21 @@
     },
     {
      "title": "ロシア軍将校、日本に再入国か",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBueE1XUE1kYk14aWJWYXdScG93bV9ZcUcwUmtFRkFJZGVFZUYxczkzQjVfTzNfWGlUOU5ZNHl3SnNKUU5mQXdMNmtJNEhXM0E2bVZiVDJ3UnZVMDQ?oc=5",
-     "source": "山陰中央新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DVTZUNVVVQTJWR0ZLNGo2Tlk3dG5FQnZVRzlXaG95S2pLNVdWM2hvWHpfaGJDbU9MM0xkZnZaYVMwVjJnSDFYWm9VdjdWS1Q2TUhyZ0ZRSU42STg?oc=5",
+     "source": "下野新聞社",
+     "at": "2026-12-06T21:26+09:00"
+    },
+    {
+     "title": "ロシア軍将校、日本に再入国か 兵器部品調達関与、英が制裁 | | 全国のニュース",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHeXk5cWRTTjhZYUFKZUM1TnFneVdyRVdxbDZPUjVrNmxWT1Y0bGZFSThGX0ZNdkNuWTNqMy02Tjh2ZE95b2lkWVl4aUlsTDE4amFGbjRB?oc=5",
+     "source": "佐賀新聞",
      "at": "2026-12-06T21:13+09:00"
     },
     {
-     "title": "ロシア軍将校、日本に再入国か 兵器部品調達関与、英が制裁",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14M3lEWE1mVy1jNllLeGhUU3hlV01WY3M1QXkzNGw0U3V2RTlEMzlUVnNWWEs2VWd5eVRiSXZGei1pZTFxVXdybVY3RQ?oc=5",
-     "source": "47NEWS",
-     "at": "2026-12-06T21:13+09:00"
+     "title": "ロシア軍の攻撃で死亡した元税関総監に、キエフが別れを告げる",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDk1cllGZV9VdFJIa3FrOElFQWZQeE1Fb000M1Nrc2RHTUdjVWtxd3RzalNrY1p1bWtMQi16LVNYMGJEN0ZvSmg4SlpRQmFfYVRRWGFjVmZEZ2pyVzdsOVdpM2FCUGoxTVUtR3c4MEx2dlNaa2lVcTNlSU1ydGpVM3RNemlYY3J0SE01WkZ5cjNZRlNUWS1walhGSE1MazhKS1B6NjZfZE1KQkFkN09Z?oc=5",
+     "source": "Kyiv1",
+     "at": "2026-12-06T19:30+09:00"
     },
     {
      "title": "ウクライナのドローンがロシアの工場を攻撃、越境攻撃が激化",
@@ -256,12 +262,6 @@
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qRDJOMWZfV1pYTklWNFoyUThrXzVmZkZocS1QanMwUnZ2QkN3U2xTS2szTXB5SDAzcnFuYTVhZEVxcldfMGNkOTdrcnY2V3duQk5BQQ?oc=5",
      "source": "CNN.co.jp",
      "at": "2026-12-06T18:17+09:00"
-    },
-    {
-     "title": "アフリカにおけるロシアの軍事プレゼンス、ウクライナが突いたその弱点とは",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14TTZGY0M5Ry1ZNHgwWmpody1LQkd0VC1oQU55VXk0SlpxOHJDcE5ZSTAwNVVUMkhKWUJoU180cjZjcXBRTFlOellwdlM1OTBiVkFN?oc=5",
-     "source": "CNN.co.jp",
-     "at": "2026-12-06T18:12+09:00"
     }
    ]
   },
@@ -269,6 +269,12 @@
    "key": "europe",
    "label": "欧州・NATO",
    "items": [
+    {
+     "title": "英国も制裁対象のロシア軍スパイ将校、東京に堂々再入国し大使館へ出入りする異常事態",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Pb2xmbVgzVFB3Z2JMUF9DOUJfS2FrLWt0eDlpOXNiUFFBS09pcDFyU2VDR3pRLW5wR19PUkx5dWYwaWY4cnRCbjVrVUktb0l2MEtral8zLW1fNmRzTTFIbENWc25XaGFQ0gFuQVVfeXFMTng5S2w4Q05aUFRaX0N0eTJVOU9uN0pZVUFPTDVsb1dhYXREb0k4LUhRSkZmckFmay1xTlNqMnlwWWdXZWdfdHRRY3dYV2l3Z2tBNkJjLWtlRlA2a0V3Rk9abnVsOXB3NW16cURoUnc?oc=5",
+     "source": "Infoseek",
+     "at": "2026-12-07T04:30+09:00"
+    },
     {
      "title": "ロシアは中央・東ヨーロッパからのNATO軍の撤退を要求",
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONGxSanI1dmE5TGw2RV9UU0xxZXlhWWtXYlBJNS1mdVhkZFpld3JUVWVmSWZOZnlBY2lVeXlPU2xfYzBLZVBEdUw5LTdZU3VaaGtQcTFzNkNVNmhFS1dyb3JlQU5hNkszRjRrSExBdWZSc1dmSnhLeGtGZUJwQkZMSWRKTnloY3QzaE9wSmlIVkZfdXBkcTFaU0tjWDVLNVZ4bHpkN2RBVXc2ZGhwbHJZUTNzMG9CWUVTd0NtQw?oc=5",
@@ -298,12 +304,6 @@
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLSjFDMjdSdTM3UnhQbGd0c3d4dDk1bjlkU0VhYkx0T3VuM3ltdU5TTlpjSzMwUTYxZUFsVkx0Q1Q2ZmlZVFpySS0zc2VLRnV3MTgzb2wyYkRxbGpDYUd3bHVIejQ?oc=5",
      "source": "読売新聞",
      "at": "2026-12-05T15:20+09:00"
-    },
-    {
-     "title": "欧州各地で旅客機への爆破予告相次ぐ 少なくとも25便が緊急着陸 戦闘機が護衛も | TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxYVczYTkwUnNkYzNCLXBVN2FPZ29aQ09jRTVzQzVqSHBoRGtjQ0NxSVp2MkV0dF9MYnJPaDZpc2lBZnZtYmVwTjJTMG00d3FFTEJxRDZSemliVDdt?oc=5",
-     "source": "TBS NEWS DIG",
-     "at": "2026-12-05T14:05+09:00"
     }
    ]
   }
@@ -451,6 +451,13 @@
  ],
  "world": [
   {
+   "title": "英国も制裁対象のロシア軍スパイ将校、東京に堂々再入国し大使館へ出入りする異常事態",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Pb2xmbVgzVFB3Z2JMUF9DOUJfS2FrLWt0eDlpOXNiUFFBS09pcDFyU2VDR3pRLW5wR19PUkx5dWYwaWY4cnRCbjVrVUktb0l2MEtral8zLW1fNmRzTTFIbENWc25XaGFQ0gFuQVVfeXFMTng5S2w4Q05aUFRaX0N0eTJVOU9uN0pZVUFPTDVsb1dhYXREb0k4LUhRSkZmckFmay1xTlNqMnlwWWdXZWdfdHRRY3dYV2l3Z2tBNkJjLWtlRlA2a0V3Rk9abnVsOXB3NW16cURoUnc?oc=5",
+   "source": "Infoseek",
+   "at": "2026-12-07T04:30+09:00",
+   "topic": "欧州・NATO"
+  },
+  {
    "title": "ロシアは中央・東ヨーロッパからのNATO軍の撤退を要求",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONGxSanI1dmE5TGw2RV9UU0xxZXlhWWtXYlBJNS1mdVhkZFpld3JUVWVmSWZOZnlBY2lVeXlPU2xfYzBLZVBEdUw5LTdZU3VaaGtQcTFzNkNVNmhFS1dyb3JlQU5hNkszRjRrSExBdWZSc1dmSnhLeGtGZUJwQkZMSWRKTnloY3QzaE9wSmlIVkZfdXBkcTFaU0tjWDVLNVZ4bHpkN2RBVXc2ZGhwbHJZUTNzMG9CWUVTd0NtQw?oc=5",
    "source": "Informat.ro",
@@ -466,15 +473,15 @@
   },
   {
    "title": "ロシア軍将校、日本に再入国か",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBueE1XUE1kYk14aWJWYXdScG93bV9ZcUcwUmtFRkFJZGVFZUYxczkzQjVfTzNfWGlUOU5ZNHl3SnNKUU5mQXdMNmtJNEhXM0E2bVZiVDJ3UnZVMDQ?oc=5",
-   "source": "山陰中央新報デジタル",
-   "at": "2026-12-06T21:13+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DVTZUNVVVQTJWR0ZLNGo2Tlk3dG5FQnZVRzlXaG95S2pLNVdWM2hvWHpfaGJDbU9MM0xkZnZaYVMwVjJnSDFYWm9VdjdWS1Q2TUhyZ0ZRSU42STg?oc=5",
+   "source": "下野新聞社",
+   "at": "2026-12-06T21:26+09:00",
    "topic": "ロシア"
   },
   {
-   "title": "ロシア軍将校、日本に再入国か 兵器部品調達関与、英が制裁",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14M3lEWE1mVy1jNllLeGhUU3hlV01WY3M1QXkzNGw0U3V2RTlEMzlUVnNWWEs2VWd5eVRiSXZGei1pZTFxVXdybVY3RQ?oc=5",
-   "source": "47NEWS",
+   "title": "ロシア軍将校、日本に再入国か 兵器部品調達関与、英が制裁 | | 全国のニュース",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHeXk5cWRTTjhZYUFKZUM1TnFneVdyRVdxbDZPUjVrNmxWT1Y0bGZFSThGX0ZNdkNuWTNqMy02Tjh2ZE95b2lkWVl4aUlsTDE4amFGbjRB?oc=5",
+   "source": "佐賀新聞",
    "at": "2026-12-06T21:13+09:00",
    "topic": "ロシア"
   },
@@ -491,6 +498,13 @@
    "source": "ｄメニューニュース",
    "at": "2026-12-06T19:58+09:00",
    "topic": "中国・台湾"
+  },
+  {
+   "title": "ロシア軍の攻撃で死亡した元税関総監に、キエフが別れを告げる",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDk1cllGZV9VdFJIa3FrOElFQWZQeE1Fb000M1Nrc2RHTUdjVWtxd3RzalNrY1p1bWtMQi16LVNYMGJEN0ZvSmg4SlpRQmFfYVRRWGFjVmZEZ2pyVzdsOVdpM2FCUGoxTVUtR3c4MEx2dlNaa2lVcTNlSU1ydGpVM3RNemlYY3J0SE01WkZ5cjNZRlNUWS1walhGSE1MazhKS1B6NjZfZE1KQkFkN09Z?oc=5",
+   "source": "Kyiv1",
+   "at": "2026-12-06T19:30+09:00",
+   "topic": "ロシア"
   },
   {
    "title": "ウクライナのドローンがロシアの工場を攻撃、越境攻撃が激化",
@@ -511,13 +525,6 @@
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qRDJOMWZfV1pYTklWNFoyUThrXzVmZkZocS1QanMwUnZ2QkN3U2xTS2szTXB5SDAzcnFuYTVhZEVxcldfMGNkOTdrcnY2V3duQk5BQQ?oc=5",
    "source": "CNN.co.jp",
    "at": "2026-12-06T18:17+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "アフリカにおけるロシアの軍事プレゼンス、ウクライナが突いたその弱点とは",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14TTZGY0M5Ry1ZNHgwWmpody1LQkd0VC1oQU55VXk0SlpxOHJDcE5ZSTAwNVVUMkhKWUJoU180cjZjcXBRTFlOellwdlM1OTBiVkFN?oc=5",
-   "source": "CNN.co.jp",
-   "at": "2026-12-06T18:12+09:00",
    "topic": "ロシア"
   },
   {
@@ -556,13 +563,6 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "米軍のF－15戦闘機、イランで初めて撃墜か…「搭乗者1人救助」",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CQ1VxdmpjVDZhZ05OVXRORzlUZjJ1ZVZadHh0VFZzNEVTb2hDdkxjNFBxbi1DaUc3bXBfQjBfNG1YXzlFelBxRW9VVmdlWUxoUTlBdHFoc09pcTMxWDVzRlc2VQ?oc=5",
-   "source": "中央日報",
-   "at": "2026-12-06T13:52+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
    "title": "機雷を敷設しようとしたイラン「海の刺客」が木っ端みじんに 攻撃の瞬間を捉えた映像が公開",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xMWtzTGZCTGh3bVhtX3o0clRmZVBUa2otSkJ1QTlmcjdVUG1TWll4VFFDcTNIWGRvRmE5dm9lTlBWRzZqa3d2blkxQWs4cFZYRy1peTdzZTBuQkV3QVBRMmFPR2d6cGRfRk5LNzRtWXYxX3c5c3hsb1Q5SGxOd28?oc=5",
    "source": "Yahoo!ニュース",
@@ -577,18 +577,18 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "米、イラン港湾「再封鎖」宣言 覚書機能不全、３夜連続攻撃",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zTnc5LVZxTWEwNmJQUEZKay1MMkg4UUUxd3ZXbzJBSTBKcXhVZFVLclpFTFlFSlVYZFhrOGlMZDBFMFJVcHhqdUFuS2VCemN0NWs4cW1DX0FuN1FmbzJhMTM3NVJzUXJEb0s0amtpdEx4SDQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-06T13:00+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
    "title": "中国共産党軍の戦備用穀物に不足　兵器すり替えも　習近平は実情知らず",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6Mk1mY2dqZUYtbU5NX3JtRWFKRlZIMFE0bkwwVktEQ3o3ZU1qTEZ4eUh0akFDUURuNGxXQWRlZzNMQU1YQzVIaEhJcWlBSDVyS3o0ZmhmcnhMU011UXfSAV5BVV95cUxQejJNZmNnamVGLW1OTV9ybUVhSkZWSDBRNG5MMFZLREN6N2VNakxGeHlIdGpBQ1FEbjRsV0FkZWczTEFNWEM1SGhISXFpQUg1ckt6NGZoZnJ4TFNNdVF3?oc=5",
    "source": "大紀元 エポックタイムズ",
    "at": "2026-12-06T12:46+09:00",
    "topic": "中国・台湾"
+  },
+  {
+   "title": "＜北朝鮮動画＞現場で撮った！ 中国が安保理制裁違反の車両輸出 約75台が夜間にぞろぞろ北朝鮮へ",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yRkNrNFBadlBkd1JKWk1WWnZ1aTQyZnhCRWpnT2pRdURnLXNmM3BFVUp3NTRhVXlGeXctWkhYenZLd3VCVGpvMlBRVmk0WDNaWGFJbUUzVmx4d21oR0cyS2FOdzhaSXppMXZVemJMYkxBVS11VXFKQzZaODY5WUk?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-06T12:11+09:00",
+   "topic": "北朝鮮"
   }
  ],
  "status": {
@@ -608,9 +608,8 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「封鎖」2件",
-    "北朝鮮：「ミサイル」1件",
-    "ロシア：「攻撃」3件"
+    "イラン・アメリカ：「攻撃」「封鎖」3件",
+    "ロシア：「攻撃」4件"
    ],
    "items": [
     {
@@ -618,12 +617,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xMWtzTGZCTGh3bVhtX3o0clRmZVBUa2otSkJ1QTlmcjdVUG1TWll4VFFDcTNIWGRvRmE5dm9lTlBWRzZqa3d2blkxQWs4cFZYRy1peTdzZTBuQkV3QVBRMmFPR2d6cGRfRk5LNzRtWXYxX3c5c3hsb1Q5SGxOd28?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-06T13:17+09:00"
-    },
-    {
-     "title": "【独自】北朝鮮のミサイル、精度向上 ウクライナ「誤差数メートルに」",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oekwzdXBiTmw3ZmQwRC1CZ3VubEZhNnhQaHRDT3VFNnRLcmZlLVo3bFpFX0NzMXZHVmRpUTJyY2JZTC0tZk5QUk1QTzVKckJ0SkF1N3kzZkdheVRQYV9HMG1WMA?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-06T12:41+09:00"
     },
     {
      "title": "核施設5人死亡 ロシア「自然に爆発」発表 ウクライナは重要施設攻撃主張 関連不明",
