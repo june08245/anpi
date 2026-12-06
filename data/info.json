@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:00+09:00",
+ "updated": "2026-12-06T09:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -633,7 +633,6 @@
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「攻撃」2件",
-    "北朝鮮：「攻撃」1件",
     "ロシア：「攻撃」「侵攻」3件",
     "欧州・NATO：「攻撃」「爆破予告」2件"
    ],
@@ -645,16 +644,16 @@
      "at": "2026-12-06T02:01+09:00"
     },
     {
-     "title": "【独自】ＧＭＯ攻撃、北朝鮮ハッカーか 複数の痕跡、政府に報告",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HYUZCZy16dGp0UnF0MWViZURxS1lwd1ZaeGluT3FTUTQtd0xPaGN2UXhlcUdWLWpJd01PdHE0UUdobFlmd2hld1paNGZFMW9JZHhaMHNSOUpaanhpc2dDQjE0MEJhbmxWMVJ2eC1WaFA0TnNfUGxYSUlrWHc?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-05T09:04+09:00"
-    },
-    {
      "title": "ウクライナ公共放送が被害 ロシア軍攻撃、建物損傷",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uSWJfWkZPN2VHNmpfQ0pyRWZKYldpWTRJZkRDOTl6Vm1VSnljeVJuem5RUkY5eXhtcENocndCbmhLRkJOOC1BVVNXRkdMdWJnQ0xyTzd0MGZ5d3Ji?oc=5",
      "source": "朝日新聞",
      "at": "2026-12-06T05:00+09:00"
+    },
+    {
+     "title": "ソフィア政府、ロシアがブルガリア国家機関へのハイブリッド攻撃を激化させていると非難",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZzBLQVpVUEdlWTlkZkloUWloQWZtbUhMcGpCYjFmSXREYVN2V1JWWHk0c2c1ZVlaRlVERjV4TUlBTDIzbUluLXRjZUppUXJwdUwzTW9nWGI3Qm9rRmhzcU9EOUxmbHdxRGRSNnhYTVl2MV9ja1ViR0FRTklhQUk4S2d1ZGJXTGVQVzRsSVFZS3RQbF8tM1U1dTIyMldFaTgx?oc=5",
+     "source": "Informat.ro",
+     "at": "2026-12-05T23:24+09:00"
     }
    ]
   }
