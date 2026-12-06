@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:45+09:00",
+ "updated": "2026-12-06T16:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,11 +8,11 @@
     "code": "14",
     "name": "雷注意報",
     "level": 2,
-    "status": "発表"
+    "status": "継続"
    }
   ],
-  "headline": "注意報を解除します。",
-  "reported": "2026-12-06T11:49:00+09:00"
+  "headline": "大阪府では、急な強い雨や落雷に注意してください。",
+  "reported": "2026-12-06T15:46:00+09:00"
  },
  "quakes": [
   {
@@ -102,6 +102,12 @@
    "label": "イラン・アメリカ",
    "items": [
     {
+     "title": "米、イラン港湾「再封鎖」宣言 覚書機能不全、３夜連続攻撃",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zTnc5LVZxTWEwNmJQUEZKay1MMkg4UUUxd3ZXbzJBSTBKcXhVZFVLclpFTFlFSlVYZFhrOGlMZDBFMFJVcHhqdUFuS2VCemN0NWs4cW1DX0FuN1FmbzJhMTM3NVJzUXJEb0s0amtpdEx4SDQ?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-06T13:00+09:00"
+    },
+    {
      "title": "ホルムズ海峡付近で米F16戦闘機墜落 攻撃受けた可能性も イラン側「米軍の誤射原因」",
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iZnFPbmRTV2lQcFpRZW5nQmpvTHVIV0dNOHh5aWJZXzRLbGRoVU91d2JOcXlzN3cxTlF5YTVSbEswV28xcHpyOWFwbnZyeTQ?oc=5",
      "source": "khb東日本放送",
@@ -130,12 +136,6 @@
      "link": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPYjJ5Zk5VSmpheHlOVnJVa0NNeFNwNnA4LXJKTnR1NjJDaWFSMTc5WTdsXzNaRGpocHRmSWswdGJxemdIcENIXy1kQ1R0RUlRcVkzajhaLUpSdHh2WDZBbzlQR0FmcDVkd1Y1aUl2OUVZX3dudXdWSlpLUURSeU1odEVPdmZYMi0xdE1BLXByOVNMNkIxU1RWVEd2TTlkZnl6djl4SjhpaUc1am9LX0JuWXFSTzdENnkyb19JSE5KWk9RNGhKcXpCNTNaazA5Z0xrTnJTZTNsOHJIckdBNWZkSFFKaGxkLU5pYWdPX0FGQ3VFWUlFZFptWmRQWnA0a1ppaXBQWEMtZWFQU1hjQW9nZmN1YlFVcTFoaDFhRFdTQTRvdldvcnFIckpqZzNod3pvVXctUm1Ea2EwWW11clZjMGxfdGxEdi1iclQ0SGx5ODZ0SjYzZVdmc0xSb1JHQXhhdlIweFk4dUdSVlJ3Vm5PMkd1ZkNFOHdHRTAzN3lSU2lHNFk5c1Bjclc1S3B6Mk9JVjdYU2kzU1R4bkZ4TWR0ZVBFYlVQV3A3a291Ny1fMWU3ZmVXZHd5V3BQUW1uNDhBTXJrTEVVaGdtQnY0d2xXV29Jb0xqVWVwdDBhdTZrdlRiM2NXWklaOHlEUkFJOF9wZER4YW1iQlNHUjZF?oc=5",
      "source": "Pars Today",
      "at": "2026-12-06T05:20+09:00"
-    },
-    {
-     "title": "要求受理まで「海峡封鎖」 イラン高官、米けん制",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaeWwwa2RsTlcxZzUwYmN5NU5LZnp2LWFHdnRscU1EMm56VURpZnZ6TUVzSjJlUm9zaXlLd1ZTOXlLNjctYlNBSWxhTnZuU3FaWWZib3l2Ulcwdw?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-06T04:53+09:00"
     }
    ]
   },
@@ -347,14 +347,7 @@
   }
  ],
  "outage": [],
- "japan": [
-  {
-   "title": "イランが再びトルコに向けて弾道ミサイルを発射、同じように米イージス艦がSM-3迎撃ミサイルで撃墜(JSF)へのコメント",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUERrcWVzYUVxZFlZYjJtRHRUYWlnbnlrMWg0OHRyS2pxeHA2dloyX20wZjNEX0s5aEtaYWQ5eDVmR3FhdkNZdGFXaHRtU0FoQ0xWZnB4Rll3Y1pkVjJfaGNSWXlvNHhsdDJtN2JDb0h5NVJiRkVTVmlHLTVxbnpJbmhZWG5WTUhhbmJNdkR3?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-06T00:25+09:00"
-  }
- ],
+ "japan": [],
  "cyber": [
   {
    "title": "JR北海道、輸送障害時の「えきねっと」予約変更が便利に！12月9日から対象拡大",
@@ -393,12 +386,6 @@
    "at": "2026-12-06T13:56+09:00"
   },
   {
-   "title": "無印良品や松屋らアプリ被害 企業へ不正アクセス相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zZHlqU0NGWlJWajZMU09FWGxXdkwzblFZUkYzMHlmaHFFMDZLWXU5Zk9xTXVLWUtGUTc0QUtibTZlcnVHbVpoVDd0TFR1MkRJM0JFZ2hHQXo1N2VhNmRiUVVEQmVtdDNIZ05HU1NjVQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-06T12:45+09:00"
-  },
-  {
    "title": "CIA・FBI・米農務省へのサイバー攻撃、中国系ハッカー関与か―AIツール「Artex」使用の疑い",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JUWtjdVd2MzR2cDBBZ01kNEZ6ZDQzQU1ycFZEWU9KbjVzZjJ2bEhXaTFmY0VuSjVVVFBlZUJsRTYtMmV6d3ctbkNDUkRTNWdWSF9jSzhpamo4cE0tQkRpSmt4WllTb2pU0gFoQVVfeXFMTklRa2N1V3YzNHZwMEFnTWQ0RnpkNDNBTXJwVkRZT0puNXNmMnZsSFdpMWZjRW5KNVVUUGVlQmxFNi0yZXp3dy1uQ0NSRFM1Z1ZIX2NLOGlqajhwTS1CRGlKa3haWVNvalQ?oc=5",
    "source": "財経新聞",
@@ -435,16 +422,22 @@
    "at": "2026-12-06T12:00+09:00"
   },
   {
-   "title": "全日空、顧客情報流出か 不正アクセス、影響調査中",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdzlZSjh4ZnBxS3hjeE5memhsTFhHbHdyN3RlTXN6VW5yZXR0QlRIRTFJVm03YXFwYXU1M1JKcHdZM291RDZ4eldFM2V3eWVNckZkMnBCdF9fOXNNUm9EQjlHOVFndG16akp0WnZSWVVtVVpLTVJVQlU3ZElpSjNvRy1SNjR4U2xE?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-06T11:52+09:00"
-  },
-  {
    "title": "AIを活用したサイバー攻撃が企業のアイデンティティセキュリティの限界を露呈させている",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZVpoalhTRkNzMFpwZFl3eklabV85RXhuWlJnb0FnRjBtNW9WNGljMGRsWWRCZkd2N3ZjMkx2SFJINmNpWEFNYXpuVERNNHFQY0R1bFQxTWJab0IzbjByOXRIR3gyMWd0Ym5RRERYWWk5THl0Q2ZLdzVRa3pVTUpVVUhkU3RLeTFRY21kQXlQbVVDa2VxS0M2NzIwYm9KZmJVVi1vcl9BTmVJRXJNTjFj?oc=5",
    "source": "HackerNoon",
    "at": "2026-12-06T11:25+09:00"
+  },
+  {
+   "title": "プレスリリース：競艇（ボートレース）のスマホキャリア決済、73.7％が利用に前向き。利用に慎重な層の75％が舟券の買いすぎを懸念（PR TIMES）",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iN1JxRFRaN1pZWUhJMnVodGRXV2JyQXB5b21KWVREMXRFSWlTaHU0a2xkNE5sSzZRd0lUMlN4MWhpa2ZxbGdIeUZfQ1JiYloydGJkRzhZUDZUSHRJWWhkT0ltZ1dfRWh5?oc=5",
+   "source": "毎日新聞",
+   "at": "2026-12-06T11:22+09:00"
+  },
+  {
+   "title": "大阪ガスにサイバー攻撃、マイ大阪ガスなど家庭・法人向け9サービスを停止 空調設備の遠隔監視関連にも影響、情報漏洩の有無を調査|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUk9KaXlSSEpxVWRzSjRPbUpKeEJ5Z21aQlU0TkJfaExwVFdfSEFEU1B1U3pMUXc1dkxIZWZUMnZzQmVtZFZtWVNENTEzZ0VUWmtzZlRBYmVQUWpsWGNDWTF1Z3NZdmZHWVRVSkwtdkZkYi1OOXFvMkNkV3NQLW5XMUJrQXRRVEptUF8wSVV0T2JWVkQ4bG9GX3RmMHFDUGFZbmc?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-06T10:57+09:00"
   }
  ],
  "tokyo": [],
@@ -491,6 +484,13 @@
    "source": "AFPBB News",
    "at": "2026-12-06T13:14+09:00",
    "topic": "北朝鮮"
+  },
+  {
+   "title": "米、イラン港湾「再封鎖」宣言 覚書機能不全、３夜連続攻撃",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zTnc5LVZxTWEwNmJQUEZKay1MMkg4UUUxd3ZXbzJBSTBKcXhVZFVLclpFTFlFSlVYZFhrOGlMZDBFMFJVcHhqdUFuS2VCemN0NWs4cW1DX0FuN1FmbzJhMTM3NVJzUXJEb0s0amtpdEx4SDQ?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-06T13:00+09:00",
+   "topic": "イラン・アメリカ"
   },
   {
    "title": "中国共産党軍の戦備用穀物に不足　兵器すり替えも　習近平は実情知らず",
@@ -589,20 +589,14 @@
    "source": "Yahoo!ニュース",
    "at": "2026-12-06T05:50+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "イランの外相・報道官；「我が国は開戦者にあらず/国家防衛は我が国の合法的な権利」",
-   "link": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPYjJ5Zk5VSmpheHlOVnJVa0NNeFNwNnA4LXJKTnR1NjJDaWFSMTc5WTdsXzNaRGpocHRmSWswdGJxemdIcENIXy1kQ1R0RUlRcVkzajhaLUpSdHh2WDZBbzlQR0FmcDVkd1Y1aUl2OUVZX3dudXdWSlpLUURSeU1odEVPdmZYMi0xdE1BLXByOVNMNkIxU1RWVEd2TTlkZnl6djl4SjhpaUc1am9LX0JuWXFSTzdENnkyb19JSE5KWk9RNGhKcXpCNTNaazA5Z0xrTnJTZTNsOHJIckdBNWZkSFFKaGxkLU5pYWdPX0FGQ3VFWUlFZFptWmRQWnA0a1ppaXBQWEMtZWFQU1hjQW9nZmN1YlFVcTFoaDFhRFdTQTRvdldvcnFIckpqZzNod3pvVXctUm1Ea2EwWW11clZjMGxfdGxEdi1iclQ0SGx5ODZ0SjYzZVdmc0xSb1JHQXhhdlIweFk4dUdSVlJ3Vm5PMkd1ZkNFOHdHRTAzN3lSU2lHNFk5c1Bjclc1S3B6Mk9JVjdYU2kzU1R4bkZ4TWR0ZVBFYlVQV3A3a291Ny1fMWU3ZmVXZHd5V3BQUW1uNDhBTXJrTEVVaGdtQnY0d2xXV29Jb0xqVWVwdDBhdTZrdlRiM2NXWklaOHlEUkFJOF9wZER4YW1iQlNHUjZF?oc=5",
-   "source": "Pars Today",
-   "at": "2026-12-06T05:20+09:00",
-   "topic": "イラン・アメリカ"
   }
  ],
  "status": {
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "「【独自】大阪・藤井寺市で大規模火災 長屋が全焼 発生直後の映像入手（テレビ朝日系」"
+    "「【独自】大阪・藤井寺市で大規模火災 長屋が全焼 発生直後の映像入手（テレビ朝日系」",
+    "「大阪ガスにサイバー攻撃、マイ大阪ガスなど家庭・法人向け9サービスを停止 空調設備」"
    ]
   },
   "japan": {
@@ -620,10 +614,10 @@
    ],
    "items": [
     {
-     "title": "ホルムズ海峡付近で米F16戦闘機墜落 攻撃受けた可能性も イラン側「米軍の誤射原因」",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iZnFPbmRTV2lQcFpRZW5nQmpvTHVIV0dNOHh5aWJZXzRLbGRoVU91d2JOcXlzN3cxTlF5YTVSbEswV28xcHpyOWFwbnZyeTQ?oc=5",
-     "source": "khb東日本放送",
-     "at": "2026-12-06T11:09+09:00"
+     "title": "米、イラン港湾「再封鎖」宣言 覚書機能不全、３夜連続攻撃",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zTnc5LVZxTWEwNmJQUEZKay1MMkg4UUUxd3ZXbzJBSTBKcXhVZFVLclpFTFlFSlVYZFhrOGlMZDBFMFJVcHhqdUFuS2VCemN0NWs4cW1DX0FuN1FmbzJhMTM3NVJzUXJEb0s0amtpdEx4SDQ?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-06T13:00+09:00"
     },
     {
      "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月6日の動き）",
