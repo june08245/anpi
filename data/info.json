@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:15+09:00",
+ "updated": "2026-12-06T11:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -27,6 +27,16 @@
   "reported": "2026-12-05T19:46:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-06T11:16:00+09:00",
+   "place": "大阪府南部",
+   "mag": "3.0",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-06T09:31:00+09:00",
    "place": "熊本県熊本地方",
@@ -96,16 +106,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-04T18:32:00+09:00",
-   "place": "福島県沖",
-   "mag": "4.0",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -132,12 +132,6 @@
      "at": "2026-12-06T09:26+09:00"
     },
     {
-     "title": "米がイランに報復、応酬再燃か ヨルダン基地への奇襲に対し攻撃",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jTzY3NDY2VkFWV3dualZ1bHdqZktQTFZyZDg1LUJ0V29HSm5oQTVaTTJRSU0zeExyV2Vhd3ZqNHdkQ3JKZGgwNEo5QmhjUmp5OVdMN0tSd1EyTlJkUVZzZ0M3OS1CWGFob3U0bV9TWDFmZ1ly?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-06T06:52+09:00"
-    },
-    {
      "title": "元CIA職員が語るイラン、アルカイダ、アメリカの対テロ戦争｜Tracy Walder｜FO597 Raj Shamani",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kRkFDcjJhd29zOWk0ZG4weEpsRnZjblh5Z0xxdHc5aUZIVFV1MHRRU2owVUVsT0xJLUh0RTRWdlltVXI3anlvLUNmNm9oZi1zLUpzajA1WUlnWW1Temc?oc=5",
      "source": "BigGo ファイナンス",
@@ -148,6 +142,12 @@
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yQ2E1M1dDblh2NTFGZDE4aFlkWGRacEQxODdyZm5WS3FpQ2puUERaY2JxbHd5TF9OQVZjd05VWXVCQUFNcEFVcTNyb0FNREhHODdMSnhsZVYtbG8?oc=5",
      "source": "山陰中央新報デジタル",
      "at": "2026-12-06T04:00+09:00"
+    },
+    {
+     "title": "ホルムズ海峡で米軍戦闘機墜落 イラン攻撃否定",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSZTA1VTBwTi11ZWllaW9FV01QLTIzZ0d4aklKbDZWVFZVTktzM1BhZHNPZnQ3bmNrU3l1YmdRUlk1NzJYUXltU082UGxGMHg4OU9PRC1RU0NYM1lsRjg0ejE2WS01Q2Rs?oc=5",
+     "source": "毎日新聞",
+     "at": "2026-12-06T02:01+09:00"
     }
    ]
   },
@@ -205,15 +205,15 @@
     },
     {
      "title": "北朝鮮最新写真＞中国が制裁違反の車両輸出 現場撮った！（2）BYDやトヨタ車も 「平壌や咸興など大都市へ運ばれる」（11枚） (アジアプレス・ネットワーク)",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTlRMVndDbi1GaXdMVWo0U3pVaDlmbmZFZFNTb0owM0NybXpPVTNNbjYydFU0Y2ttSGhTOFlQdUpWU2c3RHNKU2Z5dnRXQjhlMHJzaTI2cW43bkdnWGVLNWE4Z2p3bGRPeF9BcHlSRUZyQkZWUW13RmdPSG9RdExfRkJoTV9oSVFNaUNJekd3?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSl9YNmFhczJ0WjZsbUFXaWdLM255Y1lsUThnVU1KbXRtbXItT1U3b3h0WDZvSDRfQ3FZVnZRVkFmQUZrTnJpUUlEWkNfLWVvVVd5S0N0dDlyaFVqZU10RFhtZ19TMEw5UDRRU09uNGNyWUI5NFpoVjR0MG5yaGlSMzRocHRTeEd5eFNRX3Vn?oc=5",
      "source": "Yahoo!ニュース",
-     "at": "2026-12-06T06:19+09:00"
+     "at": "2026-12-06T06:26+09:00"
     },
     {
-     "title": "北朝鮮「核保有国は不変」 国連演説、非核化拒否",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MVHRacV9VTUlzOGc0UmFFWXpDb2N6QjBOSENZRWdaODNMWDlTNDZqMHRtZWg4UzFkOXJOY0xsOFBuazJjRy1kRHNUYXpHaXpIV3dwbzVpcHNsQQ?oc=5",
+     "title": "【独自】ＧＭＯ攻撃、北朝鮮ハッカーか 複数の痕跡、政府に報告",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HYUZCZy16dGp0UnF0MWViZURxS1lwd1ZaeGluT3FTUTQtd0xPaGN2UXhlcUdWLWpJd01PdHE0UUdobFlmd2hld1paNGZFMW9JZHhaMHNSOUpaanhpc2dDQjE0MEJhbmxWMVJ2eC1WaFA0TnNfUGxYSUlrWHc?oc=5",
      "source": "山陽新聞",
-     "at": "2026-12-06T03:41+09:00"
+     "at": "2026-12-05T09:04+09:00"
     },
     {
      "title": "北朝鮮製ミサイル使用か ロシア軍、ウクライナに",
@@ -264,16 +264,16 @@
      "at": "2026-12-06T09:13+09:00"
     },
     {
-     "title": "イギリス対外情報機関の長官“ロシア軍の死者数 60万人以上”",
+     "title": "イギリス対外情報機関の長官“ロシア軍の死者数 60万人以上” | NHKニュース | ウクライナ情勢、ロシア、イギリス",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEU2dlN0N6OVNVbWw0RG1XQXFQdHFkb3o2Q0c2YThiN3dzdTlUaXpmMHQyZlZhd1RETm1RTWNCR2hUR3Z0cXNlTlZLR3hhTzRFRFVnOUJ4c0tqSm5uSldZ?oc=5",
      "source": "NHKニュース",
      "at": "2026-12-06T06:45+09:00"
     },
     {
-     "title": "ウクライナ公共放送が被害 ロシア軍攻撃、建物損傷",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uSWJfWkZPN2VHNmpfQ0pyRWZKYldpWTRJZkRDOTl6Vm1VSnljeVJuem5RUkY5eXhtcENocndCbmhLRkJOOC1BVVNXRkdMdWJnQ0xyTzd0MGZ5d3Ji?oc=5",
-     "source": "朝日新聞",
-     "at": "2026-12-06T05:00+09:00"
+     "title": "ロシア軍の住宅攻撃、死者３３人 ミサイル直撃、１８人負傷",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDWVZ4OXZOVXB3REhSamhpNm5ERXVUN2ZELWVNWlQzZlp2LVRTODdObFZJaTh3NjQ1M0V6dWp6SWFkSEl0SHZWRl8zWWRxeXJsenRMcmJYa09pdw?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-06T05:16+09:00"
     }
    ]
   },
@@ -380,6 +380,12 @@
    "at": "2026-12-06T01:01+09:00"
   },
   {
+   "title": "マイクロソフトでシステム障害 佐賀県庁や西部ガス、西鉄にも影響 | TBS NEWS DIG",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82VWQ4dTZCaFA1eVRmTjF3Wms3Yi1fZkh0Mld4ZG95WHAxaDhRdUFiRkR5cWU3QmxXMlV1c0h5Nmp6WkJSa1NheXJNWTNlVzlMS2o5TW5wTEdhTXA0?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-05T23:25+09:00"
+  },
+  {
    "title": "大阪ガスにサイバー攻撃、マイ大阪ガスなど家庭・法人向け9サービスを停止 空調設備の遠隔監視関連にも影響、情報漏洩の有無を調査|セキュリティニュースのセキュリティ対策Lab",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUk9KaXlSSEpxVWRzSjRPbUpKeEJ5Z21aQlU0TkJfaExwVFdfSEFEU1B1U3pMUXc1dkxIZWZUMnZzQmVtZFZtWVNENTEzZ0VUWmtzZlRBYmVQUWpsWGNDWTF1Z3NZdmZHWVRVSkwtdkZkYi1OOXFvMkNkV3NQLW5XMUJrQXRRVEptUF8wSVV0T2JWVkQ4bG9GX3RmMHFDUGFZbmc?oc=5",
    "source": "合同会社ロケットボーイズ",
@@ -392,27 +398,33 @@
    "at": "2026-12-06T10:56+09:00"
   },
   {
-   "title": "家事代行のベアーズ、18万3886人の情報漏えい 口座や鍵管理情報も、不正アクセスで（ビジネス＋IT）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mbVdzY2Fkd3hJTm0tcklTQ2toaVByNm9xMnpyU2JTN1hqd0lrMWhDRFNQSHZlbEJSQmllQ3ZyT1VPcHRWUW9fUjdMemp4Mmp4MERpckVQS2p5V0dudFc0X0xkY1ZlUm12ZDBrRTBHVF9KaXBLRmxrRVgwUmIybjA?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-06T10:55+09:00"
-  },
-  {
    "title": "109シネマズにサイバー攻撃、新たに約170万件の会員の個人情報漏洩のおそれ パスワードも対象、12月8・9日は全19劇場を休館|セキュリティと情報漏洩のニュース-セキュリティ対策Lab",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORWFJMGh2X2s2Q3BnNkhzQ21rRFhiUVZLRzZoTkxaQjBpUHdoSzVoT0VCa2l3dktXT0tScEl0VmE1NndFcU5Yb21ONFVsZlFRRVh0Z1R4aV9QQzl1cDVtQlpZZlg0OGFsSVNnVm51THB4dVd2ZmxHWmFHZmRqZ1RUYm9CV3JaUnJjV2I2dmFONl8teGlXVHc2eVB5TDhYN1hkWHRuZWw5RkNvbjJFM0xRZC13VF8?oc=5",
    "source": "合同会社ロケットボーイズ",
    "at": "2026-12-06T10:51+09:00"
   },
   {
+   "title": "家事代行のベアーズ、18万3886人の情報漏えい 口座や鍵管理情報も、不正アクセスで",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lVDhWb2hHTGI1UkJONXM5M0stMGg4VkR2Y2lpVE9lbzlZZ29LTmNFU0ZZYzkyZ3dOQkZWaDAxVzJnbTVwUk9HbWZVeGk0eVdyNDhZ?oc=5",
+   "source": "ビジネス+IT",
+   "at": "2026-12-06T10:45+09:00"
+  },
+  {
+   "title": "日本のサイバー被害、米超え 人口当たり、１０月以降急増",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYXy1ocWdIVGVKUk04X3NnSlJ4TnlpRnExQkExQUV2VXF4Q05rYWJpOVBBQk5rNndmcW9RblI1dTVfbmkyY1Y2VjdOOEh5ajlIWkE?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-06T10:37+09:00"
+  },
+  {
    "title": "不正アクセス余波で福袋商戦に異変　ミスドは予約中止、無印「福缶」どうなる？",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcDhxaEpZRHJkWmZsT1BwTWlxaGVRQTN3ZXZTZWRfNXlyYzFqSnRObk81bTBvZlZhZmk5VWtGbnJieGZMaVd5QWg3N3pudDJ5RFlsLU1yYmNjaFdHcGszS3JvWGtyVEJRWnR0T2FmdUZoWFU0RFBQTzMySll0TF9lVWp4SkxfWlRtVUZlbnBjdE9yUWQyTnhWUVBOdHlJQdIBowFBVV95cUxPX2QxNWlEM0M5Zmp5bmVtc21NSzBQMGpWYnRIY05OTGJCZzBCSEhIMlRNWG56MDltWmtKVDFwamRCeUExemRlUTJMVUhQZDlDb19vb1pVSFk0OTk1Y3RVV2ZPWUtoYWI0YVp0M0o3Znl4NXhkUzlKbkZOc0ZSX1YtYXdJSzczZm1xZ3p5bVhaOG1QTHNMZ1ZWZU03WlRIc1NEU0pN?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX2QxNWlEM0M5Zmp5bmVtc21NSzBQMGpWYnRIY05OTGJCZzBCSEhIMlRNWG56MDltWmtKVDFwamRCeUExemRlUTJMVUhQZDlDb19vb1pVSFk0OTk1Y3RVV2ZPWUtoYWI0YVp0M0o3Znl4NXhkUzlKbkZOc0ZSX1YtYXdJSzczZm1xZ3p5bVhaOG1QTHNMZ1ZWZU03WlRIc1NEU0pN0gGjAUFVX3lxTE9fZDE1aUQzQzlmanluZW1zbU1LMFAwalZidEhjTk5MYkJnMEJISEgyVE1YbnowOW1aa0pUMXBqZEJ5QTF6ZGVRMkxVSFBkOUNvX29vWlVIWTQ5OTVjdFVXZk9ZS2hhYjRhWnQzSjdmeXg1eGRTOUpuRk5zRlJfVi1hd0lLNzNmbXFnenltWFo4bVBMc0xnVlZlTTdaVEhzU0RTSk0?oc=5",
    "source": "ｄメニューニュース",
    "at": "2026-12-06T10:13+09:00"
   },
   {
-   "title": "不正アクセスで休館へ 109シネマズが全19劇場で 個人情報170万件漏洩か（テレビ朝日系（ANN））",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqUmNPdDUyY3hObllZWlItcHFDTXdtU2FieTFqWE9xTmJYTi1qWDNFdm9LWU5aOW5NVmVpVk5seWl0UnBZd2xTaEtKVklEYlBRUjJHZ3hNbXB0R3ladDg0ODRIaGxWMjFmR2VZZm5ScmRmb1QwTGhJTEw3QzlRaXc?oc=5",
-   "source": "Yahoo!ニュース",
+   "title": "不正アクセスで休館へ 109シネマズが全19劇場で 個人情報170万件漏洩か",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1RWhYOUZ1X2dsNjhhVUthZkFrOE10cmE3YXNGOWMwR0NYQXNqTTZ3cTI2ZUhpa24zVDlvZ2Ixd2hTVTJndjFZazJyM1J2ck9CYjFzNXpGdDdoaEJ5MkI3N241SWkyaExHbG5MN284UEVWZw?oc=5",
+   "source": "テレ朝NEWS",
    "at": "2026-12-06T09:39+09:00"
   },
   {
@@ -428,14 +440,8 @@
    "at": "2026-12-06T09:24+09:00"
   },
   {
-   "title": "日本もサイバー攻撃に耐性を 台湾通信大手トップ",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xV09tUWoxZERaeVk2cnB4ZEZvM3FCZ2xWMkNGazBQSU96aUI2QzR2d0NnNVY4UGZFWWcyYnZOMVJZbzZzUWthRXdVU1VnVl9MVnR1X1pTY1hxbjlQMUJmV0VtcDNWOHZKZVFZ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-06T08:36+09:00"
-  },
-  {
    "title": "ブックオフに不正アクセス ６４３万件情報漏えいの可能性",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ibnFkdlZaalNpbWdicXFJZTFJTVhiZ2lZVU1fTVlSdjVNbHZHR01zYTBIbG9oRVdNcTYyX1lQSXNHeUR4QVZrUThhWVIxVTNaRFZxM3p5Q1ZsbFpFUE9SOE9WOTB5ZzBnaHMxZHhNWTlnZFRkQlBNOTIwQQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkXzM0cHlTMnVGT3g0MWdabUdYQnU4ZXhHRm9ic05nUkQ5aEFUVmU4UUQ3WEZrNlRlRkJndlhrTDBwcUlMNmR6Z2JuUTlwTGE3UEZESHlqZnVnenZ0REJ4M0otSkJwakVWZ1NCOTA1Rk1GWF9iaGRVLXdEdmZUcU0?oc=5",
    "source": "山陽新聞",
    "at": "2026-12-06T08:24+09:00"
   },
@@ -444,12 +450,6 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95c1JKMS1ZSWxzS0IzNXJ3TXg2OU5uNVdZTWFrdkROd0doc1Q4TEppQUk0dWtITjJ5bU5VWjFJRGxtZ054bk1UVVdnVGEwSHJib3BfRUZ5dXl6dXNzaHh3?oc=5",
    "source": "中日BIZナビ",
    "at": "2026-12-06T08:24+09:00"
-  },
-  {
-   "title": "総務省、相次ぐ不正アクセスによる情報漏えいに注意喚起「サイバーセキュリティ対策の一層の強化に取り組んでいただくよう」",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aa1JsTlZIRzBQVUhiZmhpN1djOEFzZl9GbWN3MnExWGxtT1RXM2hBeHJkc0xtV3ZqMTVmamN2N1daWUVHZ2tkWHdsTXphbnVGbVRFTm04UHBQZFl6MDQyNkt4U1JIc2pKbzNwLXpIUQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-06T07:42+09:00"
   }
  ],
  "tokyo": [],
@@ -525,14 +525,7 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "米がイランに報復、応酬再燃か ヨルダン基地への奇襲に対し攻撃",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jTzY3NDY2VkFWV3dualZ1bHdqZktQTFZyZDg1LUJ0V29HSm5oQTVaTTJRSU0zeExyV2Vhd3ZqNHdkQ3JKZGgwNEo5QmhjUmp5OVdMN0tSd1EyTlJkUVZzZ0M3OS1CWGFob3U0bV9TWDFmZ1ly?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-06T06:52+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "イギリス対外情報機関の長官“ロシア軍の死者数 60万人以上”",
+   "title": "イギリス対外情報機関の長官“ロシア軍の死者数 60万人以上” | NHKニュース | ウクライナ情勢、ロシア、イギリス",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEU2dlN0N6OVNVbWw0RG1XQXFQdHFkb3o2Q0c2YThiN3dzdTlUaXpmMHQyZlZhd1RETm1RTWNCR2hUR3Z0cXNlTlZLR3hhTzRFRFVnOUJ4c0tqSm5uSldZ?oc=5",
    "source": "NHKニュース",
    "at": "2026-12-06T06:45+09:00",
@@ -547,16 +540,16 @@
   },
   {
    "title": "北朝鮮最新写真＞中国が制裁違反の車両輸出 現場撮った！（2）BYDやトヨタ車も 「平壌や咸興など大都市へ運ばれる」（11枚） (アジアプレス・ネットワーク)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTlRMVndDbi1GaXdMVWo0U3pVaDlmbmZFZFNTb0owM0NybXpPVTNNbjYydFU0Y2ttSGhTOFlQdUpWU2c3RHNKU2Z5dnRXQjhlMHJzaTI2cW43bkdnWGVLNWE4Z2p3bGRPeF9BcHlSRUZyQkZWUW13RmdPSG9RdExfRkJoTV9oSVFNaUNJekd3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSl9YNmFhczJ0WjZsbUFXaWdLM255Y1lsUThnVU1KbXRtbXItT1U3b3h0WDZvSDRfQ3FZVnZRVkFmQUZrTnJpUUlEWkNfLWVvVVd5S0N0dDlyaFVqZU10RFhtZ19TMEw5UDRRU09uNGNyWUI5NFpoVjR0MG5yaGlSMzRocHRTeEd5eFNRX3Vn?oc=5",
    "source": "Yahoo!ニュース",
-   "at": "2026-12-06T06:19+09:00",
+   "at": "2026-12-06T06:26+09:00",
    "topic": "北朝鮮"
   },
   {
-   "title": "ウクライナ公共放送が被害 ロシア軍攻撃、建物損傷",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uSWJfWkZPN2VHNmpfQ0pyRWZKYldpWTRJZkRDOTl6Vm1VSnljeVJuem5RUkY5eXhtcENocndCbmhLRkJOOC1BVVNXRkdMdWJnQ0xyTzd0MGZ5d3Ji?oc=5",
-   "source": "朝日新聞",
-   "at": "2026-12-06T05:00+09:00",
+   "title": "ロシア軍の住宅攻撃、死者３３人 ミサイル直撃、１８人負傷",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDWVZ4OXZOVXB3REhSamhpNm5ERXVUN2ZELWVNWlQzZlp2LVRTODdObFZJaTh3NjQ1M0V6dWp6SWFkSEl0SHZWRl8zWWRxeXJsenRMcmJYa09pdw?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-06T05:16+09:00",
    "topic": "ロシア"
   },
   {
@@ -567,11 +560,11 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "北朝鮮「核保有国は不変」 国連演説、非核化拒否",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MVHRacV9VTUlzOGc0UmFFWXpDb2N6QjBOSENZRWdaODNMWDlTNDZqMHRtZWg4UzFkOXJOY0xsOFBuazJjRy1kRHNUYXpHaXpIV3dwbzVpcHNsQQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-06T03:41+09:00",
-   "topic": "北朝鮮"
+   "title": "ホルムズ海峡で米軍戦闘機墜落 イラン攻撃否定",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSZTA1VTBwTi11ZWllaW9FV01QLTIzZ0d4aklKbDZWVFZVTktzM1BhZHNPZnQ3bmNrU3l1YmdRUlk1NzJYUXltU082UGxGMHg4OU9PRC1RU0NYM1lsRjg0ejE2WS01Q2Rs?oc=5",
+   "source": "毎日新聞",
+   "at": "2026-12-06T02:01+09:00",
+   "topic": "イラン・アメリカ"
   },
   {
    "title": "クレムリンは欧州側と協議する用意があると伝えているが、欧州側は招待に応じていない",
@@ -607,6 +600,13 @@
    "source": "Laodong.vn",
    "at": "2026-12-05T11:48+09:00",
    "topic": "欧州・NATO"
+  },
+  {
+   "title": "ロシアの潜水艦を追え…NATO演習で密着取材したイギリス空軍「P-8ポセイドン」の緊迫の任務（海外）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mVFVvSGN0cGlFM2c0bkI2VUp2SlR6NVlLbHJiOFV1MUdWOUJYNy11RkRhYmoyR0l2OEtoVUhuT0gtczBBTFV2cW5IM0pUajZYM3RwSHFnOXhFV0diZzVtX24tUTI5SmZmTVB5M0RpSzJSN0pfRWoxMUItRklrbGM?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-05T11:10+09:00",
+   "topic": "欧州・NATO"
   }
  ],
  "status": {
@@ -614,7 +614,7 @@
    "level": "yellow",
    "reasons": [
     "「【独自】大阪・藤井寺市で大規模火災 長屋が全焼 発生直後の映像入手（テレビ朝日系」",
-    "「大阪ガスにサイバー攻撃、マイ大阪ガスなど家庭・法人向け9サービスを停止 空調設備」"
+    "「マイクロソフトでシステム障害 佐賀県庁や西部ガス、西鉄にも影響 | TBS NE」"
    ]
   },
   "japan": {
@@ -626,8 +626,8 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「報復」2件",
-    "ロシア：「攻撃」「侵攻」4件",
+    "イラン・アメリカ：「攻撃」2件",
+    "ロシア：「攻撃」「ミサイル」4件",
     "欧州・NATO：「攻撃」「爆破予告」2件"
    ],
    "items": [
