@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:45+09:00",
+ "updated": "2026-12-06T12:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -9,22 +9,10 @@
     "name": "雷注意報",
     "level": 2,
     "status": "発表"
-   },
-   {
-    "code": "15",
-    "name": "強風注意報",
-    "level": 2,
-    "status": "発表"
-   },
-   {
-    "code": "16",
-    "name": "波浪注意報",
-    "level": 2,
-    "status": "発表"
    }
   ],
-  "headline": "大阪府では、強風に注意してください。",
-  "reported": "2026-12-05T19:46:00+09:00"
+  "headline": "注意報を解除します。",
+  "reported": "2026-12-06T11:49:00+09:00"
  },
  "quakes": [
   {
@@ -120,10 +108,10 @@
      "at": "2026-12-06T11:09+09:00"
     },
     {
-     "title": "ホルムズ海峡でタンカー5隻が爆発・炎上 イラン革命防衛隊発表",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uNERKWm4wQ05EN2xXNGxrR0ZLTVI0X0JDb1RKQ1pmM2ltVU1hYVNvSXhxbkhPQ3AzOS1aeVBpcVBlcUhHVWh6UzBNQ3FteHFHZFNITzJ6aFFHckJSVVpYWW1EbkZSQ1UxZWJiLXR2VFhWZzTSAXhBVV95cUxNbTBnN3dvRTFzakFlUXdpZWNLT2IxdW90RTlPOGhyMGJlbXRvdzlwQWpCcHVhUWtkZF9KYUNvZGZGbkF1bFZRUGt5Uzl1ZXpwdlFodnFpVzNhRmlZM19NLU9ONlV1ZzNjM0tWNE1fX0cyelpUOWJ0aHM?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-06T09:42+09:00"
+     "title": "ホルムズ海峡でタンカー5隻が爆発・炎上 イラン革命防衛隊発表 (ＡＦＰ＝時事)",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdlZNdU4zMlZ4WElIY0U3QUNZNEdwWTlWZE5QMzUxUHQtNGQyalVxWmhsbWhMM0c2S08tQUo2NVJnUG1yc1cwNkptNTNrY01QTVJ1Ym5NTlc3LXdkeXFuODJZaUZuVExGeWpzUXJMVnRXU0ZZdWJvTEFTLTdzdDk2NWhnd0RlM0J4Y1BYeEJn?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-06T09:52+09:00"
     },
     {
      "title": "イラン軍、「米軍のF16が別のF16を撃墜」…米軍の誤認射撃を主張",
@@ -138,10 +126,10 @@
      "at": "2026-12-06T06:37+09:00"
     },
     {
-     "title": "要求受理まで「海峡封鎖」 イラン高官、米けん制",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaeWwwa2RsTlcxZzUwYmN5NU5LZnp2LWFHdnRscU1EMm56VURpZnZ6TUVzSjJlUm9zaXlLd1ZTOXlLNjctYlNBSWxhTnZuU3FaWWZib3l2Ulcwdw?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-06T04:53+09:00"
+     "title": "イランの外相・報道官；「我が国は開戦者にあらず/国家防衛は我が国の合法的な権利」",
+     "link": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPYjJ5Zk5VSmpheHlOVnJVa0NNeFNwNnA4LXJKTnR1NjJDaWFSMTc5WTdsXzNaRGpocHRmSWswdGJxemdIcENIXy1kQ1R0RUlRcVkzajhaLUpSdHh2WDZBbzlQR0FmcDVkd1Y1aUl2OUVZX3dudXdWSlpLUURSeU1odEVPdmZYMi0xdE1BLXByOVNMNkIxU1RWVEd2TTlkZnl6djl4SjhpaUc1am9LX0JuWXFSTzdENnkyb19JSE5KWk9RNGhKcXpCNTNaazA5Z0xrTnJTZTNsOHJIckdBNWZkSFFKaGxkLU5pYWdPX0FGQ3VFWUlFZFptWmRQWnA0a1ppaXBQWEMtZWFQU1hjQW9nZmN1YlFVcTFoaDFhRFdTQTRvdldvcnFIckpqZzNod3pvVXctUm1Ea2EwWW11clZjMGxfdGxEdi1iclQ0SGx5ODZ0SjYzZVdmc0xSb1JHQXhhdlIweFk4dUdSVlJ3Vm5PMkd1ZkNFOHdHRTAzN3lSU2lHNFk5c1Bjclc1S3B6Mk9JVjdYU2kzU1R4bkZ4TWR0ZVBFYlVQV3A3a291Ny1fMWU3ZmVXZHd5V3BQUW1uNDhBTXJrTEVVaGdtQnY0d2xXV29Jb0xqVWVwdDBhdTZrdlRiM2NXWklaOHlEUkFJOF9wZER4YW1iQlNHUjZF?oc=5",
+     "source": "Pars Today",
+     "at": "2026-12-06T05:20+09:00"
     },
     {
      "title": "米軍Ｆ１６戦闘機墜落 ホルムズ付近、操縦士無事 イラン撃墜否定",
@@ -210,12 +198,6 @@
      "at": "2026-12-06T06:21+09:00"
     },
     {
-     "title": "北朝鮮「核保有国は不変」 国連演説、非核化拒否",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MVHRacV9VTUlzOGc0UmFFWXpDb2N6QjBOSENZRWdaODNMWDlTNDZqMHRtZWg4UzFkOXJOY0xsOFBuazJjRy1kRHNUYXpHaXpIV3dwbzVpcHNsQQ?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-06T03:41+09:00"
-    },
-    {
      "title": "【独自】ＧＭＯ攻撃、北朝鮮ハッカーか 複数の痕跡、政府に報告",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HYUZCZy16dGp0UnF0MWViZURxS1lwd1ZaeGluT3FTUTQtd0xPaGN2UXhlcUdWLWpJd01PdHE0UUdobFlmd2hld1paNGZFMW9JZHhaMHNSOUpaanhpc2dDQjE0MEJhbmxWMVJ2eC1WaFA0TnNfUGxYSUlrWHc?oc=5",
      "source": "山陽新聞",
@@ -232,6 +214,12 @@
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QeGVpeTJGUXhtWG1lX0VTVVZZN2NiNnJzVGdySVJwNjIxMHpxUHVDUGVIY2U1NG5ibnB1RUpmelVTV05jMEQ3Njd1OU5KVmpneDczdVpaenBjbjVRVVpEZXd5c1REUUxESU10ZjhfSlVMajQ1Z0dyVTJna3g?oc=5",
      "source": "山陽新聞",
      "at": "2026-12-05T07:22+09:00"
+    },
+    {
+     "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yVndibFBoUXc2Tzh2eGJVTWNTYTZRZ2hEbkFJOXE2OHlMamVLSUtXRzJtNjBlY0tzVTJBdFNZZWs0OWRNMlVGaWFudHhYcFlQUFZyUUdOSXJXM1NJV0lHMTNWRVpsa21PYnNN?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-05T07:18+09:00"
     }
    ]
   },
@@ -259,7 +247,7 @@
     },
     {
      "title": "ロシア軍、ウクライナの広場を攻撃　幼児ら5人負傷",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOG1TU2hieFItYlUtWEp0bzVPeGpjb0FPTzhqaGZDdWVyMm1sMHVqRzFsMkZEUWdxcm5hMTVIbmhlQmtEZThHbTF1QXNfR2N0YmNCZkI0eVdaWmpqRlY5Y0xNS0NxVGxVMDhjdG0xLVh1WjBpeGhWdFB4VllwT296dS1YWVpHUVNZ0gGcAUFVX3lxTE9uRHExRjBrZVhuNlJRVW1qaWJ5S1ZubEY2Y3FPY0lmRGNaMWZZSDdUZ0U1SGF1eWhKY3RaZDAya29RQ3RBc3E1ZkJuSlplcEZ0X3lYNlhpSXllM3ZwX2xJVnpTNlNRSGktMHFvb2ZVdG9CekhrVURmRjBENmFKd1UwVU1rX1k3NFEteUJKemszYnJqVFRDMGU3RHFBTg?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbkRxMUYwa2VYbjZSUVVtamlieUtWbmxGNmNxT2NJZkRjWjFmWUg3VGdFNUhhdXloSmN0WmQwMmtvUUN0QXNxNWZCbkpaZXBGdF95WDZYaUl5ZTN2cF9sSVZ6UzZTUUhpLTBxb29mVXRvQnpIa1VEZkYwRDZhSndVMFVNa19ZNzRRLXlCSnprM2JyalRUQzBlN0RxQU7SAZwBQVVfeXFMT25EcTFGMGtlWG42UlFVbWppYnlLVm5sRjZjcU9jSWZEY1oxZllIN1RnRTVIYXV5aEpjdFpkMDJrb1FDdEFzcTVmQm5KWmVwRnRfeVg2WGlJeWUzdnBfbElWelM2U1FIaS0wcW9vZlV0b0J6SGtVRGZGMEQ2YUp3VTBVTWtfWTc0US15Qkp6azNicmpUVEMwZTdEcUFO?oc=5",
      "source": "Chosunbiz",
      "at": "2026-12-06T09:24+09:00"
     },
@@ -387,6 +375,12 @@
    "at": "2026-12-06T01:01+09:00"
   },
   {
+   "title": "【パワプロ2026】バグ・不具合報告掲示板",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tUFpNNzF3Mm93UVBGbXpyQ2k1Nlh6TWdGdXBDdi1aek12WjRja0ltWkFRR1NFcVdQcktOMGQ1V1Q2aWJqaDloY2pXN0RSUnVKYy1ZMXh5SUxvdw?oc=5",
+   "source": "AppMedia",
+   "at": "2026-12-06T00:51+09:00"
+  },
+  {
    "title": "マイクロソフトでシステム障害 佐賀県庁や西部ガス、西鉄にも影響 | TBS NEWS DIG",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82VWQ4dTZCaFA1eVRmTjF3Wms3Yi1fZkh0Mld4ZG95WHAxaDhRdUFiRkR5cWU3QmxXMlV1c0h5Nmp6WkJSa1NheXJNWTNlVzlMS2o5TW5wTEdhTXA0?oc=5",
    "source": "TBS NEWS DIG",
@@ -417,6 +411,12 @@
    "at": "2026-12-06T10:45+09:00"
   },
   {
+   "title": "不正アクセスで休館へ 109シネマズが全19劇場で 個人情報170万件漏洩か 最新の経済ニュース【随時更新】",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uOGhrVE5tMzREMU5Ua3NkQ2FSQnNSdHphZ2loY2tQMHI2RDFncUtwMkRjQlJGVGY0T3o1LVdTNmRNVDlKOGVvQ183ZThBYXZLTlZ1X1Z4ak8zRVk?oc=5",
+   "source": "ABEMA",
+   "at": "2026-12-06T10:38+09:00"
+  },
+  {
    "title": "日本のサイバー被害、米超え 人口当たり、１０月以降急増",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYXy1ocWdIVGVKUk04X3NnSlJ4TnlpRnExQkExQUV2VXF4Q05rYWJpOVBBQk5rNndmcW9RblI1dTVfbmkyY1Y2VjdOOEh5ajlIWkE?oc=5",
    "source": "山陽新聞",
@@ -424,15 +424,9 @@
   },
   {
    "title": "不正アクセス余波で福袋商戦に異変　ミスドは予約中止、無印「福缶」どうなる？",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX2QxNWlEM0M5Zmp5bmVtc21NSzBQMGpWYnRIY05OTGJCZzBCSEhIMlRNWG56MDltWmtKVDFwamRCeUExemRlUTJMVUhQZDlDb19vb1pVSFk0OTk1Y3RVV2ZPWUtoYWI0YVp0M0o3Znl4NXhkUzlKbkZOc0ZSX1YtYXdJSzczZm1xZ3p5bVhaOG1QTHNMZ1ZWZU03WlRIc1NEU0pN0gGjAUFVX3lxTE9fZDE1aUQzQzlmanluZW1zbU1LMFAwalZidEhjTk5MYkJnMEJISEgyVE1YbnowOW1aa0pUMXBqZEJ5QTF6ZGVRMkxVSFBkOUNvX29vWlVIWTQ5OTVjdFVXZk9ZS2hhYjRhWnQzSjdmeXg1eGRTOUpuRk5zRlJfVi1hd0lLNzNmbXFnenltWFo4bVBMc0xnVlZlTTdaVEhzU0RTSk0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcDhxaEpZRHJkWmZsT1BwTWlxaGVRQTN3ZXZTZWRfNXlyYzFqSnRObk81bTBvZlZhZmk5VWtGbnJieGZMaVd5QWg3N3pudDJ5RFlsLU1yYmNjaFdHcGszS3JvWGtyVEJRWnR0T2FmdUZoWFU0RFBQTzMySll0TF9lVWp4SkxfWlRtVUZlbnBjdE9yUWQyTnhWUVBOdHlJQdIBowFBVV95cUxPX2QxNWlEM0M5Zmp5bmVtc21NSzBQMGpWYnRIY05OTGJCZzBCSEhIMlRNWG56MDltWmtKVDFwamRCeUExemRlUTJMVUhQZDlDb19vb1pVSFk0OTk1Y3RVV2ZPWUtoYWI0YVp0M0o3Znl4NXhkUzlKbkZOc0ZSX1YtYXdJSzczZm1xZ3p5bVhaOG1QTHNMZ1ZWZU03WlRIc1NEU0pN?oc=5",
    "source": "ｄメニューニュース",
    "at": "2026-12-06T10:13+09:00"
-  },
-  {
-   "title": "不正アクセスで休館へ 109シネマズが全19劇場で 個人情報170万件漏洩か",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1RWhYOUZ1X2dsNjhhVUthZkFrOE10cmE3YXNGOWMwR0NYQXNqTTZ3cTI2ZUhpa24zVDlvZ2Ixd2hTVTJndjFZazJyM1J2ck9CYjFzNXpGdDdoaEJ5MkI3N241SWkyaExHbG5MN284UEVWZw?oc=5",
-   "source": "テレ朝NEWS",
-   "at": "2026-12-06T09:39+09:00"
   },
   {
    "title": "家事代行のベアーズにサイバー攻撃、18万3,886人の個人情報漏洩を確認 住所・口座情報・鍵管理情報も流出、利用者が取るべき対策は|セキュリティニュースのセキュリティ対策Lab",
@@ -450,12 +444,6 @@
    "title": "ブックオフに不正アクセス ６４３万件情報漏えいの可能性",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkXzM0cHlTMnVGT3g0MWdabUdYQnU4ZXhHRm9ic05nUkQ5aEFUVmU4UUQ3WEZrNlRlRkJndlhrTDBwcUlMNmR6Z2JuUTlwTGE3UEZESHlqZnVnenZ0REJ4M0otSkJwakVWZ1NCOTA1Rk1GWF9iaGRVLXdEdmZUcU0?oc=5",
    "source": "山陽新聞",
-   "at": "2026-12-06T08:24+09:00"
-  },
-  {
-   "title": "中部企業の4割「サイバー攻撃経験」 中経連アンケート：ニュース",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95c1JKMS1ZSWxzS0IzNXJ3TXg2OU5uNVdZTWFrdkROd0doc1Q4TEppQUk0dWtITjJ5bU5VWjFJRGxtZ054bk1UVVdnVGEwSHJib3BfRUZ5dXl6dXNzaHh3?oc=5",
-   "source": "中日BIZナビ",
    "at": "2026-12-06T08:24+09:00"
   }
  ],
@@ -511,10 +499,10 @@
    "topic": "ロシア"
   },
   {
-   "title": "ホルムズ海峡でタンカー5隻が爆発・炎上 イラン革命防衛隊発表",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uNERKWm4wQ05EN2xXNGxrR0ZLTVI0X0JDb1RKQ1pmM2ltVU1hYVNvSXhxbkhPQ3AzOS1aeVBpcVBlcUhHVWh6UzBNQ3FteHFHZFNITzJ6aFFHckJSVVpYWW1EbkZSQ1UxZWJiLXR2VFhWZzTSAXhBVV95cUxNbTBnN3dvRTFzakFlUXdpZWNLT2IxdW90RTlPOGhyMGJlbXRvdzlwQWpCcHVhUWtkZF9KYUNvZGZGbkF1bFZRUGt5Uzl1ZXpwdlFodnFpVzNhRmlZM19NLU9ONlV1ZzNjM0tWNE1fX0cyelpUOWJ0aHM?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-06T09:42+09:00",
+   "title": "ホルムズ海峡でタンカー5隻が爆発・炎上 イラン革命防衛隊発表 (ＡＦＰ＝時事)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdlZNdU4zMlZ4WElIY0U3QUNZNEdwWTlWZE5QMzUxUHQtNGQyalVxWmhsbWhMM0c2S08tQUo2NVJnUG1yc1cwNkptNTNrY01QTVJ1Ym5NTlc3LXdkeXFuODJZaUZuVExGeWpzUXJMVnRXU0ZZdWJvTEFTLTdzdDk2NWhnd0RlM0J4Y1BYeEJn?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-06T09:52+09:00",
    "topic": "イラン・アメリカ"
   },
   {
@@ -526,7 +514,7 @@
   },
   {
    "title": "ロシア軍、ウクライナの広場を攻撃　幼児ら5人負傷",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOG1TU2hieFItYlUtWEp0bzVPeGpjb0FPTzhqaGZDdWVyMm1sMHVqRzFsMkZEUWdxcm5hMTVIbmhlQmtEZThHbTF1QXNfR2N0YmNCZkI0eVdaWmpqRlY5Y0xNS0NxVGxVMDhjdG0xLVh1WjBpeGhWdFB4VllwT296dS1YWVpHUVNZ0gGcAUFVX3lxTE9uRHExRjBrZVhuNlJRVW1qaWJ5S1ZubEY2Y3FPY0lmRGNaMWZZSDdUZ0U1SGF1eWhKY3RaZDAya29RQ3RBc3E1ZkJuSlplcEZ0X3lYNlhpSXllM3ZwX2xJVnpTNlNRSGktMHFvb2ZVdG9CekhrVURmRjBENmFKd1UwVU1rX1k3NFEteUJKemszYnJqVFRDMGU3RHFBTg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbkRxMUYwa2VYbjZSUVVtamlieUtWbmxGNmNxT2NJZkRjWjFmWUg3VGdFNUhhdXloSmN0WmQwMmtvUUN0QXNxNWZCbkpaZXBGdF95WDZYaUl5ZTN2cF9sSVZ6UzZTUUhpLTBxb29mVXRvQnpIa1VEZkYwRDZhSndVMFVNa19ZNzRRLXlCSnprM2JyalRUQzBlN0RxQU7SAZwBQVVfeXFMT25EcTFGMGtlWG42UlFVbWppYnlLVm5sRjZjcU9jSWZEY1oxZllIN1RnRTVIYXV5aEpjdFpkMDJrb1FDdEFzcTVmQm5KWmVwRnRfeVg2WGlJeWUzdnBfbElWelM2U1FIaS0wcW9vZlV0b0J6SGtVRGZGMEQ2YUp3VTBVTWtfWTc0US15Qkp6azNicmpUVEMwZTdEcUFO?oc=5",
    "source": "Chosunbiz",
    "at": "2026-12-06T09:24+09:00",
    "topic": "ロシア"
@@ -574,10 +562,10 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "要求受理まで「海峡封鎖」 イラン高官、米けん制",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaeWwwa2RsTlcxZzUwYmN5NU5LZnp2LWFHdnRscU1EMm56VURpZnZ6TUVzSjJlUm9zaXlLd1ZTOXlLNjctYlNBSWxhTnZuU3FaWWZib3l2Ulcwdw?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-06T04:53+09:00",
+   "title": "イランの外相・報道官；「我が国は開戦者にあらず/国家防衛は我が国の合法的な権利」",
+   "link": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPYjJ5Zk5VSmpheHlOVnJVa0NNeFNwNnA4LXJKTnR1NjJDaWFSMTc5WTdsXzNaRGpocHRmSWswdGJxemdIcENIXy1kQ1R0RUlRcVkzajhaLUpSdHh2WDZBbzlQR0FmcDVkd1Y1aUl2OUVZX3dudXdWSlpLUURSeU1odEVPdmZYMi0xdE1BLXByOVNMNkIxU1RWVEd2TTlkZnl6djl4SjhpaUc1am9LX0JuWXFSTzdENnkyb19JSE5KWk9RNGhKcXpCNTNaazA5Z0xrTnJTZTNsOHJIckdBNWZkSFFKaGxkLU5pYWdPX0FGQ3VFWUlFZFptWmRQWnA0a1ppaXBQWEMtZWFQU1hjQW9nZmN1YlFVcTFoaDFhRFdTQTRvdldvcnFIckpqZzNod3pvVXctUm1Ea2EwWW11clZjMGxfdGxEdi1iclQ0SGx5ODZ0SjYzZVdmc0xSb1JHQXhhdlIweFk4dUdSVlJ3Vm5PMkd1ZkNFOHdHRTAzN3lSU2lHNFk5c1Bjclc1S3B6Mk9JVjdYU2kzU1R4bkZ4TWR0ZVBFYlVQV3A3a291Ny1fMWU3ZmVXZHd5V3BQUW1uNDhBTXJrTEVVaGdtQnY0d2xXV29Jb0xqVWVwdDBhdTZrdlRiM2NXWklaOHlEUkFJOF9wZER4YW1iQlNHUjZF?oc=5",
+   "source": "Pars Today",
+   "at": "2026-12-06T05:20+09:00",
    "topic": "イラン・アメリカ"
   },
   {
@@ -586,13 +574,6 @@
    "source": "山陰中央新報デジタル",
    "at": "2026-12-06T04:00+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "北朝鮮「核保有国は不変」 国連演説、非核化拒否",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MVHRacV9VTUlzOGc0UmFFWXpDb2N6QjBOSENZRWdaODNMWDlTNDZqMHRtZWg4UzFkOXJOY0xsOFBuazJjRy1kRHNUYXpHaXpIV3dwbzVpcHNsQQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-06T03:41+09:00",
-   "topic": "北朝鮮"
   },
   {
    "title": "クレムリンは欧州側と協議する用意があると伝えているが、欧州側は招待に応じていない",
@@ -614,6 +595,13 @@
    "source": "読売新聞",
    "at": "2026-12-05T15:20+09:00",
    "topic": "欧州・NATO"
+  },
+  {
+   "title": "欧州各地で旅客機への爆破予告相次ぐ 少なくとも25便が緊急着陸 戦闘機が護衛も | TBS NEWS DIG",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxYVczYTkwUnNkYzNCLXBVN2FPZ29aQ09jRTVzQzVqSHBoRGtjQ0NxSVp2MkV0dF9MYnJPaDZpc2lBZnZtYmVwTjJTMG00d3FFTEJxRDZSemliVDdt?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-05T14:05+09:00",
+   "topic": "欧州・NATO"
   }
  ],
  "status": {
@@ -633,7 +621,7 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「封鎖」2件",
+    "イラン・アメリカ：「攻撃」1件",
     "ロシア：「攻撃」「侵攻」3件",
     "欧州・NATO：「攻撃」「爆破予告」2件"
    ],
