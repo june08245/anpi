@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-07T12:30+09:00",
- "errors": [],
+ "updated": "2026-12-07T12:45+09:00",
+ "errors": [
+  "outage"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [
@@ -108,12 +110,6 @@
      "at": "2026-12-07T10:15+09:00"
     },
     {
-     "title": "｢アメリカ･イラン停戦協議不調｣で日経平均株価が下がったとしても､｢日本株は強気継続｣でまったく問題ないワケ",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xYkVzTHQ5aDBEaDEwQjlLRlBRMGJLaHlqTnF5Rlg3R2JueGZWRndqa1VtOERIdENnRWlUUWN5b0JHSnBmYjFtWmxPUkJiTTZibUVXQldBUTc1YlU?oc=5",
-     "source": "東洋経済オンライン",
-     "at": "2026-12-07T07:30+09:00"
-    },
-    {
      "title": "イラン陸軍司令官、同国領に対する全ての侵略行為に警告/政治国際問題研究所所長；「米国の安全保障計画は安定実現に失敗」",
      "link": "https://news.google.com/rss/articles/CBMi1AVBVV95cUxPNS1lclJZWmk3X2E4a2VrRDZSTGluWUc3aE1JdUtOQ3M1Qkt2Y0lKZWg2R3VlQ0ktb29WeU1fdEVTZjF2ZkhsQ1VfeDR5Rnk4S3JxbmVzUE5WTXlKRW5Xend3bldzYTB3OWV4SHNBenV2VU96aWJQektvcTNvSjBiXzdyWF9iYnV5d1NfMnNMcEQ0R2xHMHBTYWlZYXJJX1RXYktvZUprejBJRi04NDNxRWJ5Y0dCUXhCeTZSdUlldGtzTV9Xd0FlMm5wVFkwOVhxN1QyUDdEc0k3bTFFcWZFNkxMMmxuMU9qRVpBQ2NGTE50R3hqdTZzSDktX0Q5d2hxNkMzUDR1SlZ4MUNiLXJ1RHNwWC1zX0pGSzlUVUt6SFFRMnZ1cXBfVS1QcEcyeU1KeFd4NkliX1hhTjJfaGNYSmRnN0ZMcXJPbzNkbEh6SGRRT0ZzWmgxUGZpY3RvNGpTN2d6SEhMWlYxUnZWcllsRmVMUDRrRVhvbWl6bjZZcmZOZGR1N3NFRGJwR3BZelNzakhBN2ZJaDZ0eVNSY3lfendDdWJFQkRNT0RiTFBObW9hZ09zdmZveU9lRnAtOEZDcGMtR1dZTEFJS2JMdWNucVIycm9vdkxiRGo3ckZabzBlZWZTSEhiU1cwRjFGMnNSMWRxQWk0VHpMQk9mWlNPaTBQR0Q4SnRJMmhOWkZ6cjNMRjlqbFN1c0JWcV9Xd0ZoNkZGUWdsMTNUc28yQ3NMb3ZtSEoyUmFGMm91TmVYc2pVeXd0MUZYSnktWWlOUTVRMU41VXJJVDRBdEJ5MWU2cHU1TzlGT1Bkb3l3M0tUTUlEVTVKa3BlQVlsOHpfdHAwczBqOHJFRWVXQ1lYQmxHdHVOME0tQTczSW90Tlh6dDJWVnhMNGNVenJvMHFrTHE0bG5kZ016S2Q5TVhXcVN5elZSSUUtMkczd0lXYklqSWFoNUcy?oc=5",
      "source": "Pars Today",
@@ -136,6 +132,12 @@
      "link": "https://news.google.com/rss/articles/CBMilARBVV95cUxQZ2lobHlVQW1mRTZQRU0ycVFVT3c1MjB0UDhFbVduVEFNQmxBU3hFY1AydTBHUmhZMU9xX05HUXRBZEdxckRBTmFhYmJpakFtVzJ2WmNSbEJ3WkNnenFBWWRMWHFBcTJUXzBZVzNmSHNNdXg3cWRRN3JIejEwd1ZZaXptQ0l4ZkNFckxTeXg5RXVhTGpFX1RqMGtKcWs0ZVQ0el9CTzZ1VURncGRXSUZSRFB1RWJDMC0wOEo5bGtHckcwXzl4WU5fUU5TZi1QbDNaak5hOVAtQ04zbnFxSFNXYktXOEVSRmVFWi0yRHpkeHhYQUFHbEpBVkpKYVR3amJ2T0JReHd5dEg1U2VaQU9yemFBRGRnTDZUX2ktQk1zSjVudHBvV1lXMFlScVEza01jS2tPcmVLWGZWZEFGMU9idW5Ub1R1cUpVUGp0a3BDYW1KYVJYTTdWRG5qZEh0cVM2cHBjZ1dfVmtQOVhCVHVLd01Id2R3RFRQT283eWRhY3p6MGROaHVUU2xBSGlTVkdCYlh1Z1ZjT3JZR21qc0xwRHJBajZlejNRT3oyRnNzWTc3OVpBN3hpa3N3THBMLWJHQkZ2T3k2S051Umk0S2NyUXM2T2U0SzdzRzJmaTJYeVh6eE5PSlNENG1PZVRaVXNLS0JiWF92VTJPOUgzU1I2WlR0MVBydXR1MXpaeHNqWE1UbExn?oc=5",
      "source": "Pars Today",
      "at": "2026-12-07T05:36+09:00"
+    },
+    {
+     "title": "米軍F-16墜落の原因捜査…イランの防空網の痕跡は見当たらず : 国際 : 財経日報",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56Ty1IaHRNT2tuQUIyTjcwSFhNeEpKRnBzOHVRdFBQZHA2X2U5Ql8tdW9CbHlmeWdhVExVd1BDbDZOcUZaVy1RNXFvRENMU0QyYWJpeUhSLXZ3N3hodE5JOTNuaw?oc=5",
+     "source": "재경일보",
+     "at": "2026-12-06T18:45+09:00"
     }
    ]
   },
@@ -186,6 +188,12 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "北朝鮮、相次ぎ弾道弾を発射 韓国の極超音速弾成功に対抗か",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82TVM4RmdYMktZc055QTJhdXBnQ2xPa0NKcmRKcUhTVHpnRUluWnJ3TVpRS3V5UVpacERfZ1A3MzNKbVR2TlNOdDRTSHZsUVYyLXY0NFZXV3NHelp4LTJmTHQ3bk1UZFRfM0Z0REVRWDg4ZHMweHRmeWVubWo?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-07T09:29+09:00"
+    },
+    {
      "title": "「北朝鮮空軍の攻撃機をウクライナに投入しよう」ロシア国内から提案(高英起)へのコメント",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGROLXpEVFZMNnYyYlBlYnZQU0hZNGRNUXFJTDRLMmc1UF9XOFFaWGdyV2xyaUw4ZkZDRXZYRE1ncTJDbnVsV0VYZlgxWl9HREFoV0EwRC0yNW9kajhIUHhIR2FpTFJZLXpmV2RmMjhGMDEyZTZnYUtNclRLX0dnWjFIVU04bXVvaTdCRzBn?oc=5",
      "source": "Yahoo!ニュース",
@@ -214,12 +222,6 @@
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oekwzdXBiTmw3ZmQwRC1CZ3VubEZhNnhQaHRDT3VFNnRLcmZlLVo3bFpFX0NzMXZHVmRpUTJyY2JZTC0tZk5QUk1QTzVKckJ0SkF1N3kzZkdheVRQYV9HMG1WMA?oc=5",
      "source": "山陽新聞",
      "at": "2026-12-06T12:41+09:00"
-    },
-    {
-     "title": "止められなかった北朝鮮の核開発、日本はどう備える？　「非核三原則の見直しを」と韓国元高官、初の核実験から２０年",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU3BXRkE4RmRsQUdpYWNyR3NNbzV6WkpJRndFUEVaMFRLX293ZzlsVGVFdldPcHlrUzlTZXJ1VzdldS1ES2RiOWVFd1hrUzFQYWJ2aDNFMnpaa2Q1OUI5dGd5SjY3YWRsNUpBeG5PX0pOQjl3eEtNSFREaHUzd21ZRUdOdXp4dVBpel95WENvSVRTcS1UZENFRzRMVTJ6dFprVEVHNkVEa9IBnwFBVV95cUxQTTJmSUo5QmFPODktbXBheVI1RkZ1YU50bjdEMXhRZENWQjNoTjlrN2hYUjdQVGRMZmw3VTh0UEVIV19NSEdfaUhhQ3pTTjRGTVhpaVZaV3pFQWVZdDk5b3NVOUV2VDdvQUlqejNSZ0dIUkMzMGYwODhpYy1PLUF2eVpaYmJ2bXNSZjVzNDVlNzhDeWFvWUtwUDNQTUpWVzA?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-06T12:21+09:00"
     }
    ]
   },
@@ -227,6 +229,12 @@
    "key": "russia",
    "label": "ロシア",
    "items": [
+    {
+     "title": "プーチン大統領、来春以降に外交解決を検討する可能性 アメリカCIA長官が見方示す",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZNGVVcC0yQUZKb3BpZlVwYnlrek50MDJ5QmdlTWkxRHFyYTJrUDFzd1dFMEN2LWdTcWNGVGwxRkU5ZWJZM25oNzN5bGRycy1VaF9lTnVpeVpLYVBVazk5YmJmWkQtWHpfMElsQ1Nn?oc=5",
+     "source": "au Webポータル",
+     "at": "2026-12-07T12:25+09:00"
+    },
     {
      "title": "ウクライナでクリスマスツリーの前にロシアのドローンが落下、あわや市民を直撃（ロイター）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wU0s1MkRKM3VLVHpBLVdZOEk2X01Vd0syRnBFdVNsclpOV2pnMUNJMFJpallLNjFsV3d2aXlVdF9iWkgta3hLSGwxQ2JIUkhqTEtJbzRHQVAtYnY2dEpwMlFwTFZGX2lFanc0THN1Y2ZiM0dzYl8xMjN2TWY1SVU?oc=5",
@@ -253,15 +261,9 @@
     },
     {
      "title": "「北朝鮮空軍の攻撃機をウクライナに投入しよう」ロシア国内から提案(高英起)へのコメント",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGROLXpEVFZMNnYyYlBlYnZQU0hZNGRNUXFJTDRLMmc1UF9XOFFaWGdyV2xyaUw4ZkZDRXZYRE1ncTJDbnVsV0VYZlgxWl9HREFoV0EwRC0yNW9kajhIUHhIR2FpTFJZLXpmV2RmMjhGMDEyZTZnYUtNclRLX0dnWjFIVU04bXVvaTdCRzBn?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdDVieU1QRHUtTXRhT2xFdTB5OFQxQ19ad2ktdk5uNEZxeHA1R05mQWtVLWtUczBEbEhSeVp3dlVhQU9XOXpBRWVxejNJa3JDUmxEamt0RW52ZmNyUzlJUTJTSjh3ZV9UVW5BbDJ3R2Y5SWN1TkN1QkRjb2FfMkFXMmkyNGdaVDdkejBhY3RB?oc=5",
      "source": "Yahoo!ニュース",
-     "at": "2026-12-07T08:56+09:00"
-    },
-    {
-     "title": "勢い衰えるロシア軍、数字が示す戦場の現実（Forbes JAPAN）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mamQ3Nk8zbjltSHBCZGN3Y2V6WkJLUzdGZHhmZnE2UExTd04zUWZfaUQ1aHp5UDA2eS14OGdEQXFkU3BRVkhvOEIxTkJvLU5kUTNKVEpZU2puNVBoWGxUdF9RWW1ZTWUxdXJkNDdreGY1VnNOcDduV1R3WkxYUTQ?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-07T08:30+09:00"
+     "at": "2026-12-07T09:55+09:00"
     }
    ]
   },
@@ -350,6 +352,24 @@
  "japan": [],
  "cyber": [
   {
+   "title": "静岡防災アプリ、障害時も受信可 県の災害情報、人工衛星利用で",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2azk4ei1XX0N6aVdTclh5V1dod1o4SXo5c1dxQTZFVzA1aC1EVldib1VEeUR0b1lkR2FjVlpkbktNRlhKSjRZRXpjWHpZVHBJWXRxb0d3enM1TmZPeEFxaldhNVpSeGVqeWI4REZPX25EanJfTWdHMjZlREdKdw?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-07T09:36+09:00"
+  },
+  {
+   "title": "マクドナルドの福袋2027、当選したらアプリ決済だけ？ 応募時に選ぶ支払い方法",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9icVoxNzVKbHJDaTgyU1pXaGxCRkNMLUY3Y1J3Mzk3R3FINm5kWWI2Ry1UXzMwT2FYTkV6S01WTjhKOGpnRkNsVVBVMDU1YjhnaUFNSg?oc=5",
+   "source": "DXマガジン",
+   "at": "2026-12-07T12:35+09:00"
+  },
+  {
+   "title": "SaaS統合管理「Josys」が緊急停止 不正アクセスで連携キー窃取のおそれ、利用企業に無効化要請",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LVk9QcHJqTEZwMmpVcUxMTXVKUkFVOVlINUsxYW1sRkphRjYtcnFuWHF2eng0YU9PU242c2pwSkRqMTFkSEdiS2VZX0tBMWxlc0Myd0g1MC1TekpoeVJybTlR?oc=5",
+   "source": "NOVAIST",
+   "at": "2026-12-07T12:25+09:00"
+  },
+  {
    "title": "アクルの不正ログイン対策サービスに関連するシステムへ不正アクセス 導入先5社で個人情報漏えいのおそれ",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iRHdyZ2c1ZTVNc3dfT0V6SWhqRktHZkZ0YXhObjhUTjJCc3RlVDJ6a05PNGhTWmJSekdqUzJhdlcxaWN3LW9zRHhMVjk4emV1LWp2VlAweG5nd2tXc0ZMSFNMWmM?oc=5",
    "source": "NOVAIST",
@@ -377,6 +397,12 @@
    "title": "アクティバリューズ「talkappi」にサイバー攻撃、ゴルフ場3施設で個人情報漏洩の恐れ 影響施設と復旧状況まとめ",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQjU1d1ZDM1AzQ0l2TkRVd3FROXl1MWx3cEx2M0dfVW9xNldIN0I3d1pxMjJBZDZndjlMbGduOG1ZWThrWll3ZFR5TWs0Z3ZqOEJmWXhKbFFvTkpuaVdSOENFVHAxNE12NmlKODZuSHV2T1F4d1BoZzN2SlA5NTZHalRTWm9Cb0Raa1AyWUxTdHREUmthc2xPTjdQRG5OYS1RVC1qSnAyR1pDVTA1ZURXSEhWSQ?oc=5",
    "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-07T12:00+09:00"
+  },
+  {
+   "title": "AIが脆弱性を自動で発見、攻撃と防御は「チキンレース」に。マンガ業界を襲うサイバー攻撃のリアルと備え【IMART2026】",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90ZlpDQmpSYnRNVUZaZFo2QlEwTWRld0F5TUtWQmVHVVpaRnF3ZmY5eTlfLVJ0VjZJUWcyYzYzMzg3Y1hRemRBN3FxaWdpbmdTQ2ZBcUFMYzMtUHFMQmJ3T0h4X2pQVWQ2RjFr?oc=5",
+   "source": "株式会社インプレス",
    "at": "2026-12-07T12:00+09:00"
   },
   {
@@ -410,34 +436,10 @@
    "at": "2026-12-07T11:45+09:00"
   },
   {
-   "title": "外部サービスへの不正アクセスに関するお知らせ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNUV92QkNGU0F1Sm1rSVFLWHUtTDJPRUszRk4wd3JUeUExRDhsME1yLTd0ZnFYWXlQN3hrQ0VUWmpOZmk5NDFKNzIySGVCbTlzaUh1eE1PSnpSbnNpblpkQW1wZw?oc=5",
-   "source": "株式会社トラストバンク",
-   "at": "2026-12-07T11:43+09:00"
-  },
-  {
    "title": "LGエレクトロニクスにサイバー攻撃か…LGエナジーソリューションは全世界の工場で稼働中断（中央日報日本語版）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSMk1nSHUzcXlIS2hLMUtUNG90X1Z6TWxGN1RhT2l1VGg4d0M4eUNfcE52ckdPY3dLVTZUb2gweW1CNktpaHZKdkItUHhiWThsLThlbjVnck1lUVE4R1FOQndDSERidG52N1N4cWZvb1VWbWhTblJwakRodllrUlU?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-07T11:40+09:00"
-  },
-  {
-   "title": "クルーズにサイバー攻撃、約5,150件の個人情報漏洩を確認 ホテル宿泊客のパスポート番号や取引先の銀行口座情報も流出",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU2poUTNJWkVYM2ozaC1feUVNNk9NVUQzQVBLZ3o2cXJ1cDZnZlpJbjhQQTRfdlZJTGVyZ3hWMnhWMTdxVXhpVVhVWWpLWEFfMlZBaDJoX081ZVdvb1NfN0J3MVBVdEFEaVdLMFplRl9NMEdjN3Vva3VMX0RUd01ZVjVfLXM0YVdzQm9lczNKVUxhVTRFN2VBSUN0WUZ1aDY1?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-07T11:30+09:00"
-  },
-  {
-   "title": "お歳暮のネット販売を不正アクセス受け中止、店頭で長時間待ち…ほぼ全会員の個人情報が漏えいした阪急阪神百貨店",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LU2xkaVJiOEVFeVFGMVNKREVmNlAxUDZncFpDNi1qejhFa2FXdmo0cEw2bWtSVmlwX3FCS2JFdzBNYzBKWjFaS3FZemp0bVNseDU1eDJtdkUyUFBzTVFHaW8xekh4MW9vdjBfUEhEUVRydTFlXy1KNzNVMnFXLTg?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-07T11:30+09:00"
-  },
-  {
-   "title": "韓国電池大手ＬＧＥＳにサイバー攻撃、全ての工場停止 株価急落",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZkdENlUyV0hzeFR1N0RMRjBUVE03T0Q3bUJVT3gzZnFtTVNsNVBvYTAyeUFoTlV1a2VYUmY1WGZkVEdLZ2FrTDFRek5sQVR0T1V2cDhZUFUtSFJHZnhJYlNZVFJmZ3htUEFrcEVpS2FLOU4zcElVcmdSTXYzb285bVNOa25GRWlocktRckhR?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-07T11:19+09:00"
   }
  ],
  "tokyo": [],
@@ -450,6 +452,13 @@
   }
  ],
  "world": [
+  {
+   "title": "プーチン大統領、来春以降に外交解決を検討する可能性 アメリカCIA長官が見方示す",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZNGVVcC0yQUZKb3BpZlVwYnlrek50MDJ5QmdlTWkxRHFyYTJrUDFzd1dFMEN2LWdTcWNGVGwxRkU5ZWJZM25oNzN5bGRycy1VaF9lTnVpeVpLYVBVazk5YmJmWkQtWHpfMElsQ1Nn?oc=5",
+   "source": "au Webポータル",
+   "at": "2026-12-07T12:25+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "中国防衛大手の売上高が回復、汚職摘発の影響薄れる＝ＳＩＰＲＩ",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS2thdDZpZVF4NXNIdkpjSTJNSlpvcEhzMWpBZXBGYzFfZW82Tk9vTEZ0SFAwWlJ6NnJNX3lfakMtdnE2M3NZSnczZEZSN1dxY2FfcE5QbzZyamFiUWhVX2FiYW0zUkFUdmx0YUt1TmNCUGhzNzZzWDhGNkdDZTl0VHYtWkRheWJzYzdEQVdCTWRXQQ?oc=5",
@@ -522,24 +531,24 @@
   },
   {
    "title": "「北朝鮮空軍の攻撃機をウクライナに投入しよう」ロシア国内から提案(高英起)へのコメント",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdDVieU1QRHUtTXRhT2xFdTB5OFQxQ19ad2ktdk5uNEZxeHA1R05mQWtVLWtUczBEbEhSeVp3dlVhQU9XOXpBRWVxejNJa3JDUmxEamt0RW52ZmNyUzlJUTJTSjh3ZV9UVW5BbDJ3R2Y5SWN1TkN1QkRjb2FfMkFXMmkyNGdaVDdkejBhY3RB?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-07T09:55+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "北朝鮮、相次ぎ弾道弾を発射 韓国の極超音速弾成功に対抗か",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82TVM4RmdYMktZc055QTJhdXBnQ2xPa0NKcmRKcUhTVHpnRUluWnJ3TVpRS3V5UVpacERfZ1A3MzNKbVR2TlNOdDRTSHZsUVYyLXY0NFZXV3NHelp4LTJmTHQ3bk1UZFRfM0Z0REVRWDg4ZHMweHRmeWVubWo?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-07T09:29+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "「北朝鮮空軍の攻撃機をウクライナに投入しよう」ロシア国内から提案(高英起)へのコメント",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGROLXpEVFZMNnYyYlBlYnZQU0hZNGRNUXFJTDRLMmc1UF9XOFFaWGdyV2xyaUw4ZkZDRXZYRE1ncTJDbnVsV0VYZlgxWl9HREFoV0EwRC0yNW9kajhIUHhIR2FpTFJZLXpmV2RmMjhGMDEyZTZnYUtNclRLX0dnWjFIVU04bXVvaTdCRzBn?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-07T08:56+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "勢い衰えるロシア軍、数字が示す戦場の現実（Forbes JAPAN）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mamQ3Nk8zbjltSHBCZGN3Y2V6WkJLUzdGZHhmZnE2UExTd04zUWZfaUQ1aHp5UDA2eS14OGdEQXFkU3BRVkhvOEIxTkJvLU5kUTNKVEpZU2puNVBoWGxUdF9RWW1ZTWUxdXJkNDdreGY1VnNOcDduV1R3WkxYUTQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-07T08:30+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "｢アメリカ･イラン停戦協議不調｣で日経平均株価が下がったとしても､｢日本株は強気継続｣でまったく問題ないワケ",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xYkVzTHQ5aDBEaDEwQjlLRlBRMGJLaHlqTnF5Rlg3R2JueGZWRndqa1VtOERIdENnRWlUUWN5b0JHSnBmYjFtWmxPUkJiTTZibUVXQldBUTc1YlU?oc=5",
-   "source": "東洋経済オンライン",
-   "at": "2026-12-07T07:30+09:00",
-   "topic": "イラン・アメリカ"
   },
   {
    "title": "イラン陸軍司令官、同国領に対する全ての侵略行為に警告/政治国際問題研究所所長；「米国の安全保障計画は安定実現に失敗」",
@@ -582,13 +591,6 @@
    "source": "Infoseek",
    "at": "2026-12-07T04:30+09:00",
    "topic": "欧州・NATO"
-  },
-  {
-   "title": "ロシアは中央・東ヨーロッパからのNATO軍の撤退を要求",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONGxSanI1dmE5TGw2RV9UU0xxZXlhWWtXYlBJNS1mdVhkZFpld3JUVWVmSWZOZnlBY2lVeXlPU2xfYzBLZVBEdUw5LTdZU3VaaGtQcTFzNkNVNmhFS1dyb3JlQU5hNkszRjRrSExBdWZSc1dmSnhLeGtGZUJwQkZMSWRKTnloY3QzaE9wSmlIVkZfdXBkcTFaU0tjWDVLNVZ4bHpkN2RBVXc2ZGhwbHJZUTNzMG9CWUVTd0NtQw?oc=5",
-   "source": "Informat.ro",
-   "at": "2026-12-07T02:32+09:00",
-   "topic": "欧州・NATO"
   }
  ],
  "status": {
@@ -609,7 +611,7 @@
    "reasons": [
     "イラン・アメリカ：「封鎖」1件",
     "中国・台湾：「軍事衝突」「侵攻」2件",
-    "北朝鮮：「攻撃」「ミサイル」2件",
+    "北朝鮮：「攻撃」1件",
     "ロシア：「攻撃」3件"
    ],
    "items": [
