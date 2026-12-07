@@ -1,18 +1,13 @@
 {
- "updated": "2026-12-08T06:45+09:00",
- "errors": [],
+ "updated": "2026-12-08T07:00+09:00",
+ "errors": [
+  "outage"
+ ],
  "warnings": {
   "area": "大阪市",
-  "items": [
-   {
-    "code": "14",
-    "name": "雷注意報",
-    "level": 2,
-    "status": "継続"
-   }
-  ],
-  "headline": "大阪府では、土砂災害に注意してください。",
-  "reported": "2026-12-07T16:06:00+09:00"
+  "items": [],
+  "headline": "注意報を解除します。",
+  "reported": "2026-12-08T06:54:00+09:00"
  },
  "quakes": [
   {
@@ -126,10 +121,10 @@
      "at": "2026-12-08T00:40+09:00"
     },
     {
-     "title": "イラン外相、9日にイラク訪問 2国間関係強化など協議へ",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOczJZcFhnS2xES25id0ZPdzdMemV6TDQ5UWp6ckxLdDZsNkNhQTFUTjVvRE02a1hwb18xYlVZTThRcWxzNHNpMC1kZVk2ZVFvbjcyVFV4enNSNTFTQjFpVFlEbkxFUm5jUVZpdEtmdXdnN29GWVhDZDhLOXI3LWtuR3duQ3RrbVk?oc=5",
-     "source": "Reuters",
-     "at": "2026-12-07T20:31+09:00"
+     "title": "日本でのパトリオットミサイル増産を米国が拒否…イラン攻撃で部品不足、自国の在庫確保優先か",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByUW5NWDFEUUxIVE1jUWhLR2tRZ3RZRmNQZjBWcmVMa0xZY0xLc1BwZGM0MFVWY05KYlhVendyQm9ncURueHNFb0NPUjFhM0ZZS1BXNFI3R1huSjhzUmhSRS13?oc=5",
+     "source": "読売新聞",
+     "at": "2026-12-07T18:12+09:00"
     },
     {
      "title": "イラン革命防衛隊が1日で米無人機2機を捕獲、捕獲総数は11機に",
@@ -228,6 +223,12 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "ゼレンスキー大統領「ロシアはここ数年で最も弱い」",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZUndjUV81aWlVZ280UW5pb3dHM2tBOUlDb1l6MzN1TnV5X3hDejZyb1ZrdnhDeElEZHdUXy1JYWRLVklPcERDNWRkSHloTVpMb2w3NEhPSmtQZ3dDaU5j?oc=5",
+     "source": "NHKニュース",
+     "at": "2026-12-08T06:55+09:00"
+    },
+    {
      "title": "ウクライナ前外相｢アメリカをはじめとする諸外国からの強い圧力がなければ､プーチンが戦争を止めることはない｣",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPN0xYU3VLWUIzaktzNFJybFVVb1paTUVINE16N2RHdlNHZ0d4VGNmVWVoOEJ5UXFZbUxpTlFQQjFxQ2VxWXNYcXh5NldITm1lYUVVVFl2eDMteGJ1YmVB?oc=5",
      "source": "東洋経済オンライン",
@@ -238,12 +239,6 @@
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01MnFCaHFzRWxPZzU1eTdnMFV0cVV0UU5jN3VabnlONnJSVVoxc2owZ05xdXo3WUZ0VGF4bTA1WTdSTF9XdG00MmZDVDV2b05NSFFNV2F2YXpxX0prX19HVWtpVHpVQQ?oc=5",
      "source": "日刊ゲンダイDIGITAL",
      "at": "2026-12-08T06:00+09:00"
-    },
-    {
-     "title": "NATOは、ウクライナ戦争でロシア兵70万人が死亡したと推定している",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQmwwVlp6VTNXc1AzVEZjb3ZVSlV5bmEyTUVkWUR2dEpRY1hhRXlqbVl3d3VZRTdHWjVIYUxhTG1vY2lYd01ndUhTSm1KbjBMTEhzOVJ0M3FOZ2VmdExZeHpqalUtTVRZNGo0YllhME1RV3ZEU3FNNG1iS0dpWTRfNHpKaG9QbTZjWWYtQlNKd2gtaEpxVEllV1oxR0thRFZ3UEpZTUVxT0JBRGJ6TEdSRFpIbGdNM3A5?oc=5",
-     "source": "Informat.ro",
-     "at": "2026-12-08T04:34+09:00"
     },
     {
      "title": "米ＣＩＡ長官の戦況認識に疑問、情報の質を問題視＝ロシア大統領報道官",
@@ -322,6 +317,12 @@
    "at": "2026-12-07T19:03+09:00"
   },
   {
+   "title": "戦時下で被害報道制限の中…昭和の南海トラフ、学校日誌に記録 福井県内５校「壁落チル」「授業中止」 東南海地震から82年",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoT1ZUbkRtcnZfdVd3QnNsTm1MdjZEWGEwQ1ktbzNLUGU0TDRPWlA1Q3RKcEZaS2RxZEVrUmRLaHF6dExiTTQ0ZU9WRVlRU1hEV19iYkdGcWthd0lYZTFfdnB6SkNQUQ?oc=5",
+   "source": "福井新聞社",
+   "at": "2026-12-07T16:45+09:00"
+  },
+  {
    "title": "南海トラフ想定 浅口で救出訓練 県警と消防など救助や対策本部設置",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcmpvWXNkUGliZnNrekZNSGFEdHE1QTJrWUpwUkFPa0ZkQnlJT3FYUHZUS2Z4VkRRM3Z5VU1od1JYdHhSdjh4cm92NE1zblpZbE5GNGxvUlFsMTJQSG9NYzVYMWJKN2swVzJoSjJDZTdEeEcxemh5RFBmVXh6YllYWUV6VlVxQQ?oc=5",
    "source": "山陽新聞",
@@ -338,19 +339,19 @@
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KVDBfeVlpRi1vU1lycUZSSVZlSDdxb1hiZTNud1M2LVZHN0QyS1BVdG5CWEFoMVB4YWRtX1JKNlhmOEFxOG9UUWJIRjBScjM0dE5CdDYwNmhYdjJYSWxFVjlTSQ?oc=5",
    "source": "山陽新聞",
    "at": "2026-12-07T09:20+09:00"
-  },
-  {
-   "title": "戦時下で被害報道制限の中…昭和の南海トラフ、学校日誌に記録 福井県内５校「壁落チル」「授業中止」 東南海地震から82年",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zWHgzOHVWaTc3U1VNQjc0XzBsRlQxV1RqdGY5U2Q0bHBjVVB5VDVrckh3cFZWaC1OZEJRT2FCSzUwb3lma3dCN0x4bDBrSGc0Nnd4cE9LWGQ5cV9faDJVaEtQRlg5LTJpaDZsRg?oc=5",
-   "source": "福井新聞社",
-   "at": "2026-12-07T06:44+09:00"
   }
  ],
  "outage": [],
  "japan": [
   {
+   "title": "ゼレンスキー大統領、ロシア軍はここ数年で最も弱い状態にあると述べる ロシアの弾道ミサイルは依然として大きな問題",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdlllRXVZOERmN2pXY3B3N3lqTHEzbUVTSTJJZHQ1Q3FZRTlVNlRSY0tkLWducG4wcEVpTUdQSjB2dmVTUFBzc2QxNzA1UE9NS0dkZGt0YnFMcFBmSkRTRjB5enplTk1SYkhScWpWODNlUU5Lbm13d05SSFdZelYtQlJrR2IxLWFmQ2NEX1poN05sZw?oc=5",
+   "source": "Mezha.net",
+   "at": "2026-12-07T13:28+09:00"
+  },
+  {
    "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VdGkzTVFLWnJocWlsdHlTUDgxSDd2dTBCb1ZIeWdWbXNwT1ZPM0hqNHRlNFN5eXJCWnV5ZTlyQmxORDRNemhCTjREckd5enByRm1UdU5TNTlNUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBic09GelJKOUZhMVpZd2VsaHIwVW8zUVNnZXpEaEdORTdQS2lCM2lHanRDN1NoY3ZKTkpCYzREWHY4dFNuNlY5ZnpyOE5vTXI2QklFLW9RYm1hS3VRYUQ0SzVoRm4xZmhpWmlvZnlFczktTmtwZHc?oc=5",
    "source": "山陽新聞",
    "at": "2026-12-07T11:54+09:00"
   }
@@ -363,22 +364,28 @@
    "at": "2026-12-08T01:56+09:00"
   },
   {
+   "title": "楽天証券、不正アクセスの原因はWAFの設定不備とデータの管理不備。第3報発表の記事に注目が集まる【アクセスランキング】",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DV2JLY2s2U1BzckdDS085eHYwYW4ycE1jVFN6dkszeDY3TFY1Z3F6WG1iRHo3NGpKZ0pzZ1U1eE5PSTF0UXBkSjFOVDNIT2NfWHZzZmRBUU1xWEY3LUlWb2RIb3dLbjVoZUlOdXJ0UVJOTE1YRXc?oc=5",
+   "source": "INTERNET Watch",
+   "at": "2026-12-08T06:55+09:00"
+  },
+  {
+   "title": "Microsoft Exchange Serverの重大なゼロデイ脆弱性「CVE-2026-145693」がサイバー攻撃に悪用、修正パッチ未提供 緊急緩和策の再適用を|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdFpSYmtiSWJXbDhKNGIxYklxd2FiQVl3bGZpbUxiQnl0cXQ2VDdqSnNpZVYtTVJvUUk3Mlp2MnVmVHEyV2I5UUZCUTN4SHVnWXE3Zi1QNTJ4amhnb2t5aHFOX2U0MVRENkF4TXUxMUZBNFEzMWRLZTBha3lhTDIxMG9YQzF6djBnSUN3U0JRd2dCWjNrTGxz?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-08T06:45+09:00"
+  },
+  {
    "title": "サイバー攻撃の相談窓口 四国の県警でも運用開始",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PZDJOLTNPbjZTOTZXNVZNekIxWlNmak0xa2pxcWFBWkFDVThKVEllSDY2SFVMb1pGRE9ZWGVaOUF0X01NaVJsNHA0S0xiYzIwSGZSZlZ1WGFHTlhCZEYw?oc=5",
    "source": "NHKニュース",
    "at": "2026-12-08T06:38+09:00"
   },
   {
-   "title": "AI悪用のサイバー攻撃と企業の防衛策を専門家が解説 佐賀市でセミナー | 経済 | 佐賀県のニュース",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14bTdTVWNyZm83QTlkZG1ncjByYm1zT3dKQnpIRmQxRVZZUllwMzBYRG1rVUJJUUZOSXJUTnJTSXRDVWwwZkRZSnJUemVVRHBNMzRINlNxQ0FfeDdEQmpNZzJPSWo?oc=5",
-   "source": "佐賀新聞",
-   "at": "2026-12-08T05:48+09:00"
-  },
-  {
    "title": "年末年始にサイバー攻撃を受けた企業と被害を食い止めた企業、その明暗を分けるのは高度なシステムより休暇前の経営者の決断（東洋経済オンライン）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DM0RpNTJPT3lILTVreC15enBOLXlqeldKbXZ1bFFUcDd0MWlmNHBWOTYtSl8yNzNWYktxUXNtQVZjemttSEZZX0x2dkZRNXl3UlZtWE9TMWU3WEhDVEpSZUxnN3dJeXpROXhjNmZMU3NzUVJNVFRaMUN1TVlrbmc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRlZMZWZTaS0zSUw5cmNJbDBnTEwxX3pMOV9sdXZCMFBray1XdmxUb0JzZFl1bmc4M3pydVJNVmlYclRTVlBaYjgtdmdqeXhlZzZsai1JS3JRY1V1UHFTTlFVOF8tY1NBQ2ZBRlkyaE1xdGVnSjhSR21VUXRDWkNvT1ZRUnhNU1g0Skdmd2Nn?oc=5",
    "source": "Yahoo!ニュース",
-   "at": "2026-12-08T05:48+09:00"
+   "at": "2026-12-08T05:55+09:00"
   },
   {
    "title": "車へのサイバー攻撃、AIで守る パナオートがソフト刷新",
@@ -436,20 +443,21 @@
   },
   {
    "title": "米国企業はサイバー攻撃の増加に直面している",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IbDVlTHY2VFI4dUZEZHFKUEdSN1BEWkstdTJpVkFMcGZSSXIxWGhvNzJKZnZDbGFYYVdjdkRaX2puZjNPSGlpc21pTUs3Wm9Qa2U1aGJoUGhaSTNtUzIwdkIyOHBvWUl4aHJJLXpteGpIdmU2NURJ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vWFpCZndfWlBpeV9SQzJEazVlVGs0ZkdnelphcmhYR3c2aGw1ZmY3RGExZzNMcy1jQXh1MVQ5bTFYbjdJTEJrSm9yWTRzZXVFVTRkTXpSeHV1UHQycVBtcHlQQk12Z2t4SHhkM0FQbmJvd3puakxFZA?oc=5",
    "source": "TradingView",
    "at": "2026-12-08T00:56+09:00"
-  },
-  {
-   "title": "厚労省の臨床研究審査システムに不正アクセス、非公開2500件漏えいか",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TanJMU3l3bkR1SjVLUHpfRG9WQkNXZi1hX3JYRGVtRlNVRmpiWElkNDdORE9FdnF2cWtrWmsyTHVPLWlVc2tMNzhfMks4aUh6Vi1SaFpmbnJERS03VVZNZW1nX1hrdmhMNk42a3JFeGhMQ2hX?oc=5",
-   "source": "BigGo ファイナンス",
-   "at": "2026-12-08T00:05+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "ゼレンスキー大統領「ロシアはここ数年で最も弱い」",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZUndjUV81aWlVZ280UW5pb3dHM2tBOUlDb1l6MzN1TnV5X3hDejZyb1ZrdnhDeElEZHdUXy1JYWRLVklPcERDNWRkSHloTVpMb2w3NEhPSmtQZ3dDaU5j?oc=5",
+   "source": "NHKニュース",
+   "at": "2026-12-08T06:55+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "対イラン大規模攻撃否定的　バンス氏、海峡の緊張巡り",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcnV4UHE3YjVvZzliOUVjQXBxcEVFNkdvWTloSmt3SGxib3JBMDNPT2hzWEd5bkV6UHFLOXpIOWFQdTN0a3pMYmZEUEZXU2F1NDdUOVBBWXBJdlBQZkFjV3VObXBhRHFDcnZtWERLS3hCdU5oazVDWmNhTGYtbW00OG1LUHJZRHJBM0HSAY8BQVVfeXFMUHJLUE5wRjV4c01JdlFnbk04bDFMUGF3Sko4UHo1dDdQLVJqWDJFV0RjaW1vM0ZiLXpMS3JJTl9GRVF0eF9ycnhwaGZ0NUluZGMyNklPTHJmQmd5N1RBek15WmhDdXJwaWtUTGhkVkNOcFpQQ3c4UC1UZVBDYlNyNEE1ZElId1haUkl5UUNUX0U?oc=5",
@@ -490,7 +498,7 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQmwwVlp6VTNXc1AzVEZjb3ZVSlV5bmEyTUVkWUR2dEpRY1hhRXlqbVl3d3VZRTdHWjVIYUxhTG1vY2lYd01ndUhTSm1KbjBMTEhzOVJ0M3FOZ2VmdExZeHpqalUtTVRZNGo0YllhME1RV3ZEU3FNNG1iS0dpWTRfNHpKaG9QbTZjWWYtQlNKd2gtaEpxVEllV1oxR0thRFZ3UEpZTUVxT0JBRGJ6TEdSRFpIbGdNM3A5?oc=5",
    "source": "Informat.ro",
    "at": "2026-12-08T04:34+09:00",
-   "topic": "ロシア"
+   "topic": "欧州・NATO"
   },
   {
    "title": "ホルムズ海峡の緊迫、米軍機誤射の衝撃とイランの機雷攻勢で揺れる世界経済の生命線",
@@ -563,13 +571,6 @@
    "topic": "欧州・NATO"
   },
   {
-   "title": "イラン外相、9日にイラク訪問 2国間関係強化など協議へ",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOczJZcFhnS2xES25id0ZPdzdMemV6TDQ5UWp6ckxLdDZsNkNhQTFUTjVvRE02a1hwb18xYlVZTThRcWxzNHNpMC1kZVk2ZVFvbjcyVFV4enNSNTFTQjFpVFlEbkxFUm5jUVZpdEtmdXdnN29GWVhDZDhLOXI3LWtuR3duQ3RrbVk?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-07T20:31+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
    "title": "北朝鮮サイバー攻撃グループの実態解明に貢献 警察庁長官が企業に感謝状贈呈 (FNNプライムオンライン（フジテレビ系）)",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUjJJbEVoSEJ3TGc2U1BicHluNGdsdFIwcm9wWDdQVzd3aXA4cUp0OFpqakNiazVSM1M3QU9fQzRseU5rWEp2c09STnRwaHFzM1hQX1lYT2hEcEVFRi1KdzQ1M1VDMUZwcFdOdS1zaFY5dU9ldjNxTTFtYUFxUnhBMG1rbkNxT256ejlSZExB?oc=5",
    "source": "Yahoo!ニュース",
@@ -577,18 +578,18 @@
    "topic": "北朝鮮"
   },
   {
+   "title": "日本でのパトリオットミサイル増産を米国が拒否…イラン攻撃で部品不足、自国の在庫確保優先か",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByUW5NWDFEUUxIVE1jUWhLR2tRZ3RZRmNQZjBWcmVMa0xZY0xLc1BwZGM0MFVWY05KYlhVendyQm9ncURueHNFb0NPUjFhM0ZZS1BXNFI3R1huSjhzUmhSRS13?oc=5",
+   "source": "読売新聞",
+   "at": "2026-12-07T18:12+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
    "title": "ロシアの攻撃が欧州諸国に拡大？ 日本語の“怪文書”に波紋も 米政権内は和平交渉で食い違い (テレビ朝日系（ANN）)",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZHVwLS1OV1NfbXhkVEt0M0toZC1VTVRhQnVmYXRzaTFHdVN1bUtqeUctQmEtbGFFalEtLWdoT2JxT3pjME9VNHdBWF9Ic2U5VmVJRlprcVdxR1ZqTm9Ub2QyRVpidWpSWDB4aWQtTWJ4SFZONHdVZS1qQjVZWFFRUVo1enVEdFFVQWV5RzFR?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-07T18:00+09:00",
    "topic": "欧州・NATO"
-  },
-  {
-   "title": "中ロ密着が招く金正恩の逆説…専門家「北朝鮮はトランプ大統領の提案受け入れも」（中央日報日本語版）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NRkFxUGdvSlhDdk1JNVZydGVPWVhTU1pKWUdYTVlna24xUV9CdlExTTVRV0hlZ1E4c09fTkdaQTVSYnBzdllHT2RpREVCRW9vQUcxOFJ0OWt5QmNFX2dkNGgzajFlQmNuMzF2QzUyN0R5RTVFUVQ3T2JfVWhUNDg?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-07T17:57+09:00",
-   "topic": "北朝鮮"
   }
  ],
  "status": {
@@ -607,7 +608,7 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」2件",
+    "イラン・アメリカ：「攻撃」「ミサイル」3件",
     "中国・台湾：「ミサイル」「侵攻」3件",
     "北朝鮮：「攻撃」3件",
     "ロシア：「侵攻」1件",
