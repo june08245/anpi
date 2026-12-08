@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:30+09:00",
+ "updated": "2026-12-08T11:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -185,6 +185,12 @@
      "at": "2026-12-08T11:06+09:00"
     },
     {
+     "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YMXhsSXRoSHU1RFZuWUZDdXpZWFBlbjlCcFRFcWNsUjliRjMxZEMyc1o4Q1NIU0t3RmFZbDhkRmlXdzFNNDY2dWlSQlhmcWo4S3VWdkhkR2ltU3FiSE04STJ1V2EwbFhWSlo4?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-08T09:32+09:00"
+    },
+    {
      "title": "北朝鮮の原子力潜水艦「船体の建造は最終段階か」…韓国軍が国会に回答",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UQUY0LUhOVXl2XzFZX0FmNWF5a1FlLVZoNnROalBPYzFtOG1HeWFPNWdmb1RMSFJCX2I5SVZFTTNfSUswTmV2a1UyMEMzVHIzUUV5YdIBVEFVX3lxTE1fa2FSYm5BUWhiMWI3RGE2cEQxLWRFb0lnd2FWV3VwZEFFVDJ3cV9MdTZPdEVSZ25BTzlmR3BfdE8ta1JPYlNiOXhZekZXMjVkdzF3NA?oc=5",
      "source": "AFPBB News",
@@ -207,12 +213,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NRkFxUGdvSlhDdk1JNVZydGVPWVhTU1pKWUdYTVlna24xUV9CdlExTTVRV0hlZ1E4c09fTkdaQTVSYnBzdllHT2RpREVCRW9vQUcxOFJ0OWt5QmNFX2dkNGgzajFlQmNuMzF2QzUyN0R5RTVFUVQ3T2JfVWhUNDg?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-07T17:57+09:00"
-    },
-    {
-     "title": "駐韓英国大使「北朝鮮を核保有国として正当化してはならない」",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mN0Q3clZyMkFrV09xcXhmMDZLWmJmWVFVRms2bFlnV0tXUnZRYWF4U0xTNDdSWnM0YXM0VGphN2RZMy1YRktQWG9zdlAyS3VvRjEw?oc=5",
-     "source": "매일경제",
-     "at": "2026-12-07T17:40+09:00"
     }
    ]
   },
@@ -342,24 +342,48 @@
  "outage": [],
  "japan": [
   {
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YMXhsSXRoSHU1RFZuWUZDdXpZWFBlbjlCcFRFcWNsUjliRjMxZEMyc1o4Q1NIU0t3RmFZbDhkRmlXdzFNNDY2dWlSQlhmcWo4S3VWdkhkR2ltU3FiSE04STJ1V2EwbFhWSlo4?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-08T09:32+09:00"
+  },
+  {
    "title": "ゼレンスキー大統領、ロシア軍はここ数年で最も弱い状態にあると述べる ロシアの弾道ミサイルは依然として大きな問題",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdlllRXVZOERmN2pXY3B3N3lqTHEzbUVTSTJJZHQ1Q3FZRTlVNlRSY0tkLWducG4wcEVpTUdQSjB2dmVTUFBzc2QxNzA1UE9NS0dkZGt0YnFMcFBmSkRTRjB5enplTk1SYkhScWpWODNlUU5Lbm13d05SSFdZelYtQlJrR2IxLWFmQ2NEX1poN05sZw?oc=5",
    "source": "Mezha.net",
    "at": "2026-12-07T13:28+09:00"
-  },
-  {
-   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VdGkzTVFLWnJocWlsdHlTUDgxSDd2dTBCb1ZIeWdWbXNwT1ZPM0hqNHRlNFN5eXJCWnV5ZTlyQmxORDRNemhCTjREckd5enByRm1UdU5TNTlNUQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-07T11:54+09:00"
   }
  ],
  "cyber": [
   {
-   "title": "エレコム、委託先「ChatPlus」へのサイバー攻撃で最大11万2,053件の個人情報漏洩の恐れ 製品交換・返金申込者が対象、別システムに切り替え|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ3J1Vzh5ZTBlRm1HZUVHZ3pzYXZycmxkSjEyMU50dk9hSmZ6MXlUeEs1elVnbThELVJ4cGRkZW9OMTVaYlJHY1JpcElaZHBfXzJNd09IbHN3Y1VZNHd6UkVwOHVGaThkeDhoTjR4Mld1YlU5dlNQOGFOa2pHVEcyUGJWU3N6enpRckt3YkhzR0s1VmVJ?oc=5",
+   "title": "韓国の大学入試、定時募集の出願前にサーバー増強…9月の障害受けシステム二重化",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CajFfQmVSUkh0NkRUUlpXY1lyb1RPb29YbVV5TXBiXzhhM2tVOU9YQ0dkU2dFUXptOERCU0RudW50cDlKbjFFbERURlc5LTFBVHotbHFQcG04bnE3ME5TcVFoWW1BaVFYYm9VUEdOVFQ0UdIBVEFVX3lxTFAwZ0s5Qno5QW1GSnNsYThUcTNWN3BoZVFNZElqd2h4U0MyUGJCUEhUdFc3TThwcUpvalFQWHNLLTRMaUxrcTJHbEFxMkJOMDg2MEw2MQ?oc=5",
+   "source": "AFPBB News",
+   "at": "2026-12-08T11:20+09:00"
+  },
+  {
+   "title": "大阪公立大でシステム障害 終日休講、復旧見通し不明",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BZlJIeUdjeDByOWtwTG1NZ1c5UXQtSUgtMTNsVGhhUVVxZkl4czRiRWVVMFdNRnhFeVJyakVHM2NrRmVoeFo3bU5FeFdidWNlZm1jTVVVbGZRMzFSX0djdllzNFB0b25SZ1RXQU5qNVprcXZGVGZSRnZn?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-08T08:41+09:00"
+  },
+  {
+   "title": "ベアーズへのサイバー攻撃 まとめ、自治体の子育て支援事業にも被害拡大 住所・鍵管理情報の漏洩による空き巣や住居侵入のリスクに注意|セキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOVUxcGgzSlR4b01yZ1VYWThqT3o4ZDlWYnVVOEJRTU5DU3BlY2liTFQ3YUtlYVZYdUhQVWowTXhTVTJpaU5kTTlCZVlmWDNWN19NcDhHWmJ4V2xMZFlqc3gzWW1za1pqQlpMQWcwY2E0dFFTb2RkalAxTXBQeFNjT1BOcFBoLWhwREViMGhNeDZmaTFpTllnVzJ3TFhIeHRwVV9KUDZieUl3TmhDYW5BcGxPYw?oc=5",
    "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-08T11:11+09:00"
+   "at": "2026-12-08T11:36+09:00"
+  },
+  {
+   "title": "ユナイテッドアローズの業務システムに不正アクセス、顧客情報漏洩の恐れ 外部企業から報告、オンラインストアは営業継続",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX2VONWV3Yl9CR2tmY2MwTEVaMHVmTlY4THd4VVU1VllrNDA5SFdXSFJZZEtrRDB5OVRmbWpXOUNBRzBVS1ltQlBuZ21hOE5rVVB6NWoweDlCUzVOR01GNWxfUHd2Qm5DcE1FZExJMXBieWxyd2ltVmdFRExnYXdudEx2QVg4bTJ2MXM3ZGQ1d3BVQUY5VWV5T0QyT2pBVHZQNlE?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-08T11:35+09:00"
+  },
+  {
+   "title": "南進貿易の旧通販サイト「バッテリーストア.com」に不正アクセスの疑い、氏名・住所・ID・パスワードなど漏洩のおそれ カード情報は対象外|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSzRFVHd2cG9wMklYNHpvX0xNQ2UwZkFlNUVFSDBRZVUtUXNuVXV3Ykc1OXNZZTFDblh6cURMV3RneVpMNFhyaVVJM0NWVVk3M1YwMFdLV3IySENHT0FuTWxPajZiUnhvOFJVRkg4WjRkVGsyV0NqMVllcGRNdDAzbllfX2dtUk1VS1NDWUVlOVl4Mzk0OEZIRUREcjQ5UklmQVhpWU1qM2JiU2ptX0dZZlFnajhyZ3c?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-08T11:30+09:00"
   },
   {
    "title": "サイバー攻撃６割増 【県議会ちば】",
@@ -374,18 +398,6 @@
    "at": "2026-12-08T11:08+09:00"
   },
   {
-   "title": "損保ジャパン、委託先「i-entry」へのサイバー攻撃で個人情報漏洩の恐れ 社員や退職者の情報も対象、10月の「i-ask」に続く被害|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVm9VeEhOZXU5cXVLbGNDNVBDcDlCZ25NZUdQazdaSFJsd0Jrc2lrSUhRLWI0eWt3Zms5bFpibUxXeGN4OXpxV2ZXOVgzLVRCQXdRUmRXTWVMel9hTmZsS1VGZ3R0c29JSXBSd3F4YXJCeUdJTEZMMkhUVi1WX0dsSFhHOEIzRmxmZWVIaWtiT1lLWGQ1Ql90X2hLcw?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-08T11:05+09:00"
-  },
-  {
-   "title": "日本サッカー協会（JFA）のクラウドファンディング利用者に個人情報漏洩、CAMPFIRE経由でプレイド「KARTE」へのサイバー攻撃が波及|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ3RRZGdUbktZTWlpZEIzLXlOZ1FCLVZOMFh1S05WNjJMREdmdFFtMjlOYW5feGxDaXB0R2pyYjZWZ2xHME5tSG5VcVh3ckF3UEM0WE45VVlFQWtUY20zS1hEalBLbmhPeFZPU1VHUHY2RXNTa2NGTGg0ZmN2OTlTWVo0UHh4N3dqYWJFTExmaklhc2toZHdKR25XYld0bDBx?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-08T11:00+09:00"
-  },
-  {
    "title": "LGエナジーソリューション、ランサムウェア攻撃から2日で世界13工場を再稼働",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yOVRqdFo3OTRpaDE2VkJESFRUNVFTOFRNbG54WDRJMFlFUlFfeGdqQVRfd00zSVZRLXgtUkJBaDJFR21peWEwbkxwRXQyZW1jQmk1ZzYxOHpYdmd2c3N1d19TblRoRTRLdDJWWG9IYldqNW1W?oc=5",
    "source": "BigGo ファイナンス",
@@ -396,12 +408,6 @@
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE02RFNNbkhQemFvcW5nWVl0RDNNbkZSX1h0SG9WcW8ycFZjYTdhLW9RNGlycEY5YmhyUDRTNmRscXJxSGVpd0diM1RB?oc=5",
    "source": "ケンオー・ドットコム",
    "at": "2026-12-08T10:52+09:00"
-  },
-  {
-   "title": "SCS評価制度を活用して「深刻化するサイバー攻撃」に備える企業向けセミナーを開催",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CZU9TeTlUWDFDU2Q3SldLLVh4T2w3N0JFUEJSRC1UdEdYTm92MG5KQVhMUmF5RG4zZWRFRTNPaGtPVzFXRVc1YnNsQVFBVjdSM0pfLU9mejlVTVVSeDVYSGJleFZkR0Q2d2NVTDNpMUFNMjNS?oc=5",
-   "source": "Excite エキサイト",
-   "at": "2026-12-08T10:45+09:00"
   },
   {
    "title": "オロのSaaS管理「applog」に不正アクセス、連携サービスの認証情報が漏えいか サービス停止中",
@@ -438,12 +444,6 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uMHUzWWJWWWNUa1hzWi1nTjhtSjRFcU5SM3lUcW15X3lIellraFBtcHhpa2wxeE9WMXJVaHUzT2lnaTR5QnhoeDYzUFdacFdTZU1Fbm9YSDREMmswR3lCZTR0elctNHJRaDlEdDV2aTJNTXZXcExVUXV0TTJwMDA?oc=5",
    "source": "多摩六都科学館",
    "at": "2026-12-08T10:00+09:00"
-  },
-  {
-   "title": "DHC、相次ぐ不正アクセスで問われる顧客情報管理～自社サイトに続き外部サービス経由で1911万件が漏えい、情報管理体制を検証",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93MmVmZmtsT0ZCakYyODJqY3lFVGdzNHEtRUVrNmFUZVdBeWtZaS1oT3o3OGFPTmRzY3JkRHRGbGppbGNkai1yU3pOSjR0RjB1cGNiMGJKMnAtUQ?oc=5",
-   "source": "週刊粧業オンライン",
-   "at": "2026-12-08T10:00+09:00"
   }
  ],
  "tokyo": [],
@@ -476,6 +476,13 @@
    "source": "財経新聞",
    "at": "2026-12-08T10:35+09:00",
    "topic": "ロシア"
+  },
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YMXhsSXRoSHU1RFZuWUZDdXpZWFBlbjlCcFRFcWNsUjliRjMxZEMyc1o4Q1NIU0t3RmFZbDhkRmlXdzFNNDY2dWlSQlhmcWo4S3VWdkhkR2ltU3FiSE04STJ1V2EwbFhWSlo4?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-08T09:32+09:00",
+   "topic": "北朝鮮"
   },
   {
    "title": "NATOはウクライナ問題に関係なく、東ヨーロッパから軍隊を撤退させないと宣言",
@@ -588,20 +595,14 @@
    "source": "Infoseek",
    "at": "2026-12-08T04:30+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "「ロシアの工作員」に対する起訴状が提出された：彼らは破壊的な爆発物と戦闘用ドローンをセルビア経由でEUに輸送した",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVHhIZ2trbkVZc2ZUVzc2cGRjdkdyYmVxWHRZNzF0cDhHSzZTUDJBWjNLN0NhaUprUzFKQU9neTl5QzVrekc5eEI2Q2R3MzNWM2tvMjRZUkd1THZaV21UVmlmQV90OTNZQ3E5UTZkQy1lRnlkbk1UenZPang4Ykc1MHVwZ1ROeWRXOEhRNF9oZ21CTDRuazQ1VTVfRzZfYVFZaXQyZVc1T0tHcVVJY2JiM2FCcEgtZnAtSkNMaTZiMGFtYnIzVVR3V3ctQnZnd00?oc=5",
-   "source": "KoSSev",
-   "at": "2026-12-08T04:20+09:00",
-   "topic": "欧州・NATO"
   }
  ],
  "status": {
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "「【独自】大阪・藤井寺市で大規模火災 長屋が全焼 発生直後の映像入手 最新の社会ニ」"
+    "「【独自】大阪・藤井寺市で大規模火災 長屋が全焼 発生直後の映像入手 最新の社会ニ」",
+    "「大阪公立大でシステム障害 終日休講、復旧見通し不明」"
    ]
   },
   "japan": {
@@ -615,7 +616,7 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」「封鎖」4件",
     "中国・台湾：「ミサイル」「侵攻」3件",
-    "北朝鮮：「攻撃」1件",
+    "北朝鮮：「攻撃」「ミサイル」2件",
     "ロシア：「攻撃」2件",
     "欧州・NATO：「攻撃」「ミサイル」2件"
    ],
@@ -633,10 +634,10 @@
      "at": "2026-12-08T05:00+09:00"
     },
     {
-     "title": "北朝鮮サイバー攻撃グループの実態解明に貢献 警察庁長官が企業に感謝状贈呈 (FNNプライムオンライン（フジテレビ系）)",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUjJJbEVoSEJ3TGc2U1BicHluNGdsdFIwcm9wWDdQVzd3aXA4cUp0OFpqakNiazVSM1M3QU9fQzRseU5rWEp2c09STnRwaHFzM1hQX1lYT2hEcEVFRi1KdzQ1M1VDMUZwcFdOdS1zaFY5dU9ldjNxTTFtYUFxUnhBMG1rbkNxT256ejlSZExB?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-07T18:59+09:00"
+     "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YMXhsSXRoSHU1RFZuWUZDdXpZWFBlbjlCcFRFcWNsUjliRjMxZEMyc1o4Q1NIU0t3RmFZbDhkRmlXdzFNNDY2dWlSQlhmcWo4S3VWdkhkR2ltU3FiSE04STJ1V2EwbFhWSlo4?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-08T09:32+09:00"
     }
    ]
   }
