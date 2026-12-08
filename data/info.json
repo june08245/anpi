@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:45+09:00",
+ "updated": "2026-12-08T23:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -263,12 +263,6 @@
    "label": "欧州・NATO",
    "items": [
     {
-     "title": "ゼレンスキー大統領が訪英、イギリスへのロシアの脅威を「厳しく」警告",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wekxtS2tQZzdIdUJDT3hIdFVNSDdDRGt5SUpIa2Jnb3VOU0JQZU5jbDdDak94cFNrZTFQQ0xNZk95VGNOTlFDYjA5eDlZZTd4T3ZELVJYVEJWeWlk?oc=5",
-     "source": "BBC",
-     "at": "2026-12-08T13:11+09:00"
-    },
-    {
      "title": "ノルウェー防衛企業周辺でロシア語「ティンダー」急増　ハニートラップの懸念",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ITE9sdHRTWEF4cTh3bTFBSFVrWHo1OTk1aE84Z3lZSmhiMk40Y09iejJDZnN3ZlNWZUZlOHJzdVpZSnk2VFBydjh1UDFhMEw5RkZCWnAxSUduaGZ1TXcxNEJIaGVma29lTVdJSWZnZ3NWNTY5alIw0gF8QVVfeXFMUHJtemtxNEw2djNOVzVpbVBhZVYyTFAzQ2hjZDVPZHlaTmdXZmtuUnVCS0p0cThwR2Q1OHM4UzBzS3FFLUd3YzF2NlhTNUw4MlJ5ck9CUGpIYzhTelVXYl9xV2ZxUnFoRDA4OXp2RHgxNTdBTXpES0RFUThQNA?oc=5",
      "source": "Infoseek",
@@ -297,6 +291,12 @@
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQmwwVlp6VTNXc1AzVEZjb3ZVSlV5bmEyTUVkWUR2dEpRY1hhRXlqbVl3d3VZRTdHWjVIYUxhTG1vY2lYd01ndUhTSm1KbjBMTEhzOVJ0M3FOZ2VmdExZeHpqalUtTVRZNGo0YllhME1RV3ZEU3FNNG1iS0dpWTRfNHpKaG9QbTZjWWYtQlNKd2gtaEpxVEllV1oxR0thRFZ3UEpZTUVxT0JBRGJ6TEdSRFpIbGdNM3A5?oc=5",
      "source": "Informat.ro",
      "at": "2026-12-08T04:34+09:00"
+    },
+    {
+     "title": "「ロシアの工作員」に対する起訴状が提出された：彼らは破壊的な爆発物と戦闘用ドローンをセルビア経由でEUに輸送した",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVHhIZ2trbkVZc2ZUVzc2cGRjdkdyYmVxWHRZNzF0cDhHSzZTUDJBWjNLN0NhaUprUzFKQU9neTl5QzVrekc5eEI2Q2R3MzNWM2tvMjRZUkd1THZaV21UVmlmQV90OTNZQ3E5UTZkQy1lRnlkbk1UenZPang4Ykc1MHVwZ1ROeWRXOEhRNF9oZ21CTDRuazQ1VTVfRzZfYVFZaXQyZVc1T0tHcVVJY2JiM2FCcEgtZnAtSkNMaTZiMGFtYnIzVVR3V3ctQnZnd00?oc=5",
+     "source": "KoSSev",
+     "at": "2026-12-08T04:20+09:00"
     }
    ]
   }
@@ -340,8 +340,21 @@
   }
  ],
  "outage": [],
- "japan": [],
+ "japan": [
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YMXhsSXRoSHU1RFZuWUZDdXpZWFBlbjlCcFRFcWNsUjliRjMxZEMyc1o4Q1NIU0t3RmFZbDhkRmlXdzFNNDY2dWlSQlhmcWo4S3VWdkhkR2ltU3FiSE04STJ1V2EwbFhWSlo4?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-08T09:32+09:00"
+  }
+ ],
  "cyber": [
+  {
+   "title": "日刊スポーツでシステム障害、新聞テレビ欄の配信が困難に ランサム攻撃の可能性",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BWWNNOHlYSlZWZl9DaWZLRTVXdDgxdFJQSF9FM0J6VHlFNkpsMmNwVEo2ZlJQanVsMGpJQUVhVFVxclR5dDdkeTN3cjhtc0JXSFJ3dDVpRFlKdkRvRG9CdjJieklhQUVpOEY2a0JvdGl3WWNjSkE?oc=5",
+   "source": "産経ニュース",
+   "at": "2026-12-08T22:41+09:00"
+  },
   {
    "title": "日刊スポーツに不正アクセス疑い 新聞制作システムに障害、調査継続",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCRUozVlRhOFVDNE9pM1FiZEo2d1pCX21mTS1YaXJqSlhYZTVqc2hoTkFhbVlGN0dCaFAxUkN4a3Rzak53SElDRmQ3bW5zSmVpY29qanRXTWR4Uk5GWHhJSElGbkc3M3NldlZ3?oc=5",
@@ -355,10 +368,10 @@
    "at": "2026-12-08T20:44+09:00"
   },
   {
-   "title": "テレビ欄の配信システムに障害 サイバー攻撃で、新聞各社に影響",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95d0ZpbHBpOEYxNG1GM2MxOENoT0VOTTFhOWFfWlJiUTFncEplS3Fkd2paSjdKQW5admt4RHdoRHdpZFlQUUp3cTg0SWo3Sk9xS3NHZ2tObzVhS2lYY1h4Q3IxQUFsYmpkNE1qcQ?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-08T20:09+09:00"
+   "title": "新聞テレビ欄配信システムに障害／日刊スポーツにサイバー攻撃",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KbWZ6aVpKN0pUaHdJMEJJbjNyZ3FvRG5jVDF5S25xcmFHUmsteW1mMGZkMFVCeEVRLVBheHVDTmVKQkUxV0xNUDhPR1NuVEpYOEVNRzdSWFlkN3ZDWkVUd0dKaUNJa2xH?oc=5",
+   "source": "四国新聞",
+   "at": "2026-12-08T20:44+09:00"
   },
   {
    "title": "新聞テレビ欄の配信システム障害",
@@ -368,8 +381,8 @@
   },
   {
    "title": "新聞テレビ欄の配信システム障害 日刊スポーツ、新聞各社に提供",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pX2VTM2FGa2VEc0pBVXllNUpDUmdzcGRjaFBteG1rTF9ka0JBVk1IcllBWHI5RXUyQkEyRHJzWFRva2ZzRWVEbG1FOEFXejdWdUlIdkxBaTJYRVh1?oc=5",
-   "source": "琉球新報デジタル",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYT0hMRUNyTWs5c1RrR0RjeENrbmZlem5LSlRVZVFyNnc5OGdQQWRXMjBwaW5LNFEyRkRCbzcxclgzV0JEV05kalNlT1o0NmFLQTNyQk84Q0dfcXp4ZXc?oc=5",
+   "source": "新潟日報",
    "at": "2026-12-08T19:35+09:00"
   },
   {
@@ -391,10 +404,16 @@
    "at": "2026-12-08T19:11+09:00"
   },
   {
-   "title": "スタンダードチャータード、サイバー攻撃後のオンライン銀復旧進める－障害約45時間",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XV2I1V0doenQ2bFMzSjRKODRHdHp5M3d2bkxCZzBVRWdRTzdnNU40dXlGTFpKZEdKeGxXNUZnMWJWWjhqNkozYjJpSWctS0ZUdHVuV0FHazBGTzVwYjUxUzIxdHVuZXIxMkpXeGVKMjhnOEo2?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-08T18:40+09:00"
+   "title": "日刊スポーツでシステム障害、ランサム攻撃か 各社の新聞製作に影響 [情報漏洩・個人情報流出の最新ニュース]",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43WC1tWGU0UGdITHc5djBDdllXNTNORGxYemVLS0ZiTjk4X3FqTVVFaXcwNnBqRFV5QlFMR3Jnb2VWMEhxUm9iZXlEa2kwNzhCY01pbDdoWGVDeEUzNXhXMnRXalZkV1E?oc=5",
+   "source": "朝日新聞",
+   "at": "2026-12-08T22:46+09:00"
+  },
+  {
+   "title": "AGCOの株価、精密農業部門へのサイバー攻撃を受けて下落",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVSGtNcTRJdk04bzA4blNaQ0p2dnk1TEpKanJFdmFiQWk2by1nOXo1SGdiTzVxQkwxSzhqWlQ5SU1NSVlqWkpYR3FUVnVlTG13R1dqUEFxa1ZSS0JJc0NkSGhuWUVxQjF1d3g3NkNwQzc?oc=5",
+   "source": "Investing.com - FX",
+   "at": "2026-12-08T22:41+09:00"
   },
   {
    "title": "日刊スポーツにサイバー攻撃、テレビ欄を配信できず 新潟日報など新聞各社に影響",
@@ -409,8 +428,8 @@
    "at": "2026-12-08T21:48+09:00"
   },
   {
-   "title": "「ロリポップ！レンタルサーバー」への不正アクセス、51万6,564件の顧客情報が漏えい 3枚目の写真・画像",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QSVVnZlU0OVNTbTNjQUVIQUVyRmxxa2ZuT0J6ZzFQNUVjZVNnQU9TSFlfU1VhQ2tFZXVpUmZ4Qks1NWllVUNIejAxN2xIVE1SNFNTd3RjN01GVDFka0J6dTk3RUFucFN2VzZEYnZ1YXFHU1o5SlE?oc=5",
+   "title": "「ロリポップ！レンタルサーバー」への不正アクセス、51万6,564件の顧客情報が漏えい 2枚目の写真・画像",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JV2xXakdRbVl4V19GUkowZ0R5bUhRODBGYVctaDRCMlh2bzVLS0JhbzNYZmJYOUF5SUQwV01MLU9vM1dJLUNkdUlta1NMLTlzeWtTR1VKaGFpcWtrdm5aa2ZjTkpGNWNxeFRnOHhkZE9xaWJQakE?oc=5",
    "source": "ScanNetSecurity",
    "at": "2026-12-08T21:35+09:00"
   },
@@ -419,18 +438,6 @@
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE04a0V6VFNoQVpUVzhCNGhEZlhVVFVQcVBobHlHYlhMdWNSa1JuQ2JZLVVpYm1mR3Y5aWNLWkNudDVGQ0F0M1huc3ZR?oc=5",
    "source": "ケンオー・ドットコム",
    "at": "2026-12-08T21:29+09:00"
-  },
-  {
-   "title": "AGCOにサイバー攻撃、PTxの受注対応に支障 2026年業績への影響を警告",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVTltX2ItMFN3b1dMYTR4TlNqeE9MSk1yajJOU0hrenFCMmRVRTZ2QnJwSklXaFU0Zm1Uc1VLUENOdUNuakNwWC0tNFUwS253aDBabDNNR1RYMTJUMDl1dXRjQ2xkVlNHTnZsX01CZDRXUzhUNzlGa0VmYkc0ZnZtVklfcmRWQQ?oc=5",
-   "source": "remio",
-   "at": "2026-12-08T21:28+09:00"
-  },
-  {
-   "title": "“情報は漏れて当たり前”の時代 サイバー攻撃による被害が多発 今できる対策は？",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPY20ycUxxa2RpVmZQQW9MZng3NmE2eGY4ZzRsMklMSTk2MGxXbW1ZTHZONEgxWldHRElWQ25tbEl1WmtOSlpobGp6ZVFvcjY1eXFmYlppYjB1VTFkb0h6OENHRE9DR2s5NzFSSTZ3?oc=5",
-   "source": "au Webポータル",
-   "at": "2026-12-08T21:02+09:00"
   }
  ],
  "tokyo": [],
@@ -585,9 +592,9 @@
    ]
   },
   "japan": {
-   "level": "green",
+   "level": "yellow",
    "reasons": [
-    "大きな地震やミサイルの報道なし"
+    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か）"
    ]
   },
   "world": {
