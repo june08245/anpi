@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:45+09:00",
+ "updated": "2026-12-08T13:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-08T12:44:00+09:00",
+   "place": "長野県北部",
+   "mag": "2.1",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-07T23:09:00+09:00",
    "place": "熊本県天草・芦北地方",
@@ -72,16 +82,6 @@
    "at": "2026-12-06T23:03:00+09:00",
    "place": "長野県南部",
    "mag": "2.5",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-06T18:08:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "mag": "2.4",
    "maxi": "1",
    "maxiRank": 1,
    "osaka": "",
@@ -155,22 +155,22 @@
      "at": "2026-12-07T23:46+09:00"
     },
     {
+     "title": "[写真]中国AI企業、台湾侵攻を模擬するソフト開発―米国と日本の介入は想定外",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44Q3VnSWtJMjVwU2pDQW16YTNrZDFSY2taaWpJUTlSVXlNanZBeHZGanl0a1BKNmlYZGVZcVFRcUY0RkRTLWdEb3JJUGQtakFpN19PSA?oc=5",
+     "source": "財経新聞",
+     "at": "2026-12-07T23:46+09:00"
+    },
+    {
+     "title": "中国最大の国際航空宇宙ショーが開幕 中国軍の新型ステルス戦闘機など公開 戦力強化アピールし周辺地域をけん制か",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3SG9SX1lIbkRwZnllV25BTC1kWmdwUWwtMWFLM3E1YVBobVZTZTdadThMczhYSjZDT2RINVlkSG80R2FKdzc0SDJpWUJmZw?oc=5",
+     "source": "FNNプライムオンライン",
+     "at": "2026-12-07T17:24+09:00"
+    },
+    {
      "title": "【コラム】米中戦略競争時代、中国の「短剣」になりつつある北朝鮮の核（1）（中央日報日本語版）",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVVlQNVNueEVhLXdlM3c4OXplVU9fR3dYdnZFcm95RVZWVVNsZHJhRmE4QjdKbnEyQXFRYlMzMXptRlJ5ZzdRbzVBa3plbkRnQ3o1RlRLeFZRdGhBQ0dZM3J3SGFKRkxRZWQwcmxDaUNCZlBiLW5PbTBjUVRYMWFxU1RUQVRPbVBSS0VlRXBR?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-07T16:00+09:00"
-    },
-    {
-     "title": "軍事用人型ロボ初披露＝新型無人機も―中国・珠海航空ショー",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13OThFWVczSTBtUHp2Qk91Nl9NUVFiQmZ0ZHl4TkVuUll0SUlTanBqN1paaVlhY3BHcnlMWW9XaHBILUVWZmZOdDVOVzNXVTVrMWtldXNZMGxDWEpuLXFLSVUtM1liaTRBVkdtQjdfV2dPOGkzQl9mSNIBfkFVX3lxTFBTeFdtamt3NW14c2ZHNUxvbXNJUldNOEo4aUZrN0d3RHA2c1JUUldrZ1dXX3VYRGRkc3lLWGdwdjh1VW92UmNrYTU1cEwxR0tlemF4UTB0Y3BHQlgtaFNNY1dWNlRQY3g1LTQ0Ui1WWm9pMG5BYmtQaFp5Z2J6QQ?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-07T15:57+09:00"
-    },
-    {
-     "title": "台湾有事での米軍派遣への支持、38％に低下 5年で14ポイント減、 米国民は中国との軍事衝突回避を重視",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjVHdnSzNjTi1zTlVwaXN3T21mVEdTOHQydWkxQU5vZUcyUUl2RXBYX2lZYi1MeHpnZnhoUmg0dFBNaVFxaGhCRTh1aXBYTUtj?oc=5",
-     "source": "風傳媒",
-     "at": "2026-12-07T12:17+09:00"
     }
    ]
   },
@@ -234,7 +234,7 @@
     },
     {
      "title": "ロシア石油大手タトネフチ、ガソリン販売を全国で制限―ウクライナの製油所攻撃で品不足深刻化",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wZTFheXNzVDJTdm42Sk5iTWFSR1RkOGdyUmRobWQwWGZtN2FOak5kNzg3OUNTWDQ3Z29rYThNc09ZZFl1bkpka2JxaFdvM1RXTXRxWTgwMHhsc3d5T3pXM19LVmdNMVJQ0gFoQVVfeXFMTzBlMWF5c3NUMlN2bjZKTmJNYVJHVGQ4Z3JSZGhtZDBYZm03YU5qTmQ3ODc5Q1NYNDdnb2thOE1zT1lkWXVuSmRrYnFoV28zVFdNdHFZODAweGxzd3lPelczX0tWZ00xUlA?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LQVlqWG11TzNGcVpicnJuekt1eEJBQ1c3S0R4c1haWEFBNXVRYkx6VVpHY094NExsRnF0c1A0UllFaVFHNmNncGJadUQwOEp2MmhSY3NlQndXWUduUzFWMTQ1a9IBaEFVX3lxTE8wZTFheXNzVDJTdm42Sk5iTWFSR1RkOGdyUmRobWQwWGZtN2FOak5kNzg3OUNTWDQ3Z29rYThNc09ZZFl1bkpka2JxaFdvM1RXTXRxWTgwMHhsc3d5T3pXM19LVmdNMVJQ?oc=5",
      "source": "財経新聞",
      "at": "2026-12-08T10:35+09:00"
     },
@@ -276,9 +276,9 @@
     },
     {
      "title": "NATOの戦術がつつぬけになる可能性 ロシアの軍事訓練に参加した過去を暴かれたドイツ議会関係者とは #エキスパートトピ",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaFY1UDdiaEJtWnlrbTVITkxXNEI3c0U1cU1KcGh6T0JoS2tMMEJRajIzRDRoMnZqQm9FM05ZcGRVazhjODNYaDRfaEkteFRaODlmdm94OVAxNy1uUENMaDFpeUw4MjdsdFFQbjZ5bkYyZTU3UWdoSU9IUXFlRVRrTy02dHEzY0dw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQmszOFFLUGVpRVZpZ2V5MUk2NHh1bzVSTlQtbi0wOXhkQ1JDV1dqUU9ydGVfMXR0dTRsRXd0UjRiLTJYR29xWXVOLUZXSnRTMWR4eV9EU3FqaC16RDRwaVFDY2F4MXdILXB3Szl4UTJOQVFpX2JUeUp4Z0NNbGk3aUg1V0lYdmdRMGRGc0pn?oc=5",
      "source": "Yahoo!ニュース",
-     "at": "2026-12-08T06:31+09:00"
+     "at": "2026-12-08T09:02+09:00"
     },
     {
      "title": "NATOは、ウクライナ戦争でロシア兵70万人が死亡したと推定している",
@@ -342,6 +342,12 @@
  "outage": [],
  "japan": [
   {
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YMXhsSXRoSHU1RFZuWUZDdXpZWFBlbjlCcFRFcWNsUjliRjMxZEMyc1o4Q1NIU0t3RmFZbDhkRmlXdzFNNDY2dWlSQlhmcWo4S3VWdkhkR2ltU3FiSE04STJ1V2EwbFhWSlo4?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-08T09:32+09:00"
+  },
+  {
    "title": "ゼレンスキー大統領、ロシア軍はここ数年で最も弱い状態にあると述べる ロシアの弾道ミサイルは依然として大きな問題",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdlllRXVZOERmN2pXY3B3N3lqTHEzbUVTSTJJZHQ1Q3FZRTlVNlRSY0tkLWducG4wcEVpTUdQSjB2dmVTUFBzc2QxNzA1UE9NS0dkZGt0YnFMcFBmSkRTRjB5enplTk1SYkhScWpWODNlUU5Lbm13d05SSFdZelYtQlJrR2IxLWFmQ2NEX1poN05sZw?oc=5",
    "source": "Mezha.net",
@@ -375,14 +381,20 @@
   },
   {
    "title": "「こういうニュースは毎日どこからか流れてくる」ヒロミ、不正アクセスで個人情報漏えいに私見「便利を求めたらこういうリスクがある」…「ＤａｙＤａｙ．」",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOXzBJVzFYalpOSzJyR3dUdHJ1a2paclgwcG1STlluakNhU0FlMkJrRDNsemFXYlpyMEgxMG1qeGdxZWk0Y0xuazBSa3N6c2dDcV91blVoMlRvVUJQWWJPbHgtNjZ2cG5TVU41WER3?oc=5",
-   "source": "au Webポータル",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbVdRM3phM1FYLWRraWxwOUw4SVprOExyOS1pZ2lkbDBuSEdMMV9vWms5Rkt0bXNMOXMwcFk0QnJaXzB6UURVRjRPMnlzYzB1Q280bmRKR0FyT21SYjZaTTFXUWJYWUltU1BSRldJbEItTl9VQklOZ1B6YVBCQzU2Q0V6MnlpaGlvbmNiM2pB0gGTAUFVX3lxTE5zTVpSYXV6dW42NzdOLTVjd2VKUnNTZ3JqaGJBNkY4aVhWa3RPd3hzeWJ0RW5Ua2FPaEp4bkY2ZFRwYkpFdXJWNTQ5MmRBVG5qVWxlOEgwdXFMekNGbklsNDdnekVfejdQeG9LRVIxVTRYeUlEZkt1Z1JkSDV2YTVBNUVxM25WMUhOYVNkS05pVDZNYw?oc=5",
+   "source": "ｄメニューニュース",
    "at": "2026-12-08T12:37+09:00"
   },
   {
+   "title": "スタンダードチャータードのネットバンキングが45時間超にわたり中断、サイバー攻撃の疑い ファイアウォールの防御力に疑問の声",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5raUNZZW9COUJBd2dOSEdXdnRKTXJuUnVqRXYxM3ZYVF9sRnhuT2htNi12S3J6NzFFRVZpd0h5anRHaC16TlZvazJLYXRoZmVNTk1ZczdGZzBZem44eU1waTBVekdGMjE2bFppdEY3bVB4ZTcy?oc=5",
+   "source": "BigGo ファイナンス",
+   "at": "2026-12-08T12:35+09:00"
+  },
+  {
    "title": "韓国LGの工場停止、サイバー攻撃後の点検にもリスク…専門家「設備に影響しない調査を」",
-   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNX1gyalhTS1pNZE1PTzJQRlFzb2ZPclBvWXk0Qy1STHZXdUgxOXFLVmdlMkhFaWxpaEVHT0FEZU5xSE5kU3p5Q1k4OWF0VWhaRGxMb2FsTmpjSlVGdU4zWjluWHlTeFFBei1VYUNjWFdsMllIYThVd29NYUpubXFOdi1TXy04TW0zQWZjazZEck5NSjVFb0N1MmVFVmZYUkh2TnkxS3M0S3hGTDJjaXpXWmF2cmtOc2oxRkk0bmRhb0JicDdMMWdZVHY4Y3hndUxCZUhOZWUyTkhaaHNnUENhSElTSExxeGxqUTNERGROX2dmOUJ5WGlKN21paVlzWE11eFlFX0tocGFLSUdrdXF2ZlhienVPUzVUV0NBMGlQelYtUzMwQlpJT2pPVkgtd2poM0Y4TXVEOXlJSTZQdGNYcjY1WFk?oc=5",
-   "source": "KOREA WAVE",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2Q18zQ29lTlJJUlZFS3JHNmRyTzd1ZFpZRV9PX2xDcFRoeVV6bkRtcFNIRU8yc1N2eVRtczZuNkoyTHlMbVpoUG5JbG1DTzF5ZC1mVHh0ekdXTUVNWnpvN1ExTmjSAWpBVV95cUxNVDJ2WmtFLS16VnlOT1d0aC1YMHJvQU1SNTZvbUNzRlVwbXNNWFNTcDZOUlBvakV3dDhhd1dtSlBTN1VjSE0xTlJxUXFtZG9udXdJVlZEOFBNYVhCWXZsOWxFaEhadHZHV1RB?oc=5",
+   "source": "Infoseek",
    "at": "2026-12-08T12:30+09:00"
   },
   {
@@ -432,12 +444,6 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX2VONWV3Yl9CR2tmY2MwTEVaMHVmTlY4THd4VVU1VllrNDA5SFdXSFJZZEtrRDB5OVRmbWpXOUNBRzBVS1ltQlBuZ21hOE5rVVB6NWoweDlCUzVOR01GNWxfUHd2Qm5DcE1FZExJMXBieWxyd2ltVmdFRExnYXdudEx2QVg4bTJ2MXM3ZGQ1d3BVQUY5VWV5T0QyT2pBVHZQNlE?oc=5",
    "source": "合同会社ロケットボーイズ",
    "at": "2026-12-08T11:35+09:00"
-  },
-  {
-   "title": "サイバー攻撃６割増 【県議会ちば】",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53S3k1UHlBZmpOQzhqNUlCWVg5cVBMMWpBR0JxZ21QU3hJNEJWYUt1VG1WckRWTW9QWWtvUE5ucUdMVE5aQjNTSDZ4LUE1VUdhdEVtejBxVFo?oc=5",
-   "source": "千葉日報オンライン",
-   "at": "2026-12-08T11:09+09:00"
   }
  ],
  "tokyo": [],
@@ -480,7 +486,7 @@
   },
   {
    "title": "ロシア石油大手タトネフチ、ガソリン販売を全国で制限―ウクライナの製油所攻撃で品不足深刻化",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wZTFheXNzVDJTdm42Sk5iTWFSR1RkOGdyUmRobWQwWGZtN2FOak5kNzg3OUNTWDQ3Z29rYThNc09ZZFl1bkpka2JxaFdvM1RXTXRxWTgwMHhsc3d5T3pXM19LVmdNMVJQ0gFoQVVfeXFMTzBlMWF5c3NUMlN2bjZKTmJNYVJHVGQ4Z3JSZGhtZDBYZm03YU5qTmQ3ODc5Q1NYNDdnb2thOE1zT1lkWXVuSmRrYnFoV28zVFdNdHFZODAweGxzd3lPelczX0tWZ00xUlA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LQVlqWG11TzNGcVpicnJuekt1eEJBQ1c3S0R4c1haWEFBNXVRYkx6VVpHY094NExsRnF0c1A0UllFaVFHNmNncGJadUQwOEp2MmhSY3NlQndXWUduUzFWMTQ1a9IBaEFVX3lxTE8wZTFheXNzVDJTdm42Sk5iTWFSR1RkOGdyUmRobWQwWGZtN2FOak5kNzg3OUNTWDQ3Z29rYThNc09ZZFl1bkpka2JxaFdvM1RXTXRxWTgwMHhsc3d5T3pXM19LVmdNMVJQ?oc=5",
    "source": "財経新聞",
    "at": "2026-12-08T10:35+09:00",
    "topic": "ロシア"
@@ -505,6 +511,13 @@
    "source": "ガスエネルギー新聞",
    "at": "2026-12-08T09:08+09:00",
    "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "NATOの戦術がつつぬけになる可能性 ロシアの軍事訓練に参加した過去を暴かれたドイツ議会関係者とは #エキスパートトピ",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQmszOFFLUGVpRVZpZ2V5MUk2NHh1bzVSTlQtbi0wOXhkQ1JDV1dqUU9ydGVfMXR0dTRsRXd0UjRiLTJYR29xWXVOLUZXSnRTMWR4eV9EU3FqaC16RDRwaVFDY2F4MXdILXB3Szl4UTJOQVFpX2JUeUp4Z0NNbGk3aUg1V0lYdmdRMGRGc0pn?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-08T09:02+09:00",
+   "topic": "欧州・NATO"
   },
   {
    "title": "米副大統領、イラン大規模攻撃に消極姿勢　CIA長官「原油歳入が月内に枯渇」",
@@ -547,13 +560,6 @@
    "source": "千葉テレビ放送株式会社",
    "at": "2026-12-08T06:37+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "NATOの戦術がつつぬけになる可能性 ロシアの軍事訓練に参加した過去を暴かれたドイツ議会関係者とは #エキスパートトピ",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaFY1UDdiaEJtWnlrbTVITkxXNEI3c0U1cU1KcGh6T0JoS2tMMEJRajIzRDRoMnZqQm9FM05ZcGRVazhjODNYaDRfaEkteFRaODlmdm94OVAxNy1uUENMaDFpeUw4MjdsdFFQbjZ5bkYyZTU3UWdoSU9IUXFlRVRrTy02dHEzY0dw?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-08T06:31+09:00",
-   "topic": "欧州・NATO"
   },
   {
    "title": "対イラン大規模攻撃否定的／バンス氏、海峡の緊張巡り",
@@ -599,16 +605,16 @@
    ]
   },
   "japan": {
-   "level": "green",
+   "level": "yellow",
    "reasons": [
-    "大きな地震やミサイルの報道なし"
+    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か）"
    ]
   },
   "world": {
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「攻撃」「封鎖」4件",
-    "中国・台湾：「ミサイル」「侵攻」2件",
+    "中国・台湾：「ミサイル」「侵攻」3件",
     "北朝鮮：「攻撃」1件",
     "ロシア：「攻撃」「爆撃」3件",
     "欧州・NATO：「攻撃」1件"
