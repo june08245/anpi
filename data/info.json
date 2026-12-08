@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:00+09:00",
+ "updated": "2026-12-09T05:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -167,10 +167,10 @@
      "at": "2026-12-08T15:16+09:00"
     },
     {
-     "title": "米国の台湾政策が大きく転換、高まる台湾有事のリスク…高頻度の中国軍事演習と米国のコミット低下、総統選が契機となるか？",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaUNqYk1ORDFHaWNXVTl3NzBaWHkwOWZ2RlZRRGJCNjVFM0QwWnd4QUJYOGhfQkpVNWtHU0kwOWlMSmRCN240aDJfYkQ3UXUzbmdVbTN0TE14MjJIVjFvdlp6NE5Mekg0UzdYNTFMWENJWWUxeEZVeGlEMnQ1RVp0NGdsQXhObjg4?oc=5",
+     "title": "尖閣諸島・大正島沖の領海に中国海警局の船２隻が侵入…付近で日本漁船１隻が操業（読売新聞オンライン）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FbG43NDBVT2FlWEwyVjNnLU82aWJjSlZYdm8wTEx0UHdCVlUzYUxCZGF2TmNCWnJyX1FaUFE3dGVrVDJsQmpZN0ZxLU5LaElON2xFSVR5Q1pJZWNaSkJjME9WZURuOWFyOFJscWJHa0hXaHZzY2pzNjBFR3I3Ymc?oc=5",
      "source": "Yahoo!ニュース",
-     "at": "2026-12-08T05:00+09:00"
+     "at": "2026-12-08T14:03+09:00"
     }
    ]
   },
@@ -303,6 +303,12 @@
  ],
  "nankai": [
   {
+   "title": "中電が全社防災訓練 南海トラフ地震を想定",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tRnA3Vkx0NWlpOGxyU2dxUEotMVVSekUtaG5zbUhLVk9CRkhtSkYtLV9HS0tzWjBnQ25DT3YxbHl1WWU3eWNDVVFFai1ZcE51Uy15c1VianlaVVl0YVlvNkZZZWk3TkJjWTRnZ2JnZVdIb1E?oc=5",
+   "source": "中部経済新聞",
+   "at": "2026-12-09T05:00+09:00"
+  },
+  {
    "title": "浜岡原発で南海トラフ巨大地震想定の緊急事態訓練 震度7の揺れを想定し計1万4000人が参加 使用済み燃料の冷却手段や放射線量の測定手順を確認=静岡・御前崎市（静岡放送（SBS））",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhMjc1dWJGMGdDOEU1YlcyeGFUNWQwVG9yNDRfZS04SjA4OW9GSUhsR0RqdGVXTlZGTVdseVNPeG9DR2VFYXY0MUVpNDJuakRvNXNkcDFnbUVZQXRCUnQwcnplcWR0ckc5YzZqcktNc0RoY0R6ekItQ0tBNHpoUEk?oc=5",
    "source": "Yahoo!ニュース",
@@ -331,17 +337,24 @@
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN3U4eEExSk1pbGVESHc4VlpBU1JBNzFYblljUl9ETGVWN01BRndpeG1RUXNobnJqOWZITkJ1cXlzcS1rU1hhSk9OV2lPWDg5azQwRVBSY0dYWmJicmJSQmNTZWxsZVExd0ZwcHo5V0h4Tll3X2tpLV9lOFNfSGxWMDU5MmxhSEFjcWpXb2lOT3pWZw?oc=5",
    "source": "産経ニュース",
    "at": "2026-12-08T16:00+09:00"
-  },
-  {
-   "title": "参加者にシナリオ非公開で実施…中部電力本店で南海トラフ巨大地震を想定した全社防災訓練 グループ約1万4千人が参加",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93MzdhM1RDZnYzNm02TTgzcmdHRllqNjJpQ0w0QlBfVGMzTHRrM0RKZ2ZxQ2t0TlNmNThHcERXMzg1NXc3djFPZUQ0TVBlVlF1ZW9jNV96SUJaY1VuU2c?oc=5",
-   "source": "ライブドアニュース",
-   "at": "2026-12-08T13:50+09:00"
   }
  ],
  "outage": [],
- "japan": [],
+ "japan": [
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YMXhsSXRoSHU1RFZuWUZDdXpZWFBlbjlCcFRFcWNsUjliRjMxZEMyc1o4Q1NIU0t3RmFZbDhkRmlXdzFNNDY2dWlSQlhmcWo4S3VWdkhkR2ltU3FiSE04STJ1V2EwbFhWSlo4?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-08T09:32+09:00"
+  }
+ ],
  "cyber": [
+  {
+   "title": "米PagerDutyのCEO「AIがシステム障害に対応助言、判断は人間」",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiMFd0UkQzbnpvYmFuYVZ5VGRMTk9UVjhrQlpuR2pnWmlOLUtraG1WMFM0eHEwdnhSd184UnZMZXlwMGdaUjlVcXNzQ0VPUEcyUWdsNVFsTTNoR0tmaGRIdlNJNC02LXBuWVJqZQ?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-09T05:00+09:00"
+  },
   {
    "title": "【ほの暮しの庭】アップデート・不具合情報まとめ",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yQlMzZVdsUk1zaFNIbGxySVRMVEpKMjk5VVRoaVdFR3VQS0J0ODZfVjhtOGt5dVp4Z3FMZ1ZkSHNzbzhNcldRbjZnMzh5b0V2MGc?oc=5",
@@ -373,6 +386,12 @@
    "at": "2026-12-08T23:11+09:00"
   },
   {
+   "title": "新聞テレビ欄の配信システムで障害 日刊スポーツが各社に提供 (2026年12月8日掲載)",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55RGFLdm1ReHJrcUpFY2RfNTluVGZOZEkxSjUtc3Q4cXpoQ1pYc0JEcFlLbDlBOHVEMHRkanY4a2hXUjNGVFh3ME05NU1Pa3ZZa2F0aXFSMEhBcHBadFE?oc=5",
+   "source": "ライブドアニュース",
+   "at": "2026-12-08T22:45+09:00"
+  },
+  {
    "title": "日刊スポーツでシステム障害、テレビ欄の配信困難に 新潟日報など新聞各社に影響",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1YYkxkZ2lUcExkVTFMYlBvREpWd0pXMUk1by1GRHFVVWt6WkJFZmthb3FjTUdoYWNkU0Utb3pzeVZRWTZvbmlYc0RYRQ?oc=5",
    "source": "47NEWS",
@@ -389,12 +408,6 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdGpsWDk0TEo2TTNiNXgzU3lZRzM5M2V4b2QwTnRfNklJNG9yZkc0Sl9pVzlkVE1xVDgyd290R3p2akJ2WFhUSjFzRHFLcWd6MzFlckZtUnBuLUN1SHhlWGlQZmFtV0thQ3F2MGNIdUMwazZlRWhTU2hjOWhFSy1VVzVUclo4S3J1aFZ4bTJ30gGTAUFVX3lxTE9xLWsyOHNzLTFHd2g1bGMxOWk2am5YVUs0QUJuMDh4eW9TMzhGLTE5eWRhY0RYVEVTeVZGY0gtd3F5ZGI5a3BYeXVoTnBRc29TeHE5MC1MZDZVUzY5Tk5nVmlOY29iYzY5OHY0R3pKM25QSGh4c1RGSmJRTGNMYXlhbS1XeU1pYVpueGZVMjNGRFZMQQ?oc=5",
    "source": "ｄメニューニュース",
    "at": "2026-12-08T20:44+09:00"
-  },
-  {
-   "title": "新聞のテレビ欄配信が困難に システム障害、ランサム攻撃の可能性",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95d0ZpbHBpOEYxNG1GM2MxOENoT0VOTTFhOWFfWlJiUTFncEplS3Fkd2paSjdKQW5admt4RHdoRHdpZFlQUUp3cTg0SWo3Sk9xS3NHZ2tObzVhS2lYY1h4Q3IxQUFsYmpkNE1qcQ?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-08T20:09+09:00"
   },
   {
    "title": "新聞テレビ欄の配信システム障害",
@@ -415,22 +428,16 @@
    "at": "2026-12-08T19:34+09:00"
   },
   {
-   "title": "カゴヤの電源障害、安全装置の設定不備が原因 落雷契機にデータ消失",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qVkhUZUNma1ZHdkc1QVBlTmZGQWZ4UW5OZTludnpYeUVKa2N4M25Qcjd0VDRIbzVMX2l4MlZ4U3dNWHB1RGhObHBFdWc3TUFfajhwTHozQy05djZScWpRTnQ3Wmw?oc=5",
-   "source": "Dosya Haber",
-   "at": "2026-12-08T19:26+09:00"
-  },
-  {
-   "title": "KPMGジャパンチェアマンの山田氏「サイバー被害防ぐ『非効率』」",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nRWl0Mm4wYm9qN05NdC00WG52ZmF0cjRQcmV3TmVOQzZQLU5FZnlzZHZSQnBwNXBJU2lyTS11SnJkZGFFU2s5ZS1sT096T2wybGdPRUE4ckZzUE5YLVlucnh6OVE3ZC1tcUVteA?oc=5",
+   "title": "サイバー攻撃の完全自動化が視野に、AIは実行役から指揮官へ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TWTBubzZLeXNCZnE4dDNsY0JDTzZkNnY4TEgwQUU1MHR2V0toTjRZendReEVxZzRBQVVNLUljUlRlUV96NUxmNWFCRlVYdVQzTDJVYW1HbWhvd0duYWlnSG1YV3llVGdzTWJzaw?oc=5",
    "source": "日本経済新聞",
-   "at": "2026-12-09T02:00+09:00"
+   "at": "2026-12-09T05:00+09:00"
   },
   {
-   "title": "日刊スポーツの番組表作成システム起動せず、提供先の新聞社に影響…「ランサムウェア」の不正アクセスか",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52Wno2S1ZqaHo4TjFqTmh5QjNRY21KclVMYkV4NVVKWXhER1l3NEtORkJoVHFic2x5cFlyMTF2akw1bUVrZXpRS1R3R3hTU1o3YWVyTUpjajRpVTg0V013N0hiTmFJUQ?oc=5",
-   "source": "読売新聞",
-   "at": "2026-12-09T00:20+09:00"
+   "title": "109シネマズ、不正アクセスで全館休業 座席の二重手配対策に弱点",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CcXJUeGlBbVlDdGM5UVhqZXFha2FfQ29FY0hXZUx6RlpQYzFnaG5zcy1Tc3l6NDUtLTRVbUJ0UjFNTEVFY2pXRXlPd1pnNmcwYThBV2EwRXJlaGx2SU5yQzAtdm5qeUk2ZkdLbA?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-09T05:00+09:00"
   }
  ],
  "tokyo": [],
@@ -585,9 +592,9 @@
    ]
   },
   "japan": {
-   "level": "green",
+   "level": "yellow",
    "reasons": [
-    "大きな地震やミサイルの報道なし"
+    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か）"
    ]
   },
   "world": {
