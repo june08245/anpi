@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:15+09:00",
+ "updated": "2026-12-08T17:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -101,12 +101,6 @@
      "at": "2026-12-08T16:11+09:00"
     },
     {
-     "title": "中国技術者集団、米制裁対象のイラン工場で機械設置支援＝関係筋",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSUQ0Ui1YZFpJUWUyQkViaGIybkJ1UDlGTFBDMlByZEVtU09KZTJZYXpxSXE5WEpvcjdiS09FLUlaYUhMQ0RmZVRwQXRNa1NSdU1qMUJ0QUQySWNnZm1LWEowNUdvUmNjY2t4NzFjdmRFLTd4NEpTQjZuU0gyNC1IdTg3eTl4cnM?oc=5",
-     "source": "Reuters",
-     "at": "2026-12-08T16:03+09:00"
-    },
-    {
      "title": "サイエド・M・マランディ：イランが戦闘を激化、戦争は新局面へ",
      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9sUHVGX1haeEZjTVB0Vm16WDlVSENfVWh5VENhNlVFY2s0RW1sNmZaZUgzYUpyRnlGX3ZR?oc=5",
      "source": "Howl.Link",
@@ -129,6 +123,12 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12REJ2Zkdlb2VPLTJOMnNLcnMwNjM1N19tOXVzbVJFSFVVR2k4Y1JHTjZKR1pHMUxEaXAtMk1hOVBoSnNrQ050SHJrN19kWFJTTnZpY0dn?oc=5",
      "source": "ガスエネルギー新聞",
      "at": "2026-12-08T09:08+09:00"
+    },
+    {
+     "title": "米副大統領、イラン大規模攻撃に消極姿勢 CIA長官「原油歳入が月内に枯渇」",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQzJZMzV4X2NXMG1LclotMXRJV1J0a1paQ0xkNm41MGIxeFpJbG15VG14UDVvVExsMWhTdVJ1ZlN6ZkJCX29NeW1SR3RfQ1hRc3duVGdMTFFSWmVDNVgtVlIyNlpzbFRWSHoxS3dSV1RuSG1hLWpKQnZJUWY2X05TNk43NWg5NmFxRjNIOA?oc=5",
+     "source": "産経ニュース",
+     "at": "2026-12-08T08:45+09:00"
     }
    ]
   },
@@ -221,6 +221,12 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "プーチン大統領「最大の敵」が語る、ロシアに戦争をやめさせる方法 現代的で民主的だった大統領はなぜ「別人になった」のか",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XWXpRZmNKTFRfeXZuTW12bmxLaU5MVTVuLVVRRE9iOTFfa0p3R2FNNXlwWk1oYTFKT2ZUNS15NEVxcTdveVM0bjNxYWl1QQ?oc=5",
+     "source": "静岡新聞DIGITAL",
+     "at": "2026-12-08T17:00+09:00"
+    },
+    {
      "title": "プーチンの圧力も空振りに…ロシア軍を追い出し、旧ソ連諸国の「ロシア離れ」を加速させている「意外な小国」",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VWWU3WVJMbjJBOUxzWWJfS0ctZkQ1ZnFvN0JYakpSRHlmd001VDdwTUREMjBXX3dHTHVZdVRhaTlQOG9TMDlhTXNJSVQ3bTViWWZXZHVKXzRzUQ?oc=5",
      "source": "ニューズウィーク日本版",
@@ -249,12 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95cExMY3cwSGpWNkdfR3gwTUNRaDc4eUMxTkd1cTJacl91SXVXU1pFZVpYQjRYak9kN1llRjFGM244bWx6Q1ZrLTNCUjB3VzRBNTBhUjI2MHNObS1QR3dZ?oc=5",
      "source": "NHKニュース",
      "at": "2026-12-08T16:11+09:00"
-    },
-    {
-     "title": "ゼレンスキー大統領が訪英、イギリスへのロシアの脅威を「厳しく」警告",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wekxtS2tQZzdIdUJDT3hIdFVNSDdDRGt5SUpIa2Jnb3VOU0JQZU5jbDdDak94cFNrZTFQQ0xNZk95VGNOTlFDYjA5eDlZZTd4T3ZELVJYVEJWeWlk?oc=5",
-     "source": "BBC",
-     "at": "2026-12-08T13:11+09:00"
     }
    ]
   },
@@ -340,14 +340,7 @@
   }
  ],
  "outage": [],
- "japan": [
-  {
-   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YMXhsSXRoSHU1RFZuWUZDdXpZWFBlbjlCcFRFcWNsUjliRjMxZEMyc1o4Q1NIU0t3RmFZbDhkRmlXdzFNNDY2dWlSQlhmcWo4S3VWdkhkR2ltU3FiSE04STJ1V2EwbFhWSlo4?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-08T09:32+09:00"
-  }
- ],
+ "japan": [],
  "cyber": [
   {
    "title": "船員保険会にサイバー攻撃、健診クリニックや宿泊施設など9サイトで表示障害 個人情報・機密情報の漏洩は確認されず、復旧済み|セキュリティニュースのセキュリティ対策Lab",
@@ -366,6 +359,30 @@
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1lcXVNeEU4MU1WclJsSERpZ1hTWkM0emNod2g4X0tZSW9MOVhlZ3pRa19RN1dRa0t1NVQ0bmx6OFhLM0F3ZVdSd0JGQkQ4UFZfZzN4aDFLeW13dHc3UllpUDBzaw?oc=5",
    "source": "재경일보",
    "at": "2026-12-08T14:45+09:00"
+  },
+  {
+   "title": "パルグループ、会員情報960万件が流出 通販サイトに不正アクセス（朝日新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HdENOMUQxeDI4MDBKSERrVVo1LUZNcTU4SFNQbDktdmdndVY0RmlfT01IcEI3OWxWTUhTNXEtQ2U2ckRFblZQd2VjV01HcWk1NGk2VTFlMkxkUXN0YjhEbEJkcEhSQ0xFa1lqRVBFWGlsNlQydmdLTWFwUmtka28?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-08T17:14+09:00"
+  },
+  {
+   "title": "中国AI企業、最新モデルの公開方針見直し サイバー攻撃などへの悪用懸念（ＡＦＰ＝時事）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nd0R2eVk2SXFhWElUMlBQSF9XYlVSdTBjcmt6SUN4ejhmT3pNVEZ6T0MyNUtoWmtDNU9iQjlzcktBczN4ZC1hemZwTFZtR085WGoyUWxKU1ZVWUV1R1RGdU9LQjVQaWdzQjJ1eHdpWVFnM3RNc3FibG9GaUNQS3c?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-08T17:13+09:00"
+  },
+  {
+   "title": "小学生1万人超が選ぶ「2026年に印象に残ったニュース」、3位「物価高」、2位「サイバー攻撃」、1位は?",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82Zy11c1lNSFZhcFA0VVR6bHFKQzd4a3RoT0tNVXY5ZGxXNmNFYmZ3VDhsdU0yUHFSc3k5TmlJeWRLc0tacWR0UUNCQ2UzVmJkNVowbHhFU2tnOHNN?oc=5",
+   "source": "マイナビニュース",
+   "at": "2026-12-08T17:10+09:00"
+  },
+  {
+   "title": "韓国預託決済院にサイバー攻撃、株主情報が流出",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc3U5WjNSWVVYWU5NcFZHMjFmUkotclBHXy1xcGk2VXpJNUZCekVzY3RKVldHN3plLVZqd0J0MF92VXpSUWt1TTBPdEZwTXZWZ0lBZUUtX0tMY1BFcG1yZ0VzMXVpb1RjekhfLWhYR2NtT0Q1UGpUNnBjbW9jWjdOOdIBlAFBVV95cUxQX2NwR1Y4YVh2UHpnMm5pR0Z0dU5QU1dUaW1JNUZyWG5OYm5YUnNFcHNuQ0pLZE1Pdm12dzZic2dwa1d4RUk5Wmd4cHFxVU84c3Y0ZFY5eFh2bkg0ckF2UHNwRjBSNENBU1J4WEJOd2t2Ri1UempNajBwN2ZvZm1Gam5scENPdHJZaWp2bVJ1TzNraXdN?oc=5",
+   "source": "Chosunbiz",
+   "at": "2026-12-08T17:04+09:00"
   },
   {
    "title": "【重要】（お詫び・お知らせ）業務委託先システムへの不正アクセスによる個人情報漏洩の可能性に関するお詫びとお知らせ",
@@ -414,30 +431,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qRWxDUXBCalVZRzJnZ0h4djJUYmRKZGVKN3JuN1RzX3YzRTVtZWg1WXpUaFZBREMxQlRtMjFEcDVlTlZsdThEbUNRZnpUdVB6Rnc?oc=5",
    "source": "サイバーセキュリティ.com",
    "at": "2026-12-08T16:41+09:00"
-  },
-  {
-   "title": "LGエナジー、サイバー攻撃で停止した全15電池工場を9日午前までに再稼働へ－13工場は既に再開",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVFdXU3pRVlVwd09hb1FSUV9lQThiSG9COUxvTWJjMWFCQmhjNzRnYW1hZWhISzFObkFnVDNHRy1rLXVlamt5V0VTZ0ppbndYdndDZVhRS3BObGkwdE9wendINllnRk1reXdfQ2xkamxwV0NwQVlzWkFiUzBuVEo1Q0tkaTJkZHFVaGpFOW1n?oc=5",
-   "source": "Bloomberg.com",
-   "at": "2026-12-08T16:26+09:00"
-  },
-  {
-   "title": "パルで960万件流出 通販サイトに不正アクセス（共同通信）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCWkVXenczR3F4WDRacUlMT3ZFTmtEaDM1b0JNTHNJQUJkYlQyblhsdlpxaTI2RmExR1BYQjY4bnFDbGZDR1hCWE8tY0lGdmg0YzlwdGpGbjlSRUlEVHRQRGcycXhmaW96WVV1MFNscHhzMlV5Z2VqSkNlekRRRVU?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-08T16:22+09:00"
-  },
-  {
-   "title": "【写真】パルで９６０万件流出 通販サイトに不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12cDgtVmtEeU93bnNIblBWQkJRUG5kTVlCaV81aUJjUEtqR1BxWmh1aFRNc3BYNmozd0F2U0FickJKTmlabngyd3hSV0R2dkx4YVZQdzdoaTN0djg3dzZ1ZkVJUEdsWnFv?oc=5",
-   "source": "南日本新聞",
-   "at": "2026-12-08T16:22+09:00"
-  },
-  {
-   "title": "パルグループホールディングス、不正アクセスでPAL CLOSETの960万アカウント流出",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjVYVk53SmdWdHNVT2VaTkFxQlAzU3M1dUhJTlQ2SWZsLXYzUHF2QklxMUJvNFBHSTI2WXFhME8tQml4RmZxeFNSYjVQNlRab0VwMk5GOTN2QVVLdUlvR3NWcFdNUGpqaTJsTE1PVGlhbmdVUER1bWNQNjB2TXlNYVkxMFJwM0dSbjZfV2Y4U1Z2dw?oc=5",
-   "source": "Tokyo Brief",
-   "at": "2026-12-08T16:12+09:00"
   }
  ],
  "tokyo": [],
@@ -450,6 +443,13 @@
   }
  ],
  "world": [
+  {
+   "title": "プーチン大統領「最大の敵」が語る、ロシアに戦争をやめさせる方法 現代的で民主的だった大統領はなぜ「別人になった」のか",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XWXpRZmNKTFRfeXZuTW12bmxLaU5MVTVuLVVRRE9iOTFfa0p3R2FNNXlwWk1oYTFKT2ZUNS15NEVxcTdveVM0bjNxYWl1QQ?oc=5",
+   "source": "静岡新聞DIGITAL",
+   "at": "2026-12-08T17:00+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "プーチンの圧力も空振りに…ロシア軍を追い出し、旧ソ連諸国の「ロシア離れ」を加速させている「意外な小国」",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VWWU3WVJMbjJBOUxzWWJfS0ctZkQ1ZnFvN0JYakpSRHlmd001VDdwTUREMjBXX3dHTHVZdVRhaTlQOG9TMDlhTXNJSVQ3bTViWWZXZHVKXzRzUQ?oc=5",
@@ -491,13 +491,6 @@
    "source": "NHKニュース",
    "at": "2026-12-08T16:11+09:00",
    "topic": "ロシア"
-  },
-  {
-   "title": "中国技術者集団、米制裁対象のイラン工場で機械設置支援＝関係筋",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSUQ0Ui1YZFpJUWUyQkViaGIybkJ1UDlGTFBDMlByZEVtU09KZTJZYXpxSXE5WEpvcjdiS09FLUlaYUhMQ0RmZVRwQXRNa1NSdU1qMUJ0QUQySWNnZm1LWEowNUdvUmNjY2t4NzFjdmRFLTd4NEpTQjZuU0gyNC1IdTg3eTl4cnM?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-08T16:03+09:00",
-   "topic": "イラン・アメリカ"
   },
   {
    "title": "サイエド・M・マランディ：イランが戦闘を激化、戦争は新局面へ",
@@ -567,7 +560,7 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wekxtS2tQZzdIdUJDT3hIdFVNSDdDRGt5SUpIa2Jnb3VOU0JQZU5jbDdDak94cFNrZTFQQ0xNZk95VGNOTlFDYjA5eDlZZTd4T3ZELVJYVEJWeWlk?oc=5",
    "source": "BBC",
    "at": "2026-12-08T13:11+09:00",
-   "topic": "ロシア"
+   "topic": "欧州・NATO"
   },
   {
    "title": "中国軍が新型ステルス戦闘機「殲35A」を初地上展示…人型ロボットが人間兵士さながらのほふく前進も 国内最大規模の航空ショー 　広東・珠海市",
@@ -599,15 +592,15 @@
    ]
   },
   "japan": {
-   "level": "yellow",
+   "level": "green",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か）"
+    "大きな地震やミサイルの報道なし"
    ]
   },
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「封鎖」1件",
+    "イラン・アメリカ：「攻撃」「封鎖」2件",
     "中国・台湾：「ミサイル」1件",
     "ロシア：「攻撃」「侵攻」2件"
    ],
