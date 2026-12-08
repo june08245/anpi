@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:30+09:00",
+ "updated": "2026-12-08T21:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -340,12 +340,19 @@
   }
  ],
  "outage": [],
- "japan": [],
+ "japan": [
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YMXhsSXRoSHU1RFZuWUZDdXpZWFBlbjlCcFRFcWNsUjliRjMxZEMyc1o4Q1NIU0t3RmFZbDhkRmlXdzFNNDY2dWlSQlhmcWo4S3VWdkhkR2ltU3FiSE04STJ1V2EwbFhWSlo4?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-08T09:32+09:00"
+  }
+ ],
  "cyber": [
   {
-   "title": "【写真】新聞テレビ欄配信システムに障害 日刊スポーツにサイバー攻撃",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvTmNtSWlFVlYwNkhHWGVEeEUyZXpkSjhUMXZuTklQSkJ0YnNocHkxWUU3MjhoZnVfel9HTGFMbVZwdEdHSE16SUtiVF84MlQycjlNaDJyV3dpM0tVX1A3NWlUUzdMYVZs?oc=5",
-   "source": "南日本新聞",
+   "title": "新聞テレビ欄配信システムに障害 日刊スポーツにサイバー攻撃",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LYXp4VE9MVzVNRm4tZlpXT0h5c01aUVBRZkYxVnVGVXcwYVFBX1ZSdDZkU2dpRGoyek9pS24xcnhETGhmOXhfRjI3MA?oc=5",
+   "source": "47NEWS",
    "at": "2026-12-08T20:44+09:00"
   },
   {
@@ -385,22 +392,22 @@
    "at": "2026-12-08T19:11+09:00"
   },
   {
-   "title": "スタンダードチャータード、サイバー攻撃後のオンライン銀復旧進める－障害約45時間",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XV2I1V0doenQ2bFMzSjRKODRHdHp5M3d2bkxCZzBVRWdRTzdnNU40dXlGTFpKZEdKeGxXNUZnMWJWWjhqNkozYjJpSWctS0ZUdHVuV0FHazBGTzVwYjUxUzIxdHVuZXIxMkpXeGVKMjhnOEo2?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-08T18:40+09:00"
+   "title": "テレビ欄配信にシステム障害（共同通信）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hNFVjdVA0c21wcDlqZERMcE9YS0Q3bW1KZm1PeENZOW1CaThxd25QTzdudXRKWUQzT2k4MEQ5NzVmZHR0MnNSMkt3ZXIxR3Rwa0tBc0F0b0o5bGxaVE5xUzg2bXYyaVljSThkUHNWNk5TbFUyZ0ppOFJtSHEyb3c?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-08T19:01+09:00"
   },
   {
-   "title": "岡山の「ももちゃり」利用できず 運営事業者のシステム不具合で",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wdmVtNWJZVzBucmZGUWtPTWJhOXhSMEVFcVE3QndFcGxnSjBpMFEyanAxLW43TkV6SWtTa3YtVFVSNkxFV1Z2bm8zem1WNW1wZ1E?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-08T18:30+09:00"
+   "title": "船員保険会にサイバー攻撃、健診クリニックや宿泊施設など9サイトで表示障害 個人情報・機密情報の漏洩は確認されず、復旧済み|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVzRrZFh4N0ZSeXJGa0MwZWc3ZVhudmpYelZsTHJhdVlFdDRRRWVlaGFGX3ktYlRDX3VPR0doejE3SUtGWXQyTkZBd053VDA2aGhOQmx3M21COHN6ZXNuZHJ4VVZOaS1ULVhYU1FEbllXMy1XOUlyM0s4T2NCMTc3TmR5R0dmUDJqQTJlTnhkWkRMdHJfTHNUUS1FUWJYYlpUcmc?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-08T16:15+09:00"
   },
   {
-   "title": "“情報は漏れて当たり前”の時代 サイバー攻撃による被害が多発 今できる対策は？",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPY20ycUxxa2RpVmZQQW9MZng3NmE2eGY4ZzRsMklMSTk2MGxXbW1ZTHZONEgxWldHRElWQ25tbEl1WmtOSlpobGp6ZVFvcjY1eXFmYlppYjB1VTFkb0h6OENHRE9DR2s5NzFSSTZ3?oc=5",
-   "source": "au Webポータル",
-   "at": "2026-12-08T21:02+09:00"
+   "title": "「ハートマッチにいがた」で会員情報6,529件漏えい 不正アクセスでサービス停止",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE04a0V6VFNoQVpUVzhCNGhEZlhVVFVQcVBobHlHYlhMdWNSa1JuQ2JZLVVpYm1mR3Y5aWNLWkNudDVGQ0F0M1huc3ZR?oc=5",
+   "source": "ケンオー・ドットコム",
+   "at": "2026-12-08T21:29+09:00"
   },
   {
    "title": "【記者が体験…\"サイバー攻撃\"防ぐには】ランサムウェアの被害が”過去最多の123件”＿攻撃メールのファイルを開いた記者の前には「警告文」「文字化け」「カウントダウン」の画面が次々と…〈北海道〉",
@@ -415,33 +422,26 @@
    "at": "2026-12-08T20:50+09:00"
   },
   {
-   "title": "AIを使った決済基盤へのサイバー攻撃、カード番号73万7,793件を確認 SOCRadar調査",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85NXJNS3pFV3pzcXlyQ0R4ZXVBQ1JIZVVKUnd4VWhCNjhSTkhpdU5Ja0lxallvRUstaXFQeGtfQ2xWaXJGRndPSnNnc1Qyc2xjTmt0N0FVWnJ1ZjZJazZJTk9RakZOQQ?oc=5",
-   "source": "NOVAIST",
-   "at": "2026-12-08T20:27+09:00"
-  },
-  {
-   "title": "MBSD、サイバー攻撃時の決算・財務報告を支援するサービス提供 導入時・平時・有事の3区分でサポート",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZeWpodHRkeVE2cV9kY3NscjllUUh4QUF4bm13RG02ejV1QzlwSExhQ19KbnNkbHVYa1lkQTVuVnVVLUxYaDRXTTdsaGhsVWtmYzRidWFR?oc=5",
-   "source": "EnterpriseZine",
-   "at": "2026-12-08T20:15+09:00"
-  },
-  {
    "title": "PAL CLOSETに不正アクセス、約960万アカウント分の情報流出 退会者も対象に",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ob0Njblh6MEVCRk5OV1JqckwwbTBkWVhxaEtBQUU1R0NIakRaM3BqMllkRHl6SFhUZUlRWDhFYThRMnQzbFNRNWZOY0ZOdk9xQnZ4V29xSmhoWFpyOFJDQw?oc=5",
    "source": "NOVAIST",
    "at": "2026-12-08T20:12+09:00"
+  },
+  {
+   "title": "11月の不正アクセス 1億4000万件超 高い水準続く 民間調査会社",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xQ3hkazdiYnpTbjc2dFhxMFpsLV8yd2d2T2lLNkE3cFB6YTZaaUtWcDU4b1c2bVNyb2huZ2hMaUUydHpPc1JzeGJTN0pjMXpYYi0xQ1QyN0UxZFNDMzlv?oc=5",
+   "source": "NHKニュース",
+   "at": "2026-12-08T20:09+09:00"
+  },
+  {
+   "title": "県の婚活マッチングシステムに不正アクセス 約6500人分の個人情報の漏えい 氏名や年収・結婚歴・勤務先などを登録《新潟》",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYWNSb2xHRUVWNEVqWWpEWFNDZWNfMTlJc1hkM2djbEdFSGlWMDg0T2lHQUtqSjF1OFJ0RnNkUU9IYndxVGFnN2pFck9JMFJkUnJRZ0NzQUcteVdyVHlqTk05R1FsNFBNWF9qTzF2dU40VERNNXZmVV9OXy00aTlQQ0VOSU9nYkdX?oc=5",
+   "source": "日テレNEWS NNN",
+   "at": "2026-12-08T20:05+09:00"
   }
  ],
  "tokyo": [],
- "osaka": [
-  {
-   "title": "【独自】大阪・藤井寺市で大規模火災 長屋が全焼 発生直後の映像入手 最新の社会ニュース【随時更新】",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHOElJWTFSckFMVmFTNVJUSlNKYVpjMjAwSlU5Q0g4cldtWHVmcXo3NnFBb1Y2b3hVWUZzVEI0LXl5emlpdktFNXRkRHl5WW9OSHdVTHJ3c3BtOU0?oc=5",
-   "source": "ABEMA",
-   "at": "2026-12-08T06:02+09:00"
-  }
- ],
+ "osaka": [],
  "world": [
   {
    "title": "東アジアの次の危機は台湾ではなく日本周辺から？ 海外分析が警告、 米中接近の陰で日中防衛ホットラインは機能不全",
@@ -586,15 +586,15 @@
  ],
  "status": {
   "osaka": {
-   "level": "yellow",
+   "level": "green",
    "reasons": [
-    "「【独自】大阪・藤井寺市で大規模火災 長屋が全焼 発生直後の映像入手 最新の社会ニ」"
+    "警報なし・大きな揺れや停電の報道なし"
    ]
   },
   "japan": {
-   "level": "green",
+   "level": "yellow",
    "reasons": [
-    "大きな地震やミサイルの報道なし"
+    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か）"
    ]
   },
   "world": {
