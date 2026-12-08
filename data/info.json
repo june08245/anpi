@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:00+09:00",
+ "updated": "2026-12-08T17:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-08T17:01:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "mag": "2.5",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-08T12:44:00+09:00",
    "place": "長野県北部",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-06T23:03:00+09:00",
-   "place": "長野県南部",
-   "mag": "2.5",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -125,10 +125,10 @@
      "at": "2026-12-08T14:48+09:00"
     },
     {
-     "title": "イラン関連LPG船2隻が攻撃受ける－1隻は米軍機が攻撃、オマーン湾で",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FelFBQTVYVjhxeUZTYVVmV1ZmRFlsNDNfdVZ6cEN2enhkRFEwNDFUcWREa1htampyem0zMmNnSjBrczRTNFlHczVWSHZYSFlUY2YwZGhsYlZ5Njcyd0FRMk5vTTZsQi1MUkdnUEdfb3JZM3BlMjJR?oc=5",
-     "source": "Bloomberg.com",
-     "at": "2026-12-08T14:40+09:00"
+     "title": "【賢人の目】米・イラン戦争、中間選挙の敗北から「静かな封鎖」の消耗戦へ/ 国際政治アナリスト 菅原 出",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12REJ2Zkdlb2VPLTJOMnNLcnMwNjM1N19tOXVzbVJFSFVVR2k4Y1JHTjZKR1pHMUxEaXAtMk1hOVBoSnNrQ050SHJrN19kWFJTTnZpY0dn?oc=5",
+     "source": "ガスエネルギー新聞",
+     "at": "2026-12-08T09:08+09:00"
     }
    ]
   },
@@ -179,9 +179,9 @@
    "label": "北朝鮮",
    "items": [
     {
-     "title": "尹前大統領が上告　懲役23年の二審判決に不服＝北朝鮮への無人機投入事件",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrZ1U5UEozb25tRHpmX3psN1B0cXpJRzlUV2Fnd1M1eHp4UHQwQ0UtbUhmRnJJa1ljZDlnRXZ6RWM1Z29jRHhBTlMtMFFSbTdEYVZCWHdnMmVBcWFHUXpoTEZPcDZaWkNLS2tHTGcxc0lSZWpuWndHLUF5NExZbm_SAYQBQVVfeXFMUG5pc3NzR1RtU0hUcDA4Vm52QUd4aEw5T0ZnRmg0ZHE3UW92T0Y3QUpXRkV5THlsWE1LeDlUMldTQUdGcG9vS1A4c21rRWFOU3FpUW9FZEtUQjQ5YXVKTUdhcHEwV3hqM0xQWkR3UHZYQ2QxS0UwdU1OZzU4a18wT1RsWHM2?oc=5",
-     "source": "ｄメニューニュース",
+     "title": "尹前大統領が上告 懲役23年の二審判決に不服＝北朝鮮への無人機投入事件",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMDdYVEN2anpUQ3hfOWtVckR5SVA4c21qQkd0bUZBMlVIT2l0T0VBeUtrdXNPUHVZeEFlUFlRX214c2tFUDV6cC1vU1ZnWVZ0dy1SVTFKZGxfU1kyUVMyNEUwd1RYd29UbUMtYlFwLTlMRjI1ejF4SWhJa2tTa0JmWkpTSzc?oc=5",
+     "source": "聯合ニュース",
      "at": "2026-12-08T15:34+09:00"
     },
     {
@@ -203,16 +203,16 @@
      "at": "2026-12-08T11:06+09:00"
     },
     {
-     "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YMXhsSXRoSHU1RFZuWUZDdXpZWFBlbjlCcFRFcWNsUjliRjMxZEMyc1o4Q1NIU0t3RmFZbDhkRmlXdzFNNDY2dWlSQlhmcWo4S3VWdkhkR2ltU3FiSE04STJ1V2EwbFhWSlo4?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-08T09:32+09:00"
-    },
-    {
      "title": "「北朝鮮・金正恩総書記、米朝交渉なしで核と体制維持を模索」…韓国の研究機関が分析 (KOREA WAVE)",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZEpMS0dJeFU0LWRfS0hlXzV1bEJtOHgzSThSVzZEU3pOQVprOTN5aDNzQ1RSQlI3eWxsRER6NGE1YnRtaHNBWEZKd29FUFBwTERQZWZVYXFVUzBQSXNxUVJ6RGkzT3RycFlUbzN0UHRGSUl1NGxiUDhWcnladFVCRmNLSEZ4bFlFRS1qdVlR?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-08T08:47+09:00"
+    },
+    {
+     "title": "北朝鮮の原子力潜水艦「船体の建造は最終段階か」…韓国軍が国会に回答",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UQUY0LUhOVXl2XzFZX0FmNWF5a1FlLVZoNnROalBPYzFtOG1HeWFPNWdmb1RMSFJCX2I5SVZFTTNfSUswTmV2a1UyMEMzVHIzUUV5YdIBVEFVX3lxTE1fa2FSYm5BUWhiMWI3RGE2cEQxLWRFb0lnd2FWV3VwZEFFVDJ3cV9MdTZPdEVSZ25BTzlmR3BfdE8ta1JPYlNiOXhZekZXMjVkdzF3NA?oc=5",
+     "source": "AFPBB News",
+     "at": "2026-12-08T08:45+09:00"
     }
    ]
   },
@@ -251,10 +251,10 @@
      "at": "2026-12-08T16:11+09:00"
     },
     {
-     "title": "ロシア軍の爆撃機撃破に「米国製の自爆ドローン」が使われていた 目標をAIが選定する映像公開 ウクライナ軍（1/2 ページ）",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBfMFJJY2VZNEVScWsyal9tRG9uWjA3UHlFRHlnMURvY3F6dVF0OTA0dlhxLUZsSkJkbU1BUVM1ZWlOVEdhYXEtTVNR?oc=5",
-     "source": "乗りものニュース",
-     "at": "2026-12-08T11:42+09:00"
+     "title": "ゼレンスキー大統領が訪英、イギリスへのロシアの脅威を「厳しく」警告",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wekxtS2tQZzdIdUJDT3hIdFVNSDdDRGt5SUpIa2Jnb3VOU0JQZU5jbDdDak94cFNrZTFQQ0xNZk95VGNOTlFDYjA5eDlZZTd4T3ZELVJYVEJWeWlk?oc=5",
+     "source": "BBC",
+     "at": "2026-12-08T13:11+09:00"
     }
    ]
   },
@@ -368,6 +368,36 @@
    "at": "2026-12-08T14:45+09:00"
   },
   {
+   "title": "【重要】（お詫び・お知らせ）業務委託先システムへの不正アクセスによる個人情報漏洩の可能性に関するお詫びとお知らせ",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91MUhxWmNuRERETlNsbzFzbUJITUROTk5ETVNJcnY2YWt1ZUFUWnFQVGZKN2htSWdJTElBRVV5M3FtSGxlVlNNWU9wbWJaRURLSUFB?oc=5",
+   "source": "岩手県 花巻温泉郷",
+   "at": "2026-12-08T17:03+09:00"
+  },
+  {
+   "title": "富国生命、顧客情報の漏洩32万人分に 不正アクセスで",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tQl9kT2V2OG82QVlNV1ZqX1VrZXU2aWxhUVBfRHJ2QU1UYXQweUw5ajdOclFkWEpRNGVRcVJtdnNRMUxRczVSNEQ1eWR3bU43bjhBSzV1N0g4T2Q3V0k3Z0YtZkVubmpvbmF4OA?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-08T17:02+09:00"
+  },
+  {
+   "title": "西武HDのサイバー攻撃がPASMOにも波及、カード情報の不正取得リスクが判明しAndroidへの移行機能を停止",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOUNPWDlXMm00V0o4RUVzNWl2TVd2enU1VHl4MV9POGlTWkJTd25MamVhb1hjWVU2N09PVEdFWXpLaVkwOVZPeGoyR2g4Tk5NcjYzQU5wUGVJWG16Q245TzM5R2txTV96OXFrZnNReTFXV1JNZlFqX0FKN0kzYkFQc2F2LXZ3cTFlaVJGM2FvZ29KUXRLOTJzdUJNMklNaDFnUFJBbmdMTXE1QTdhSUt6V21VQXI?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-08T17:00+09:00"
+  },
+  {
+   "title": "パル「パルクローゼット」 不正アクセスで約960万件の個人情報流失",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92Yk5ScTc1TVV0dVdVQUY4QXZrclRFc25ENnpaRmpGNHpBVkE0eEFXMFZaVTlpSkdSQW4xRzAzT0g2WUw2N3lGcXNuMXNQZw?oc=5",
+   "source": "繊研新聞",
+   "at": "2026-12-08T17:00+09:00"
+  },
+  {
+   "title": "“事前対策から事後対応まで” 企業が注目「サイバー保険」 被害補償だけでなく… 24時間365日のホットラインも",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnaVp1VGZEYy1PN3cxLTVRUC1BUldSMVhEbDRYRjh6Rmw1aGxqWGt3TExkeUhIX3VvWU42QXNlbm8ybUFDZDN0aW95SlpoQWZKOWlFc0VPYkozWnBZUk1VeGN5bDdpdkxrNjRSckV2ZmUycHpk?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-08T16:59+09:00"
+  },
+  {
    "title": "LGエナジー、サイバー攻撃から3日で全工場稼働へ…韓国政府が技術流出を調査",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JRkM2VElpWEIxbHJ2TGE2N05JMjhEcGI0NFhBenZuRU8xb0RKdEhlYVMzYWNTTmZ6RHUwbXlNNEg2bG9ZaGdidUF5QkR3ZXhBSFVabTFXdU1pOTdk?oc=5",
    "source": "亜州日報",
@@ -404,40 +434,10 @@
    "at": "2026-12-08T16:22+09:00"
   },
   {
-   "title": "ユナイテッドアローズ、情報漏洩の可能性 委託先への不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43djJqaEQ1alpldlh0czJRaUpNa3ZmNVBrY3pkZmZ1NnN5OFdYdW82ZXBYa1dNWjA1N3NlYzRQSWwxMHF1aWZfb2RxNjlCbGJ0RlJsZ1RfbFdxcWtNb2ZDMkw2ZXpyWDFETk5JTg?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-08T16:09+09:00"
-  },
-  {
-   "title": "サイバー攻撃で漏えいした情報は約6.7億件と前年の13倍超に",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VLUdiQllQb2t4MVU1bms2TmhXQkJFV0taX19haTRsU09NX3FrWmFxeDhsVzhFaU53LUVUZGQ1NzVmTXBrbEZveWZkajJ6NUg2NXlTamlRM3RMdw?oc=5",
-   "source": "株式会社ＭＭ総研",
-   "at": "2026-12-08T16:02+09:00"
-  },
-  {
-   "title": "香川県看護協会の研修管理システムに不正アクセス 延べ845人の個人情報が漏えいか（KSB瀬戸内海放送）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBncEotN0pmdVlGeG5DUGlLZG0yYVd6UEtDNW5XSS1OTHlyYnllbmJiR29CbGVMQW5NOEctWmRoUmJ1QnpNYzNEVElvZGxBUV9lWENRR2R0ZmF0dmNXY3ZqcjFTS1RfZDF1a3hIaTZHM2ctRk9GWTMzZkY3VjA3ekU?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-08T16:01+09:00"
-  },
-  {
-   "title": "MM総研、「国内サイバー攻撃による情報漏えい動向調査（2026年11月末時点）」の結果を発表",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JenJIVmVrdmVVNXRhckNoZ2YyZ3FvVHpHRU84VlN6SFN5SWlHbVFNTmw1ZEktTnVQWjBFVDJrMHFZTWxNWEYtUjNja0xJckZRR1gzTHJYX19pODBiLWZvY0lOWFFNbGtELXdOVg?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-08T16:00+09:00"
-  },
-  {
-   "title": "スタッフサービスHD、1386人の個人情報漏洩 委託先へ不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kU05KQU9WTXpmTl9kTEVabDFTSmlLZDRiZW9FT19DbUVsRXFXUlU3NV91T0xlVWp6cHp6VjZRVlhQRnVtbkxNX0NRNHFqYWctLXdWd0dFTzVrOHJpVG5TYVFNZERiblJyQUlCZA?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-08T15:56+09:00"
-  },
-  {
-   "title": "パルコデジタルマーケティングにサイバー攻撃、大丸松坂屋の取引先情報最大13万5,810件などの個人情報漏洩の恐れ 最大230サイト・システムを調査|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbFVJTl83VVJVQTRUR2doOG1FOVdSeXZPM21aYTE1M2NTYklleG9uVFBBRnFnQnpMQzlCY0x5dDdxOHhvWkJqQWRhOUdndk5yaWFNM28tVk1iTHVSVVFTd1J5RExXYkM0X2JfeTFTWWlmMDBSSFNXalJIY25lbzNkVjVVZkVXb2hmVlFPcDNoLVQxRENwc2lNakxJOExLV202cXFr?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-08T15:55+09:00"
+   "title": "パルグループホールディングス、不正アクセスでPAL CLOSETの960万アカウント流出",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjVYVk53SmdWdHNVT2VaTkFxQlAzU3M1dUhJTlQ2SWZsLXYzUHF2QklxMUJvNFBHSTI2WXFhME8tQml4RmZxeFNSYjVQNlRab0VwMk5GOTN2QVVLdUlvR3NWcFdNUGpqaTJsTE1PVGlhbmdVUER1bWNQNjB2TXlNYVkxMFJwM0dSbjZfV2Y4U1Z2dw?oc=5",
+   "source": "Tokyo Brief",
+   "at": "2026-12-08T16:12+09:00"
   }
  ],
  "tokyo": [],
@@ -507,9 +507,9 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "尹前大統領が上告　懲役23年の二審判決に不服＝北朝鮮への無人機投入事件",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrZ1U5UEozb25tRHpmX3psN1B0cXpJRzlUV2Fnd1M1eHp4UHQwQ0UtbUhmRnJJa1ljZDlnRXZ6RWM1Z29jRHhBTlMtMFFSbTdEYVZCWHdnMmVBcWFHUXpoTEZPcDZaWkNLS2tHTGcxc0lSZWpuWndHLUF5NExZbm_SAYQBQVVfeXFMUG5pc3NzR1RtU0hUcDA4Vm52QUd4aEw5T0ZnRmg0ZHE3UW92T0Y3QUpXRkV5THlsWE1LeDlUMldTQUdGcG9vS1A4c21rRWFOU3FpUW9FZEtUQjQ5YXVKTUdhcHEwV3hqM0xQWkR3UHZYQ2QxS0UwdU1OZzU4a18wT1RsWHM2?oc=5",
-   "source": "ｄメニューニュース",
+   "title": "尹前大統領が上告 懲役23年の二審判決に不服＝北朝鮮への無人機投入事件",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMDdYVEN2anpUQ3hfOWtVckR5SVA4c21qQkd0bUZBMlVIT2l0T0VBeUtrdXNPUHVZeEFlUFlRX214c2tFUDV6cC1vU1ZnWVZ0dy1SVTFKZGxfU1kyUVMyNEUwd1RYd29UbUMtYlFwLTlMRjI1ejF4SWhJa2tTa0JmWkpTSzc?oc=5",
+   "source": "聯合ニュース",
    "at": "2026-12-08T15:34+09:00",
    "topic": "北朝鮮"
   },
@@ -532,13 +532,6 @@
    "link": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxPRl81SjNnVnc2Sk10bnNRWl9KaXZ2djVVZDVqdjdqTGpJeHVrNFp4alBYYVNWcGl5cDU5YnlnckhKMGk1YUp1Mm5veEN6WldEWnhGaEtlVlcwdWNDY3EtMGhmb20yUVJiRVh4RFdQZWdxZ1BmOXJkTUhTSkYxWnhmc3ZnZUN0dlR6eWNLcDVDdnBsNXVZaEZDQkZBUWRrcnE5cU90eWZXTHhSanB4VGh6SDEwTGdGYkpPRm1WaXhqeTRSTEIwU3B2WGd3Zm91dGFwaHk4WU1NZHNVR0RCX3ctQXdyaFFFZEUzVzNsQkwzMllwNXNkX3NhQnU5THhyMjJ0c3I5dW5sLUlBTkNsSFVsVFl2T05MZVYzdHJFZW5Ya202WDZFRGpXX3luN3RDWHFSbFd2cW1HcHlpWHpHUVVrRWE1REtQcnZHM1Y5LXhvMmIwR3lZdmtPdGR0Y045YUFabjU1V05aN05iQ2tkZW82RXBTbUFOZHlnQ1laNlhCRV9MWE1uM2VDZHBCS1p4N1JLYmFpTG5BN1F2c0R1NHlFRWEtWWtrZk1wcENnX21UanFwM3FmMFhqTm1WQkltSFpsMWh1blBveXp4cjJsTHQ5alVzVHpwNkVQbmtWWnU1VlI4VUlIMUQwVmU3MXV0cFNrOE5mdGwzMzNfZw?oc=5",
    "source": "Pars Today",
    "at": "2026-12-08T14:48+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "イラン関連LPG船2隻が攻撃受ける－1隻は米軍機が攻撃、オマーン湾で",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FelFBQTVYVjhxeUZTYVVmV1ZmRFlsNDNfdVZ6cEN2enhkRFEwNDFUcWREa1htampyem0zMmNnSjBrczRTNFlHczVWSHZYSFlUY2YwZGhsYlZ5Njcyd0FRMk5vTTZsQi1MUkdnUEdfb3JZM3BlMjJR?oc=5",
-   "source": "Bloomberg.com",
-   "at": "2026-12-08T14:40+09:00",
    "topic": "イラン・アメリカ"
   },
   {
@@ -574,7 +567,7 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wekxtS2tQZzdIdUJDT3hIdFVNSDdDRGt5SUpIa2Jnb3VOU0JQZU5jbDdDak94cFNrZTFQQ0xNZk95VGNOTlFDYjA5eDlZZTd4T3ZELVJYVEJWeWlk?oc=5",
    "source": "BBC",
    "at": "2026-12-08T13:11+09:00",
-   "topic": "欧州・NATO"
+   "topic": "ロシア"
   },
   {
    "title": "中国軍が新型ステルス戦闘機「殲35A」を初地上展示…人型ロボットが人間兵士さながらのほふく前進も 国内最大規模の航空ショー 　広東・珠海市",
@@ -588,6 +581,13 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ITE9sdHRTWEF4cTh3bTFBSFVrWHo1OTk1aE84Z3lZSmhiMk40Y09iejJDZnN3ZlNWZUZlOHJzdVpZSnk2VFBydjh1UDFhMEw5RkZCWnAxSUduaGZ1TXcxNEJIaGVma29lTVdJSWZnZ3NWNTY5alIw0gF8QVVfeXFMUHJtemtxNEw2djNOVzVpbVBhZVYyTFAzQ2hjZDVPZHlaTmdXZmtuUnVCS0p0cThwR2Q1OHM4UzBzS3FFLUd3YzF2NlhTNUw4MlJ5ck9CUGpIYzhTelVXYl9xV2ZxUnFoRDA4OXp2RHgxNTdBTXpES0RFUThQNA?oc=5",
    "source": "Infoseek",
    "at": "2026-12-08T12:15+09:00",
+   "topic": "欧州・NATO"
+  },
+  {
+   "title": "NATOの戦術がつつぬけになる可能性 ロシアの軍事訓練に参加した過去を暴かれたドイツ議会関係者とは #エキスパートトピ",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2lHbExOWTBTZkhtbUtCZ2c0OGVheXFQOGtzOXdtQUlfQ3hfTHZ6ZU9JY0hjbTFKMHN6d0h4Mk41TDVBYm9tR3ZsRmxrOWVlaXpVLXRDeDlvOVNtVUVaNXZTNzJOT1ZBQ1JycGVON3oxTjVmRmJnTUt2eW01U0QzMklqUThpYUJTZWJmNkdn?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-08T11:19+09:00",
    "topic": "欧州・NATO"
   }
  ],
@@ -607,17 +607,16 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」1件",
+    "イラン・アメリカ：「封鎖」1件",
     "中国・台湾：「ミサイル」1件",
-    "北朝鮮：「ミサイル」1件",
-    "ロシア：「攻撃」「爆撃」3件"
+    "ロシア：「攻撃」「侵攻」2件"
    ],
    "items": [
     {
-     "title": "イラン関連LPG船2隻が攻撃受ける－1隻は米軍機が攻撃、オマーン湾で",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FelFBQTVYVjhxeUZTYVVmV1ZmRFlsNDNfdVZ6cEN2enhkRFEwNDFUcWREa1htampyem0zMmNnSjBrczRTNFlHczVWSHZYSFlUY2YwZGhsYlZ5Njcyd0FRMk5vTTZsQi1MUkdnUEdfb3JZM3BlMjJR?oc=5",
-     "source": "Bloomberg.com",
-     "at": "2026-12-08T14:40+09:00"
+     "title": "【賢人の目】米・イラン戦争、中間選挙の敗北から「静かな封鎖」の消耗戦へ/ 国際政治アナリスト 菅原 出",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12REJ2Zkdlb2VPLTJOMnNLcnMwNjM1N19tOXVzbVJFSFVVR2k4Y1JHTjZKR1pHMUxEaXAtMk1hOVBoSnNrQ050SHJrN19kWFJTTnZpY0dn?oc=5",
+     "source": "ガスエネルギー新聞",
+     "at": "2026-12-08T09:08+09:00"
     },
     {
      "title": "奥山真司氏「国家安保戦略に弱者の戦略を」 ミサイル3000発の中国との均衡は困難",
@@ -626,10 +625,10 @@
      "at": "2026-12-08T05:00+09:00"
     },
     {
-     "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YMXhsSXRoSHU1RFZuWUZDdXpZWFBlbjlCcFRFcWNsUjliRjMxZEMyc1o4Q1NIU0t3RmFZbDhkRmlXdzFNNDY2dWlSQlhmcWo4S3VWdkhkR2ltU3FiSE04STJ1V2EwbFhWSlo4?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-08T09:32+09:00"
+     "title": "車が行き交う道路の上空にロシア軍のドローン…白昼のキーウを襲った攻撃の衝撃映像",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05RTNET1BNV1ZRbGdYcXRoN3pxUlRWZ1F6YlNMQ2pWajZOUUJOc3ViOUw1SFktcmQyb0JSRHc0bHJDNktOTUZnQm5sZmxMYlV6U3JqaEtseVROQQ?oc=5",
+     "source": "ニューズウィーク日本版",
+     "at": "2026-12-08T16:42+09:00"
     }
    ]
   }
