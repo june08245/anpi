@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:45+09:00",
+ "updated": "2026-12-09T06:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-09T05:42:00+09:00",
+   "place": "岩手県沖",
+   "mag": "4.0",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-09T04:30:00+09:00",
    "place": "熊本県熊本地方",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-07T03:48:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "mag": "2.8",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -94,6 +94,12 @@
    "key": "iran",
    "label": "イラン・アメリカ",
    "items": [
+    {
+     "title": "核の禁制解除と経済封鎖100日・ 米イラン対立が招く原油危機と世界経済への衝撃",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91NHowSE5SaHlwOVlsMjVhdW13V2VUeHowa1BvZFVWN0g5R2FnNEtieXM4djlnR3VoeWxXSWdEX2d3RmJSN3hVcEtVQlZTSEEyT3RCeHcxcG91WUxnbzZaak1zRnZIT0lz0gFuQVVfeXFMTVU5YXBRMVlTWm4wdGFTRXNOZU12YXB3NzVrZDJ5RVd2ZDdDWkR4RnRwMFRqbDJuQXJlc0NBN3VWQTBKanE1ZVJrYU9BNmpTTF9MUVdDd3ZzQUY0MzYtckdBeTJ3ZmREeElOQWFaNnc?oc=5",
+     "source": "Infoseek",
+     "at": "2026-12-09T05:45+09:00"
+    },
     {
      "title": "トランプが図るイランへの経済的締め付け、挑発に乗らず空爆避ける、戦争終結へと導けるか（Wedge（ウェッジ））",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGM29VNy1GQVIwUDlaSDA1c0ZWVkZ5ZWRMb0JJSC14eDBtbV8tNUFmcmFacWpyYzIxbTNnUmtyZDl5QjEyVTF5U2hWV2NuTm1Rc3ZjOFlRNTlzYUwzYnpfd3JmV1g3UkUyUGVZcUJjbHFNVXYwNDd4UFFqSlVmLUE?oc=5",
@@ -107,6 +113,12 @@
      "at": "2026-12-09T04:47+09:00"
     },
     {
+     "title": "米軍、英基地から爆撃機を撤収 異例、イランのテロ懸念",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jSGNMYnZOS2Fpd0pwNVdKR0JjTDVwMjkzQ1plSFBmVnVwMFdkNWxFQjFiWGJtdUVsMll5aGlkRGo1dWdOc1Y5MUh3UEh5TG5tUFgtdGh4OHhJSkFCUmxJNDFSUHlpRUtST1NLckhHemdReVk?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-09T01:19+09:00"
+    },
+    {
      "title": "ベッセント長官、対イラン制裁の強化警告－攻撃なら「壊滅的な報復」",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQREFuQUtoSUtTV0VxX0Zsd21DaVBEQ19VV1dkWVJsUXlmVlk1VW9KLXBnRURBVzcxVmk4VW9CLWRsb05GcXowYnBpV1VreEV0Y1NjR0RWSGF6SWJIUjRCenJGQdIBaEFVX3lxTE82RlNaaVJyVHFkUkVSeHpYYUxfUTh1QnlMZHRyUmNVcXM0THE5MldYTGdsRTJyUjRrOWhaczgwTWhNVDJMTnU1SC04ck1uVDNhZ0hKemlNSGdlZ0l4OTV1RG1WdkpOV3Zt?oc=5",
      "source": "Infoseek",
@@ -117,18 +129,6 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcnhQOGdVdkdnRTNaOWpqYW82RFhhVkloZ1gzZC1zU3J3MWlIcU9ZQ21lSHRhNElpMm9kWTJrczV0U1BIOTE3YWtiZExVbFJBZ0ZaMDVQdzdTeFJOUGRuV1lKNEU4MWNVX01OSkd5Vk1idkVhZEtMeUNjeVhnZlB3UFJ2eFltbWN3LXFsZi1n?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-08T22:20+09:00"
-    },
-    {
-     "title": "JDバンス副大統領：ホルムズ海峡付近で撃墜されたジェット機に対し、米国はイランと大規模戦闘作戦には突入していないと語る",
-     "link": "https://news.google.com/rss/articles/CBMi7gVBVV95cUxQQmRrdTNRNmE3ZHZNRnNmUzdkdU9Ob2Y4dmdYcEZXUHV3TjRPNWk2Qy1TdFZ3Z3d0NjZxMUFhTWFZUzYzLWRvY2hNa2Q5ZmRBSFRqNm5aZW5XZ2JYQk80c18zRGQtMUE5NHQtdzMydlJJNXlEVUpoajRDUlUxa21wdnJ3bUVnRG0yeGYtN3lSajhCVjhSdUkwZjRzVDM0R25NMGVzcWNybWwxbjFfa25vcklMOHJVVzJ6Zzd1UWVON2N5TG9KYmRBZDhnU3U3SXVOQUhCUXUwcmVjUUpRSHk1QzBkcW1ZcFJIRmNUSmpyV3NUUHZVdGRLMkJCWWV5U2d5TmNpN1VIcUwzLTNxdUNXMjgwcGlfajdQZTQ2Z1JZMW9hMnB0MkhBOWlZbUYtdkVTbFJRMkhjY1lTMi1SRHVhek1pWGpfMTVxazBGRUFKejFqOUJnMEZSSXNhMVY1aGljY3BrNUtHM0FuV2JKOTFBcVVsVlNtOVVKeFlzdlNHYUU0LWFibEk0YXFSY05xZnJucFhyanJaa21EZ3lfMEhxc1JydTRaSHFXWTM2eVFCZ0o3X1ZlUDJnanlFbDFibVJPWjdYeG1jRW9xbEw1R3BmUUM5N1hmWWY5R09MVkZ2MFlvWWxIWEpWak1YekxJa0pEajZSMElQUEVjMTdqTFVTbVh6R3NfVjFZeDhiRkk4Wmc3NVZqX21qTTEycFFkVzRZeVp6LS1KZXIycEZkdUNmRkZiUHJuUHJqVTVraTdlc1BGUGphZkk4MERtcUlJODRRZFZnSHBOdElSdk02RVpSUHYzMU0zOVoyc1FQcG9ubTA3bWlNTTNMWkI0NXU5WlMtd3UyeGdMZm5OWGdvYWFEbko0dmJZczdlQkEtSnRGcEgzTjNKelQ1T1BjWTRBVkdJTW5uUkphS1RsYlFwc0NTRzN1dTI1Y2Jna1EzOFVQS1JnbXYwN0sxeXRwQ2g4dk11UVd6VndGU1lHS3Z6cXc?oc=5",
-     "source": "アラブニュース",
-     "at": "2026-12-08T21:18+09:00"
-    },
-    {
-     "title": "イラン戦争における「勝利」の定義、米軍司令官にも分からず トランプ氏の戦略巡る混乱が浮き彫りに",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jTFdJeVk3SWhSVHlmQ18wX3hRZkVDTUVpNDB0TGpvVzhTM0dkX0tPdE9GMDU1NWE2VHdrSklKVVdQUWJGQmpmQ2tsOG1WaFZKejduc1JJTVJ2Smw5Mk80Sndkejc?oc=5",
-     "source": "千葉テレビ放送",
-     "at": "2026-12-08T16:56+09:00"
     }
    ]
   },
@@ -179,6 +179,12 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "金正恩氏がサッカー観戦 試合でミサイル開発を激励",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OdlN2NElVeG93REhNUG5QNkdHa2NZaFNSUmpNVWdpZEUtMjdlZkRRUF9CMUY1dmVPcUlqVHV5bnFfVUJTN1lNLUVVTUp4YWN5VWZtY0lQaC1FLTA?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-09T02:00+09:00"
+    },
+    {
      "title": "烏合の衆だった北朝鮮軍、2年でドローン精鋭に…韓国軍も学ぶべき",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNEtZbmhwLTRfeGROR1R0cjZJSVFFdVh4NnI2NkNlMXVnSXZsYnVQSUl5MFNvUkdzaDZteTN6T1lpTGtGZjVOcU5WcTZVR0pNbkFHb1RGTC1zTV9UTVZvVXpxNUZHWEtqYlQzNm9BRUhwbGd6d2k5M3BDS1hYUTJjZDcwTXFyLWs2?oc=5",
      "source": "조선일보",
@@ -207,12 +213,6 @@
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxWnYtMWFNYy1lNGdQZ1ZfVGx2bl85MTY0TWFWN3ZzamtQUHNoOEQ4TTRTT3JwWVVmdEhzXzJ1N1NpVjdCSHozeXpzUE8tWk4xaDBENnJWOXYtODNDQTI4dk5Hc1NJUnFzSXRfeUtB?oc=5",
      "source": "au Webポータル",
      "at": "2026-12-08T14:06+09:00"
-    },
-    {
-     "title": "金正恩氏訪中のタイミング、フロリダG20控え重要－首脳外交はそれでもチャンス",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKUWVvTkNUYUY2eDNPeEpZNjNiYlhEZWxFbEwzZFkxTWR4azdnb1YxUFNpRkV3UHVkU0pHcWlaU1hNaDh4TlV3ZTluRDRRa2s5ZE1mVVV3a05hY1NlcG1YQ1ExcUxWUlVDeU5zaVNLMlFuRm1jTjNj?oc=5",
-     "source": "Bloomberg.com",
-     "at": "2026-12-08T13:25+09:00"
     }
    ]
   },
@@ -422,10 +422,10 @@
    "at": "2026-12-08T19:49+09:00"
   },
   {
-   "title": "新聞テレビ欄の配信システム障害 日刊スポーツ、新聞各社に提供",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95NmFZeUFkX3M2LTFrR21TN2Fpa3k1WE9hTnN6THRrcEJmb2pYQVZOS3NHQ3R5aGg2ZnZNaEcxVVd2ejhUTHZMdjFYdTJRTHMwM3FQeW9xSF8yOUdXOGVSSW5IWGFGN2NLRGxoNWR0ZjA?oc=5",
-   "source": "Excite エキサイト",
-   "at": "2026-12-08T19:36+09:00"
+   "title": "厚労省の臨床研究システムに不正アクセス PDF約5700個が漏えいのおそれ",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hcFV3YnlNd0tRMEpsS3V6NkVybi14YjAxYl9GRmkyQ3hZY3BrckpQUkxjMVdNVjFzVE05OERMLVZxS2x5U3UyenA0ZDh0SWZ4R2M0cVJTVzREb3M0c1hSalZtX2RtRE1HU1NhdWdhRzJpQzA?oc=5",
+   "source": "innovaTopia",
+   "at": "2026-12-09T05:50+09:00"
   },
   {
    "title": "サイバー攻撃の完全自動化が視野に、AIは実行役から指揮官へ",
@@ -443,6 +443,13 @@
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "核の禁制解除と経済封鎖100日・ 米イラン対立が招く原油危機と世界経済への衝撃",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91NHowSE5SaHlwOVlsMjVhdW13V2VUeHowa1BvZFVWN0g5R2FnNEtieXM4djlnR3VoeWxXSWdEX2d3RmJSN3hVcEtVQlZTSEEyT3RCeHcxcG91WUxnbzZaak1zRnZIT0lz0gFuQVVfeXFMTVU5YXBRMVlTWm4wdGFTRXNOZU12YXB3NzVrZDJ5RVd2ZDdDWkR4RnRwMFRqbDJuQXJlc0NBN3VWQTBKanE1ZVJrYU9BNmpTTF9MUVdDd3ZzQUY0MzYtckdBeTJ3ZmREeElOQWFaNnc?oc=5",
+   "source": "Infoseek",
+   "at": "2026-12-09T05:45+09:00",
+   "topic": "イラン・アメリカ"
+  },
   {
    "title": "正面衝突でロシア高速無人機迎撃 ウクライナ、AI技術で初成功（共同通信）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ldUZiaXZqWUdVcmk5b2Y3anBZbHJKeDh2WlV6OXFfX3FIbXFjWjBkYTZJVGxFUFlVZ3ExdUZjNVNPVGJBSzlwMjNibFVQWkxoZ2tueThMamJnYTFHVEc5eG9GTXBCMFcyRmxrOVZ6Q1ZJYzMwa3p1ZDluUnh5LWc?oc=5",
@@ -477,6 +484,20 @@
    "source": "Informat.ro",
    "at": "2026-12-09T03:01+09:00",
    "topic": "欧州・NATO"
+  },
+  {
+   "title": "金正恩氏がサッカー観戦 試合でミサイル開発を激励",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OdlN2NElVeG93REhNUG5QNkdHa2NZaFNSUmpNVWdpZEUtMjdlZkRRUF9CMUY1dmVPcUlqVHV5bnFfVUJTN1lNLUVVTUp4YWN5VWZtY0lQaC1FLTA?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-09T02:00+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "米軍、英基地から爆撃機を撤収 異例、イランのテロ懸念",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jSGNMYnZOS2Fpd0pwNVdKR0JjTDVwMjkzQ1plSFBmVnVwMFdkNWxFQjFiWGJtdUVsMll5aGlkRGo1dWdOc1Y5MUh3UEh5TG5tUFgtdGh4OHhJSkFCUmxJNDFSUHlpRUtST1NLckhHemdReVk?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-09T01:19+09:00",
+   "topic": "イラン・アメリカ"
   },
   {
    "title": "烏合の衆だった北朝鮮軍、2年でドローン精鋭に…韓国軍も学ぶべき",
@@ -549,13 +570,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "JDバンス副大統領：ホルムズ海峡付近で撃墜されたジェット機に対し、米国はイランと大規模戦闘作戦には突入していないと語る",
-   "link": "https://news.google.com/rss/articles/CBMi7gVBVV95cUxQQmRrdTNRNmE3ZHZNRnNmUzdkdU9Ob2Y4dmdYcEZXUHV3TjRPNWk2Qy1TdFZ3Z3d0NjZxMUFhTWFZUzYzLWRvY2hNa2Q5ZmRBSFRqNm5aZW5XZ2JYQk80c18zRGQtMUE5NHQtdzMydlJJNXlEVUpoajRDUlUxa21wdnJ3bUVnRG0yeGYtN3lSajhCVjhSdUkwZjRzVDM0R25NMGVzcWNybWwxbjFfa25vcklMOHJVVzJ6Zzd1UWVON2N5TG9KYmRBZDhnU3U3SXVOQUhCUXUwcmVjUUpRSHk1QzBkcW1ZcFJIRmNUSmpyV3NUUHZVdGRLMkJCWWV5U2d5TmNpN1VIcUwzLTNxdUNXMjgwcGlfajdQZTQ2Z1JZMW9hMnB0MkhBOWlZbUYtdkVTbFJRMkhjY1lTMi1SRHVhek1pWGpfMTVxazBGRUFKejFqOUJnMEZSSXNhMVY1aGljY3BrNUtHM0FuV2JKOTFBcVVsVlNtOVVKeFlzdlNHYUU0LWFibEk0YXFSY05xZnJucFhyanJaa21EZ3lfMEhxc1JydTRaSHFXWTM2eVFCZ0o3X1ZlUDJnanlFbDFibVJPWjdYeG1jRW9xbEw1R3BmUUM5N1hmWWY5R09MVkZ2MFlvWWxIWEpWak1YekxJa0pEajZSMElQUEVjMTdqTFVTbVh6R3NfVjFZeDhiRkk4Wmc3NVZqX21qTTEycFFkVzRZeVp6LS1KZXIycEZkdUNmRkZiUHJuUHJqVTVraTdlc1BGUGphZkk4MERtcUlJODRRZFZnSHBOdElSdk02RVpSUHYzMU0zOVoyc1FQcG9ubTA3bWlNTTNMWkI0NXU5WlMtd3UyeGdMZm5OWGdvYWFEbko0dmJZczdlQkEtSnRGcEgzTjNKelQ1T1BjWTRBVkdJTW5uUkphS1RsYlFwc0NTRzN1dTI1Y2Jna1EzOFVQS1JnbXYwN0sxeXRwQ2g4dk11UVd6VndGU1lHS3Z6cXc?oc=5",
-   "source": "アラブニュース",
-   "at": "2026-12-08T21:18+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
    "title": "東アジアの次の危機は台湾ではなく日本周辺から？ 海外分析が警告、 米中接近の陰で日中防衛ホットラインは機能不全",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtOGtZTHJnRkp3WGVTbjBZa0JjR2hkUzVqQlY4U3VMREFTRHpJRXRrVWpCWHcxQTFSa0lRNWd1cDdlR1JDQXdKX2pab3ZwMU5m?oc=5",
    "source": "風傳媒",
@@ -567,20 +581,6 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6NzZ3QjZPOE9fTXJibVpyVnhFUmRMLXNJdjA2YzNQTThzYTVWMGRYRE1EQ1B0ekU5R2phTVJjMjNzbWFldlktR3hDTk56VDNJRnlZdGc0cF85Zw?oc=5",
    "source": "ニューズウィーク日本版",
    "at": "2026-12-08T19:57+09:00",
-   "topic": "中国・台湾"
-  },
-  {
-   "title": "北朝鮮、軍艦の建造資金調達を模索　国民にモバイルアプリを通じた寄付を呼びかけ",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IcVdIOThyeVBzejR1azcwcTFjdTFGUnNNSlVIelBuWWVyV0tvVE1RWkZfd0pTanpvbFh0UkcxakNlcE5RV2NLdUxUalBmZ2xpbGstZll5OFFTMllxLWFFX9IBZkFVX3lxTE5Rc251UUtFdzJlSV9wQk1jRllOZi1TNGZnRGQwd3AwYjE5UG9RZEowM1VnUVBEU09uSTNnd0dTTHZsYWFhNmF2Tlg2M0lqeUc2VmU3YU1VVWV5eFU5TFJSbXVVNmRUQQ?oc=5",
-   "source": "BBC",
-   "at": "2026-12-08T18:11+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "中国、宇宙での軍事的脅威あおることに反対＝国防省",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oOElQMUdjVjN5T191YkExd19WUWhhbW1tWmVWcy1IVnRjMlRfRGFsQzBSVW9OcFdLVUtfVlRiVE1vVGZic1RWWXdtUFVycUNzMzZOcm16c3pwUQ?oc=5",
-   "source": "ニューズウィーク日本版",
-   "at": "2026-12-08T18:06+09:00",
    "topic": "中国・台湾"
   }
  ],
@@ -600,15 +600,22 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「空爆」2件",
+    "イラン・アメリカ：「攻撃」「空爆」4件",
+    "北朝鮮：「ミサイル」1件",
     "ロシア：「攻撃」2件"
    ],
    "items": [
     {
-     "title": "トランプが図るイランへの経済的締め付け、挑発に乗らず空爆避ける、戦争終結へと導けるか（Wedge（ウェッジ））",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGM29VNy1GQVIwUDlaSDA1c0ZWVkZ5ZWRMb0JJSC14eDBtbV8tNUFmcmFacWpyYzIxbTNnUmtyZDl5QjEyVTF5U2hWV2NuTm1Rc3ZjOFlRNTlzYUwzYnpfd3JmV1g3UkUyUGVZcUJjbHFNVXYwNDd4UFFqSlVmLUE?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-09T05:05+09:00"
+     "title": "核の禁制解除と経済封鎖100日・ 米イラン対立が招く原油危機と世界経済への衝撃",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91NHowSE5SaHlwOVlsMjVhdW13V2VUeHowa1BvZFVWN0g5R2FnNEtieXM4djlnR3VoeWxXSWdEX2d3RmJSN3hVcEtVQlZTSEEyT3RCeHcxcG91WUxnbzZaak1zRnZIT0lz0gFuQVVfeXFMTVU5YXBRMVlTWm4wdGFTRXNOZU12YXB3NzVrZDJ5RVd2ZDdDWkR4RnRwMFRqbDJuQXJlc0NBN3VWQTBKanE1ZVJrYU9BNmpTTF9MUVdDd3ZzQUY0MzYtckdBeTJ3ZmREeElOQWFaNnc?oc=5",
+     "source": "Infoseek",
+     "at": "2026-12-09T05:45+09:00"
+    },
+    {
+     "title": "金正恩氏がサッカー観戦 試合でミサイル開発を激励",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OdlN2NElVeG93REhNUG5QNkdHa2NZaFNSUmpNVWdpZEUtMjdlZkRRUF9CMUY1dmVPcUlqVHV5bnFfVUJTN1lNLUVVTUp4YWN5VWZtY0lQaC1FLTA?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-09T02:00+09:00"
     },
     {
      "title": "ウクライナはロシアの軍事目標への攻撃を継続しつつ、パートナーと行動を調整していく＝ゼレンシキー宇大統領",
