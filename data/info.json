@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:00+09:00",
+ "updated": "2026-12-09T01:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -340,19 +340,20 @@
   }
  ],
  "outage": [],
- "japan": [],
+ "japan": [
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YMXhsSXRoSHU1RFZuWUZDdXpZWFBlbjlCcFRFcWNsUjliRjMxZEMyc1o4Q1NIU0t3RmFZbDhkRmlXdzFNNDY2dWlSQlhmcWo4S3VWdkhkR2ltU3FiSE04STJ1V2EwbFhWSlo4?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-08T09:32+09:00"
+  }
+ ],
  "cyber": [
   {
    "title": "大手401(k)プロバイダーのシステム障害、約1週間が経過も復旧時期は未定",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRak1pbTktYmxIS1FUWlhVNXY3T0NJbjdZbE51S0UxV1AyemZUb0tmMWphYVdSYmx0VWNzMXdmMjljRXNUc2c2clV1Yko5aV9tcl96QzNqb21nUVZJNVVXTHN0ajFiMG9RMmhnY0hRVHE?oc=5",
    "source": "Investing.com - FX",
    "at": "2026-12-09T00:31+09:00"
-  },
-  {
-   "title": "英スタンチャート、システム障害でサービス停止",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1peHB6bGhhckRKNDUzWURtbU4teHhPUWI1RHFFTWRQcXFQS3ZWUHB6TXpkajQ0cE5JLXB0YkpwSFM3YUY3VlE?oc=5",
-   "source": "NNAアジア",
-   "at": "2026-12-09T00:00+09:00"
   },
   {
    "title": "日刊スポーツでシステム障害、復旧見通し立たず 全国の番組表に影響拡大",
@@ -373,13 +374,19 @@
    "at": "2026-12-08T22:15+09:00"
   },
   {
-   "title": "新聞テレビ欄配信システムに障害 日刊スポーツにサイバー攻撃",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LYXp4VE9MVzVNRm4tZlpXT0h5c01aUVBRZkYxVnVGVXcwYVFBX1ZSdDZkU2dpRGoyek9pS24xcnhETGhmOXhfRjI3MA?oc=5",
-   "source": "47NEWS",
+   "title": "新聞テレビ欄配信システムに障害 日刊スポーツにサイバー攻撃（共同通信）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tODF2Y0RUS3FxSTVKOWRnX0NqNk5mOHd0a0pEV3hyQUJMS05Dc2Vfd3Z3a2Z2X252Z2gwcDNkWVBWMHhDYkY5VUtMUVR5YlIwQktoZHljbEF1SVBvZUhNNHVMLUtQcml5eUNoYnRyY01USW5nN0QzTUU1cDl6dlU?oc=5",
+   "source": "Yahoo!ニュース",
    "at": "2026-12-08T20:44+09:00"
   },
   {
    "title": "新聞のテレビ欄配信が困難に システム障害、ランサム攻撃の可能性",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95d0ZpbHBpOEYxNG1GM2MxOENoT0VOTTFhOWFfWlJiUTFncEplS3Fkd2paSjdKQW5admt4RHdoRHdpZFlQUUp3cTg0SWo3Sk9xS3NHZ2tObzVhS2lYY1h4Q3IxQUFsYmpkNE1qcQ?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-08T20:09+09:00"
+  },
+  {
+   "title": "テレビ欄の配信システムに障害 サイバー攻撃で、新聞各社に影響",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95d0ZpbHBpOEYxNG1GM2MxOENoT0VOTTFhOWFfWlJiUTFncEplS3Fkd2paSjdKQW5admt4RHdoRHdpZFlQUUp3cTg0SWo3Sk9xS3NHZ2tObzVhS2lYY1h4Q3IxQUFsYmpkNE1qcQ?oc=5",
    "source": "日本経済新聞",
    "at": "2026-12-08T20:09+09:00"
@@ -391,9 +398,9 @@
    "at": "2026-12-08T19:49+09:00"
   },
   {
-   "title": "新聞テレビ欄の配信システム障害 日刊スポーツ、新聞各社に提供",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYT0hMRUNyTWs5c1RrR0RjeENrbmZlem5LSlRVZVFyNnc5OGdQQWRXMjBwaW5LNFEyRkRCbzcxclgzV0JEV05kalNlT1o0NmFLQTNyQk84Q0dfcXp4ZXc?oc=5",
-   "source": "新潟日報",
+   "title": "新聞テレビ欄の配信システム障害 日刊スポーツ、新聞各社に提供｜全国の記事｜京都新聞 ON BUSINESS",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Lb0lDamk5Z0ZtdEV4TjVsbGMyNFB2bExkZ21TV19MY1duSGNIWHNadzRacG5NWmZXMlZZLUN2RVh4T2VMdkxvZVhXQk5XRGhxTE1RVGJUaTEwb2M?oc=5",
+   "source": "京都新聞デジタル",
    "at": "2026-12-08T19:35+09:00"
   },
   {
@@ -585,9 +592,9 @@
    ]
   },
   "japan": {
-   "level": "green",
+   "level": "yellow",
    "reasons": [
-    "大きな地震やミサイルの報道なし"
+    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か）"
    ]
   },
   "world": {
