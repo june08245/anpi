@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:30+09:00",
+ "updated": "2026-12-09T15:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -209,10 +209,10 @@
      "at": "2026-12-09T10:28+09:00"
     },
     {
-     "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOemJPY01kemtkbkd5c2FBUFpHZXVxZ2ZwZGhhYUxNYUhKSEJhVjFnalVTUy1NLXFfdGRNc3ZRZTJoRmxMQm14UFBQOVdSZWJYN1BBaDIzUWtNYVBmOFlVdVp6WlkxVWttM0J1M1M2LVVtVlBYSVFFNzQtdUNraFQ1dE9B?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-09T10:09+09:00"
+     "title": "「こんなゴミいらない」前線のロシア軍に北朝鮮への不満…摩擦のタネは尽きない(金賢)へのコメント",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV3h1MUI5WnBIMW1HY0dUSG15LV9nbUFRM2JZX1ZHOEhwZWZHQjNSTi1FdUt6U2NpMWNhLVNiMC1TWlU3VEFxM0d2Ump5UzNtQjhlaW1fT01leEg0RlJEZU03NUh5SlFBWHVhaEhBZHN4MTNlcFVDZzJBUDdyRHhScC1yUFBDU3cyazVacjJn?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-09T10:01+09:00"
     }
    ]
   },
@@ -340,15 +340,32 @@
   }
  ],
  "outage": [],
- "japan": [
-  {
-   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOemJPY01kemtkbkd5c2FBUFpHZXVxZ2ZwZGhhYUxNYUhKSEJhVjFnalVTUy1NLXFfdGRNc3ZRZTJoRmxMQm14UFBQOVdSZWJYN1BBaDIzUWtNYVBmOFlVdVp6WlkxVWttM0J1M1M2LVVtVlBYSVFFNzQtdUNraFQ1dE9B?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-09T10:09+09:00"
-  }
- ],
+ "japan": [],
  "cyber": [
+  {
+   "title": "JALやANAなど5社でシステム不具合 羽田空港などで欠航便も",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdWtmclF3WS1QaXRyVTBZR0VOd1hCVDlIZzJvT0NzVThLYnowTlV0VjhkVHMwVmJPQmgxTmVoMG90OVEyV1NyWk9kaWxISnp0Nkc2MjY1RE1hYk04NU11N2pfVW9EQl83MXozbXFKSk9mTnJ1eWpRZUlQSHNNUDRURjdUbzBKRDl2OWc?oc=5",
+   "source": "朝日新聞",
+   "at": "2026-12-09T15:34+09:00"
+  },
+  {
+   "title": "日航と全日空、国内空港で運航遅延＝羽田などでシステム不具合",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfelJkTHpxOGNYaVhxMklZZkYtVlVwSGNZTFhRS1QwbWswb2o2ejJvUEZ6TjhYVTQzNzNmbVNMVnhjRVpUTEROZ1prYTFKSkFPUlFOaA?oc=5",
+   "source": "時事通信ニュース",
+   "at": "2026-12-09T15:34+09:00"
+  },
+  {
+   "title": "【速報】羽田空港など複数の空港でシステム障害 JAL・ANAいずれも\"欠航が出る可能性\"（TBS NEWS DIG Powered by JNN）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzSnZocWFwdWNuRkxSR1BIeGZnMEgzV1FOOVlCeGE5bmdMeWJaTnJmSVoxWk5JQjZMQjBBS2U0RTlVZGI3NXYxQm85MEp6U29xcGhYT3RDX3pTOVNCS1BVVlJCdHFPZnNtbTc5NUNKbW51QjNTTC11cHkzcURUOWs?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-09T15:31+09:00"
+  },
+  {
+   "title": "JALでシステム障害、羽田・新千歳・那覇など複数空港で搭乗手続きに遅れ 原因と復旧の状況、遅延・欠航時の対応は",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5c2F1MjJ2RkQ1THlxdVQ5ZlFEWlg3aks0Vm8wdUNZSFA3cTU3Tkk5ZXVSanFYNzlwR2tENkpLQzM5R1BKRDRUS0tLRDljQk5LZjNzS3RXY0NxT014WWhjMHNxdGQ4aWR4OGQ5dllZMHR3MVpnQlE?oc=5",
+   "source": "mediadogs.jp",
+   "at": "2026-12-09T15:26+09:00"
+  },
   {
    "title": "マイクロソフト「Outlook.com」で障害 メール送信できず",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QaGphUjJaVkxtMndNd3JkZnFWaGk3YTM1UE5HT1lhNERxNFJCd3ZtVjVlMjd0OHVqRXJrSUpORzNiMWZlVWJSd2k4WjM5MjZrb2ptNS1DenhhbHVrYTQ1LWR2OFo?oc=5",
@@ -362,9 +379,9 @@
    "at": "2026-12-09T15:23+09:00"
   },
   {
-   "title": "JAL、ANA鹿児島含む国内の一部空港でシステム障害…運航に遅れ 復旧のめど立たず",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQT0l6dTFNN3MxUVp3ZmRRUElobzQ1cWlYZ3M3Vm01VTl1aGlfWjBzdFdHZ3hJYXhUb1phVjNuWDJ2VXFoMnVYdm5vajVsejh3NnJaVFZFX3pySlA5cGtwQTRqN0FndU0?oc=5",
-   "source": "TBS NEWS DIG",
+   "title": "JAL、ANA鹿児島含む国内の一部空港でシステム障害…運航に遅れ　復旧のめど立たず",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FSC1pQTJaNV81VjVNenVaVEVWNlpZeHlJaEJIejRvSjA3cFZGSEIyczdsUTh5WGRudV9ydVE2RUxuZUxDbzY4SFQ5NkdXMVFsSWtFMTY0ZkpDOTB1VzFYX2xFcm5PNWpIcU5DU1ZoTdIBdEFVX3lxTFBnZk15d01wUVhRSkRhN3VTSjNSYUpCdmlSdWhwM0IyUWxXRURVZVluM251amFWa0h2d3NqT1hiYmgwUGs4YzdiMHd5NnJOQU9CWFNKdjdtM1lXRDNERWdvXzJXZXpRX25RS3lFUmJ4WTFleGVQ?oc=5",
+   "source": "ｄメニューニュース",
    "at": "2026-12-09T15:23+09:00"
   },
   {
@@ -414,30 +431,6 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fTUVKa0R0WkZuSy1BVWlsQTItTm5ONFlhWWtTLWFZZXNqT3dXNFpiMDdfZTUtTGRuV3pEeHUxTDlRWlpiNzhBbTNHNnZrVmh3akRCVTRBQzNkWnJ5czln?oc=5",
    "source": "NHKニュース",
    "at": "2026-12-09T14:47+09:00"
-  },
-  {
-   "title": "日本航空、複数空港で搭乗券の読み取りできず…システム障害発生・復旧めど立たず遅延など影響見込み",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81NXZ5X3JfbEJibkxCTUpsandKMHAtVkVUazladlc1cWRWVHFvYjJyRzRsdURQb3hPbDBHSFlDcGcwYTUwOHdWOU5TVzM4MEYzMzJvYndMRGFtcW94NjN4TkNWNUZCLTdyNmpWLW5vZ0w2VTRYTEdvc3dJMHJzTFU?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-09T14:46+09:00"
-  },
-  {
-   "title": "JALとANAで空港システム不具合 羽田など保安検査場で遅れ (2026年12月9日掲載)",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ETW5sTkY0a184U1ZQbHRuR0U2UnpmZzl5ZzVYTF92ZHZPYy1BVVhXakh4S1lsbzdDTjVlSnRGSDlNZVI0VHhZRFhSWjUwWDJnTUcxb1pIaUJDQnFSWkE?oc=5",
-   "source": "ライブドアニュース",
-   "at": "2026-12-09T14:36+09:00"
-  },
-  {
-   "title": "【速報】羽田空港など複数の空港でシステム障害 JALは搭乗手続きなど一部できず ANAも不具合発生で状況調査中",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9qQzlIN0JmOFN5NndsQXpNZkctVkFyRWotVGRmZEg5ZV9EeGJLcmhvSGc2QUtRc3N2Yk5uaU5sZnR2NE5iUkVocVBzSnB6eDJGbDhqUEpNcw?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-09T14:24+09:00"
-  },
-  {
-   "title": "JALグループやANAグループの国内線でシステム障害 多数の出発便に遅れ このあと欠航便が生じる可能性",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96cWhpVTZ2NmVnUHYwRndUZ2VsSHlzRXdaZ2ZzR3Iwa3g4cmNRTEJoMmtxa1BrcUhMXzJ5b08zLUxaVG9DQTgxNVJiM0NkZWFVMl8wZlVsVmhqUEJBX1JQWEtqT1hIblpZZzUyN0VwUE0?oc=5",
-   "source": "https://newsdigest.j",
-   "at": "2026-12-09T14:04+09:00"
   }
  ],
  "tokyo": [],
@@ -570,10 +563,10 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOemJPY01kemtkbkd5c2FBUFpHZXVxZ2ZwZGhhYUxNYUhKSEJhVjFnalVTUy1NLXFfdGRNc3ZRZTJoRmxMQm14UFBQOVdSZWJYN1BBaDIzUWtNYVBmOFlVdVp6WlkxVWttM0J1M1M2LVVtVlBYSVFFNzQtdUNraFQ1dE9B?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-09T10:09+09:00",
+   "title": "「こんなゴミいらない」前線のロシア軍に北朝鮮への不満…摩擦のタネは尽きない(金賢)へのコメント",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV3h1MUI5WnBIMW1HY0dUSG15LV9nbUFRM2JZX1ZHOEhwZWZHQjNSTi1FdUt6U2NpMWNhLVNiMC1TWlU3VEFxM0d2Ump5UzNtQjhlaW1fT01leEg0RlJEZU03NUh5SlFBWHVhaEhBZHN4MTNlcFVDZzJBUDdyRHhScC1yUFBDU3cyazVacjJn?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-09T10:01+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -592,9 +585,9 @@
    ]
   },
   "japan": {
-   "level": "yellow",
+   "level": "green",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か）"
+    "大きな地震やミサイルの報道なし"
    ]
   },
   "world": {
@@ -602,7 +595,6 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」「空爆」3件",
     "中国・台湾：「侵攻」1件",
-    "北朝鮮：「ミサイル」1件",
     "ロシア：「攻撃」2件",
     "欧州・NATO：「攻撃」2件"
    ],
@@ -620,10 +612,10 @@
      "at": "2026-12-09T06:13+09:00"
     },
     {
-     "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOemJPY01kemtkbkd5c2FBUFpHZXVxZ2ZwZGhhYUxNYUhKSEJhVjFnalVTUy1NLXFfdGRNc3ZRZTJoRmxMQm14UFBQOVdSZWJYN1BBaDIzUWtNYVBmOFlVdVp6WlkxVWttM0J1M1M2LVVtVlBYSVFFNzQtdUNraFQ1dE9B?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-09T10:09+09:00"
+     "title": "ロシアのエネルギー施設攻撃でウクライナ2都市が全域停電 数十万人に影響、冬の電力供給に懸念",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01TkdmV0FsdGl6TVg2UVBRSUtDYTNYU1J3V1NuT0o3VHNRbUFTeE1yanB1dEVJNEhLcFlWQnBpT3FPNE5SbE94aGI0QnVEcWl3ZU5QbDBGUnlWcnJuRHYwVmQ0QWpzdw?oc=5",
+     "source": "NOVAIST",
+     "at": "2026-12-09T14:18+09:00"
     }
    ]
   }
