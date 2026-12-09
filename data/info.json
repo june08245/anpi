@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:15+09:00",
+ "updated": "2026-12-09T15:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -209,10 +209,10 @@
      "at": "2026-12-09T10:28+09:00"
     },
     {
-     "title": "「こんなゴミいらない」前線のロシア軍に北朝鮮への不満…摩擦のタネは尽きない(金賢)へのコメント",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV3h1MUI5WnBIMW1HY0dUSG15LV9nbUFRM2JZX1ZHOEhwZWZHQjNSTi1FdUt6U2NpMWNhLVNiMC1TWlU3VEFxM0d2Ump5UzNtQjhlaW1fT01leEg0RlJEZU03NUh5SlFBWHVhaEhBZHN4MTNlcFVDZzJBUDdyRHhScC1yUFBDU3cyazVacjJn?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-09T10:01+09:00"
+     "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOemJPY01kemtkbkd5c2FBUFpHZXVxZ2ZwZGhhYUxNYUhKSEJhVjFnalVTUy1NLXFfdGRNc3ZRZTJoRmxMQm14UFBQOVdSZWJYN1BBaDIzUWtNYVBmOFlVdVp6WlkxVWttM0J1M1M2LVVtVlBYSVFFNzQtdUNraFQ1dE9B?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-09T10:09+09:00"
     }
    ]
   },
@@ -350,6 +350,30 @@
  ],
  "cyber": [
   {
+   "title": "マイクロソフト「Outlook.com」で障害 メール送信できず",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QaGphUjJaVkxtMndNd3JkZnFWaGk3YTM1UE5HT1lhNERxNFJCd3ZtVjVlMjd0OHVqRXJrSUpORzNiMWZlVWJSd2k4WjM5MjZrb2ptNS1DenhhbHVrYTQ1LWR2OFo?oc=5",
+   "source": "ASCII.jp",
+   "at": "2026-12-09T15:25+09:00"
+  },
+  {
+   "title": "日本航空がシステム不具合で伊丹発１１便が欠航 搭乗手続きを手動に切り替え対応も全国の空港で欠航や遅れ相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaWE5KNTlZZXpuczJfaXN6YTdOOEVsUWJSYnRlS0RWUnVhdW11VjNvaUo5U201Q0ZKc1BZWlkyay1wWEd3TEcwTTZrdFgyVnRYb0dRT1pZMzRlSVRLZk5MWnFzZTRZNzduV2RnMVF4VC1CbTdQRHdHQW5EVTNqb1U?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-09T15:23+09:00"
+  },
+  {
+   "title": "JAL、ANA鹿児島含む国内の一部空港でシステム障害…運航に遅れ 復旧のめど立たず",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQT0l6dTFNN3MxUVp3ZmRRUElobzQ1cWlYZ3M3Vm01VTl1aGlfWjBzdFdHZ3hJYXhUb1phVjNuWDJ2VXFoMnVYdm5vajVsejh3NnJaVFZFX3pySlA5cGtwQTRqN0FndU0?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-09T15:23+09:00"
+  },
+  {
+   "title": "JAL国内線でシステム障害、搭乗一時中断 ANAも不具合",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qVDNKNzBFbGFydVVBT1JmTlk2ZlM1a29Dd0JlWjd3WFZhRjNpckVkYW9raGVVLXZvMHdnS2w0dl9Sa3ZOd3JhR1B5VUEtRmRRdFlHbXpB?oc=5",
+   "source": "Aviation Wire",
+   "at": "2026-12-09T15:22+09:00"
+  },
+  {
    "title": "JAL・ANAの国内線で搭乗システム障害、出発遅延が相次ぐ 複数空港で手作業による対応",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJM212RVpIMDhMSjBFR25Mam5haHBCcGRvOEdKTmpTbWNrZG5rUnA4RHBhUGpFSVNTUE5HYXYzZk4yWjRENmFVVk1sb3ZmcDQzNTBLbnRxYkZta2lWVE9sVG84Tlg?oc=5",
    "source": "NOVAIST",
@@ -360,6 +384,12 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mdXpzM2ZVdFNQaEVXTk00Y1AwOXJDRm9RWUpaWEVvV1AtanpJUk85Y0R1eUxSeUhVSXczdXlBem45ZkluMkQzbG5rSXExSmxOSDdQRlFsbXBuVU9RZi1TMTJZa3RnMkNlOUNnbNIBckFVX3lxTE9XeGgwRmc2MkV2R3R0QmFvZE5qMUw0c0VucHN5ejM4SDRBZUdReExvQVZ3RC1rN0EtTk92OUFPTDN5Y2UzMUlQRWJHRXR4ME1kdXNUYVdNUnlRcVBlTTVIUjJxQzlGTjZrdWFHRVJEeUdhdw?oc=5",
    "source": "Infoseek",
    "at": "2026-12-09T15:01+09:00"
+  },
+  {
+   "title": "日本航空でシステム不具合 複数空港で遅延や欠航の恐れ | スマートニュース",
+   "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQUU56dEdSVkI5N05SRUN3V19fdDB0WGtIN3hodzNqOExwQ2lqeU5DTEQyMGFUcUo1VjBrWVVoaXRsaGJoeU1UMzVCUnFvQ2Z6MlJrbkhuYUxHWmpBUFEzRDRNZWhlVTJwRVdfTlVsemsxMkhfUmlsX3NVdV9SdnV0YXk3Rzd2RWRqbkRBZG42UjN3aE1jVTk5WVdDR014R05aTWZWWWw5WEdKUkwwWFg2ZlNXMUFrclhXTlZLOUlCbGVIenUwQ0dCZ253ZjJRRkR2SGFzTkhNTFZKOXpqN0F6bEVoTlRseUhBYi1PTzFYVGk4YVRXeFM0M0NsY1g5M0NFR3V2YVFxMGxTZm9pYUwwdlZfQm43bjZqaTJvZUhiX2lVLTlTSmRRb1F1RlNrdXJtUFNVbjJobWdLcGlUVHZMQTlwN3ZhaEFmV1B3UDdyTzhWS08yd204SV9YTDRmWm1vWV9jVjNVbjJMMzJUbndsX0hBUjlzSDhfSDNLMWhIZmtjM3VYVW1KSW9xdkpwQ1VJSW1JbWZBZ2NoOFk?oc=5",
+   "source": "SmartNews",
+   "at": "2026-12-09T14:57+09:00"
   },
   {
    "title": "KB5135566をインストールできない・失敗する不具合。一部PCで0x800f0993や0x800f0989などのエラーが発生",
@@ -398,12 +428,6 @@
    "at": "2026-12-09T14:36+09:00"
   },
   {
-   "title": "JALやANAなど5社でシステム不具合 羽田空港などで便に遅れも（朝日新聞）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DNXlUNlBhTUY4ZjI4OG5hdEFkd0xncW41M2o3ZXdmVmZNZTgtbzNYcUxrRzgtcjlmc2hCdkFBMGMtSEc2WFJxbVMydHl5T2owZTI5S1pEWWtsdmUxS29kQmhWSEI0c2F3dWt4MWNfQk1BSU1VNHlaV0NPTW9VTXc?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-09T14:33+09:00"
-  },
-  {
    "title": "【速報】羽田空港など複数の空港でシステム障害 JALは搭乗手続きなど一部できず ANAも不具合発生で状況調査中",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9qQzlIN0JmOFN5NndsQXpNZkctVkFyRWotVGRmZEg5ZV9EeGJLcmhvSGc2QUtRc3N2Yk5uaU5sZnR2NE5iUkVocVBzSnB6eDJGbDhqUEpNcw?oc=5",
    "source": "TBS NEWS DIG",
@@ -414,30 +438,6 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96cWhpVTZ2NmVnUHYwRndUZ2VsSHlzRXdaZ2ZzR3Iwa3g4cmNRTEJoMmtxa1BrcUhMXzJ5b08zLUxaVG9DQTgxNVJiM0NkZWFVMl8wZlVsVmhqUEJBX1JQWEtqT1hIblpZZzUyN0VwUE0?oc=5",
    "source": "https://newsdigest.j",
    "at": "2026-12-09T14:04+09:00"
-  },
-  {
-   "title": "【速報】ANA国内線 システム障害の影響で出発遅延便が複数発生",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xSnpJNUhlZ0FTWi1wRVllaHRYa0xRS1pLTElDNFczSkhZclh2TnFIVTZRLXMzWUZTSXRBeVRfb2ZMZWRSYnRvVmllVHFiY1JMbGhEbGdjNy0tUGhYMFo1WG54T203X0hQVnFXczBySXk?oc=5",
-   "source": "newsdigest.jp",
-   "at": "2026-12-09T13:34+09:00"
-  },
-  {
-   "title": "【速報】JAL国内線でシステム障害か 保安検査場や搭乗口の改札機で読み取りエラーの情報",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fNGNON20zc1pYUm11VllWZy1qRDlIOE5nOUFxTmJtTHUzZWkxVVJ6cDdYMjZyT1JPTWJpR0FJMFJXNnU4YWRBSFhCc2JkRlJEcnI1X0lEdmxSOVZZRDJ0YTNDNEh1UmNiaThCM0ljY0Y?oc=5",
-   "source": "https://newsdigest.j",
-   "at": "2026-12-09T13:28+09:00"
-  },
-  {
-   "title": "日刊スポーツに不正アクセスか システム障害で番組表作成や新聞発行に影響",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORm5SQVNCRGg5MDhScG1xOUg1eUIzdFhFcWpyZGphSFFtcEFCTXFrTk5oODI5OXlvRXdFSC1GbVp6RThZMldGRDJxMjY0Y1NGbWtNX2dTTUZFRzhURkpDZTRjTjZUQjM4X2JRMzIzeEhTMmZHb3VWaEFvNXVzelpEYWNjdEZTX2ZKc2RmREpWZlBELWFPUzhRRTAzSklTNmNJNHFjNTkwY21mOVNmVURNakd2aXpFQndxRjdhN0V4RGNDTWVEVE5aS1Z2STM3bEZYQUQ2Vy1aX2hBcExuTWNrNjJJN0xQZw?oc=5",
-   "source": "ABEMA",
-   "at": "2026-12-09T13:18+09:00"
-  },
-  {
-   "title": "献血の受け付け一時停止 日本赤十字社でシステム障害 更新による不具合が原因",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6VTZxVno0aDlBU1paTV9MVURVa3VCSE5aSGVLLXdjQzlTT21FUzlIT0RmaVNjNlNoNFgzV3VnZ2V1QVJfSmVCMU9jdGNFZzBTaktkYzhoV2hLU3RxLUM5TzkzWjkyZWR3QWo2aDB1NDBmUQ?oc=5",
-   "source": "テレ朝NEWS",
-   "at": "2026-12-09T13:03+09:00"
   }
  ],
  "tokyo": [],
@@ -570,10 +570,10 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "「こんなゴミいらない」前線のロシア軍に北朝鮮への不満…摩擦のタネは尽きない(金賢)へのコメント",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV3h1MUI5WnBIMW1HY0dUSG15LV9nbUFRM2JZX1ZHOEhwZWZHQjNSTi1FdUt6U2NpMWNhLVNiMC1TWlU3VEFxM0d2Ump5UzNtQjhlaW1fT01leEg0RlJEZU03NUh5SlFBWHVhaEhBZHN4MTNlcFVDZzJBUDdyRHhScC1yUFBDU3cyazVacjJn?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-09T10:01+09:00",
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOemJPY01kemtkbkd5c2FBUFpHZXVxZ2ZwZGhhYUxNYUhKSEJhVjFnalVTUy1NLXFfdGRNc3ZRZTJoRmxMQm14UFBQOVdSZWJYN1BBaDIzUWtNYVBmOFlVdVp6WlkxVWttM0J1M1M2LVVtVlBYSVFFNzQtdUNraFQ1dE9B?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-09T10:09+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -602,6 +602,7 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」「空爆」3件",
     "中国・台湾：「侵攻」1件",
+    "北朝鮮：「ミサイル」1件",
     "ロシア：「攻撃」2件",
     "欧州・NATO：「攻撃」2件"
    ],
@@ -619,10 +620,10 @@
      "at": "2026-12-09T06:13+09:00"
     },
     {
-     "title": "ロシアのエネルギー施設攻撃でウクライナ2都市が全域停電 数十万人に影響、冬の電力供給に懸念",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01TkdmV0FsdGl6TVg2UVBRSUtDYTNYU1J3V1NuT0o3VHNRbUFTeE1yanB1dEVJNEhLcFlWQnBpT3FPNE5SbE94aGI0QnVEcWl3ZU5QbDBGUnlWcnJuRHYwVmQ0QWpzdw?oc=5",
-     "source": "NOVAIST",
-     "at": "2026-12-09T14:18+09:00"
+     "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOemJPY01kemtkbkd5c2FBUFpHZXVxZ2ZwZGhhYUxNYUhKSEJhVjFnalVTUy1NLXFfdGRNc3ZRZTJoRmxMQm14UFBQOVdSZWJYN1BBaDIzUWtNYVBmOFlVdVp6WlkxVWttM0J1M1M2LVVtVlBYSVFFNzQtdUNraFQ1dE9B?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-09T10:09+09:00"
     }
    ]
   }
