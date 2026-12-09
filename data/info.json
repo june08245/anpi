@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:00+09:00",
+ "updated": "2026-12-09T12:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -95,6 +95,12 @@
    "label": "イラン・アメリカ",
    "items": [
     {
+     "title": "米インド太平洋軍司令官「イラン戦争に兵力1万9000人投入…即応態勢の一部を消耗」（1）",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZzNhdnZIUndYZ1E1V2w2c3lKenBmdWJNeWhuaVJhdGJhcUNkcVBwUk91Q3R1WGxoWWk5TjItVUVZZENpTktCMjB2aDJZTXF6RkhQcmVYX04zTUJEd3prZkxIYVUweThCTFBleldVWXNrc09mcnNQZWRIUHNSY1ZrQzlDeXZPUkHSAYwBQVVfeXFMUG1IMW9YQ0dQbDVoVGVhSWZoVTRZVUVMN0NOc0N2UTRDMnZiRDhRdTA2OWFXTFY0TDUxUzhheVY3TEdDTGFSVzB4X2o1RG9WN3VlU18zaWZONGxlLTNucnpVT2RrMlFUN0tuX3BXSlM3Zkw3STdOXzBfeGNwSnNRYk4zbzRoUmNhUlpWYUQ?oc=5",
+     "source": "ｄメニューニュース",
+     "at": "2026-12-09T11:58+09:00"
+    },
+    {
      "title": "米下院共和党、12日午前の政府閉鎖回避へつなぎ予算案公表－イラン攻撃制限せず",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAydHFkLUJZRk5tNHRwRTBYeXVRdHF0UVVmZ0k4TFVLSy1rYTBGQnVLa1RFbHppMER2bFg3SEJxdGMxV3JQOHBma2FqY0p3RmJhaTNsWDEyVk5DUDYzb0M2blhQc3dYT3VMSHNkNzV2QjRyYkpT?oc=5",
      "source": "TBS NEWS DIG",
@@ -123,12 +129,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aTWlSYmtvYlB5LU9vQUNSOVhFX0lsV2ZPbjRoMGZBU1VKTHF5bXByRklFOWNKM2Q3TUxxWmxneVZPUm4zakFvWjhZWHVlZHRnaGlOQjl6eUwzWlRuSEZBSXYza0tlOE4yWGxOeTV1c05GNWdfM1dodS1YZU5PbzA?oc=5",
      "source": "Reuters",
      "at": "2026-12-09T07:22+09:00"
-    },
-    {
-     "title": "米とイラン、覚書締結後初協議へ 米軍は「ホルムズ再封鎖」を否定",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZGRoMU50bS1MdU5UNjJMZFpnTGk0RVEzRC1xU0xnd1ZuUFpJeFZiUlZkYno1cmhYZTk1SnpEZkRFY1ZBX3plV1A5TjhmU0VQRzhOYlI3dmg1Q3BFQ01fUEhLOEl2SVhZSllmbmI4MzZUNG5EeEU0VTAxRVp6cW50NTNxQQ?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-09T06:37+09:00"
     }
    ]
   },
@@ -177,7 +177,44 @@
   {
    "key": "nk",
    "label": "北朝鮮",
-   "items": []
+   "items": [
+    {
+     "title": "「烏合の衆だった北朝鮮軍、2年でドローン戦の精鋭に…韓国軍も学ぶべき」（朝鮮日報日本語版）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MZkNMUUdQSDhsZEY1STFDV0xpTTY3Zlh5anpuN3lTZFh5VHlnWmJLRURZS2xldU9iTXRwdmlMejMwcDM0VEpWYWE5c05PN2NTV21FNHdINzRtRjdIZXpTNWdWLXFrc1Q5eWotdXk1WUxTbGxRaTg0TnJGSWJTV2s?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-09T11:39+09:00"
+    },
+    {
+     "title": "ローガン・ローリー氏が語るウクライナ戦争による北朝鮮軍の再編",
+     "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNaVlzek5ULUItbThtVElweGJoYWE4R1FQUVpmSENLb0I2UEZzaHl0RG5sSWV2dG4xWExxN1Y0V243UEZ4OGtmTTVoSGx3OWxWVFBjbmwtWDExTENIZWxEcWZEUjNCeUM5WkoyLWZLeHhsNlhGU25vMml0YWVuSTFjQktfRHFsVnJKb1FwQk5ZbW15N3Z5a1ZsTVFQb3pZLWNtdGxSaHkwNjg2N0E1WFltdVNkeDVlbW9zOTN5NmtUYnRxOENVZXhuSUZBVzVKRTN0OXNfR0lkT1lvNXcxMUpsOHVZOHpad3Y5S01HbnMtNkdSWWp5cjVqQmhXaDQzYnV3RUU1YkdsMnVZa0hBS2dXb0phVnA0Tkhqd0hoRG9zdi1HMndnUVJMTk9hQlgzeHIxXzl0WURJVklUOFh2dlZpb3VORjkyZFJLUG5SUzJWa2lEZzQ?oc=5",
+     "source": "NK News",
+     "at": "2026-12-09T10:34+09:00"
+    },
+    {
+     "title": "北朝鮮の金与正氏、スイスの平壌外交事務所の撤収を示唆…少年野営所への制裁に反発",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OUllQWFVrbUlUeWc0eUpyNUR4UkFOeUVUbnRZOEpzbk1RZWVSMU1BeVBQWVY0THFwQkk0SEpBSVo0QnI4S3hTZm1kQnhTeVFsTEJvQ9IBVEFVX3lxTFBKQWlWRlhNYnpPa3pJdDNPRHZTUDNhR1RJNW1wQVdLLWNRY2pEWXhhMi1ocmpVYjZvbUk3SUtSV1NkODQ4TENYbEpOc2JCa1BDLWxMeQ?oc=5",
+     "source": "AFPBB News",
+     "at": "2026-12-09T10:28+09:00"
+    },
+    {
+     "title": "「こんなゴミいらない」前線のロシア軍に北朝鮮への不満…摩擦のタネは尽きない(金賢)へのコメント",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV3h1MUI5WnBIMW1HY0dUSG15LV9nbUFRM2JZX1ZHOEhwZWZHQjNSTi1FdUt6U2NpMWNhLVNiMC1TWlU3VEFxM0d2Ump5UzNtQjhlaW1fT01leEg0RlJEZU03NUh5SlFBWHVhaEhBZHN4MTNlcFVDZzJBUDdyRHhScC1yUFBDU3cyazVacjJn?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-09T10:01+09:00"
+    },
+    {
+     "title": "軍艦の建造目指す北朝鮮、クラファンで資金調達 国民にアプリで寄付促す",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pd2V6bUFPQWtReUZJZkFpZ3d4LTZ2NEM5bEIxUThlbWNacGd5SVpiOWNCS0tJd2dYeTRZeHhXVm9ROGJPcGpWS1BxdEpNLVZHX3dJ?oc=5",
+     "source": "CNN.co.jp",
+     "at": "2026-12-09T09:45+09:00"
+    },
+    {
+     "title": "【写真】ロシアから帰国した北朝鮮軍の歓迎行事に出席した金正恩国務委員長",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2TFpBR0lKMGxiNVFVbXhYUFc0VlVVeVFXMzRjV0JWNV9HQUJrdm1EVGVQdTMtN1dlLXRNdmd5bXZScTBTWERzZWwyYW5MUllsN0NpVg?oc=5",
+     "source": "中央日報",
+     "at": "2026-12-09T08:25+09:00"
+    }
+   ]
   },
   {
    "key": "russia",
@@ -196,16 +233,16 @@
      "at": "2026-12-09T10:53+09:00"
     },
     {
+     "title": "「こんなゴミいらない」前線のロシア軍に北朝鮮への不満…摩擦のタネは尽きない(金賢)へのコメント",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV3h1MUI5WnBIMW1HY0dUSG15LV9nbUFRM2JZX1ZHOEhwZWZHQjNSTi1FdUt6U2NpMWNhLVNiMC1TWlU3VEFxM0d2Ump5UzNtQjhlaW1fT01leEg0RlJEZU03NUh5SlFBWHVhaEhBZHN4MTNlcFVDZzJBUDdyRHhScC1yUFBDU3cyazVacjJn?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-09T10:01+09:00"
+    },
+    {
      "title": "ウクライナ2都市で全域停電、ロシアがエネ施設攻撃強化",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZVA0Z1NmcjlvVmVtMzlLTWE5WjN2dTdVM0R5bFZCdmNFNTRYSWJiaWFkbkFUdG5HZUVvaF9iZnVhYjQ3cXFVTFpKdWM2bXNzanJuLU5BUDJRM1FxREtGSGY1RU14QWdkUTZfNm0tVlotYjR6am55b0c2aXMzUVU5LTZmQjQ0Zw?oc=5",
      "source": "Reuters",
      "at": "2026-12-09T09:38+09:00"
-    },
-    {
-     "title": "「こんなゴミいらない」前線のロシア軍に北朝鮮への不満…摩擦のタネは尽きない(金賢)へのコメント",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEREZC1MTmxQcFlJcDlkRnBDSGVjZTRhM25LQVR1TXBfOHFiY0Y0eWhMUUxVaHFIdWQyTFJ2TEhsMTlYRmxaN1FUeW5KbkJ6UEVTVnhhb3huUlVzRXdYTHF6Qjh0S01Mcmh3NnluYTgtWlNueEl0bGFtV1dMOU1VMzYtSl9iVnlpUF9LLTFn?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-09T09:05+09:00"
     },
     {
      "title": "ロシア軍の高速無人機の残骸近くに立つ警官ら＝2日、ウクライナ・キーウ（ロイター＝共同） - 正面衝突でロシア高速無人機迎撃 ウクライナ、AI技術で初成功 - 写真・画像(1/1)",
@@ -214,10 +251,10 @@
      "at": "2026-12-09T08:12+09:00"
     },
     {
-     "title": "米軍の欧州駐留はロシアに対する重要な抑止力＝ゼレンスキー氏（ロイター）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFaWJMQktGMHM4ZmIyaXo2WHZsU3lmS2MyWGJGVVR3Z2stS1RYMWxlN1BCUWc2LVExaVgzV2FFamF1OVU5cDloTkN3SmJ1cGdPak9WOFcybVBBOWpyUkFBekJQTVdBNGRIREczSUctSVlTOVRVTkJ2aDFLeTdJenM?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-09T07:16+09:00"
+     "title": "米軍の欧州駐留はロシアに対する重要な抑止力＝ゼレンスキー氏",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcVBWUmlqY29la3llMjhwU2ljTDVBNXQwZlhaZzF1SFNCX1hJRmE5VVlmYlNUM1dISkFISHcyZkUwd2RnbEFEQ1FXMjRzUzk1T1R1Y0xNa3ZHYjhFMnBhMHdIWUI2YkxCeE1tRzBlbnRIcnBTUnRVaWZBR2R0ZFpTNEdvUVdYZw?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-09T07:12+09:00"
     }
    ]
   },
@@ -244,22 +281,22 @@
      "at": "2026-12-09T03:24+09:00"
     },
     {
+     "title": "セルビアの検察当局は、ロシアからEUへの爆発物およびFPVドローンの密輸の容疑で7人を起訴した",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMHJQN3FwQ21aUFhGaHZ4MlVxWkkxRXdDcTZnOGU0MjBWZVJPTE9UbDVzZVZIWG15ODFOUWRhRkQ5a0Mzd3hKT0JNZ3l2Vm9OQV9BZ0h5YXFvZjkxVzlIZnh1LUZBTWxVOXluTk9PWjBZbjhsV1BrMEIyN3VwYzZRRnU1b1h6ckp6QjdEa3QwcEhWZFp5YUg0aTBTRmNmejd1N0FSQnFZU3ROak9oTzVJdWFUMHlQaGs?oc=5",
+     "source": "Informat.ro",
+     "at": "2026-12-09T03:01+09:00"
+    },
+    {
+     "title": "「ウクライナの次はわれわれ」リトアニア、ドローン大量生産で現代戦猛勉強",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWlGbEFpNXR6cmg1WGdsQ2oxVUhWOUpMNS1mckg2eGx6dTNlQWxXTnZlcXJoRjBHa05XeEhZYmFlVWRZVHQ4RnVWTnlBMERibTg5NjI1emQzMGpFN3FsaVVPdFRfcTBPdHg4R1B4V1U1cFJkdkpVTjJJOWpvRUpkOUNhSkdBVGZz?oc=5",
+     "source": "조선일보",
+     "at": "2026-12-09T00:49+09:00"
+    },
+    {
      "title": "ゼレンスキー氏、ルーマニアでのロシア製ドローンによる事件と欧州の領空侵犯を受けたNATOの対応不足を批判",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUWxmVU91Vl83dXA0NjZpMmUxb1NWQm1QTl9YUTFFa2FqUzVSdDFWRUJOSWRuYlJLdDd1MVpWTUpHUE1LcG44SmpNWnY1VTZhR1VhOERuRW56ZUxFU0hRRktPaElmMGphd3JDY09oYjVaeVBReTFHUTZISWlEZ0hYVlF2cE1HcGVqSHM1WWxZaElIa1ZuLXMxWGZfWUNEUVFpQS05eTR2NXg0RWgxSmc?oc=5",
      "source": "Informat.ro",
      "at": "2026-12-08T22:59+09:00"
-    },
-    {
-     "title": "ゼレンスキー大統領が訪英、イギリスへのロシアの脅威を「厳しく」警告",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wekxtS2tQZzdIdUJDT3hIdFVNSDdDRGt5SUpIa2Jnb3VOU0JQZU5jbDdDak94cFNrZTFQQ0xNZk95VGNOTlFDYjA5eDlZZTd4T3ZELVJYVEJWeWlk?oc=5",
-     "source": "BBC",
-     "at": "2026-12-08T13:11+09:00"
-    },
-    {
-     "title": "ノルウェー防衛企業周辺でロシア語「ティンダー」急増　ハニートラップの懸念",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ITE9sdHRTWEF4cTh3bTFBSFVrWHo1OTk1aE84Z3lZSmhiMk40Y09iejJDZnN3ZlNWZUZlOHJzdVpZSnk2VFBydjh1UDFhMEw5RkZCWnAxSUduaGZ1TXcxNEJIaGVma29lTVdJSWZnZ3NWNTY5alIw0gF8QVVfeXFMUHJtemtxNEw2djNOVzVpbVBhZVYyTFAzQ2hjZDVPZHlaTmdXZmtuUnVCS0p0cThwR2Q1OHM4UzBzS3FFLUd3YzF2NlhTNUw4MlJ5ck9CUGpIYzhTelVXYl9xV2ZxUnFoRDA4OXp2RHgxNTdBTXpES0RFUThQNA?oc=5",
-     "source": "Infoseek",
-     "at": "2026-12-08T12:15+09:00"
     }
    ]
   }
@@ -306,10 +343,10 @@
  "japan": [],
  "cyber": [
   {
-   "title": "日刊スポーツに不正アクセスか テレビ・ラジオの番組表作成システムに障害 委託する新聞各紙が番組表差し替え",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yb0dtc3Nab2k2R1ROZ2F5b3NJRTV0WmhUUjJpR3U2eHczNG9GU3ZQelAwSXJEV3Nick00bFZfaUpZaGc4bE9TbWtGV29YTHBmRHRoU0RpVzN0RXlhalhRbkhyTklvaU1ESzlRcFJtMUZTMVVDeDBGX3JqQkZzbmc?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-09T11:40+09:00"
+   "title": "日本赤十字社、システム障害で献血受付を一時停止",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82VGNTN1hrWEtZWHlIa0RLWFZhVlVBX09EQmk3N2ZGSktodEhYcWt2Nk9IenQxaV9nTy1sbDluaWRpS2FIZDg5b1pIRjBYRWt1eHBIUk1HVEZjSGI4QUE?oc=5",
+   "source": "週刊アスキー",
+   "at": "2026-12-09T12:05+09:00"
   },
   {
    "title": "Appleのサービスで障害 「アプリ落とせない」「課金できない」などの声多数",
@@ -348,57 +385,71 @@
    "at": "2026-12-09T10:44+09:00"
   },
   {
+   "title": "ウールワース株が急落、サイバー攻撃で2日連続のシステム障害",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzU1BJX0pua3ZIbUExbVgtWmtkUlVXSUlHeGxHN0VLY1hwSV84Vzg0bzhkUWhXYzJlS09NMkNtV2JDVmxSVjFDTnhRaE1xcXE4WXp4SUtsd29mLTMzUy02SVFBZEpSX2tHSlU0WTJOMG1zZUV1M2Fj?oc=5",
+   "source": "Investing.com - FX",
+   "at": "2026-12-09T09:56+09:00"
+  },
+  {
+   "title": "Appleサービス障害でApp StoreやApple Musicに影響広がる",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PMVc1ZE1jcHR6b2VLakpCV2NwZXhKR3VaTzFaekY4SC1hLVI5aUFnZVhXM1NOZkUxQlUxZ1ltWVVoamVMajlERWxrNGlPclMtS2VnV0E1WQ?oc=5",
+   "source": "X",
+   "at": "2026-12-09T09:37+09:00"
+  },
+  {
    "title": "システム障害でテレビ欄変更",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84ZC1uQWJVWmxLZFBRdDR2RzJmd3ZMbVhRbmc0Mm5wR1FlYmp1aXY1YjlCdDNPOUxyd2x0VGIwVVFZMGdjYmFqZ1RhNTVqempDUjRBTWtnaTVqejBVek40Xw?oc=5",
    "source": "愛媛新聞",
    "at": "2026-12-09T09:16+09:00"
   },
   {
-   "title": "「今朝の紙面いくつかに影響が出ているようです」…日刊スポーツ「システム障害」…「ＴＨＥ ＴＩＭＥ，」安住紳一郎アナが伝える",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuVDRQWnlGMTNNUFR4T25yZE5Wck1vU3ZfakhRN2xhRktLdGVQYkdkWUtLVEd0d25xXy1Yenp5cXJWZ0Foek1KWjc1cFVWWjFhdGpnVEsxNGZrTzRDX0NMd2RB?oc=5",
-   "source": "スポーツ報知",
-   "at": "2026-12-09T07:45+09:00"
+   "title": "「故障診断機」で車に不正アクセスしエンジンかける手口、計３２台盗んだ疑いで男２人逮捕…車の一部はトクリュウ実行役が使用",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13c2c0TFJldEpDYVBvWTVWQ21tY0QzdTJyREROREQ0T0drRXB5dm5VeDJxS3YxUTJuRVJGUERSZmQxVk96TllmNDhocXVfdE0xYkRXQ2lMRHBoV25ET2NoRi02ZlJpLWtwbGlZMXRaeHhmNFk1dEhDejEzamhmVHM?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-09T12:01+09:00"
   },
   {
-   "title": "携帯基地局２カ所新設へ ２１世紀の森公園内 通信障害を改善 いわき市議会一般質問",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44MDJHNTFNejhxVHNsNDg4Vk5pYkl1THp2QlBHdGVzNXVwZE40VEM1eVh4ODF4Sk52azBUbE96ZjNVUUt4bEF4eGZwUmJUVGs?oc=5",
-   "source": "福島民報デジタル",
-   "at": "2026-12-09T05:04+09:00"
+   "title": "MBSD、サイバー攻撃を受けた際の決算・情報開示に備える「サイバー決算継続支援サービス」（クラウド Watch）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CYWhCc00taml6ZkVRSjl6SE1LdUxoaDI5SENZTDF4U1UzMkhZa3NIeUVwVmVvS3p4Y2JQNURtZ3VhSkdJRUhWUEtLWXk1ZWMxbHhia2hOUzQ4OFBUenpaa3dmdWtTMmNPMWhNbzRUVzdTX1FMeDA2ajhSekd5cEE?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-09T12:00+09:00"
   },
   {
-   "title": "米PagerDutyのCEO「AIがシステム障害に対応助言、判断は人間」",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiMFd0UkQzbnpvYmFuYVZ5VGRMTk9UVjhrQlpuR2pnWmlOLUtraG1WMFM0eHEwdnhSd184UnZMZXlwMGdaUjlVcXNzQ0VPUEcyUWdsNVFsTTNoR0tmaGRIdlNJNC02LXBuWVJqZQ?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-09T05:00+09:00"
+   "title": "看護職員の個人情報8000件が漏えいか…研修管理システムに不正アクセス（読売新聞オンライン）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GMnQ1dVFqRTA3djctSzBGMDZaY0VlMnRHRUZmRkdpUDlfX3pxV1BHdXBZOHFoY1RZbm1sQ2JqQTVIWnBGWkJRcHUtcDJra0RsNnBQSU5rS3FtdW1TamI0SmI1cnJReWFBTjBFRG4xSFZlUWZuYlFFeHlkaThkcU0?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-09T11:43+09:00"
   },
   {
-   "title": "「Microsoft 365」障害で緊急対応も詰む？ “偽情シス”の電話に警戒：システム障害の裏で忍び寄る攻撃者",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPaklxN0ttWjBxbG9LN2VpUmhTZDZhWnFqazZIWEl2bkxvVkV5M1pGNTQ5QWVKSVU0eFF5a3puc3dlMjRmZUU2dk1SOTEtWG1HbVFyYzdVUklsWUI3NUJWYVhvaHNMaGRoN0tQb0FmNUU?oc=5",
-   "source": "TechTargetジャパン",
-   "at": "2026-12-09T05:00+09:00"
+   "title": "新聞テレビ番組表が緊急体裁＝日刊スポーツに不正アクセスか",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wQi1KdXNkLWJoWDFTbGxqNm5IU2JROVk5enNCSEY2NE1OZHUwb0tvc3Nrd3k2cXM0aFdWY1Jxb2Rmdk94MU13cUV6VXRhRHQxalQ1NU1wM1dlR0xrVVM5RS0ydHlWZVNPaU9EM2xCNDRnSTM3dHJKQ3R30gF_QVVfeXFMUDl5blh1ekhIZjZKdXUxeXZpaXhZUjV4emZmVjNvbExnT0tpX1FPNnBsd0ZSOW5DdlRQLWRiNzhWWktMR0R3Z21CdTVQMGt4dk9aVS1EMF9JQ3p0TTFHVENCYm9vWTduSnlkY3czZV9jQkZHWERjMGkyc2dZbXF4NA?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-09T11:39+09:00"
   },
   {
-   "title": "日刊スポーツ システム障害 ランサムウェアか 他紙テレビ欄に影響",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hakc0dWwyUU1KSFBhR1RFOGMtbmtwZjhOeWxRWWxHaWNKYnRIakF4RHdUZW45M3pxMzFPSm9BdkdYclYwY19WVDROekY1N2cyTURWcDlXT3g0OEc1U2RzYUxBUQ?oc=5",
-   "source": "読売新聞",
-   "at": "2026-12-09T05:00+09:00"
-  },
-  {
-   "title": "【ほの暮しの庭】アップデート・不具合情報まとめ",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yQlMzZVdsUk1zaFNIbGxySVRMVEpKMjk5VVRoaVdFR3VQS0J0ODZfVjhtOGt5dVp4Z3FMZ1ZkSHNzbzhNcldRbjZnMzh5b0V2MGc?oc=5",
-   "source": "AppMedia",
-   "at": "2026-12-09T02:09+09:00"
-  },
-  {
-   "title": "大手401(k)プロバイダーのシステム障害、約1週間が経過も復旧時期は未定",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRak1pbTktYmxIS1FUWlhVNXY3T0NJbjdZbE51S0UxV1AyemZUb0tmMWphYVdSYmx0VWNzMXdmMjljRXNUc2c2clV1Yko5aV9tcl96QzNqb21nUVZJNVVXTHN0ajFiMG9RMmhnY0hRVHE?oc=5",
-   "source": "Investing.com - FX",
-   "at": "2026-12-09T00:31+09:00"
+   "title": "コンタクトレンズの「アイシティ」にサイバー攻撃、マイページや「ほしいとき便」、処方オンライン登録などを停止 個人情報への影響を調査|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZnVHQXdEWHNmWXZ0VzNSTFBnWUpYME9vdEN4TUNnWUwtX3BQZnNXcFJDTEkwcTJKRFFkTW9zR1l2OW5kamtCRnJEdGFyRW91cl9VQVJRZVRWZDhsMGpDWlZhbzM0Wmk3QVBaS01MZEJ0dzlxTndBUjBZeS1jMDVFckVPaC1mR1d6bnBaY1pIS1VvU2ZEY0RMNjBvQS1yWTNPd2xrS2xNUDdJaTJ3dWc?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-09T11:16+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "米インド太平洋軍司令官「イラン戦争に兵力1万9000人投入…即応態勢の一部を消耗」（1）",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZzNhdnZIUndYZ1E1V2w2c3lKenBmdWJNeWhuaVJhdGJhcUNkcVBwUk91Q3R1WGxoWWk5TjItVUVZZENpTktCMjB2aDJZTXF6RkhQcmVYX04zTUJEd3prZkxIYVUweThCTFBleldVWXNrc09mcnNQZWRIUHNSY1ZrQzlDeXZPUkHSAYwBQVVfeXFMUG1IMW9YQ0dQbDVoVGVhSWZoVTRZVUVMN0NOc0N2UTRDMnZiRDhRdTA2OWFXTFY0TDUxUzhheVY3TEdDTGFSVzB4X2o1RG9WN3VlU18zaWZONGxlLTNucnpVT2RrMlFUN0tuX3BXSlM3Zkw3STdOXzBfeGNwSnNRYk4zbzRoUmNhUlpWYUQ?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-09T11:58+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "「烏合の衆だった北朝鮮軍、2年でドローン戦の精鋭に…韓国軍も学ぶべき」（朝鮮日報日本語版）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MZkNMUUdQSDhsZEY1STFDV0xpTTY3Zlh5anpuN3lTZFh5VHlnWmJLRURZS2xldU9iTXRwdmlMejMwcDM0VEpWYWE5c05PN2NTV21FNHdINzRtRjdIZXpTNWdWLXFrc1Q5eWotdXk1WUxTbGxRaTg0TnJGSWJTV2s?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-09T11:39+09:00",
+   "topic": "北朝鮮"
+  },
   {
    "title": "欧州NATOの防空、ロシアの大規模攻撃に耐えられるのは「最長1週間」―エストニア国防相が警告",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sTzZjMllud25POW5mU1MzT2htMjFPemxsb2FOYy1lR1ZFTlpiTlZTcDl6Z2MyYUZpQ3QtQkxXMlVXc0MwSlBQbXlRQXZjTXlNaDMyLWJGaktkdEs0alk2R1pTZ9IBaEFVX3lxTFBBTnhoeDk5N2xra2x2TDJBSVpKUFBvMXlyMkRYcjVnZllhc0locEVHN1Jib1owQzRPcFBFMEJqR1o1cXNiTjAtR1dZUjcyMVowMThNbkJueFlUSzZWdDNmT0lNTGpURTV3?oc=5",
@@ -421,11 +472,39 @@
    "topic": "イラン・アメリカ"
   },
   {
+   "title": "ローガン・ローリー氏が語るウクライナ戦争による北朝鮮軍の再編",
+   "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNaVlzek5ULUItbThtVElweGJoYWE4R1FQUVpmSENLb0I2UEZzaHl0RG5sSWV2dG4xWExxN1Y0V243UEZ4OGtmTTVoSGx3OWxWVFBjbmwtWDExTENIZWxEcWZEUjNCeUM5WkoyLWZLeHhsNlhGU25vMml0YWVuSTFjQktfRHFsVnJKb1FwQk5ZbW15N3Z5a1ZsTVFQb3pZLWNtdGxSaHkwNjg2N0E1WFltdVNkeDVlbW9zOTN5NmtUYnRxOENVZXhuSUZBVzVKRTN0OXNfR0lkT1lvNXcxMUpsOHVZOHpad3Y5S01HbnMtNkdSWWp5cjVqQmhXaDQzYnV3RUU1YkdsMnVZa0hBS2dXb0phVnA0Tkhqd0hoRG9zdi1HMndnUVJMTk9hQlgzeHIxXzl0WURJVklUOFh2dlZpb3VORjkyZFJLUG5SUzJWa2lEZzQ?oc=5",
+   "source": "NK News",
+   "at": "2026-12-09T10:34+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "北朝鮮の金与正氏、スイスの平壌外交事務所の撤収を示唆…少年野営所への制裁に反発",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OUllQWFVrbUlUeWc0eUpyNUR4UkFOeUVUbnRZOEpzbk1RZWVSMU1BeVBQWVY0THFwQkk0SEpBSVo0QnI4S3hTZm1kQnhTeVFsTEJvQ9IBVEFVX3lxTFBKQWlWRlhNYnpPa3pJdDNPRHZTUDNhR1RJNW1wQVdLLWNRY2pEWXhhMi1ocmpVYjZvbUk3SUtSV1NkODQ4TENYbEpOc2JCa1BDLWxMeQ?oc=5",
+   "source": "AFPBB News",
+   "at": "2026-12-09T10:28+09:00",
+   "topic": "北朝鮮"
+  },
+  {
    "title": "【舞台裏】中国資金約8億円で台湾の国会に浸透工作か 元女優の国会議員を巡る疑惑、 胡錦濤氏との秘密会談も",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5oZ042YWxKOTViTWk2ZUFRcHk3MUNXbE9VRnRDNFM2cHc3NjlUQmp0YjVRMUtlM3dnTUFudXg5TW00U0ZNejhTaW1Vb1hiZVM3?oc=5",
    "source": "風傳媒",
    "at": "2026-12-09T10:13+09:00",
    "topic": "中国・台湾"
+  },
+  {
+   "title": "「こんなゴミいらない」前線のロシア軍に北朝鮮への不満…摩擦のタネは尽きない(金賢)へのコメント",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV3h1MUI5WnBIMW1HY0dUSG15LV9nbUFRM2JZX1ZHOEhwZWZHQjNSTi1FdUt6U2NpMWNhLVNiMC1TWlU3VEFxM0d2Ump5UzNtQjhlaW1fT01leEg0RlJEZU03NUh5SlFBWHVhaEhBZHN4MTNlcFVDZzJBUDdyRHhScC1yUFBDU3cyazVacjJn?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-09T10:01+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "軍艦の建造目指す北朝鮮、クラファンで資金調達 国民にアプリで寄付促す",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pd2V6bUFPQWtReUZJZkFpZ3d4LTZ2NEM5bEIxUThlbWNacGd5SVpiOWNCS0tJd2dYeTRZeHhXVm9ROGJPcGpWS1BxdEpNLVZHX3dJ?oc=5",
+   "source": "CNN.co.jp",
+   "at": "2026-12-09T09:45+09:00",
+   "topic": "北朝鮮"
   },
   {
    "title": "米国の専門家がトランプ大統領にウクライナはNATOに関与していないと宣言するよう呼びかけ",
@@ -442,13 +521,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "「こんなゴミいらない」前線のロシア軍に北朝鮮への不満…摩擦のタネは尽きない(金賢)へのコメント",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEREZC1MTmxQcFlJcDlkRnBDSGVjZTRhM25LQVR1TXBfOHFiY0Y0eWhMUUxVaHFIdWQyTFJ2TEhsMTlYRmxaN1FUeW5KbkJ6UEVTVnhhb3huUlVzRXdYTHF6Qjh0S01Mcmh3NnluYTgtWlNueEl0bGFtV1dMOU1VMzYtSl9iVnlpUF9LLTFn?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-09T09:05+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "トランプが図るイランへの経済的締め付け、挑発に乗らず空爆避ける、戦争終結へと導けるか",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XVEVFcEMwa09pWWlvYjdXUlR5MVBnM3Z3QmpEeHljWVNBTE9Fd0QtUjRtd3ZyQTFTdWZOdlB5OFU0X1JyTFJjZE1Qd3VJbVU5T2gxMlhuV3dDU2hpWkFDNnVta2JvNF9PRDI4UENHanA?oc=5",
    "source": "ｄメニューニュース",
@@ -461,6 +533,13 @@
    "source": "ｄメニューニュース",
    "at": "2026-12-09T08:51+09:00",
    "topic": "中国・台湾"
+  },
+  {
+   "title": "【写真】ロシアから帰国した北朝鮮軍の歓迎行事に出席した金正恩国務委員長",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2TFpBR0lKMGxiNVFVbXhYUFc0VlVVeVFXMzRjV0JWNV9HQUJrdm1EVGVQdTMtN1dlLXRNdmd5bXZScTBTWERzZWwyYW5MUllsN0NpVg?oc=5",
+   "source": "中央日報",
+   "at": "2026-12-09T08:25+09:00",
+   "topic": "北朝鮮"
   },
   {
    "title": "「戦争になっても台湾を守る」米国人は11% 米中接近で強まる台湾の「疑米論」 #エキスパートトピ（高口康太） - エキスパート",
@@ -496,48 +575,6 @@
    "source": "Yahoo!ニュース",
    "at": "2026-12-09T07:31+09:00",
    "topic": "中国・台湾"
-  },
-  {
-   "title": "米財務長官「イラン経済の崩壊加速」、原油輸送網に追加制裁",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aTWlSYmtvYlB5LU9vQUNSOVhFX0lsV2ZPbjRoMGZBU1VKTHF5bXByRklFOWNKM2Q3TUxxWmxneVZPUm4zakFvWjhZWHVlZHRnaGlOQjl6eUwzWlRuSEZBSXYza0tlOE4yWGxOeTV1c05GNWdfM1dodS1YZU5PbzA?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-09T07:22+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "米軍の欧州駐留はロシアに対する重要な抑止力＝ゼレンスキー氏（ロイター）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFaWJMQktGMHM4ZmIyaXo2WHZsU3lmS2MyWGJGVVR3Z2stS1RYMWxlN1BCUWc2LVExaVgzV2FFamF1OVU5cDloTkN3SmJ1cGdPak9WOFcybVBBOWpyUkFBekJQTVdBNGRIREczSUctSVlTOVRVTkJ2aDFLeTdJenM?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-09T07:16+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "米とイラン、覚書締結後初協議へ 米軍は「ホルムズ再封鎖」を否定",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZGRoMU50bS1MdU5UNjJMZFpnTGk0RVEzRC1xU0xnd1ZuUFpJeFZiUlZkYno1cmhYZTk1SnpEZkRFY1ZBX3plV1A5TjhmU0VQRzhOYlI3dmg1Q3BFQ01fUEhLOEl2SVhZSllmbmI4MzZUNG5EeEU0VTAxRVp6cW50NTNxQQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-09T06:37+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "米太平洋軍司令官「自信深める中国、台湾侵攻の時期近づく」",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTjVzaWFEUlFxOTVrLUFmdGU5RS1HQUhYRGdDWnQzOVJvaVR0N2NCd2lsMVYtcldXNWNldVNMSmNqOXhiQXNNMWpqS3JUSnZZSjVkbWpJWnQwZ3FhYlJ6TWdWSEFyajhybDl2MEgzT2hqYVlqZ1pLeGVEU0NqUjllYU5WM1plX3NW?oc=5",
-   "source": "조선일보",
-   "at": "2026-12-09T06:13+09:00",
-   "topic": "中国・台湾"
-  },
-  {
-   "title": "ダン・ネクラエスク氏とマルコ・ルビオ氏は、地域の安全保障およびルーマニア・米国戦略的パートナーシップの強化について電話会談を行った",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDF6dzNKT3JIczJYY2lZdVc3bERxMGlBYmFvUm9wZ2htNjBZNDI2bnVRMmxmVjI2TTIzRnVlQzhPbFRxbmVhT0F4NFlXQi1UMnpORjlnaE9NMnNYZ3VtNi1kbVpxV2J5TVVteG80TFBtWU1Hdzdjc1dka0wwRzU2S3UwWnlzd2JsRHFWek4ySmk5SzFVWVVyVkF3WTk4VnlrOVZNZ0pDRFgxdzNRRHVj?oc=5",
-   "source": "Informat.ro",
-   "at": "2026-12-09T03:24+09:00",
-   "topic": "欧州・NATO"
-  },
-  {
-   "title": "ゼレンスキー氏、ルーマニアでのロシア製ドローンによる事件と欧州の領空侵犯を受けたNATOの対応不足を批判",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUWxmVU91Vl83dXA0NjZpMmUxb1NWQm1QTl9YUTFFa2FqUzVSdDFWRUJOSWRuYlJLdDd1MVpWTUpHUE1LcG44SmpNWnY1VTZhR1VhOERuRW56ZUxFU0hRRktPaElmMGphd3JDY09oYjVaeVBReTFHUTZISWlEZ0hYVlF2cE1HcGVqSHM1WWxZaElIa1ZuLXMxWGZfWUNEUVFpQS05eTR2NXg0RWgxSmc?oc=5",
-   "source": "Informat.ro",
-   "at": "2026-12-08T22:59+09:00",
-   "topic": "欧州・NATO"
   }
  ],
  "status": {
@@ -556,7 +593,7 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「空爆」4件",
+    "イラン・アメリカ：「攻撃」「空爆」3件",
     "中国・台湾：「侵攻」1件",
     "ロシア：「攻撃」2件",
     "欧州・NATO：「攻撃」1件"
