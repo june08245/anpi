@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:15+09:00",
+ "updated": "2026-12-10T00:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-10T00:12:00+09:00",
+   "place": "石川県能登地方",
+   "mag": "2.6",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-09T23:12:00+09:00",
    "place": "宮古島近海",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-07T23:09:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "mag": "3.5",
-   "maxi": "2",
-   "maxiRank": 2,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -126,8 +126,8 @@
     },
     {
      "title": "米下院共和党、12日午前の政府閉鎖回避へつなぎ予算案公表－イラン攻撃制限せず",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mcm9rUkJVOFRwNDRrVTlESHB2WlZqZmlhSDN0bnJSQW9GMERVX0tjbXZOaW5KeXNlQS1VcTZtZ0JkOTNwOTBaaFY5bm9iWDFvMFR1RGtFYXFwRzJYWTBWTzFBTTc4czZ20gFoQVVfeXFMT2Zyb2tSQlU4VHA0NGtVOURIcHZaVmpmaWFIM3RuclJBb0YwRFVfS2Ntdk5pbkp5c2VBLVVxNm1nQmQ5M3A5MFpoVjlub2JYMW8wVHVEa0VhcXBHMlhZMFZPMUFNNzhzNnY?oc=5",
-     "source": "Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50Yzd2OWNuVjJpTmFuY0FMVy1xUDNNSkZSMUkzakVxZTdmaHQtVHpja0Y5SlhoYVhOdDE1NXlZX0tyY0Y0V3hhRWZlU2xzNmp4dzRheW1GWkVWWXhZYVNmeWYwYmVmOEk?oc=5",
+     "source": "TBS NEWS DIG",
      "at": "2026-12-09T10:52+09:00"
     }
    ]
@@ -179,6 +179,12 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "北朝鮮が少なくとも2発の弾道ミサイル発射…既に落下とみられる 政府、厳重に抗議し強く非難",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9OUGdhZDB2OEJsUWNCUVlJeWNDQmlfdU1tb20xMmVJaDZPdjNLX2RUZ3lISkFEdUNnczJ5cDlabmF6ak1hTEg3NmtESQ?oc=5",
+     "source": "TVer",
+     "at": "2026-12-10T00:20+09:00"
+    },
+    {
      "title": "北朝鮮が再び弾道ミサイルの可能性があるものを発射 すでに落下か 【アベマ厳選】注目の最新&独自ニュースをチェック! | 厳選",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TTF9CTzZNcXp4b2EweDdoNDA2TGY5N2g0WVA0TXd2VEFqWUp4MkJrZnlIaEZhNjRtdzA5UG40SGVwSkR3STEtVVlMcU5qdGVQQUxFdXVoV0hsOUk?oc=5",
      "source": "ABEMA",
@@ -201,12 +207,6 @@
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uMXRWM1l5bGxyQ0dtc2Q3ejI4ZVkwWXBfQ0I2UDVfYmZDUFBlZXEzQktEaldhX1l3UUtuT2o0RDQ2eHprMDMxLThXRmdOWlFTT2VBTnY4dUw4TjlsdlJEWjNCR3ZjUQ?oc=5",
      "source": "読売新聞",
      "at": "2026-12-09T20:15+09:00"
-    },
-    {
-     "title": "北朝鮮が少なくとも2発の弾道ミサイル発射…既に落下とみられる 政府、厳重に抗議し強く非難（日テレNEWS NNN）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBST0M0TDdrSmJpaVNnTG9HSExKTEFrS2JiZHpiNzZVaWZIanAtRUNxMVFZZFlLblMxVE40SVo3VmhjNmd1Ml9oM0txa1ROc3p2ZTlvVjlXTXF0elRqQkFHMm9pUDFlZzhUWkRocGN4WG8xbXUya1Nod1hxWkpuWjg?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-09T20:14+09:00"
     },
     {
      "title": "【お知らせ：北朝鮮のミサイル等関連情報】",
@@ -342,6 +342,12 @@
  "outage": [],
  "japan": [
   {
+   "title": "北朝鮮が少なくとも2発の弾道ミサイル発射…既に落下とみられる 政府、厳重に抗議し強く非難",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9OUGdhZDB2OEJsUWNCUVlJeWNDQmlfdU1tb20xMmVJaDZPdjNLX2RUZ3lISkFEdUNnczJ5cDlabmF6ak1hTEg3NmtESQ?oc=5",
+   "source": "TVer",
+   "at": "2026-12-10T00:20+09:00"
+  },
+  {
    "title": "北朝鮮が弾道ミサイル2発 発射 被害確認されず 日本政府は厳重抗議",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91TndwaEtrLUg0LXd6SU1nV0RNZl9oZmJWckl0WWVRcFBfTks2eFRET3VBOUFhRzdDUzJpOUhmU0RNT3ZKdlFZYmRIM1hEN0s5eXIxZ0toVTk5MTA?oc=5",
    "source": "ABEMA",
@@ -358,12 +364,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uMXRWM1l5bGxyQ0dtc2Q3ejI4ZVkwWXBfQ0I2UDVfYmZDUFBlZXEzQktEaldhX1l3UUtuT2o0RDQ2eHprMDMxLThXRmdOWlFTT2VBTnY4dUw4TjlsdlJEWjNCR3ZjUQ?oc=5",
    "source": "読売新聞",
    "at": "2026-12-09T20:15+09:00"
-  },
-  {
-   "title": "北朝鮮が少なくとも2発の弾道ミサイル発射…既に落下とみられる 政府、厳重に抗議し強く非難｜Infoseekニュース",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlYnZ2YnBmNDRoeko1bnhHT05Mem1Va05vSlhSd3o0YUdGWjZKaWtYYnNsNVBWYS1ISDZoR2FTRjBKSEZRbjMydWZBalNDNHBwU1RWYjMwa2JlTHFtM0VhV2NIZ09nTDgt?oc=5",
-   "source": "Infoseek",
-   "at": "2026-12-09T20:14+09:00"
   },
   {
    "title": "北朝鮮が弾道ミサイル2発発射 2発目は変則軌道で飛翔した可能性（テレビ朝日系（ANN））",
@@ -390,12 +390,6 @@
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04dWNpR1FxTE5OOVlZM1pvQ3NlWVhHbzJkcDhEWU5JUUQ3VlFSYk1SRkVqbENUV21oeE5oZ1hrdVdGeXhZVk9pcndsS2xHSU45UUxuN2swR1JUa3J3dklqRU9NNFdhemZQMDFwRVBZZUVwRGl3d2NYUXpXNUY?oc=5",
    "source": "日テレNEWS NNN",
    "at": "2026-12-09T23:38+09:00"
-  },
-  {
-   "title": "「搭乗手続きができない」JALシステム障害 仙台空港で2便欠航",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JOWhJcEMtcG1oSVVhQlRLajdrWHFVVE9RTTJpNU4yUU4wbUlibDFwN05BWVl3dHJiRUVXU3BQS2syLVU0Y0t0YXNPZw?oc=5",
-   "source": "TVer",
-   "at": "2026-12-09T22:04+09:00"
   },
   {
    "title": "日本航空などシステム障害 出雲空港や隠岐空港で欠航や遅れ",
@@ -440,22 +434,28 @@
    "at": "2026-12-09T20:36+09:00"
   },
   {
-   "title": "JAL・ANAを襲ったシステム障害 なぜ国は徹底検証しないのか #エキスパートトピ（森井昌克） - エキスパート",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNk0zSjA2c0UwUWdOT0VDMklrYzIyVHBvcDUxVWt3d3ZFZmQ3RTZBOG9SYzJGbmQtY2xmTFdTTXZDRWNBTXdHS2hpdmZKS0h5bHpIcEl3d0w2VEkyNGVYb3Y1bkthZjFseHFhNWt2cDRZY2RxampmZ3BLVXgyU3ZBaWUwSDRCVjhX?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-09T20:24+09:00"
-  },
-  {
    "title": "【速報】羽田空港など複数の空港でシステム障害 さきほど復旧も110便以上が欠航 保安検査などに関わる「アマデウス」に障害 日本航空はサイバー攻撃を否定",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HX3JTU1hqMXllcmlBMnNXZHdTYkZxdmFYYTRHd1ZscUNTbHB1MjVCYkI5WnR6bHE1bDF6Ti1pd2o0M0d5VVlDS1RzMHo5Q0NsVDhNd0I3RkR4SEtoQ201Mg?oc=5",
    "source": "TBS NEWS DIG",
    "at": "2026-12-09T20:23+09:00"
   },
   {
+   "title": "アジア・アジパラ大会中に50万件超のサイバー攻撃を観測 タイム計測などに影響の可能性も全て防ぐ 大会後初めての議員連盟総会で明かす（CBCテレビ）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DelJRSVZ3S0c0WVJudWhsMGc0R2F6YjdVT3RIRHZwMXZjOVNMM1ZKM015MFdoNlQ0dVZweV8zZ3daWXVIaDQtREQzR2pfUGU0dDZQby12emVSRVYzaS0wODhQbE1uVURWVFM1elpJYURZRGtvN3Q3WklVTmxxbFU?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-10T00:19+09:00"
+  },
+  {
    "title": "【不正アクセス】東北電力「よりそうeねっと」ポイント交換サービスで個人情報漏えいか（ミヤギテレビ）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NWFB2Q2FLOHduaG83UklLUlIyanQ1R2hTR2xEczRPTU1ZelJuQXIzd2p2WmlLX2U3dG9GNUJNRThLUWMzRjdhOGwyZWJpcjFIWkFwT21qTFphY2staGpqTEx6WFp6VG5GajFnUFJPN0RENk1oM3lWV2QyMTJHVTg?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-10T00:04+09:00"
+  },
+  {
+   "title": "カーブスHD、個人情報32万件漏洩か 業務委託先に不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MOG1LT3pEMmlJVjFSblIxQTlsRVVWRmUyQmstcVpzRVlRSVFBSlpnRnFVNjZUQWhfWWYtc1IyRmpHOEtNdHBLVXdlLXpVQjY4bnpQX0p0eHpkSzE0MVZOMlg0MmlmZE0wTHluMQ?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-09T23:53+09:00"
   },
   {
    "title": "東北電力の「よりそうｅねっと」 ポイント交換システムに不正アクセスか",
@@ -473,6 +473,13 @@
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "北朝鮮が少なくとも2発の弾道ミサイル発射…既に落下とみられる 政府、厳重に抗議し強く非難",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9OUGdhZDB2OEJsUWNCUVlJeWNDQmlfdU1tb20xMmVJaDZPdjNLX2RUZ3lISkFEdUNnczJ5cDlabmF6ak1hTEg3NmtESQ?oc=5",
+   "source": "TVer",
+   "at": "2026-12-10T00:20+09:00",
+   "topic": "北朝鮮"
+  },
   {
    "title": "米大型無人機、台湾に納入=中国軍を監視",
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBiZG52ZHh1Ri0zZTFrcmtyeGFaWDhxRVVWSFFnaDRObFZtUHpFWlBIT3YtSWtHYzdWdEpodXlMajYzdW1zWGc?oc=5",
@@ -527,13 +534,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uMXRWM1l5bGxyQ0dtc2Q3ejI4ZVkwWXBfQ0I2UDVfYmZDUFBlZXEzQktEaldhX1l3UUtuT2o0RDQ2eHprMDMxLThXRmdOWlFTT2VBTnY4dUw4TjlsdlJEWjNCR3ZjUQ?oc=5",
    "source": "読売新聞",
    "at": "2026-12-09T20:15+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "北朝鮮が少なくとも2発の弾道ミサイル発射…既に落下とみられる 政府、厳重に抗議し強く非難（日テレNEWS NNN）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBST0M0TDdrSmJpaVNnTG9HSExKTEFrS2JiZHpiNzZVaWZIanAtRUNxMVFZZFlLblMxVE40SVo3VmhjNmd1Ml9oM0txa1ROc3p2ZTlvVjlXTXF0elRqQkFHMm9pUDFlZzhUWkRocGN4WG8xbXUya1Nod1hxWkpuWjg?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-09T20:14+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -624,7 +624,7 @@
   "japan": {
    "level": "yellow",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮が弾道ミサイル2発 発射 被害確認されず 日本政府は厳）"
+    "弾道ミサイルの報道（北朝鮮が少なくとも2発の弾道ミサイル発射…既に落下とみられる）"
    ]
   },
   "world": {
@@ -639,8 +639,8 @@
    "items": [
     {
      "title": "米下院共和党、12日午前の政府閉鎖回避へつなぎ予算案公表－イラン攻撃制限せず",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mcm9rUkJVOFRwNDRrVTlESHB2WlZqZmlhSDN0bnJSQW9GMERVX0tjbXZOaW5KeXNlQS1VcTZtZ0JkOTNwOTBaaFY5bm9iWDFvMFR1RGtFYXFwRzJYWTBWTzFBTTc4czZ20gFoQVVfeXFMT2Zyb2tSQlU4VHA0NGtVOURIcHZaVmpmaWFIM3RuclJBb0YwRFVfS2Ntdk5pbkp5c2VBLVVxNm1nQmQ5M3A5MFpoVjlub2JYMW8wVHVEa0VhcXBHMlhZMFZPMUFNNzhzNnY?oc=5",
-     "source": "Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50Yzd2OWNuVjJpTmFuY0FMVy1xUDNNSkZSMUkzakVxZTdmaHQtVHpja0Y5SlhoYVhOdDE1NXlZX0tyY0Y0V3hhRWZlU2xzNmp4dzRheW1GWkVWWXhZYVNmeWYwYmVmOEk?oc=5",
+     "source": "TBS NEWS DIG",
      "at": "2026-12-09T10:52+09:00"
     },
     {
@@ -650,10 +650,10 @@
      "at": "2026-12-09T16:24+09:00"
     },
     {
-     "title": "北朝鮮が再び弾道ミサイルの可能性があるものを発射 すでに落下か 【アベマ厳選】注目の最新&独自ニュースをチェック! | 厳選",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TTF9CTzZNcXp4b2EweDdoNDA2TGY5N2g0WVA0TXd2VEFqWUp4MkJrZnlIaEZhNjRtdzA5UG40SGVwSkR3STEtVVlMcU5qdGVQQUxFdXVoV0hsOUk?oc=5",
-     "source": "ABEMA",
-     "at": "2026-12-09T21:13+09:00"
+     "title": "北朝鮮が少なくとも2発の弾道ミサイル発射…既に落下とみられる 政府、厳重に抗議し強く非難",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9OUGdhZDB2OEJsUWNCUVlJeWNDQmlfdU1tb20xMmVJaDZPdjNLX2RUZ3lISkFEdUNnczJ5cDlabmF6ak1hTEg3NmtESQ?oc=5",
+     "source": "TVer",
+     "at": "2026-12-10T00:20+09:00"
     }
    ]
   }
