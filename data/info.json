@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:00+09:00",
+ "updated": "2026-12-10T05:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -233,6 +233,12 @@
      "at": "2026-12-10T03:59+09:00"
     },
     {
+     "title": "ロシア軍 の 住宅攻撃、死者３３人 ミサイル直撃、１８人負傷",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9uMmtSWkoxSzdnY0g5WUNCaW8wWkh3OXlaVUZJUlhRQTdTZ3lkNVpFc0FKVTRUU2loRllNcEVFZFVhVk0zb2xPTXRoemotdzFqYllQeHZTVXl4OHAwbDgzZnFLWnFHcktWNnJ4R0lFVUQzVV84QUFSMC1Vc1I?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-10T03:19+09:00"
+    },
+    {
      "title": "プーチン氏、ウクライナで戦争目標を拡大―ザポロジエ全域とドネツク制圧を強調",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6bW1PZmNmMWJVS29IN21XYTVvQ0kzM0lVZ1BTYU9IRXlVNUh0NWU5UU1sS1VabV9jUnJYd0RZb1h4MGpQN0xxUFRSZHJ0UldZWldRSVpSWUxIR0w4WXBCQ2tDZ9IBaEFVX3lxTE5BUTFQdjZQYnB3S2lwU2NMR3U5Y2JqZ2dUUmxidy0zV2RUbFB1Tm5YN1BiVDRKcTgwWU9CWmxfeTdPV2VJR0oxSWJOX0JNOWtZQ1pSbWkzR1Bjd243SnNQVkpUMXJITVg4?oc=5",
      "source": "財経新聞",
@@ -249,12 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xSGppZlMtNnp0Ui1GNjBPWGlfY0xoVkhDMGpmTE43Qm5OVWU4enhWTE5jY1JNMFhRY3hSRURyaGFXcmZ6QUZXS0VNajVBQV8yLWk3a2RjajV0QQ?oc=5",
      "source": "朝日新聞",
      "at": "2026-12-10T00:00+09:00"
-    },
-    {
-     "title": "ゼレンシキー宇大統領、クシュナー米特使にプーチン氏を信用しないよう呼びかけ",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa3pHZ2o1V0daMVF2MVVscXI3YksxTHlHRFFPQlZIVXZkc0FMeThVRTVyc2dRNGRmZUtaWVU3a2xlN1VFTTJzOEZkaWJQSDRRTWhOUDBaVXdGRldXaEtSamQ2YlpTWmJJaHYyWlUxZzRHX2dFcVZsb3JaNW1pS1lfLVU4ZkJOVWkydktzTTJUS2x1NUpPUjFBS3djTDVvTEpKSWp2OGRkVm53Q1FwdkJlMW9jbGQxVExEWGp6RURfSnhTRFZ0Skc4ek03ZWFHdjlIX041V9IB2gFBVV95cUxPdUlHUmhiNnQtN241Z2xPZ190SjY0RUFqVzZWVWtMTkc2NnJZRHFJTXJjMmQ3N3JYT2U4OU1qQlhhZ0Vna2l0Si12RFJoZkFXQ0s0ZmFsODlyTm9YbEtyaDYxNDVqX2R3bXJVRkdSWktTZ0QxbkcwTmp5WFRwRUtWUTU0azFoUGZZX193S2kzZ3lHLXJNX2hLbnN5aFlIUVBVSUxqLUVIMkVFYWVDSklDbFZRQTNKc1paWFVKLXluTjkyWHZ4VFpLdFBSeU5aeHprS19CeVFGZWRydw?oc=5",
-     "source": "ウクルインフォルム通信",
-     "at": "2026-12-09T21:07+09:00"
     }
    ]
   },
@@ -380,6 +380,18 @@
  ],
  "cyber": [
   {
+   "title": "空港 各地でシステム障害 搭乗手続き一時停止 日航１１６便欠航",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EZFpCb3pMczBDRFdBSXNZc0pGQnNDeXNTNjV5QTNjU1NJS0QyTk0yalE3eTA5a3JTYVJHRlo2ejFjLUtBWEExQnh4eHJNT01DYUxGaVlUVHUwTzNyQlJ3aEx3TkNvUQ?oc=5",
+   "source": "読売新聞",
+   "at": "2026-12-10T05:00+09:00"
+  },
+  {
+   "title": "テレビ欄 ３０社に影響…日刊スポーツ システム障害",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mVzlCOXh4ME9BSGJVN1hjaDBKMFVzdGhXTlN6XzJOV1d4Qkl1YVJUTjdlbW5IdDdyU1pTQUVxaHlhR0RRVnU1VUFWVUVGSEVfek9QU0QycmRVTWVUTGFfS2s1M1pzUQ?oc=5",
+   "source": "読売新聞",
+   "at": "2026-12-10T05:00+09:00"
+  },
+  {
    "title": "システム障害で日本と香港のフライトが混乱",
    "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOdHZfN0FNWU5wb1ZfMXZMT1NXQVhrblNSVnoyLXh3a2VpS3NxWVV2MGFrWnNhSlZhLTk1blVIaTVvcVpHRE9ZZVRhYVk2b3p4UGpCX2gtMVphdV9ZN201ZTgyRi05ZjA4S1VISVVsZFpPVnNjNVFRQmVNWEZPcndUNFE5MG05Mmo0LUZwMkNXOEFQblQ5Wm1HTktGQ0VMWXZzLVM4ejBWbUNuSVRuZUVQdUJHQ29faHB2a0MySml4LWdCUHhvM29kWU1CRVBtZUpTNU5Xd1BIVVI5YWtmenY4LW1fY0lTZGUzbU9WRjloNklpbFdkZVl4bW9rZ0h1bWY2RV9YSHJiSGY0QnNIQzNJLTlVRnRhYUVLbTRDLXNScGhDQy1Od0tULVBLc1lLNmFBWXJoZzQyb2JIN0FJODY0?oc=5",
    "source": "アラブニュース",
@@ -416,12 +428,6 @@
    "at": "2026-12-09T22:04+09:00"
   },
   {
-   "title": "約1万5000人に影響 システム不具合 遅延･欠航相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qQUdkSExEdV9yV3FfVlZnMHdqc3FnLWRqRG5pUkRfQ2lkY3ZpUzhRcmZuUkZxR282Y2hxbXhuTkh2RnZwT1NVbnVNVEFyNzRXdndDYUpYWDVuaGIwYlg4?oc=5",
-   "source": "テレ東BIZ",
-   "at": "2026-12-09T22:00+09:00"
-  },
-  {
    "title": "Amadeusのシステム障害で世界の航空会社がまひ…Korean Air・Asiana Airlinesも発券・予約に支障",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fMkEydW40T09Ta3Q4M2ZIS3FnaVBHdkJ0cURZVVYyRXBJa3hORWJ1Uk8wVlFFaUxxMU1ySlpiVFEyRXZsS3NYeWJQcUk2YkNCRjNCZnIyNkVDdE83Sy1CdERUdTJueURMcnN6QUgyQWFSSVhy?oc=5",
    "source": "BigGo ファイナンス",
@@ -452,22 +458,16 @@
    "at": "2026-12-09T21:00+09:00"
   },
   {
-   "title": "日航と全日空、一時システム不具合 国内線で運航遅延、欠航も",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94TW9XMjl3aFlCQU1OVVJ2ZjhrOXdjVURyXzdPSy1ldUpEeFotMTJFbGRiRmo4YVBGYVE4aV9naktGaW40ZTVveFdlblBTX3g1Q2MyNHhNa0RIdDJpbWR5WWhnWQ?oc=5",
-   "source": "時事ドットコム",
-   "at": "2026-12-09T20:50+09:00"
+   "title": "免許証、マイナ画像漏えい 北電送配電 不正アクセスで３３９人分（北國新聞社）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tUjA2WVpBemxUV2ZtQ3BpYmhnRE1BLVJfZUVGdUllOGlkNUNMQVB2NmczNUNiUjIya3JGODdBaVpXZXZFelRCOHAtWEN2YWt0V1dJX28wdFAxdDNtMWZqazVXMmFtOEl1blR0YjV4djdqeThXcWR4LWF1OGxUZTg?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-10T05:04+09:00"
   },
   {
-   "title": "ネットから現実へ広がる脅威 ロボットへのサイバー攻撃防ぐ技術を富士通が公開",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GMzliMzAwXzdDQlQ1UmVfaERvazl0Q1drb054bEFMMnVTV1VERlpFYk9paVJZR240d2ZOSW1TZ1ZBa1FrbnF3emtQZm9mNHBZbTRxbTBvbFJraW8?oc=5",
-   "source": "ABEMA",
-   "at": "2026-12-10T03:44+09:00"
-  },
-  {
-   "title": "英、サイバー攻撃の身代金支払い禁止へ 病院・発電所・公共機関が対象",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTU19xaEpPdEVEdGZDbDE4bUluRXZHdy1sdzZQeDNnNVdJMnhUVExSaGVJVUJvdkpreGtMVUJqcGtkMldfT2xVWkJCOE01eVlrcU0tVVBOMlJtbzdNWEtqdDV4V1RQOUpvcmNydA?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-10T03:23+09:00"
+   "title": "AIで激化するサイバー攻撃、盗まれる前提で対策を",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoY1ZqaHN0RFVFNTV3ZHpCNlUyd2lzekZhempVT0pmcG83ck9CdzRxYnZ4ZGNsM0VHTHhjcWtjT3pmUW91akFWdklvSnktQUJiUTBFVW9qV1A1TkNwSWFLaXRyUERWdGc?oc=5",
+   "source": "日経クロステック",
+   "at": "2026-12-10T05:00+09:00"
   }
  ],
  "tokyo": [],
@@ -493,6 +493,13 @@
    "source": "沖縄タイムス社",
    "at": "2026-12-10T03:57+09:00",
    "topic": "北朝鮮"
+  },
+  {
+   "title": "ロシア軍 の 住宅攻撃、死者３３人 ミサイル直撃、１８人負傷",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9uMmtSWkoxSzdnY0g5WUNCaW8wWkh3OXlaVUZJUlhRQTdTZ3lkNVpFc0FKVTRUU2loRllNcEVFZFVhVk0zb2xPTXRoemotdzFqYllQeHZTVXl4OHAwbDgzZnFLWnFHcktWNnJ4R0lFVUQzVV84QUFSMC1Vc1I?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-10T03:19+09:00",
+   "topic": "ロシア"
   },
   {
    "title": "プーチン氏、ウクライナで戦争目標を拡大―ザポロジエ全域とドネツク制圧を強調",
@@ -556,13 +563,6 @@
    "source": "ABEMA",
    "at": "2026-12-09T21:13+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "ゼレンシキー宇大統領、クシュナー米特使にプーチン氏を信用しないよう呼びかけ",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa3pHZ2o1V0daMVF2MVVscXI3YksxTHlHRFFPQlZIVXZkc0FMeThVRTVyc2dRNGRmZUtaWVU3a2xlN1VFTTJzOEZkaWJQSDRRTWhOUDBaVXdGRldXaEtSamQ2YlpTWmJJaHYyWlUxZzRHX2dFcVZsb3JaNW1pS1lfLVU4ZkJOVWkydktzTTJUS2x1NUpPUjFBS3djTDVvTEpKSWp2OGRkVm53Q1FwdkJlMW9jbGQxVExEWGp6RURfSnhTRFZ0Skc4ek03ZWFHdjlIX041V9IB2gFBVV95cUxPdUlHUmhiNnQtN241Z2xPZ190SjY0RUFqVzZWVWtMTkc2NnJZRHFJTXJjMmQ3N3JYT2U4OU1qQlhhZ0Vna2l0Si12RFJoZkFXQ0s0ZmFsODlyTm9YbEtyaDYxNDVqX2R3bXJVRkdSWktTZ0QxbkcwTmp5WFRwRUtWUTU0azFoUGZZX193S2kzZ3lHLXJNX2hLbnN5aFlIUVBVSUxqLUVIMkVFYWVDSklDbFZRQTNKc1paWFVKLXluTjkyWHZ4VFpLdFBSeU5aeHprS19CeVFGZWRydw?oc=5",
-   "source": "ウクルインフォルム通信",
-   "at": "2026-12-09T21:07+09:00",
-   "topic": "ロシア"
   },
   {
    "title": "北朝鮮が39日ぶり弾道ミサイル発射 米大統領の対話意欲よそに",
@@ -632,7 +632,7 @@
    "reasons": [
     "中国・台湾：「ミサイル」1件",
     "北朝鮮：「ミサイル」5件",
-    "ロシア：「攻撃」1件",
+    "ロシア：「攻撃」「ミサイル」2件",
     "欧州・NATO：「攻撃」2件"
    ],
    "items": [
