@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:30+09:00",
+ "updated": "2026-12-09T18:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -179,6 +179,18 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "北朝鮮から再び発射の弾道ミサイルの可能性があるもの すでに落下か 防衛省",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rd1hJNDk2UThJcURSQWhXWXNTQTdkNG5qSXFySl9OOU5Sa3NZcnhnb0k2dkVMV1ZJcjR5SGRzOVhZYnF6NUhDUlhjWDZ2bDc2QXlBbGh2UkQ1RlBoN3hkeXM5OUh2VUdnUEhZVHJlQWcxYkU?oc=5",
+     "source": "テレ朝NEWS",
+     "at": "2026-12-09T18:24+09:00"
+    },
+    {
+     "title": "北朝鮮の短距離弾道ミサイル800キロ以上飛行 韓国軍",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSSGpkcTlLUVB2T0s5bldFZFk1RTFnejFyd1JaUGdKR01IS1BRN0ZNb2pJTFFxdDVoSm9wUndrQkdtNDlmdmwwQ0VuOE9qR3UtV2NuV2tCZjFWcmhMVzBIS0E5bTJ1eWxzUE03WE9FbFZTRDNaY3c4LTln?oc=5",
+     "source": "テレ朝NEWS",
+     "at": "2026-12-09T18:22+09:00"
+    },
+    {
      "title": "北朝鮮が2発連続“弾道ミサイル”発射 2発ともすでに落下とみられる",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9yOEFaRWI4NFZORjR3SnoyYjkyQklCRnJPejhWd1plRjl2RENwRmNIS29iNGk0S1dmZkVMSzBaeDVoZ3c4VjlVT2JURQ?oc=5",
      "source": "TVer",
@@ -201,18 +213,6 @@
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qVEZsZWFNVi1FX0FSZ19ncWdvYmRnODdRUGJsVGhkRHdheTFybUFzUTkzb09EN19Tdl8tZWRpQkFxanJzZzhXU2dGaXFWdXdFRHJUZEJyUzhzVkt0NGNjV3M2ZEdUX3BvaWFhV1hFbTREUTd5NHdtM2Nn?oc=5",
      "source": "テレ朝NEWS",
      "at": "2026-12-09T18:11+09:00"
-    },
-    {
-     "title": "北朝鮮ミサイルは８００キロ以上飛行と韓国軍",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uYVFpMUF3TXRVRHhPSVVsb2dKY1lvcTZXY2Y1eUdGdnEyckNsRUlfVlVDV1JUVW9zUFlSd25PRE1LaDJoa1JHbjVSMzJXM0NjeUZLNUsxd1k5OTVYaGc?oc=5",
-     "source": "沖縄タイムス社",
-     "at": "2026-12-09T18:10+09:00"
-    },
-    {
-     "title": "北朝鮮が弾道ミサイル数発",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oMk9qUkVGV3RraXYxOHpzM3liMDZVd3hFSUZkc0lwZjE1cG5fZWV2N2VObkE0MjlxcFJsZzhkM0JDX2VBSHVZU2dwT0d0UGVfUjdWTVV3Q0JrZm1qd1ROR0lRMVROUQ?oc=5",
-     "source": "デーリー東北",
-     "at": "2026-12-09T18:04+09:00"
     }
    ]
   },
@@ -342,6 +342,12 @@
  "outage": [],
  "japan": [
   {
+   "title": "北朝鮮の短距離弾道ミサイル800キロ以上飛行 韓国軍",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSSGpkcTlLUVB2T0s5bldFZFk1RTFnejFyd1JaUGdKR01IS1BRN0ZNb2pJTFFxdDVoSm9wUndrQkdtNDlmdmwwQ0VuOE9qR3UtV2NuV2tCZjFWcmhMVzBIS0E5bTJ1eWxzUE03WE9FbFZTRDNaY3c4LTln?oc=5",
+   "source": "テレ朝NEWS",
+   "at": "2026-12-09T18:22+09:00"
+  },
+  {
    "title": "北朝鮮の短距離弾道ミサイルは800キロ以上飛行～韓国軍 日本政府関係者“日本のEEZへの飛来は確認されず”",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fOWhfNndiQWNRTVpWMXFDc0ItMnNlaEhxRnY2bWk2RFBvS0REVkVnX0JCVHJuUjE2bzlJQ1h6TnlmR2E4LVFoOVVLUjhQZ19qblVDdWJSN3ZWNUpjYjQ3cFdFTUIxV0FmcXNsSFN3?oc=5",
    "source": "Excite エキサイト",
@@ -370,19 +376,31 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oMk9qUkVGV3RraXYxOHpzM3liMDZVd3hFSUZkc0lwZjE1cG5fZWV2N2VObkE0MjlxcFJsZzhkM0JDX2VBSHVZU2dwT0d0UGVfUjdWTVV3Q0JrZm1qd1ROR0lRMVROUQ?oc=5",
    "source": "デーリー東北",
    "at": "2026-12-09T18:04+09:00"
-  },
-  {
-   "title": "北朝鮮が日本海に短距離弾道ミサイル数発発射 10月末以来…米韓安保協力を牽制か",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOE9xTlp2TFhzU3VrTjN4UHo0LWMyNE5PUEZLdGJ4VnNOOGFkN2VmME1sbXE4Q3Y0ZkxTQVY4VFJGU2tNVWZneG9EenYzTm1hd2k3TGk2aDZTaXczb0huU3dMZVpoZllzRTMzZTNjNjdEZzI2VXFQdEt1NG5pbFE4UWVGamVxeFFCN0pqUA?oc=5",
-   "source": "産経ニュース",
-   "at": "2026-12-09T17:59+09:00"
   }
  ],
  "cyber": [
   {
+   "title": "日航のシステム障害が復旧、１１６便欠航・１万４０００人に影響…同じシステム使う全日空なども欠航や遅れ",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GblBQYWhHUFh2cXo0T0ZBT0dDWFlOTkcxMXNmMU1qUkw2M283eTFVUHdYbi1UcS00ckRIRHRqNF80ZWJtUE4zdWV5Y09ublNvZEU1eDAyWl9KR3VrZHZ6MjIzYjRVT2Z4MUh4dVhMM0xvQzBRS3VhM0FZWXlORDA?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-09T18:30+09:00"
+  },
+  {
+   "title": "日本航空のシステム障害で山形空港発着の大阪便と羽田便4便が欠航 庄内空港の羽田便も一部に遅れ",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vS3Qyc2N1c053U2VES2VQN3h4aHc4dUJfY252R2tJMHhIdVBxS1JMMmY0Q3dnYjZrOUJNS0lSbDl6bDhxQjNsWklPRmlWM0ZLMlppalpjejJBUlFKMW1nMThTcjRWVUlTSnRCZ3VB?oc=5",
+   "source": "au Webポータル",
+   "at": "2026-12-09T18:29+09:00"
+  },
+  {
    "title": "全国で搭乗手続きのシステム不具合 仙台空港でも欠航や遅れ",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVR3R2a2E2SElJa3ZLRFI4elF4aG1WVWo4dnJLTjFXZTRwOTJWQ1d0Znp0TzdERmp1WlVEZmZSb0JKa05IbUpkLUlUUFZfQy1uOTBRNUdPdW5SOUMzZ0sw?oc=5",
    "source": "NHKニュース",
+   "at": "2026-12-09T18:20+09:00"
+  },
+  {
+   "title": "JAL・ANAシステム障害 鹿児島発着便も複数欠航 空港は混乱",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pend1TnY5SkJnamtXN2dUdlVUd0ZvaVVsTVpxREFHWTM5cVYwbjZjM3NFZHJJOHBZZkg2OU5tM0xTWmVtUUU1dWZPeXlFQQ?oc=5",
+   "source": "FNNプライムオンライン",
    "at": "2026-12-09T18:20+09:00"
   },
   {
@@ -416,12 +434,6 @@
    "at": "2026-12-09T18:10+09:00"
   },
   {
-   "title": "航空会社でシステム障害か 福岡空港でも欠航など影響",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hU09PTDNvcFlFcV9VVkt5YUhxaUNkMTFDeVNNVGx5SEZnVUpOQnQ1YkRTeVIxOWxCa3E0eWpYWW1idWRIQW1rTTBFWnc5OWNOanJLNmdyX0lJM2lQb0tJ?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-09T18:08+09:00"
-  },
-  {
    "title": "【松山空港発着欠航情報】JAL・システム障害で８便欠航 ※18時現在（2026年12月9日掲載）｜南海放送NEWS NNN",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHFydGdqYXg2dXRneXBuZi1zR0RpeTRhLW9iTy1SNzE3cV9HQTl0eGhTZXFnM2FxMEdHRmZuQzJTZWFmTWVENmxGQnpYYXJVclNYZFZodlBiV0taYVRZckZnNlZDNDNuaUZOMmFJS2kwbVNYLTVzRVY0NWdwRGktaTljWXh2UnM?oc=5",
    "source": "日テレNEWS NNN",
@@ -440,16 +452,10 @@
    "at": "2026-12-09T18:01+09:00"
   },
   {
-   "title": "【搭乗システム障害】岡山空港・高松空港でも一部の便に欠航や遅れなどの影響",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EV2diRDN5c1QxUUp4dnBTUmxkQVlnamJNV3B5Vk5RN09kbjBzNUpmdVJYM19KZzRBc3pOVnpaY2I4d1VydHdjYkx5X3NyTUp0T1Q4Z3g0UnpNeUc3N29Oa2ZCZEhGSmM?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-09T18:00+09:00"
-  },
-  {
-   "title": "日本航空などで空港システム不具合 花巻空港発着の札幌便2便が欠航 岩手県（岩手めんこいテレビ）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rZExEUTU0eXRscnNScV8td005bkFwY1YtdFlzSFR4UXRkelJ5NDBaM1ZJU3RCRmF3RnhHcjZVYXAyTnNkSkcyTzRYNGpjUFNmZVRkQ2Mtc0Y3TWV2TjBZemlJcmtsaTJ5dHRvYWo1Vk1wQWZ4Zm5mRTRIcnlEbFU?oc=5",
+   "title": "【搭乗システム障害】岡山空港・高松空港でも一部の便に欠航や遅れなどの影響（RSK山陽放送）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44MlRXZWlYczZVWGVVTTlRVWNsMG9IbGFlcjFPeUtTbFJMb1RINjEzVm5hZ3BOV1JxV1Q0MVEzYm50M3gzNGNDRTkxMEthQ25KdjNRU0l3Y2swbU1xWDg4anZhVXVZUWFoNXFoZmZDb1FoRlA0cmRoQUt2RWhmdzQ?oc=5",
    "source": "Yahoo!ニュース",
-   "at": "2026-12-09T17:59+09:00"
+   "at": "2026-12-09T18:00+09:00"
   },
   {
    "title": "【情報まとめ】日本航空のシステムトラブルが復旧 116便が欠航など運航への影響は続く 搭乗手続きのシステム不具合 羽田や成田、関西など複数空港で確認",
@@ -458,21 +464,29 @@
    "at": "2026-12-09T17:57+09:00"
   },
   {
-   "title": "【速報】羽田空港など複数の空港でシステム障害 さきほど復旧も110便以上が欠航 保安検査などに関わる「アマデウス」に障害 日本航空はサイバー攻撃を否定（TBS NEWS DIG Powered by JNN）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzSnZocWFwdWNuRkxSR1BIeGZnMEgzV1FOOVlCeGE5bmdMeWJaTnJmSVoxWk5JQjZMQjBBS2U0RTlVZGI3NXYxQm85MEp6U29xcGhYT3RDX3pTOVNCS1BVVlJCdHFPZnNtbTc5NUNKbW51QjNTTC11cHkzcURUOWs?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-09T17:41+09:00"
-  },
-  {
-   "title": "【中継】羽田行きに欠航も システム障害 午後5時すぎの福岡空港から最新情報（2026年12月9日掲載）｜FBS NEWS NNN",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOelF4X25mNk9XWngtczkwSVFrM3BzNlJmVlJSbXNiT1hGOXNGdUF2NUw0TTJ0LU5rdktKYk1NVUJEUnpNemJIZHlrRm5jVnBPX1IxOVJPTVB3SFgxejVDY2l4bHIxTDZDWVd2aFdYWFloaXZwTUl4b1V2WGZJMENYX3lFNWlTLTQ?oc=5",
-   "source": "日テレNEWS NNN",
-   "at": "2026-12-09T17:35+09:00"
+   "title": "「子どもが待っているので急いで帰りたい」システム障害で松山空港発着便にも影響 愛媛",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PRVFvbm5MMEdsMXR6el8waWpNTHRiZ3NmSUJNdkxnUVBRTFc1X29JUl9kaEgxcU82X2lzX2w3VHVDT1l0VFNMcWlGY0oyd2k4cDNpcjd1YXlnTHZDbmlSVElhXzE?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-09T17:56+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "北朝鮮から再び発射の弾道ミサイルの可能性があるもの すでに落下か 防衛省",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rd1hJNDk2UThJcURSQWhXWXNTQTdkNG5qSXFySl9OOU5Sa3NZcnhnb0k2dkVMV1ZJcjR5SGRzOVhZYnF6NUhDUlhjWDZ2bDc2QXlBbGh2UkQ1RlBoN3hkeXM5OUh2VUdnUEhZVHJlQWcxYkU?oc=5",
+   "source": "テレ朝NEWS",
+   "at": "2026-12-09T18:24+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "北朝鮮の短距離弾道ミサイル800キロ以上飛行 韓国軍",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSSGpkcTlLUVB2T0s5bldFZFk1RTFnejFyd1JaUGdKR01IS1BRN0ZNb2pJTFFxdDVoSm9wUndrQkdtNDlmdmwwQ0VuOE9qR3UtV2NuV2tCZjFWcmhMVzBIS0E5bTJ1eWxzUE03WE9FbFZTRDNaY3c4LTln?oc=5",
+   "source": "テレ朝NEWS",
+   "at": "2026-12-09T18:22+09:00",
+   "topic": "北朝鮮"
+  },
   {
    "title": "北朝鮮が2発連続“弾道ミサイル”発射 2発ともすでに落下とみられる",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9yOEFaRWI4NFZORjR3SnoyYjkyQklCRnJPejhWd1plRjl2RENwRmNIS29iNGk0S1dmZkVMSzBaeDVoZ3c4VjlVT2JURQ?oc=5",
@@ -499,20 +513,6 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qVEZsZWFNVi1FX0FSZ19ncWdvYmRnODdRUGJsVGhkRHdheTFybUFzUTkzb09EN19Tdl8tZWRpQkFxanJzZzhXU2dGaXFWdXdFRHJUZEJyUzhzVkt0NGNjV3M2ZEdUX3BvaWFhV1hFbTREUTd5NHdtM2Nn?oc=5",
    "source": "テレ朝NEWS",
    "at": "2026-12-09T18:11+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "北朝鮮ミサイルは８００キロ以上飛行と韓国軍",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uYVFpMUF3TXRVRHhPSVVsb2dKY1lvcTZXY2Y1eUdGdnEyckNsRUlfVlVDV1JUVW9zUFlSd25PRE1LaDJoa1JHbjVSMzJXM0NjeUZLNUsxd1k5OTVYaGc?oc=5",
-   "source": "沖縄タイムス社",
-   "at": "2026-12-09T18:10+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "北朝鮮が弾道ミサイル数発",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oMk9qUkVGV3RraXYxOHpzM3liMDZVd3hFSUZkc0lwZjE1cG5fZWV2N2VObkE0MjlxcFJsZzhkM0JDX2VBSHVZU2dwT0d0UGVfUjdWTVV3Q0JrZm1qd1ROR0lRMVROUQ?oc=5",
-   "source": "デーリー東北",
-   "at": "2026-12-09T18:04+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -616,9 +616,9 @@
  ],
  "status": {
   "osaka": {
-   "level": "green",
+   "level": "yellow",
    "reasons": [
-    "警報なし・大きな揺れや停電の報道なし"
+    "「日本航空のシステム障害で山形空港発着の大阪便と羽田便4便が欠航 庄内空港の羽田便」"
    ]
   },
   "japan": {
@@ -650,10 +650,10 @@
      "at": "2026-12-09T16:21+09:00"
     },
     {
-     "title": "北朝鮮が2発連続“弾道ミサイル”発射 2発ともすでに落下とみられる",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9yOEFaRWI4NFZORjR3SnoyYjkyQklCRnJPejhWd1plRjl2RENwRmNIS29iNGk0S1dmZkVMSzBaeDVoZ3c4VjlVT2JURQ?oc=5",
-     "source": "TVer",
-     "at": "2026-12-09T18:19+09:00"
+     "title": "北朝鮮から再び発射の弾道ミサイルの可能性があるもの すでに落下か 防衛省",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rd1hJNDk2UThJcURSQWhXWXNTQTdkNG5qSXFySl9OOU5Sa3NZcnhnb0k2dkVMV1ZJcjR5SGRzOVhZYnF6NUhDUlhjWDZ2bDc2QXlBbGh2UkQ1RlBoN3hkeXM5OUh2VUdnUEhZVHJlQWcxYkU?oc=5",
+     "source": "テレ朝NEWS",
+     "at": "2026-12-09T18:24+09:00"
     }
    ]
   }
