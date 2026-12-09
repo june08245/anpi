@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:15+09:00",
+ "updated": "2026-12-10T02:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -125,10 +125,10 @@
      "at": "2026-12-09T11:59+09:00"
     },
     {
-     "title": "米中央軍、攻撃停止を進言か 対イラン「効果は限定的」",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ON0RIdmludGF0ODhZel9Gc2EwQW5wbkQyakN6aTBOWTVvT0lhMm4wcWY1ckpwcVBLSXlRbFZWbEU0LXlhVGFab3hTMzhLMGVuY2t5ZllqWlg5amV2STNnREtZTG1hSlFuYVRSRy05bkt1U2M?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-09T11:08+09:00"
+     "title": "米下院共和党、12日午前の政府閉鎖回避へつなぎ予算案公表－イラン攻撃制限せず",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50Yzd2OWNuVjJpTmFuY0FMVy1xUDNNSkZSMUkzakVxZTdmaHQtVHpja0Y5SlhoYVhOdDE1NXlZX0tyY0Y0V3hhRWZlU2xzNmp4dzRheW1GWkVWWXhZYVNmeWYwYmVmOEk?oc=5",
+     "source": "TBS NEWS DIG",
+     "at": "2026-12-09T10:52+09:00"
     }
    ]
   },
@@ -179,6 +179,12 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "「北朝鮮・金正恩総書記、米朝交渉なしで核と体制維持を模索」…韓国の研究機関が分析",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15eDhTaEpKMjlLUU9WdUY0WGtQcG1lamIxaElpMl8wbTJ4SlJjNW1FTjhSV1liVS1Eamszc0VyV1lRR0lLTlpMYmJhSDBwNjcybFHSAVRBVV95cUxPMHNmLWJBWWdSY091ZjgyWnozUGVvMndhT1JULUg1RG01THFQTmtWaGlKN3NOanoyd1JmUjcwMkY1bmlVeXRmTG1QNllrWWwwNXNrUWk?oc=5",
+     "source": "AFPBB News",
+     "at": "2026-12-10T01:08+09:00"
+    },
+    {
      "title": "北朝鮮が少なくとも2発の弾道ミサイル発射…既に落下とみられる 政府、厳重に抗議し強く非難",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9OUGdhZDB2OEJsUWNCUVlJeWNDQmlfdU1tb20xMmVJaDZPdjNLX2RUZ3lISkFEdUNnczJ5cDlabmF6ak1hTEg3NmtESQ?oc=5",
      "source": "TVer",
@@ -207,12 +213,6 @@
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uMXRWM1l5bGxyQ0dtc2Q3ejI4ZVkwWXBfQ0I2UDVfYmZDUFBlZXEzQktEaldhX1l3UUtuT2o0RDQ2eHprMDMxLThXRmdOWlFTT2VBTnY4dUw4TjlsdlJEWjNCR3ZjUQ?oc=5",
      "source": "読売新聞",
      "at": "2026-12-09T20:15+09:00"
-    },
-    {
-     "title": "【お知らせ：北朝鮮のミサイル等関連情報】",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OTHg2a3ViQVY1VXUzSmY4bmJGdWIxTVpUeDdwbVg0Ti1mTUhSa3I4VlRMMG4yYzl0amF0R25IbGllVEE1bFJPc28xVkg3NXdUbDlnX1lTd04wZGxjSmV6Zg?oc=5",
-     "source": "防衛省",
-     "at": "2026-12-09T19:42+09:00"
     }
    ]
   },
@@ -380,22 +380,10 @@
  ],
  "cyber": [
   {
-   "title": "羽田など複数の空港で「システム障害」 一時は“手作業”で対応 予約変更に長蛇の列…",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pWkp5MTNRc1l1R1BTR3VhSElIQ0JnVndFeXgzQUVUNjg1QkRJSDh6WElEamVxalAyblRyRm4xYVoxTF95V1hHN2NYTQ?oc=5",
-   "source": "TVer",
-   "at": "2026-12-10T00:18+09:00"
-  },
-  {
-   "title": "新千歳空港でも欠航や遅れ 複数の空港でシステム障害｜Infoseekニュース",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MSjM3alRULXpEWml5eDk0RmpXaUlDc25vWDlxTl9seU5sWFFNVWZVd2J3d3RYZXdjNHhmWXlCVVR3bjhieEJpR1NQVXl6UU4xQUVDYm9RVEZKQmMyVm1nb2xBejhKVFR0VFdUQg?oc=5",
-   "source": "Infoseek",
-   "at": "2026-12-09T23:56+09:00"
-  },
-  {
-   "title": "日本の航空各社で一時システム障害、復旧後も全国の空港で混乱続く",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tdi1mVW9fN3djTGhjWEphQ0xIYXJOZVM5TkxjZ09XVGNiVXJCYjRLNGlpdWNyaVF0UUphemNzUEt1Yk5DeUxVbEVvQktSME1YMkV3emp0c3ltamNLSXk5RtIBZkFVX3lxTE5sSDlMMTdoM2E4UVNkd0N2R0pBaEN4YnZ3eVRoYzBESHAwWmtwaTd4TXEyajJ3ZkdaV3RZREtSVDdDeUV2M2hsQ19KRGctWlFUZlQ1TVVySUQyMVBTdDY0WHlhMHJvUQ?oc=5",
-   "source": "BBC",
-   "at": "2026-12-09T23:52+09:00"
+   "title": "【ほの暮しの庭】アップデート・不具合情報まとめ",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yQlMzZVdsUk1zaFNIbGxySVRMVEpKMjk5VVRoaVdFR3VQS0J0ODZfVjhtOGt5dVp4Z3FMZ1ZkSHNzbzhNcldRbjZnMzh5b0V2MGc?oc=5",
+   "source": "AppMedia",
+   "at": "2026-12-09T23:46+09:00"
   },
   {
    "title": "「搭乗手続きができない」JALシステム障害 仙台空港で2便欠航",
@@ -404,46 +392,28 @@
    "at": "2026-12-09T22:04+09:00"
   },
   {
-   "title": "JALとANAのシステム障害が復旧 原因は委託先ITインフラの「設定変更」 (ITmedia ビジネスオンライン)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUG5tM2FneWg0MnNUSmtfUmI5b2tkb1RJck5lc3lPSlJtdnliSlFQWnF1VjJxT1NkSnVZdnU2NkxweGtEemctRTFVNWgzaGFXbjQ4bXh3Y3BCeDZacU53NEJidGhMWjlwZGVwZXc5U1k3RG1heXB0VkRiZkdvYzZ1MXZMbTFkZmR3aklxNVZR?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-09T21:53+09:00"
-  },
-  {
-   "title": "日本航空などシステム障害 出雲空港や隠岐空港で欠航や遅れ",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhRi1zWHp5TEtDakx5bGNGemxmbzExWjBGZE9XMUFiSWd6SUJtVi1rd21hQ2x1X0xyejF5TnNEaDRfYWVUQWVoc0p4cXlSeG51TWRwdmFZRl9zUktuNlRj?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-09T21:42+09:00"
-  },
-  {
    "title": "日刊スポーツに不正アクセス疑い 新聞制作システムに障害、調査継続 - お知らせ",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCRUozVlRhOFVDNE9pM1FiZEo2d1pCX21mTS1YaXJqSlhYZTVqc2hoTkFhbVlGN0dCaFAxUkN4a3Rzak53SElDRmQ3bW5zSmVpY29qanRXTWR4Uk5GWHhJSElGbkc3M3NldlZ3?oc=5",
    "source": "日刊スポーツ",
    "at": "2026-12-09T21:30+09:00"
   },
   {
-   "title": "JAL・ANAシステム障害 関西の空港でも影響 すでに復旧",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90MVFaT3NyS2QxeUdIdGVmOHBmbmtndWVqTkhWRDRNSGVtOWRzNFZvd3BPcHd6LTRyTWZGZlZJY2plb1AzT043OWtSSVJVM0NNRkdaOGxXSzZ4aDRNVmZv?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-09T21:00+09:00"
-  },
-  {
-   "title": "システム障害で日本と香港のフライトが混乱",
-   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOdHZfN0FNWU5wb1ZfMXZMT1NXQVhrblNSVnoyLXh3a2VpS3NxWVV2MGFrWnNhSlZhLTk1blVIaTVvcVpHRE9ZZVRhYVk2b3p4UGpCX2gtMVphdV9ZN201ZTgyRi05ZjA4S1VISVVsZFpPVnNjNVFRQmVNWEZPcndUNFE5MG05Mmo0LUZwMkNXOEFQblQ5Wm1HTktGQ0VMWXZzLVM4ejBWbUNuSVRuZUVQdUJHQ29faHB2a0MySml4LWdCUHhvM29kWU1CRVBtZUpTNU5Xd1BIVVI5YWtmenY4LW1fY0lTZGUzbU9WRjloNklpbFdkZVl4bW9rZ0h1bWY2RV9YSHJiSGY0QnNIQzNJLTlVRnRhYUVLbTRDLXNScGhDQy1Od0tULVBLc1lLNmFBWXJoZzQyb2JIN0FJODY0?oc=5",
-   "source": "アラブニュース",
-   "at": "2026-12-09T20:53+09:00"
-  },
-  {
-   "title": "日航と全日空、一時システム不具合 国内線で運航遅延、欠航も",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94TW9XMjl3aFlCQU1OVVJ2ZjhrOXdjVURyXzdPSy1ldUpEeFotMTJFbGRiRmo4YVBGYVE4aV9naktGaW40ZTVveFdlblBTX3g1Q2MyNHhNa0RIdDJpbWR5WWhnWQ?oc=5",
-   "source": "時事ドットコム",
-   "at": "2026-12-09T20:50+09:00"
-  },
-  {
-   "title": "【速報】羽田空港など複数の空港でシステム障害 さきほど復旧も110便以上が欠航 保安検査などに関わる「アマデウス」に障害 日本航空はサイバー攻撃を否定",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HX3JTU1hqMXllcmlBMnNXZHdTYkZxdmFYYTRHd1ZscUNTbHB1MjVCYkI5WnR6bHE1bDF6Ti1pd2o0M0d5VVlDS1RzMHo5Q0NsVDhNd0I3RkR4SEtoQ201Mg?oc=5",
+   "title": "羽田や伊丹でJAL、ANAシステム障害 鹿児島空港でも10便欠航 JAL原因調査中も「サイバー攻撃ではない」",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlbTdWUGFHeEptaDBZel9UbjRoTzBMS3dLUnJ0MGlLUHpnMldJRW9hbzJlU25ISUZ5Yl9UMm5PWmhLak1zT0d2c2pBaWFobTJIbnZDSHI2VEIxRXc0YXpkRENSYmhnYlk?oc=5",
    "source": "TBS NEWS DIG",
-   "at": "2026-12-09T20:23+09:00"
+   "at": "2026-12-09T20:01+09:00"
+  },
+  {
+   "title": "日本赤十字社 献血が一時受付を停止 原因は不正アクセスではなく…「システム更新作業に伴う不具合」",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94SjVYOTlVQjIwcHNfYUZGS0VkZHdkZmtlV1JHbmtDclhqNUh1T2QyUnVPTkpmem5GZUxydmxHWEhPcDJzNEE5LTNfX2l5ZVdBQ1NacV8wYWpyeGhHa2dnRQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-09T19:51+09:00"
+  },
+  {
+   "title": "システム障害が復旧 福岡空港で影響続く｜Infoseekニュース",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rSXE0TzJoTkxiLUtYQ3VaNThqaEFKLWxxUWRxeTU2LWxlZUNVSDBEQ3BIWU02YmszTlRHeC16NU1DUEg1TS15NElIVXlvT0tWVWRXYTloYlhkSXlKcWdYWExwZkZmN1h4?oc=5",
+   "source": "Infoseek",
+   "at": "2026-12-09T19:39+09:00"
   },
   {
    "title": "バイナンスの不具合で6万超のユーザー警告が外部流出",
@@ -468,6 +438,36 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NWFB2Q2FLOHduaG83UklLUlIyanQ1R2hTR2xEczRPTU1ZelJuQXIzd2p2WmlLX2U3dG9GNUJNRThLUWMzRjdhOGwyZWJpcjFIWkFwT21qTFphY2staGpqTEx6WFp6VG5GajFnUFJPN0RENk1oM3lWV2QyMTJHVTg?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-10T00:04+09:00"
+  },
+  {
+   "title": "カーブスHD、個人情報32万件漏洩か 業務委託先に不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MOG1LT3pEMmlJVjFSblIxQTlsRVVWRmUyQmstcVpzRVlRSVFBSlpnRnFVNjZUQWhfWWYtc1IyRmpHOEtNdHBLVXdlLXpVQjY4bnpQX0p0eHpkSzE0MVZOMlg0MmlmZE0wTHluMQ?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-09T23:53+09:00"
+  },
+  {
+   "title": "東北電力の「よりそうｅねっと」 ポイント交換システムに不正アクセスか",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHWGh6NVo0ZERYTG1jOXZZS1c3MWhoR09jVG8wc1FMendrdTk1dlNrLVhwWU0xeWxVZXktNl9wZld1X3ZQUjRPd0Z0aw?oc=5",
+   "source": "47NEWS",
+   "at": "2026-12-09T23:40+09:00"
+  },
+  {
+   "title": "日刊スポーツのシステム障害、30社に影響 ランサムウェア被害か [情報漏洩・個人情報流出の最新ニュース]",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZSW9XWUU4V19hd28zVm9HaGlMemNYU3ZRQXN0SW0tZTRLSXhOMkc5VEhLRzBpVEUxdWtPWWx0MnRIeEUtZ2lxM1NBX1czbU9zVGU0Ym55Yzg5b19QNl80N3M1Y1Z2WjA?oc=5",
+   "source": "朝日新聞",
+   "at": "2026-12-09T23:38+09:00"
+  },
+  {
+   "title": "豪州の国営郵便にサイバー攻撃",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40aXhuTXl3aDA2Q3FmenJXSGUzcE9WSGpiQ3BnMmJITHgzVlFKRXg3QkdFNU9JQTB1bXY2bVhHSEllSXFIMXhSTmNlZ1Q4ODF0bnJUYUFuemd2cDA?oc=5",
+   "source": "下野新聞社",
+   "at": "2026-12-09T23:26+09:00"
+  },
+  {
+   "title": "北陸電力送配電に不正アクセス、顧客339人の免許証やマイナカードの画像漏えい",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00QXBkQUNlTGFvUk9kWGllOXpUdVdpN1RmU192dTIxa3lHZUtCQ1BUaTdNUlJtbHlTaTVyYTFOSE14RHV6c3g2ZGlPNA?oc=5",
+   "source": "47NEWS",
+   "at": "2026-12-09T23:16+09:00"
   }
  ],
  "tokyo": [],
@@ -479,6 +479,13 @@
    "source": "財経新聞",
    "at": "2026-12-10T02:06+09:00",
    "topic": "ロシア"
+  },
+  {
+   "title": "「北朝鮮・金正恩総書記、米朝交渉なしで核と体制維持を模索」…韓国の研究機関が分析",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15eDhTaEpKMjlLUU9WdUY0WGtQcG1lamIxaElpMl8wbTJ4SlJjNW1FTjhSV1liVS1Eamszc0VyV1lRR0lLTlpMYmJhSDBwNjcybFHSAVRBVV95cUxPMHNmLWJBWWdSY091ZjgyWnozUGVvMndhT1JULUg1RG01THFQTmtWaGlKN3NOanoyd1JmUjcwMkY1bmlVeXRmTG1QNllrWWwwNXNrUWk?oc=5",
+   "source": "AFPBB News",
+   "at": "2026-12-10T01:08+09:00",
+   "topic": "北朝鮮"
   },
   {
    "title": "ウクライナ軍参謀本部、ゲラシモフ露軍参謀総長によるプーチン氏への虚偽報告につき謝意表明",
@@ -551,13 +558,6 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "【お知らせ：北朝鮮のミサイル等関連情報】",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OTHg2a3ViQVY1VXUzSmY4bmJGdWIxTVpUeDdwbVg0Ti1mTUhSa3I4VlRMMG4yYzl0amF0R25IbGllVEE1bFJPc28xVkg3NXdUbDlnX1lTd04wZGxjSmV6Zg?oc=5",
-   "source": "防衛省",
-   "at": "2026-12-09T19:42+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "対イラン戦争における米国の費用は466億ドルに到達／ホワイトハウス広報部長が退任へ",
    "link": "https://news.google.com/rss/articles/CBMilwRBVV95cUxOUDlta3p2V3pSQ18zSzl0UWoxZGo4Znhkb2I2Q1NOYWltdzk5VmYwVUp3VnVKcjEtanFTNzlsNVg3MFhELVpORDhoU3NsVWcxTXVuM2xQUXVSd0Fzemc3UTV6TVVrbVB2YjFjOFNfdFhpTGlnMHVfaDRXZi1pS08yU2tFWk8wWVdNc3JQeDljcDhsQVJPanZvREt5VUZ3dndfV2M0aTFNRXBMSEV1RmppQVV3LTBfSDM3Um0wbWRfZTliQnFiSXlEVWU5djNWYnpiN2FWU3N0SHNNZ2dHVXg2aElUOHNSNFJnd2pReHc0bzNEdjZSTlpYYTE1dGp6OElQcEdvXzlfLWdaZURzeXNtMjNOVkZaYll5N2lhUkFWb1RTSUpkTE5mbVpkN2ZEaERtQ0hPTFVTMmJhZURqUWhpMW9YVE1jZXkzVlJxY2J6ZFM3U0lTYWtKRVMwdmFsWm9XRVZQV0NyUUhPZy1pZVhxaTZPSG1fXzBBU3FCd0E4THdsanNLSFFPUlB1Vl9kTl9GR2Fma3RxZ1lia09zZUk4azJoNFBzTm5pTURqWGRSM0dESm9JdzFnTlRLVXJXQVhad3FIUm9xbXhNdWozU1RrVzJlcGxkRGVXNlhQYUE4QmRBOFJ4NWp1cldYem9UUjFhQ2I3am8wcl84cXZ2ZThtYmg4eUpYQVByXzNrREItQ3d1c2NLS0V3?oc=5",
    "source": "Pars Today",
@@ -616,9 +616,9 @@
  ],
  "status": {
   "osaka": {
-   "level": "yellow",
+   "level": "green",
    "reasons": [
-    "「日本の航空各社で一時システム障害、復旧後も全国の空港で混乱続く」"
+    "警報なし・大きな揺れや停電の報道なし"
    ]
   },
   "japan": {
@@ -632,16 +632,16 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」1件",
     "中国・台湾：「ミサイル」1件",
-    "北朝鮮：「ミサイル」6件",
+    "北朝鮮：「ミサイル」5件",
     "ロシア：「攻撃」2件",
     "欧州・NATO：「攻撃」2件"
    ],
    "items": [
     {
-     "title": "米中央軍、攻撃停止を進言か 対イラン「効果は限定的」",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ON0RIdmludGF0ODhZel9Gc2EwQW5wbkQyakN6aTBOWTVvT0lhMm4wcWY1ckpwcVBLSXlRbFZWbEU0LXlhVGFab3hTMzhLMGVuY2t5ZllqWlg5amV2STNnREtZTG1hSlFuYVRSRy05bkt1U2M?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-09T11:08+09:00"
+     "title": "米下院共和党、12日午前の政府閉鎖回避へつなぎ予算案公表－イラン攻撃制限せず",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50Yzd2OWNuVjJpTmFuY0FMVy1xUDNNSkZSMUkzakVxZTdmaHQtVHpja0Y5SlhoYVhOdDE1NXlZX0tyY0Y0V3hhRWZlU2xzNmp4dzRheW1GWkVWWXhZYVNmeWYwYmVmOEk?oc=5",
+     "source": "TBS NEWS DIG",
+     "at": "2026-12-09T10:52+09:00"
     },
     {
      "title": "中国軍の上陸に備え 台湾軍、東部沿岸で対戦車ミサイルの実弾射撃訓練 | 張曜麟（チヨウ・ヨウリン） | ニュース",
