@@ -1,8 +1,6 @@
 {
- "updated": "2026-12-09T18:00+09:00",
- "errors": [
-  "outage"
- ],
+ "updated": "2026-12-09T18:15+09:00",
+ "errors": [],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -10,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-09T18:10:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "mag": "2.6",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-09T05:42:00+09:00",
    "place": "岩手県沖",
@@ -79,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-07T04:34:00+09:00",
-   "place": "熊本県熊本地方",
-   "mag": "2.4",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -122,15 +120,15 @@
     },
     {
      "title": "米下院共和党、12日午前の政府閉鎖回避へつなぎ予算案公表－イラン攻撃制限せず",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAydHFkLUJZRk5tNHRwRTBYeXVRdHF0UVVmZ0k4TFVLSy1rYTBGQnVLa1RFbHppMER2bFg3SEJxdGMxV3JQOHBma2FqY0p3RmJhaTNsWDEyVk5DUDYzb0M2blhQc3dYT3VMSHNkNzV2QjRyYkpT?oc=5",
-     "source": "TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mcm9rUkJVOFRwNDRrVTlESHB2WlZqZmlhSDN0bnJSQW9GMERVX0tjbXZOaW5KeXNlQS1VcTZtZ0JkOTNwOTBaaFY5bm9iWDFvMFR1RGtFYXFwRzJYWTBWTzFBTTc4czZ20gFoQVVfeXFMT2Zyb2tSQlU4VHA0NGtVOURIcHZaVmpmaWFIM3RuclJBb0YwRFVfS2Ntdk5pbkp5c2VBLVVxNm1nQmQ5M3A5MFpoVjlub2JYMW8wVHVEa0VhcXBHMlhZMFZPMUFNNzhzNnY?oc=5",
+     "source": "Infoseek",
      "at": "2026-12-09T10:52+09:00"
     },
     {
-     "title": "トランプが図るイランへの経済的締め付け、挑発に乗らず空爆避ける、戦争終結へと導けるか",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XVEVFcEMwa09pWWlvYjdXUlR5MVBnM3Z3QmpEeHljWVNBTE9Fd0QtUjRtd3ZyQTFTdWZOdlB5OFU0X1JyTFJjZE1Qd3VJbVU5T2gxMlhuV3dDU2hpWkFDNnVta2JvNF9PRDI4UENHanA?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-09T09:00+09:00"
+     "title": "中国支援で攻撃精度向上か イラン、標的把握と米分析",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Qd3FFWFNWOFJ5SUZ6TXU0NVZtTkpSTUVDV2ZVOHZiaDNKUnk4N0lCTnBwS0c4ei1WdXdNdlo4NHlMd0QtampVVW1MTTluMjJYU05UY1lfaW1NQQ?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-09T10:46+09:00"
     }
    ]
   },
@@ -179,12 +177,55 @@
   {
    "key": "nk",
    "label": "北朝鮮",
-   "items": []
+   "items": [
+    {
+     "title": "北朝鮮2発発射 弾道ミサイルの可能性 すでに落下と推定",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhYXdsdndqUzVGVEFXZm9zUldWdlRCOHdXREpHSENKRjBsUU84bEM4bmxlcW9RZ2NrRWJhYjRxUlBDRzR5ZDlOOVFuRktHTVNfdi1wWGN3?oc=5",
+     "source": "KAB 熊本朝日放送",
+     "at": "2026-12-09T18:14+09:00"
+    },
+    {
+     "title": "北朝鮮が弾道ミサイル数発 日本海へ、EEZ外落下",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TS2hjaE1DUWJlREZ2eUgybHhzRWRoYlNscUVpejcyZHp6YnR1OWRDTng5dkFCUFAyYlhjZzM0NEo4WVZGdW94NHNmc2NzYjdyd2JxamVCY3FqQ2dNSmpwZndsak1XX05YQTZBeE5OM0xYdDVwRFE?oc=5",
+     "source": "サンスポ",
+     "at": "2026-12-09T18:08+09:00"
+    },
+    {
+     "title": "北朝鮮が弾道ミサイル数発",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oMk9qUkVGV3RraXYxOHpzM3liMDZVd3hFSUZkc0lwZjE1cG5fZWV2N2VObkE0MjlxcFJsZzhkM0JDX2VBSHVZU2dwT0d0UGVfUjdWTVV3Q0JrZm1qd1ROR0lRMVROUQ?oc=5",
+     "source": "デーリー東北",
+     "at": "2026-12-09T18:04+09:00"
+    },
+    {
+     "title": "北朝鮮が日本海に短距離弾道ミサイル数発発射 10月末以来…米韓安保協力を牽制か",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOE9xTlp2TFhzU3VrTjN4UHo0LWMyNE5PUEZLdGJ4VnNOOGFkN2VmME1sbXE4Q3Y0ZkxTQVY4VFJGU2tNVWZneG9EenYzTm1hd2k3TGk2aDZTaXczb0huU3dMZVpoZllzRTMzZTNjNjdEZzI2VXFQdEt1NG5pbFE4UWVGamVxeFFCN0pqUA?oc=5",
+     "source": "産経ニュース",
+     "at": "2026-12-09T17:59+09:00"
+    },
+    {
+     "title": "北朝鮮の短距離弾道ミサイル、平壌一帯から日本海に向け数発発射～韓国軍（2026年12月9日掲載）",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWE1kcnJfUlY0UTNGZ0k1cDFHUnBlRkM3aENiYm1TdWlYYnN5T1ZUTURQUDNObkRRWkFJalJObVNXdDBOWWhoYVJhNjVKUGlLM01rNVplQ2NWRnBIVm5pdzBQVUkyRlBTbFlKN1JnMkZZRXFBWXdhZXFySEdpVXpfbE5TUUE?oc=5",
+     "source": "日テレNEWS NNN",
+     "at": "2026-12-09T17:54+09:00"
+    },
+    {
+     "title": "北朝鮮が短距離弾道ミサイル数発 韓国軍",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wdWtHMlFtTFl0WDFLNGNPSExoaVVxS1FVOGloU1lFZHhQWXlyOTJlb1NqdWhkdHRJdS0tdGMwWnRiWlFxOVBKSHN5RXExMnl6MkNsTll1TFR1SVBMSWNrZ1UxdFFNZUNVOHFidm9FWGxJYUlqVzlwNzVB?oc=5",
+     "source": "テレ朝NEWS",
+     "at": "2026-12-09T17:46+09:00"
+    }
+   ]
   },
   {
    "key": "russia",
    "label": "ロシア",
    "items": [
+    {
+     "title": "ウクライナ防衛戦力は前線全体でロシア軍と均衡状態に達している＝分析グループ",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObmtCU3A4c1QzNGNtcnRVQzQ5M3hlVXhHaGJ0eUZkUGVUQTA3bXlSTDFHbGZZaW1qNWJqd096dVVCY3lwTVhVVEs2R0tsRTBMZmoxd056XzlLSENONTR4TUJtVXZJUWo4d0dLc0JXTWF4MUR0NnpBRFNrUTk3VzhHSXBTcDI1S0xZaVBqZ0gxcXNmaWEzSVJzSGVqNDVPZGN2Rjc5ZUtCbnA3ZU1DcEYyWl9DM0Zubm55SG10MkVQaE9PT1ZmcENqRnZyYnQxUldQSkxkU3dHeHJOZGN5Y3UyM29OVDVhOW540gHuAUFVX3lxTE02U25oandyTlVuYTlNVkJtQVdTZnJGSVhQYzFaOFBSZG8xUEhib2E4U09wZTI0OXRsSGdJVURNT0ZQazdDSmdRcHFqclFZZXl5V0laX1oxNmNhbmxqZFVjckVtNUIwNUtIMV9TOXJac3ByVHBodkFkeWxPN2lNeFVvcnFrVlZlRkd4VElQMTdBanJmZWhsczJjWUg1eTNPLTZJYWVkV25xWlhJTnpvTzZycm1FcGx0emZlZ3RmV3l6UVN6ZE9ON29LQ1d3QmZ0Tm5Oazh3RlpXMTNqbDRYTXRxRE0xMG1JN3I5MjQyWXc?oc=5",
+     "source": "ウクルインフォルム通信",
+     "at": "2026-12-09T17:58+09:00"
+    },
     {
      "title": "この半年間で約30万人もの人的損失、ロシア軍はいつまで攻勢を続けられるのか",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Dd0RWRklwa1FwaGlfd1d2Nng0ZWJhUUxkTGFMWGxaRGctbm45Z1dIYlVhNWNxcnBTcHBiY0o0dmxfSGtMcWI3ak9GMi1lT2IzRWdfOEp0elFseGx4QWREck54bjFZVklicUE?oc=5",
@@ -214,12 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZVA0Z1NmcjlvVmVtMzlLTWE5WjN2dTdVM0R5bFZCdmNFNTRYSWJiaWFkbkFUdG5HZUVvaF9iZnVhYjQ3cXFVTFpKdWM2bXNzanJuLU5BUDJRM1FxREtGSGY1RU14QWdkUTZfNm0tVlotYjR6am55b0c2aXMzUVU5LTZmQjQ0Zw?oc=5",
      "source": "Reuters",
      "at": "2026-12-09T09:38+09:00"
-    },
-    {
-     "title": "北朝鮮製ミサイル使用か ロシア軍、ウクライナに",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PMjRvekFKM2hrNUtlakpHaURqNUlmbzU5U1dLRzktYjh1RU5CYkRNMUhIZkFaMTFwQjlvcFByV3dmNGRLWGhuY0taZ0U1V05QWHFFZDRaZXJySTQwaFBJTEVpcGd2YlRRWmVtc1ZiZXZqVTQ?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-09T08:21+09:00"
     }
    ]
   },
@@ -307,47 +342,113 @@
  "outage": [],
  "japan": [
   {
-   "title": "北朝鮮が短距離弾道ミサイル数発 韓国軍 – Quebee キュエビー",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43SXdkc2czZU1vOEU5OVoxTXRhRWQ2Ui1YNV84MXluMDZpTVNmQUhMdUp0Z2FqTXFSRmt4X3RrNGJYZ1ZRR3VXSUhxOUd2eTNwa0FKTUl2emI?oc=5",
-   "source": "QAB 琉球朝日放送",
-   "at": "2026-12-09T17:46+09:00"
-  },
-  {
-   "title": "北朝鮮、短距離弾道ミサイル数発を発射 韓国軍",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CTTJiOW1yNUdMLVQ2Mkg0cHZsZUFqYkh6bTllNlF6U1RiUEVfb1hTMlJQZjZCLU9wY29tU1Z4YnBZbjdFcmhaWUE0YWFkSVdqY3RsQV9uRTFHbHpMQ1BJNG5sQk1nWVhXbTRHM0FVVWs3M1HSAXhBVV95cUxPeEplSEFIUHpsLXRzRk1kZk4ybGVWRW5EN0g3YS1nRzFPbU5NRTdJaVZaOHFwT25feGJHS1R1WXk2YXpaMmlNdmQ2a1BZUDFZYXJ1dG5jQTdsVzVPMmpYc1IzN25jeGJRbFhXRWhDU2xDQ2ZZXzN3N1o?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-09T17:44+09:00"
-  },
-  {
-   "title": "北朝鮮が日本海に向け短距離弾道ミサイル数発を発射 韓国軍（テレビ朝日系（ANN））",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02TzFoNlcwdG15YUJCVkw0T3hIV2RTZzkwTTRPR0hESGRWWERNaFItc0VFLVdXcWFEN3FCZEt4MmpmU2lJMEFMU21JeVdvU2JiODduSnp6UW5VYS1penVnRHFCTzJjUFVLQW9lSkVTNnVkZ28zRVJnRzFWeUlzS0U?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-09T17:31+09:00"
-  },
-  {
-   "title": "北朝鮮弾道ミサイル発射か 日本海、EEZ外に落下",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kWmZyWW10aDkxNF9rYVJoX3VOWlhUa2dvbDJLalhpc3Fza25WcnktcVZTS3dINE9NNXRiSzFQZW1KNWxmVDFWN2l0bzk2S3hKRFZpa3BZT1VsZ25EczhhblNlWXo0Q1pseEVPdDJYU1ItVUxhdnc?oc=5",
-   "source": "サンスポ",
-   "at": "2026-12-09T17:28+09:00"
-  },
-  {
-   "title": "北朝鮮が弾道ミサイル発射か＝日本海向け、ＥＥＺ外に落下",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BOU5QeUZnOFNVb0hMbVMzNzZuM3oyOWN0ZUxJWUhUcm1XTGhMVkh4U3NHdXV1aGtLS3dVTVNFMzZBQ0hka3gwYmJwTWRsOWxlenZJUw?oc=5",
-   "source": "時事通信ニュース",
-   "at": "2026-12-09T17:24+09:00"
+   "title": "【速報】北朝鮮が弾道ミサイルの可能性のあるもの再び発射 短時間に2回発射か 日本のEEZ＝排他的経済水域の外に落下したと推定 防衛省 (2026年12月9日掲載)",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xNk9oQmgtT1Njall5RDhudU50U05QaHo4dDZNeTR6N19NRS1xUFFfVERoYW1QM1ktZTJ0SXB4ejlKbGdwSUNZTHplV0JOYm41ZDJESzgzZEZxRGNzM3c?oc=5",
+   "source": "ライブドアニュース",
+   "at": "2026-12-09T18:05+09:00"
   },
   {
    "title": "【速報】北朝鮮が弾道ミサイル相次ぎ発射か 落下地点はいずれも日本のEEZ外",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DQWtJcmZNcG5pUGlWa0dfQUd2MFl6dkpTNUhfTi1wdS1lb2szV3Vlb19Rdm1WNzVDZ2ZxVVZGazN2ZV9FQXJEd3lJYlZFQQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "at": "2026-12-09T17:03+09:00"
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LU3BUZmZhWWpvMzR0ZVNWOXk2dHRfRlltbENRandIaDItZ3NOUndTcFh2S1hFRnI2Y1FnSkdmSVA4VmR2cHgyLXZ1dWVCT2l6aWtMci11U1ppRDlPN3Qw?oc=5",
+   "source": "ライブドアニュース",
+   "at": "2026-12-09T18:05+09:00"
+  },
+  {
+   "title": "北朝鮮が弾道ミサイル数発",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oMk9qUkVGV3RraXYxOHpzM3liMDZVd3hFSUZkc0lwZjE1cG5fZWV2N2VObkE0MjlxcFJsZzhkM0JDX2VBSHVZU2dwT0d0UGVfUjdWTVV3Q0JrZm1qd1ROR0lRMVROUQ?oc=5",
+   "source": "デーリー東北",
+   "at": "2026-12-09T18:04+09:00"
+  },
+  {
+   "title": "北朝鮮が弾道ミサイル数発 日本海へ、ＥＥＺ外落下",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wU1JJMGFFQ2VBME82enRGc1cwOWFUcEFpRXdaTVJDdkJTX1ZYdTJfdUpKZndCOEpTcHJ0aWtVYlpldlpGaExWdnIyNWFXeDZZVjI0TF9KQXVDSmp6?oc=5",
+   "source": "琉球新報デジタル",
+   "at": "2026-12-09T18:04+09:00"
+  },
+  {
+   "title": "北朝鮮が日本海に短距離弾道ミサイル数発発射 10月末以来…米韓安保協力を牽制か",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOE9xTlp2TFhzU3VrTjN4UHo0LWMyNE5PUEZLdGJ4VnNOOGFkN2VmME1sbXE4Q3Y0ZkxTQVY4VFJGU2tNVWZneG9EenYzTm1hd2k3TGk2aDZTaXczb0huU3dMZVpoZllzRTMzZTNjNjdEZzI2VXFQdEt1NG5pbFE4UWVGamVxeFFCN0pqUA?oc=5",
+   "source": "産経ニュース",
+   "at": "2026-12-09T17:59+09:00"
+  },
+  {
+   "title": "北朝鮮の短距離弾道ミサイル、平壌一帯から日本海に向け数発発射～韓国軍",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OUGtFS3c3aU1TOFlXaE5NRVZyTFpWSkpsWW0yb0VmaTloLTJXQVd2WlVHYi12LVRnLTlGVVVXLWZIVTUzaERuQi1JSjhROVlDWndMb1N3c211Y3hyTm11TzdzRjR3UXBLUWZyZWpn?oc=5",
+   "source": "Excite エキサイト",
+   "at": "2026-12-09T17:56+09:00"
   }
  ],
  "cyber": [
   {
-   "title": "「子どもが待っているので急いで帰りたい」システム障害で松山空港発着便にも影響 愛媛（あいテレビ）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LQkhnSkpWQmc0X0xnS0pIZHF6eExiWVFrLUpfOGoyMXlQeG9vTHB2dDRoQjdpYWZHLURibFhHU0NtbWEwNC1LUGJSbkJvejh3S3dsR2sxUEU1Sm5KSG9udEVYVHZYRXFuejBsdVIxNXdSVlktMFhLN1haNGdIQTQ?oc=5",
+   "title": "JAL国内線、システム不具合で欠航・遅延 一部ANAも 羽田や成田などでも",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40Y0JiS0ZjcFZfMUNsUmRkaGEzYi1qLVplUkdDcFVWY2t4S3dpWjRWYzZidnFYczBpODhnZzZybEJmSHNZaUl4UDNETUJWSGZPeUE?oc=5",
+   "source": "CNET Japan",
+   "at": "2026-12-09T18:10+09:00"
+  },
+  {
+   "title": "【松山空港発着欠航情報】JAL・システム障害で８便欠航 ※18時現在（2026年12月9日掲載）｜南海放送NEWS NNN",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHFydGdqYXg2dXRneXBuZi1zR0RpeTRhLW9iTy1SNzE3cV9HQTl0eGhTZXFnM2FxMEdHRmZuQzJTZWFmTWVENmxGQnpYYXJVclNYZFZodlBiV0taYVRZckZnNlZDNDNuaUZOMmFJS2kwbVNYLTVzRVY0NWdwRGktaTljWXh2UnM?oc=5",
+   "source": "日テレNEWS NNN",
+   "at": "2026-12-09T18:08+09:00"
+  },
+  {
+   "title": "JAL・ANAシステム障害復旧 欠航など影響は続く",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kY3drQkYwR2JXenpDbGZ1c3RKNjNRbGhtSktHTjEtSGpYNFpNZmZjeXR0cV9UdXJlY2Jyc2lfbGtvOFB0bHRjMl9fcTBPR3ZOVEhuejFoUjc0WUxaVnBB?oc=5",
+   "source": "NHKニュース",
+   "at": "2026-12-09T18:03+09:00"
+  },
+  {
+   "title": "システム障害の影響 高松空港でも 正午以降のJALで遅れ",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02WXdiWlJ3c2cxd00zZ0FzWERlMGJjLVFaSllnLVE0eDdQVm0wUkNLcHVLY2l3TEh4NmtPcnBpaTNXZVRadFVwZWNDbWxkeldHTG9zUzYzcUp1S0ZibU0w?oc=5",
+   "source": "NHKニュース",
+   "at": "2026-12-09T18:01+09:00"
+  },
+  {
+   "title": "JALやANAの搭乗手続きでシステム不具合、羽田空港など－遅延や欠航",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CeHE5bmswd0lwQzh0RURfUHpNc0hyNV9NWUN2Vk93UUlGaGdpdFAzdDkzT3kxWVpyRmY4dnJuSXFYMGJWWTNhMmJEZVMtc0VEOGNaNGZFTk9NY1k2ZHZsdUlFRktuemU3bm5tbE5Ga0VOSXZy?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-09T18:01+09:00"
+  },
+  {
+   "title": "【搭乗システム障害】岡山空港・高松空港でも一部の便に欠航や遅れなどの影響",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EV2diRDN5c1QxUUp4dnBTUmxkQVlnamJNV3B5Vk5RN09kbjBzNUpmdVJYM19KZzRBc3pOVnpaY2I4d1VydHdjYkx5X3NyTUp0T1Q4Z3g0UnpNeUc3N29Oa2ZCZEhGSmM?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-09T18:00+09:00"
+  },
+  {
+   "title": "日本航空のシステム障害　長崎空港でも6便欠航・約300人に影響　10日朝の羽田便も欠航へ",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qU0dEZkdRZkRhMUlUVTJIN0cwb1dyeHJOYk1qZVdaVXB3TDFoZXNoNDhfZ1N2dHNtUy1kc2ZVQTFYWnY1bjVJWng3YktIY1U0M0ZjM3BmREFZYV9RemQ3UG14X2V3cXpIWmNwdkNmZ9IBdEFVX3lxTE1wcGhLd25EUGhBd09ILXFiTUU5aVE3cF93YlJvOXZhODlHdjlvakxRaEtaQjROcXpsYkVnVHJvdVF6elFlVk9iWE1pYVdERktkNkgyaC1iMWtxYkV0Q21iMUZLNEE4RUV6TTZUZFFlcllndklJ?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-09T18:00+09:00"
+  },
+  {
+   "title": "Outlook.comで障害。メール送信できない不具合",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BdVp1UDEzbW5aVnNLUmdaTW1rNGo5YVM2WHBzLXhsZGN3aHkwRjVHXzhOZmZQdFh1czUyeWgxU3VFUHNuWllmbk9yNmZMYmpoSHdENjdGNnhfWGJUaVhoajNjN3c?oc=5",
+   "source": "ニッチなPCゲーマーの環境構築Z",
+   "at": "2026-12-09T17:59+09:00"
+  },
+  {
+   "title": "日本航空などで空港システム不具合 花巻空港発着の札幌便2便が欠航 岩手県（岩手めんこいテレビ）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rZExEUTU0eXRscnNScV8td005bkFwY1YtdFlzSFR4UXRkelJ5NDBaM1ZJU3RCRmF3RnhHcjZVYXAyTnNkSkcyTzRYNGpjUFNmZVRkQ2Mtc0Y3TWV2TjBZemlJcmtsaTJ5dHRvYWo1Vk1wQWZ4Zm5mRTRIcnlEbFU?oc=5",
    "source": "Yahoo!ニュース",
+   "at": "2026-12-09T17:59+09:00"
+  },
+  {
+   "title": "【情報まとめ】日本航空のシステムトラブルが復旧 116便が欠航など運航への影響は続く 搭乗手続きのシステム不具合 羽田や成田、関西など複数空港で確認",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YbkgtbGdJZ1pBOFh1dWt3Nnc5SzV2bFlCdHJiTjV1SE84dElYOXQxVi1Ja1FCSW5WLTVGcWdwcTliOUZVVVBqc1IzX19tc2FyYU5QbDZneUFBRlBxYTFacWtqc0tVbUdiM0tTRjhobWo3QQ?oc=5",
+   "source": "テレ朝NEWS",
+   "at": "2026-12-09T17:57+09:00"
+  },
+  {
+   "title": "「子どもが待っているので急いで帰りたい」システム障害で松山空港発着便にも影響 愛媛",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PRVFvbm5MMEdsMXR6el8waWpNTHRiZ3NmSUJNdkxnUVBRTFc1X29JUl9kaEgxcU82X2lzX2w3VHVDT1l0VFNMcWlGY0oyd2k4cDNpcjd1YXlnTHZDbmlSVElhXzE?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-09T17:56+09:00"
+  },
+  {
+   "title": "松山空港でもシステム障害の影響で欠航や遅れ",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQWFpBTFNyU2NxcmlYWjZfTVNRcG16NHFJVHZtR3MwVU05cjJyYkQ3eEFSMDh0bjNTcFNrVDV1VHNBanV6ejVUcl8tUEtsbTRadERIU3FRZEFqRXY3VVE0?oc=5",
+   "source": "NHKニュース",
    "at": "2026-12-09T17:55+09:00"
   },
   {
@@ -367,77 +468,60 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOelF4X25mNk9XWngtczkwSVFrM3BzNlJmVlJSbXNiT1hGOXNGdUF2NUw0TTJ0LU5rdktKYk1NVUJEUnpNemJIZHlrRm5jVnBPX1IxOVJPTVB3SFgxejVDY2l4bHIxTDZDWVd2aFdYWFloaXZwTUl4b1V2WGZJMENYX3lFNWlTLTQ?oc=5",
    "source": "日テレNEWS NNN",
    "at": "2026-12-09T17:35+09:00"
-  },
-  {
-   "title": "JALやANAでシステム不具合 羽田空港などで欠航や遅れ 9200人以上に影響 保安検査場や搭乗口でQRコード読み取れず",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2ZV94bkxoeURnbEwwYS1xQ1lLdjZZRTh4T3U5VjZScjVuMHlwRlppd2o3YUlhZG1DQ0J2QzJPM2dfcVp2NDh4ZDQ1SjYtZw?oc=5",
-   "source": "FNNプライムオンライン",
-   "at": "2026-12-09T17:35+09:00"
-  },
-  {
-   "title": "日航と全日空、国内空港で運航遅延＝羽田などでシステム不具合(時事通信)",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWkY1WGdRRVdreFNFRks5Vlc5VWd4NU5JSEROSWlyUzJJcjBMdlNhNDl1M2FtQXdpN00ycG93cVlvazRIdXctejFBMUNnN2g2X2FBdHBRdXpmbWV6TEJlYS1ZRk9ETHRNaXRrREVjZFcyaGd5bTVlazlxUTA0VmVkUnZaZzNhdk0?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "at": "2026-12-09T17:34+09:00"
-  },
-  {
-   "title": "9日付の新聞テレビ欄が緊急版に差し替え 日刊スポーツのシステム障害で岩手の複数紙に発生 10日も影響続く見込み(9日午後1時55分現在)",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvZ0tfeWF0amdZYjRrWWJOTExvVHhzMS1YckNMWDI3Y0FPaFF6ZFlPUGJCOTBtM2RMZVNJUkx0RVpGUlVlWVJ3V2ZCQzAyWndWWVZ1TVB2N1YwMVJseVJLNGF0NzIySmM?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-09T17:30+09:00"
-  },
-  {
-   "title": "木原官房長官「引き続きの状況の把握に努める」 複数の空港でシステム障害、時間に余裕持った行動呼びかけ",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2Q1BLQnVZdU9xUmV6MVZtT3RwVk9vZlJlZlotT3ZOdmN4d1NQaXhjVlczanR1NjJqMTJqUTBHdGVILS1MMlpzMVpHZS1kVXJGOGxyZzBlUQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-09T17:21+09:00"
-  },
-  {
-   "title": "各地の空港でシステム障害 影響指摘される「アマデウス」社の回答は",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RRkdTdlR3engyVzRCZjYxUDByUVBRR2tsSkxnMFBLa1ZUTjduMDBtRE83RDl2bjVVa2QteXkxNHpOcVJLZU15X3ZxdmRHXzhLS2xmV0dJV0d1dE9yeTFkVkQ0TWUyVlk?oc=5",
-   "source": "朝日新聞",
-   "at": "2026-12-09T17:16+09:00"
-  },
-  {
-   "title": "日航と全日空、運航遅延や欠航＝羽田などでシステム不具合",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CTHBNQzR3VWJzSS1fVFZKTnh1aEgtYl9aWmhjUFREOUVsVFVPNTNJaDAxSThsczMzeEVQaDQtY0w4VnhGLVdOM3hLREQ4S1d4NGdIdG8tY2ZINWpCRE5ZNDl6T1pXcnlrMTNfUDVuMEJ2Z1BGUVZSRHJCWXPSAYIBQVVfeXFMUG14UndXLUdpWlh5QmpDQXoxNUJfbWp5cGlGenFrcE1vWElYR1BoZHoxanhneEN5bXp5WUkzUTZIS2NuOFJ3VjNnbXNzczl6enp3UWw4MENWWUF5dk9xRFBDUHFnZDVBb2YxaVVkdWdxcDJLZ2lES2g5cjNRNnpxMHFEZw?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-09T17:07+09:00"
-  },
-  {
-   "title": "【続報】新千歳空港、システム障害の影響続く 新千歳・羽田間の2便欠航8便に遅れ HACはシステムほぼ復旧",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JSkoyNHpGOUMzeWg2eXhRY2FxRExKODBTdzRBaDdfWVBRUFB4eXRhbGsyMk1WSERvZTRJTVp5S1Fnd25lOVVrUjhRSXZRNjFfWFJHNkRobnBOdw?oc=5",
-   "source": "HTB 北海道テレビ",
-   "at": "2026-12-09T16:57+09:00"
-  },
-  {
-   "title": "JALシステム障害で青森県内空港の欠航相次ぐ　青森空港6便・三沢空港6便が欠航",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGZUg1QnVQZkxzeHVCcEtxREp3cS1wNUliOVV0c2g4U1lJdXFySzVoZWVVMFRrTWt1M1dlQ0JvVFJrRWZVbFhnZTh6OXpTOVQ3dmJMaEwtNlhnTWFadEx6NkZVX1puUGo0b0hSQ3RyYi1Oek12Q0tJYlRoQdIBgAFBVV95cUxNSDlzUWQya0J0X2oxUFE2WVdqWVVmT29xNjVlM3VRdjFHZnhZaVczOWRuSVhsZ0ZiMnJ0ZHVtOXp3ZVh6WnNKMWNGbWRHWWk3ZHpfd1d6YUxMWHBOcGVZT0xpXy16b3NXeE1lWDBGU1dyNnpldkZoaDdxcm5yck5mSw?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-09T16:51+09:00"
-  },
-  {
-   "title": "JAL、徳島―羽田線の5便が欠航 システム不具合で運航に影響",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MdzlIY0RNZkJwZHFJNjdHLTNxMzFib2tqWENtemMtWWF5V2doaW9HT0JvQXlCUTE5SlBYdFUyNzVWQk52Vzc2ZkRkaEQ1QkVUMHIxRzV3?oc=5",
-   "source": "徳島新聞デジタル",
-   "at": "2026-12-09T16:50+09:00"
-  },
-  {
-   "title": "国内の複数空港でシステム不具合 JAL伊丹発11便欠航など影響 手作業対応で各地に混乱広がる",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc01XVmFSN1FQcDJHQlNLSWxBY05idzREdnpVV1I4dGEtWVUxWWluRExqM0R1OUVjUGxTUmtya2ZNWEFMb2pFaGVDdldzNEVDaGJiNnNHOVpYcmJnZHVhOXNHczZnNEJpT25OcVl5ZDNBNUREUDJDSThRVEpZa3U1RHB6VC1CejQ?oc=5",
-   "source": "日テレNEWS NNN",
-   "at": "2026-12-09T16:42+09:00"
-  },
-  {
-   "title": "新千歳空港でもカウンター混乱 全国規模システム障害は午後4時すぎ復旧 委託先のメンテナンス不具合が原因 JALが説明",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53SGt3Y3VMVUhtZmNIVzJQWk96VVpNV1dzNUhac0VPdGZ5N2RpMTNPN19uVnd0SGRCZjRLYnVjNzgxTXpUUTdsa2NwakpZQVFRYXNyZ2k0U0ExVU5BbWotUmdIbUYzRG8?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-09T16:40+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "北朝鮮2発発射 弾道ミサイルの可能性 すでに落下と推定",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhYXdsdndqUzVGVEFXZm9zUldWdlRCOHdXREpHSENKRjBsUU84bEM4bmxlcW9RZ2NrRWJhYjRxUlBDRzR5ZDlOOVFuRktHTVNfdi1wWGN3?oc=5",
+   "source": "KAB 熊本朝日放送",
+   "at": "2026-12-09T18:14+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "北朝鮮が弾道ミサイル数発 日本海へ、EEZ外落下",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TS2hjaE1DUWJlREZ2eUgybHhzRWRoYlNscUVpejcyZHp6YnR1OWRDTng5dkFCUFAyYlhjZzM0NEo4WVZGdW94NHNmc2NzYjdyd2JxamVCY3FqQ2dNSmpwZndsak1XX05YQTZBeE5OM0xYdDVwRFE?oc=5",
+   "source": "サンスポ",
+   "at": "2026-12-09T18:08+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "北朝鮮が弾道ミサイル数発",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oMk9qUkVGV3RraXYxOHpzM3liMDZVd3hFSUZkc0lwZjE1cG5fZWV2N2VObkE0MjlxcFJsZzhkM0JDX2VBSHVZU2dwT0d0UGVfUjdWTVV3Q0JrZm1qd1ROR0lRMVROUQ?oc=5",
+   "source": "デーリー東北",
+   "at": "2026-12-09T18:04+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "北朝鮮が日本海に短距離弾道ミサイル数発発射 10月末以来…米韓安保協力を牽制か",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOE9xTlp2TFhzU3VrTjN4UHo0LWMyNE5PUEZLdGJ4VnNOOGFkN2VmME1sbXE4Q3Y0ZkxTQVY4VFJGU2tNVWZneG9EenYzTm1hd2k3TGk2aDZTaXczb0huU3dMZVpoZllzRTMzZTNjNjdEZzI2VXFQdEt1NG5pbFE4UWVGamVxeFFCN0pqUA?oc=5",
+   "source": "産経ニュース",
+   "at": "2026-12-09T17:59+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "ウクライナ防衛戦力は前線全体でロシア軍と均衡状態に達している＝分析グループ",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObmtCU3A4c1QzNGNtcnRVQzQ5M3hlVXhHaGJ0eUZkUGVUQTA3bXlSTDFHbGZZaW1qNWJqd096dVVCY3lwTVhVVEs2R0tsRTBMZmoxd056XzlLSENONTR4TUJtVXZJUWo4d0dLc0JXTWF4MUR0NnpBRFNrUTk3VzhHSXBTcDI1S0xZaVBqZ0gxcXNmaWEzSVJzSGVqNDVPZGN2Rjc5ZUtCbnA3ZU1DcEYyWl9DM0Zubm55SG10MkVQaE9PT1ZmcENqRnZyYnQxUldQSkxkU3dHeHJOZGN5Y3UyM29OVDVhOW540gHuAUFVX3lxTE02U25oandyTlVuYTlNVkJtQVdTZnJGSVhQYzFaOFBSZG8xUEhib2E4U09wZTI0OXRsSGdJVURNT0ZQazdDSmdRcHFqclFZZXl5V0laX1oxNmNhbmxqZFVjckVtNUIwNUtIMV9TOXJac3ByVHBodkFkeWxPN2lNeFVvcnFrVlZlRkd4VElQMTdBanJmZWhsczJjWUg1eTNPLTZJYWVkV25xWlhJTnpvTzZycm1FcGx0emZlZ3RmV3l6UVN6ZE9ON29LQ1d3QmZ0Tm5Oazh3RlpXMTNqbDRYTXRxRE0xMG1JN3I5MjQyWXc?oc=5",
+   "source": "ウクルインフォルム通信",
+   "at": "2026-12-09T17:58+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "北朝鮮の短距離弾道ミサイル、平壌一帯から日本海に向け数発発射～韓国軍（2026年12月9日掲載）",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWE1kcnJfUlY0UTNGZ0k1cDFHUnBlRkM3aENiYm1TdWlYYnN5T1ZUTURQUDNObkRRWkFJalJObVNXdDBOWWhoYVJhNjVKUGlLM01rNVplQ2NWRnBIVm5pdzBQVUkyRlBTbFlKN1JnMkZZRXFBWXdhZXFySEdpVXpfbE5TUUE?oc=5",
+   "source": "日テレNEWS NNN",
+   "at": "2026-12-09T17:54+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "北朝鮮が短距離弾道ミサイル数発 韓国軍",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wdWtHMlFtTFl0WDFLNGNPSExoaVVxS1FVOGloU1lFZHhQWXlyOTJlb1NqdWhkdHRJdS0tdGMwWnRiWlFxOVBKSHN5RXExMnl6MkNsTll1TFR1SVBMSWNrZ1UxdFFNZUNVOHFidm9FWGxJYUlqVzlwNzVB?oc=5",
+   "source": "テレ朝NEWS",
+   "at": "2026-12-09T17:46+09:00",
+   "topic": "北朝鮮"
+  },
   {
    "title": "ホルモズ海峡で違反タンカー2隻爆発／米誌「イラン戦争により、西アジアでの米国の戦略は頓挫」",
    "link": "https://news.google.com/rss/articles/CBMiwARBVV95cUxPNWUyTnVFZlRNYktqU2NrcnA4NTNTc0dzdTBva2Nndkh1Q2FjT1RpMlZxVXNCRWV1VGhQeWxOeVRSeHNMelFQOG42azBfNmE4eVpHNmFBTHFwVzV2aXB1SzFDMlRhNGkzMi0wU3p4ZlVKSjBpUHhRUXFZdUpRRDAyLXA4MG5OcEY1SnJtQmVsUmEwN3d2U2tXN3luU0RFaUYtb2VxTkdqQ2lhY1hXNkd4SmxIaTJ4Ri1hMjNyckh3WFlITF82bl85MUV0Z0ZKTGFhZGJtQU4zZkRQdFEwaG9kamlGY2dKd040WG9qWkpqbFZqRnJRT3FKT29VVWg4anNHYzJnc3NvNE8yckg4dDhTZUt1SU45QVFBNEJPVHdVLVp5cnVyVWgyQ2N5bkF0X2JEaW1fbTJKYjNKMWdxcXZmckFoWEQySlZUZ0lBb2xvNDk1eGhKZ2FNcS11dXFjS09SQy1vUlZ3aUNlbjdyUWFORWJGaURmZ19fdjRUNFR5UFVGaFpSYlZGblpqNzRURUt6Y25qc2htMGFXb2QxV2M1UDBIMFFKQkJWT0h0LWFiVEUwN1ZuSGx3eHoxUmZRV2gwNElOMlVGUkFuc05tRWVLc2x1bE5URFZldVF5d0xjYXFqdjhCcVpxT3Z1azgwTU9TSmo1dWFYY19VdnFISzlNSWtxcHZ0cEVISFhWSWRxQ2lUYUYzVjRORzg0M3F2RlZ2a2JJOWozZ05fcUI4T3VHX1ctRVpBRUZNZ1FiZk1hZ3c?oc=5",
@@ -528,83 +612,35 @@
    "source": "Reuters",
    "at": "2026-12-09T10:53+09:00",
    "topic": "ロシア"
-  },
-  {
-   "title": "米下院共和党、12日午前の政府閉鎖回避へつなぎ予算案公表－イラン攻撃制限せず",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAydHFkLUJZRk5tNHRwRTBYeXVRdHF0UVVmZ0k4TFVLSy1rYTBGQnVLa1RFbHppMER2bFg3SEJxdGMxV3JQOHBma2FqY0p3RmJhaTNsWDEyVk5DUDYzb0M2blhQc3dYT3VMSHNkNzV2QjRyYkpT?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-09T10:52+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "【舞台裏】中国資金約8億円で台湾の国会に浸透工作か 元女優の国会議員を巡る疑惑、 胡錦濤氏との秘密会談も",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5oZ042YWxKOTViTWk2ZUFRcHk3MUNXbE9VRnRDNFM2cHc3NjlUQmp0YjVRMUtlM3dnTUFudXg5TW00U0ZNejhTaW1Vb1hiZVM3?oc=5",
-   "source": "風傳媒",
-   "at": "2026-12-09T10:13+09:00",
-   "topic": "中国・台湾"
-  },
-  {
-   "title": "米国の専門家がトランプ大統領にウクライナはNATOに関与していないと宣言するよう呼びかけ",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdnZlNkNpbUZ2eThzRC1Vd2xxSC1mUFRvcm0zWTNXV0loS3AxWHhjX0Njak1nbDBPaF9tRVZrZzdDM2I4YkpSdExBa1NqS0JxRGZObEpGVTVVYkxsdDYyYTB5X1czLTE0TXNDUUpYV3hzTlI3VVBYY28tUm93aXlaMEVCOEtxclRYZFVEZGV1UU54b2lJZThIdndoa0thWnNpUGhpRTEtTVNNcV9TZFRjc2daX2ZKUjlSQXhkVw?oc=5",
-   "source": "Laodong.vn",
-   "at": "2026-12-09T09:44+09:00",
-   "topic": "欧州・NATO"
-  },
-  {
-   "title": "ウクライナ2都市で全域停電、ロシアがエネ施設攻撃強化",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZVA0Z1NmcjlvVmVtMzlLTWE5WjN2dTdVM0R5bFZCdmNFNTRYSWJiaWFkbkFUdG5HZUVvaF9iZnVhYjQ3cXFVTFpKdWM2bXNzanJuLU5BUDJRM1FxREtGSGY1RU14QWdkUTZfNm0tVlotYjR6am55b0c2aXMzUVU5LTZmQjQ0Zw?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-09T09:38+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "「戦争になっても台湾を守る」米国人は11% 米中接近で強まる台湾の「疑米論」 #エキスパートトピ(高口康太)へのコメント",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbXk5TmRBNmVQMlQ1V0szTFpLNzdMejFzNnBzVUtpVkZPUThySnNpd3RraEhGT05oMmVBVXVDRHZKaUVuZ2c1Z1kyVXl0cXpOdXBQclhxWmlIYmFSSkZMbXBkQXM4NU5tcDlfSTlMU2pYWUVIN1FFLXdmaEYxOENRSF9QVW1ZbUctUmtfQ3B3?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-09T09:02+09:00",
-   "topic": "中国・台湾"
-  },
-  {
-   "title": "トランプが図るイランへの経済的締め付け、挑発に乗らず空爆避ける、戦争終結へと導けるか",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XVEVFcEMwa09pWWlvYjdXUlR5MVBnM3Z3QmpEeHljWVNBTE9Fd0QtUjRtd3ZyQTFTdWZOdlB5OFU0X1JyTFJjZE1Qd3VJbVU5T2gxMlhuV3dDU2hpWkFDNnVta2JvNF9PRDI4UENHanA?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-09T09:00+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "北朝鮮製ミサイル使用か ロシア軍、ウクライナに",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PMjRvekFKM2hrNUtlakpHaURqNUlmbzU5U1dLRzktYjh1RU5CYkRNMUhIZkFaMTFwQjlvcFByV3dmNGRLWGhuY0taZ0U1V05QWHFFZDRaZXJySTQwaFBJTEVpcGd2YlRRWmVtc1ZiZXZqVTQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-09T08:21+09:00",
-   "topic": "ロシア"
   }
  ],
  "status": {
   "osaka": {
-   "level": "yellow",
+   "level": "green",
    "reasons": [
-    "「新千歳空港でもカウンター混乱 全国規模システム障害は午後4時すぎ復旧 委託先のメ」"
+    "警報なし・大きな揺れや停電の報道なし"
    ]
   },
   "japan": {
    "level": "yellow",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮、短距離弾道ミサイル数発を発射 韓国軍）"
+    "弾道ミサイルの報道（【速報】北朝鮮が弾道ミサイルの可能性のあるもの再び発射 短時）"
    ]
   },
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「空爆」2件",
+    "イラン・アメリカ：「攻撃」2件",
     "中国・台湾：「ミサイル」1件",
-    "ロシア：「攻撃」「ミサイル」3件",
+    "北朝鮮：「ミサイル」6件",
+    "ロシア：「攻撃」2件",
     "欧州・NATO：「攻撃」2件"
    ],
    "items": [
     {
      "title": "米下院共和党、12日午前の政府閉鎖回避へつなぎ予算案公表－イラン攻撃制限せず",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAydHFkLUJZRk5tNHRwRTBYeXVRdHF0UVVmZ0k4TFVLSy1rYTBGQnVLa1RFbHppMER2bFg3SEJxdGMxV3JQOHBma2FqY0p3RmJhaTNsWDEyVk5DUDYzb0M2blhQc3dYT3VMSHNkNzV2QjRyYkpT?oc=5",
-     "source": "TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mcm9rUkJVOFRwNDRrVTlESHB2WlZqZmlhSDN0bnJSQW9GMERVX0tjbXZOaW5KeXNlQS1VcTZtZ0JkOTNwOTBaaFY5bm9iWDFvMFR1RGtFYXFwRzJYWTBWTzFBTTc4czZ20gFoQVVfeXFMT2Zyb2tSQlU4VHA0NGtVOURIcHZaVmpmaWFIM3RuclJBb0YwRFVfS2Ntdk5pbkp5c2VBLVVxNm1nQmQ5M3A5MFpoVjlub2JYMW8wVHVEa0VhcXBHMlhZMFZPMUFNNzhzNnY?oc=5",
+     "source": "Infoseek",
      "at": "2026-12-09T10:52+09:00"
     },
     {
@@ -614,10 +650,10 @@
      "at": "2026-12-09T16:21+09:00"
     },
     {
-     "title": "ロシアのエネルギー施設攻撃でウクライナ2都市が全域停電 数十万人に影響、冬の電力供給に懸念",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01TkdmV0FsdGl6TVg2UVBRSUtDYTNYU1J3V1NuT0o3VHNRbUFTeE1yanB1dEVJNEhLcFlWQnBpT3FPNE5SbE94aGI0QnVEcWl3ZU5QbDBGUnlWcnJuRHYwVmQ0QWpzdw?oc=5",
-     "source": "NOVAIST",
-     "at": "2026-12-09T14:14+09:00"
+     "title": "北朝鮮2発発射 弾道ミサイルの可能性 すでに落下と推定",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhYXdsdndqUzVGVEFXZm9zUldWdlRCOHdXREpHSENKRjBsUU84bEM4bmxlcW9RZ2NrRWJhYjRxUlBDRzR5ZDlOOVFuRktHTVNfdi1wWGN3?oc=5",
+     "source": "KAB 熊本朝日放送",
+     "at": "2026-12-09T18:14+09:00"
     }
    ]
   }
