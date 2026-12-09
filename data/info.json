@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:45+09:00",
+ "updated": "2026-12-09T22:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -125,10 +125,10 @@
      "at": "2026-12-09T10:52+09:00"
     },
     {
-     "title": "中国支援で攻撃精度向上か イラン、標的把握と米分析",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Qd3FFWFNWOFJ5SUZ6TXU0NVZtTkpSTUVDV2ZVOHZiaDNKUnk4N0lCTnBwS0c4ei1WdXdNdlo4NHlMd0QtampVVW1MTTluMjJYU05UY1lfaW1NQQ?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-09T10:46+09:00"
+     "title": "緊迫する中東情勢：米イラン、ホルムズ海峡の「勝者」は？再び増える船舶攻撃の意味",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fbVF2RVlEa2MtTnVOWl9TTjA0djI4Q0NsU1NuQ21ETGh3UDAwdWN1RTRya3V6dTZidGIwNnhPWnRwQWJ2VC1WSlQwSVhYMXNmYkt1NjhKWEVKYUUyWHJIak9icTNDSFBt?oc=5",
+     "source": "毎日新聞",
+     "at": "2026-12-09T08:00+09:00"
     }
    ]
   },
@@ -254,7 +254,7 @@
      "title": "ロシアのエネルギー施設攻撃でウクライナ2都市が全域停電 数十万人に影響、冬の電力供給に懸念",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01TkdmV0FsdGl6TVg2UVBRSUtDYTNYU1J3V1NuT0o3VHNRbUFTeE1yanB1dEVJNEhLcFlWQnBpT3FPNE5SbE94aGI0QnVEcWl3ZU5QbDBGUnlWcnJuRHYwVmQ0QWpzdw?oc=5",
      "source": "NOVAIST",
-     "at": "2026-12-09T14:14+09:00"
+     "at": "2026-12-09T14:18+09:00"
     }
    ]
   },
@@ -380,6 +380,18 @@
  ],
  "cyber": [
   {
+   "title": "JALやANAなどで一時システム不具合 委託先アマデウス社で障害",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Xakg0TWp5NDA2N0RFSm02bXN4X0lXOHBiLUtvMXBnbHpVT3Z2Tjh5djA0RHZCVGR6bGZwcUN4UGhEREZTalhOOEtqc2dEd1B5Nllna3F3akEyZ1h5b2FaTlIwUDhXa0E?oc=5",
+   "source": "朝日新聞",
+   "at": "2026-12-09T21:43+09:00"
+  },
+  {
+   "title": "日航と全日空、一時システム不具合",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ScTF0VS0za3lkd2FxOHpoOU5yT0U1ZGVlRTA4MTdHMjB6Y21BMGUzbVFwZFZ5aWFTemQtUGlWTDJTTFJSOU1yQm1pN05IdlBfX0E?oc=5",
+   "source": "シブヤ経済新聞",
+   "at": "2026-12-09T21:17+09:00"
+  },
+  {
    "title": "JALとANAのシステム障害が復旧 原因は委託先ITインフラの「設定変更」（ITmedia ビジネスオンライン）",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRlp6ckZaY1YxSUhnSTlYVlo4aDdwUkVKbnBBZ3VMTEp3M0Jid1dWNUI3bjVfa0RtR0VqaW9naE55Rk05SEFKUjZqOURaRUFVZFh5NHRGblN5eERPN2doLWZlM1NHTlNlSDljN0ZSbEtTTkw3aVVnMFNYVVpZSVI0czNRWjVkWHpnWTh1bVF3?oc=5",
    "source": "Yahoo!ニュース",
@@ -428,20 +440,8 @@
    "at": "2026-12-09T20:24+09:00"
   },
   {
-   "title": "世界で空港システム障害、サイバー攻撃は否定 JAL国内線100便超欠航",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqaDBuSHBULWdQQUNPc0Y1MzF0WFNkZHNjd3NPNU9iNGJxUFhSU2F2dDBVOFJTUWNMbGIxa3JyRnc2TjNuVzl4M2NFb3dfUlBldGtGcmNnWnhQb1B3eFRQdHpDQnpDV2lpekpYMQ?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-09T20:24+09:00"
-  },
-  {
-   "title": "羽田や伊丹でJAL、ANAシステム障害 鹿児島空港でも10便欠航 JAL原因調査中も「サイバー攻撃ではない」",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTLWZuQUhKVWVuU3BldVpPOFM0TjJUdDNvZE16YUtXYzFwV2V6TzZKa1otdklvNkt6NXNNOGthZDlzbGVlMVpMOTJSY1VGbWF0cUsyd2tBTGhPMkg2TmRhV1I4VlU?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-09T20:01+09:00"
-  },
-  {
    "title": "日本赤十字社 献血が一時受付を停止 原因は不正アクセスではなく…「システム更新作業に伴う不具合」",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zU0t1ckh0MmR2dmxRTUhVeXJLd2VmazFfd1Znc280dFdac3RGbllZSzNPTzZzaHEwRzNlQU9fSmU2bzZhZ2hSQ0QyRmxxQzJtelBGYUYxSkVpZFBRdHE5MDFwc0Y?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94SjVYOTlVQjIwcHNfYUZGS0VkZHdkZmtlV1JHbmtDclhqNUh1T2QyUnVPTkpmem5GZUxydmxHWEhPcDJzNEE5LTNfX2l5ZVdBQ1NacV8wYWpyeGhHa2dnRQ?oc=5",
    "source": "TBS NEWS DIG",
    "at": "2026-12-09T19:51+09:00"
   },
@@ -458,16 +458,16 @@
    "at": "2026-12-09T19:41+09:00"
   },
   {
-   "title": "「搭乗手続きができない」JALシステム障害 仙台空港で2便欠航（2026年12月9日掲載）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlYk1wZUt0NFc3RGliYUF2ZlpPU2NuS0FaTl90QXE2VEJieThSTDJWV0hNQlVucVlweTFHNXUtTlZXY2tGanQ3VGpXSXpXUE9hVU1vNUFha0E1akhianRaVmN0RGQ2VWszNmFaMFVfa19hMldzeXdKTFVIYlpRTXM?oc=5",
-   "source": "日テレNEWS NNN",
-   "at": "2026-12-09T19:41+09:00"
-  },
-  {
    "title": "【松山空港発着欠航情報】JAL・システム障害で８便欠航 ※9日18時現在（2026年12月8日掲載）｜南海放送NEWS NNN",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHFydGdqYXg2dXRneXBuZi1zR0RpeTRhLW9iTy1SNzE3cV9HQTl0eGhTZXFnM2FxMEdHRmZuQzJTZWFmTWVENmxGQnpYYXJVclNYZFZodlBiV0taYVRZckZnNlZDNDNuaUZOMmFJS2kwbVNYLTVzRVY0NWdwRGktaTljWXh2UnM?oc=5",
    "source": "日テレNEWS NNN",
    "at": "2026-12-09T19:41+09:00"
+  },
+  {
+   "title": "システム障害が復旧 福岡空港で影響続く（2026年12月9日掲載）｜FBS NEWS NNN",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcGthRG5QQ2RlempYRlBTSzVZVzFHeUlMbjdEN1lyZXBneHVoQ2RpMzJmNVhmTWZMWEEzNDlrT0JsUm95VDRzYlJ2XzExbnhyMS1obDZrak1CQzU3aHVPQldpbDVfWW16aGpacUg0bVA2YVNnZkRJdXlmamJVY1IzLVc2OUJIVkU?oc=5",
+   "source": "日テレNEWS NNN",
+   "at": "2026-12-09T19:39+09:00"
   }
  ],
  "tokyo": [],
@@ -589,7 +589,7 @@
    "title": "ロシアのエネルギー施設攻撃でウクライナ2都市が全域停電 数十万人に影響、冬の電力供給に懸念",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01TkdmV0FsdGl6TVg2UVBRSUtDYTNYU1J3V1NuT0o3VHNRbUFTeE1yanB1dEVJNEhLcFlWQnBpT3FPNE5SbE94aGI0QnVEcWl3ZU5QbDBGUnlWcnJuRHYwVmQ0QWpzdw?oc=5",
    "source": "NOVAIST",
-   "at": "2026-12-09T14:14+09:00",
+   "at": "2026-12-09T14:18+09:00",
    "topic": "ロシア"
   },
   {
