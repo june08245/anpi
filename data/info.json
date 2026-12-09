@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:45+09:00",
+ "updated": "2026-12-10T02:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -179,6 +179,12 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "「北朝鮮・金正恩総書記、米朝交渉なしで核と体制維持を模索」…韓国の研究機関が分析",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15eDhTaEpKMjlLUU9WdUY0WGtQcG1lamIxaElpMl8wbTJ4SlJjNW1FTjhSV1liVS1Eamszc0VyV1lRR0lLTlpMYmJhSDBwNjcybFHSAVRBVV95cUxPMHNmLWJBWWdSY091ZjgyWnozUGVvMndhT1JULUg1RG01THFQTmtWaGlKN3NOanoyd1JmUjcwMkY1bmlVeXRmTG1QNllrWWwwNXNrUWk?oc=5",
+     "source": "AFPBB News",
+     "at": "2026-12-10T01:08+09:00"
+    },
+    {
      "title": "北朝鮮が少なくとも2発の弾道ミサイル発射…既に落下とみられる 政府、厳重に抗議し強く非難",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9OUGdhZDB2OEJsUWNCUVlJeWNDQmlfdU1tb20xMmVJaDZPdjNLX2RUZ3lISkFEdUNnczJ5cDlabmF6ak1hTEg3NmtESQ?oc=5",
      "source": "TVer",
@@ -207,12 +213,6 @@
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uMXRWM1l5bGxyQ0dtc2Q3ejI4ZVkwWXBfQ0I2UDVfYmZDUFBlZXEzQktEaldhX1l3UUtuT2o0RDQ2eHprMDMxLThXRmdOWlFTT2VBTnY4dUw4TjlsdlJEWjNCR3ZjUQ?oc=5",
      "source": "読売新聞",
      "at": "2026-12-09T20:15+09:00"
-    },
-    {
-     "title": "【お知らせ：北朝鮮のミサイル等関連情報】",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OTHg2a3ViQVY1VXUzSmY4bmJGdWIxTVpUeDdwbVg0Ti1mTUhSa3I4VlRMMG4yYzl0amF0R25IbGllVEE1bFJPc28xVkg3NXdUbDlnX1lTd04wZGxjSmV6Zg?oc=5",
-     "source": "防衛省",
-     "at": "2026-12-09T19:42+09:00"
     }
    ]
   },
@@ -446,6 +446,12 @@
    "at": "2026-12-09T20:45+09:00"
   },
   {
+   "title": "JAL・ANAを襲ったシステム障害 なぜ国は徹底検証しないのか #エキスパートトピ（森井昌克） - エキスパート",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNk0zSjA2c0UwUWdOT0VDMklrYzIyVHBvcDUxVWt3d3ZFZmQ3RTZBOG9SYzJGbmQtY2xmTFdTTXZDRWNBTXdHS2hpdmZKS0h5bHpIcEl3d0w2VEkyNGVYb3Y1bkthZjFseHFhNWt2cDRZY2RxampmZ3BLVXgyU3ZBaWUwSDRCVjhX?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-09T20:24+09:00"
+  },
+  {
    "title": "【速報】羽田空港など複数の空港でシステム障害 さきほど復旧も110便以上が欠航 保安検査などに関わる「アマデウス」に障害 日本航空はサイバー攻撃を否定",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HX3JTU1hqMXllcmlBMnNXZHdTYkZxdmFYYTRHd1ZscUNTbHB1MjVCYkI5WnR6bHE1bDF6Ti1pd2o0M0d5VVlDS1RzMHo5Q0NsVDhNd0I3RkR4SEtoQ201Mg?oc=5",
    "source": "TBS NEWS DIG",
@@ -462,17 +468,18 @@
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wc0xRR29remdNS1dNX1BCZHlLY3c2M3VqZjIwbEhTaDVPWWNfZTY1dEpabWQ2NUtpX2pYTS1GT1l2dkIwcE9vQTZCSQ?oc=5",
    "source": "北日本新聞webunプラス",
    "at": "2026-12-10T00:28+09:00"
-  },
-  {
-   "title": "アジア・アジパラ大会中に50万件超のサイバー攻撃を観測 タイム計測などに影響の可能性も全て防ぐ 大会後初めての議員連盟総会で明かす（CBCテレビ）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DelJRSVZ3S0c0WVJudWhsMGc0R2F6YjdVT3RIRHZwMXZjOVNMM1ZKM015MFdoNlQ0dVZweV8zZ3daWXVIaDQtREQzR2pfUGU0dDZQby12emVSRVYzaS0wODhQbE1uVURWVFM1elpJYURZRGtvN3Q3WklVTmxxbFU?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-10T00:19+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "「北朝鮮・金正恩総書記、米朝交渉なしで核と体制維持を模索」…韓国の研究機関が分析",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15eDhTaEpKMjlLUU9WdUY0WGtQcG1lamIxaElpMl8wbTJ4SlJjNW1FTjhSV1liVS1Eamszc0VyV1lRR0lLTlpMYmJhSDBwNjcybFHSAVRBVV95cUxPMHNmLWJBWWdSY091ZjgyWnozUGVvMndhT1JULUg1RG01THFQTmtWaGlKN3NOanoyd1JmUjcwMkY1bmlVeXRmTG1QNllrWWwwNXNrUWk?oc=5",
+   "source": "AFPBB News",
+   "at": "2026-12-10T01:08+09:00",
+   "topic": "北朝鮮"
+  },
   {
    "title": "ウクライナ軍参謀本部、ゲラシモフ露軍参謀総長によるプーチン氏への虚偽報告につき謝意表明",
    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxObXBaT1FjT2ltbXBRRmloTTR3M2FDdVZqYlg1NzEySmo1Zy0zalI3VkFORE9kcWMyQlBsLS03MGIzNGgwc2toU3BmNVFKMWs2LWtoMWtnWlNTTU53QVROeGoyUmlQcV9sbzNZVk45eTM2aEtQbktuekY1T0NPYUZpU0RYQVVhRXBPaXhjMHJ4STVmM09aMGxxcXB4cEVNRXExTTB0aUhtaG5zelhnc05wdjc5bVkyLXRYT1NJd3BpVW9Sb0NtemhXU09DVWpnc3NrOGtKLVZZRzdsRGJNdUNGbHdrZ1B6LTZFN0F6aWJaeXpHRGlHenFyUzc4UFY1MHFWUWpRb09Ca9IBjAJBVV95cUxQaEEwRDV5eFpNU3ZBQ1h4dm5xQjJpVFo2S09QUFB1blVfRTVDb3BUZUt0a2MyYTJtelNsMDlRMzlXM0ZEbjdKUGh6WVh3U0QtV25OVEU5RzRSVFJKbEx6bnZPcS0xRG1aT1VaUGg3d2ttQ1gzcXZnaGhNMFo3YzdYbnZpUlVvazVUaDI1RlpkS01wZDJ5LXN6WWdOZHl2ZnBqZkRnc3JaYzk0ZTlQc3hObldiOGw1MEVzRWlrN0p2M0gxbDdKZUhoZnlkcFlRVnZmUFdmQWx3bEc4c2NVbGszNmdTRTJqelVTWllRWVVTdkxiQ242SFJac3hXWWZyME9qb3hjWC1fSmRaZV9N?oc=5",
@@ -541,13 +548,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uMXRWM1l5bGxyQ0dtc2Q3ejI4ZVkwWXBfQ0I2UDVfYmZDUFBlZXEzQktEaldhX1l3UUtuT2o0RDQ2eHprMDMxLThXRmdOWlFTT2VBTnY4dUw4TjlsdlJEWjNCR3ZjUQ?oc=5",
    "source": "読売新聞",
    "at": "2026-12-09T20:15+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "【お知らせ：北朝鮮のミサイル等関連情報】",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OTHg2a3ViQVY1VXUzSmY4bmJGdWIxTVpUeDdwbVg0Ti1mTUhSa3I4VlRMMG4yYzl0amF0R25IbGllVEE1bFJPc28xVkg3NXdUbDlnX1lTd04wZGxjSmV6Zg?oc=5",
-   "source": "防衛省",
-   "at": "2026-12-09T19:42+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -632,7 +632,7 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」1件",
     "中国・台湾：「ミサイル」1件",
-    "北朝鮮：「ミサイル」6件",
+    "北朝鮮：「ミサイル」5件",
     "ロシア：「攻撃」2件",
     "欧州・NATO：「攻撃」2件"
    ],
