@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:00+09:00",
+ "updated": "2026-12-09T15:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -119,16 +119,16 @@
      "at": "2026-12-09T09:00+09:00"
     },
     {
-     "title": "対イラン戦闘再開「可能性低い」 米大統領、中間選大敗が影響か",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14QUU4UF9IRnhQcEdnMENkRG1RZ1hWTWtiNWw4cS1nVXVpbmdBVzJrR3VJYnh4aDhzQmNvcldnQlpFUWpacnpiME1UemF0TFUzTTlpYjBrLTRZRFZNUFE?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-09T08:22+09:00"
-    },
-    {
      "title": "緊迫する中東情勢：米イラン、ホルムズ海峡の「勝者」は？再び増える船舶攻撃の意味",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fbVF2RVlEa2MtTnVOWl9TTjA0djI4Q0NsU1NuQ21ETGh3UDAwdWN1RTRya3V6dTZidGIwNnhPWnRwQWJ2VC1WSlQwSVhYMXNmYkt1NjhKWEVKYUUyWHJIak9icTNDSFBt?oc=5",
      "source": "毎日新聞",
      "at": "2026-12-09T08:00+09:00"
+    },
+    {
+     "title": "米 ベッセント財務長官“イランGDP25％減”制裁の効果を強調",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QWVBvbDB4X2hTSVZPRmhSVGtCS1U0dVJPZTFYSDhEbDBNS1ZobjBUcGNMNWtISkhLcUtWYXJXZVVaeDRwTy1JbDZHMlBlaFRteC1WOHUwVHNKSFdKZE9V?oc=5",
+     "source": "NHKニュース",
+     "at": "2026-12-09T07:42+09:00"
     }
    ]
   },
@@ -221,6 +221,12 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "この半年間で約30万人もの人的損失、ロシア軍はいつまで攻勢を続けられるのか",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yNUhYRnF1RDNENEhPanRsMUZ3V3JQeVlxWGJhb1N5Vi04bGF6R19HajBxSW16dmJRSGd3dGh5dEN6UlBCb0JMWmk0M0hrR1FjbDRCRzJ3?oc=5",
+     "source": "JBpress",
+     "at": "2026-12-09T15:00+09:00"
+    },
+    {
      "title": "ロシアのエネルギー施設攻撃でウクライナ2都市が全域停電 数十万人に影響、冬の電力供給に懸念",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01TkdmV0FsdGl6TVg2UVBRSUtDYTNYU1J3V1NuT0o3VHNRbUFTeE1yanB1dEVJNEhLcFlWQnBpT3FPNE5SbE94aGI0QnVEcWl3ZU5QbDBGUnlWcnJuRHYwVmQ0QWpzdw?oc=5",
      "source": "NOVAIST",
@@ -231,12 +237,6 @@
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fUjB3WWRfYVFmU1BRVFNXaWdPMmRieVFUYWZzU2dSbnV1ZXlDOGI2UHNfX1JWSzhGTE5lbHhrREdPQ3k0TVpuVlo5aTZKOW5seGpJd2xubTJUX3ZRU0NXWW9R?oc=5",
      "source": "読売新聞",
      "at": "2026-12-09T13:40+09:00"
-    },
-    {
-     "title": "欧州NATOの防空、ロシアの大規模攻撃に耐えられるのは「最長1週間」―エストニア国防相が警告",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sTzZjMllud25POW5mU1MzT2htMjFPemxsb2FOYy1lR1ZFTlpiTlZTcDl6Z2MyYUZpQ3QtQkxXMlVXc0MwSlBQbXlRQXZjTXlNaDMyLWJGaktkdEs0alk2R1pTZ9IBaEFVX3lxTFBBTnhoeDk5N2xra2x2TDJBSVpKUFBvMXlyMkRYcjVnZllhc0locEVHN1Jib1owQzRPcFBFMEJqR1o1cXNiTjAtR1dZUjcyMVowMThNbkJueFlUSzZWdDNmT0lNTGpURTV3?oc=5",
-     "source": "財経新聞",
-     "at": "2026-12-09T11:07+09:00"
     },
     {
      "title": "「こんなゴミいらない」前線のロシア軍に北朝鮮への不満…摩擦のタネは尽きない(金賢)へのコメント",
@@ -343,12 +343,24 @@
  "japan": [
   {
    "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DZVBtWXVKYkpOZWVSZFhfSmRRY2MyVDgxaGZBMVlXOF9kdGxYQW1YZ3NJVEpidTZGU2hzalpXVldUX1Z1dUtnTHR1YUtLd0NzUTdvRDhGZ2RoTkJEWGp2MGc2cw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOemJPY01kemtkbkd5c2FBUFpHZXVxZ2ZwZGhhYUxNYUhKSEJhVjFnalVTUy1NLXFfdGRNc3ZRZTJoRmxMQm14UFBQOVdSZWJYN1BBaDIzUWtNYVBmOFlVdVp6WlkxVWttM0J1M1M2LVVtVlBYSVFFNzQtdUNraFQ1dE9B?oc=5",
    "source": "山陽新聞",
-   "at": "2026-12-09T06:16+09:00"
+   "at": "2026-12-09T10:09+09:00"
   }
  ],
  "cyber": [
+  {
+   "title": "JAL・ANAの国内線で搭乗システム障害、出発遅延が相次ぐ 複数空港で手作業による対応",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJM212RVpIMDhMSjBFR25Mam5haHBCcGRvOEdKTmpTbWNrZG5rUnA4RHBhUGpFSVNTUE5HYXYzZk4yWjRENmFVVk1sb3ZmcDQzNTBLbnRxYkZta2lWVE9sVG84Tlg?oc=5",
+   "source": "NOVAIST",
+   "at": "2026-12-09T15:08+09:00"
+  },
+  {
+   "title": "【JALシステム障害】カウンターで”紙の搭乗券”発券　搭乗券バーコード読み取りできず　福岡空港",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mdXpzM2ZVdFNQaEVXTk00Y1AwOXJDRm9RWUpaWEVvV1AtanpJUk85Y0R1eUxSeUhVSXczdXlBem45ZkluMkQzbG5rSXExSmxOSDdQRlFsbXBuVU9RZi1TMTJZa3RnMkNlOUNnbNIBckFVX3lxTE9XeGgwRmc2MkV2R3R0QmFvZE5qMUw0c0VucHN5ejM4SDRBZUdReExvQVZ3RC1rN0EtTk92OUFPTDN5Y2UzMUlQRWJHRXR4ME1kdXNUYVdNUnlRcVBlTTVIUjJxQzlGTjZrdWFHRVJEeUdhdw?oc=5",
+   "source": "Infoseek",
+   "at": "2026-12-09T15:01+09:00"
+  },
   {
    "title": "KB5135566をインストールできない・失敗する不具合。一部PCで0x800f0993や0x800f0989などのエラーが発生",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQTGhaVnlfX1lReGhiOC1YNXZRRGRRMXZFZktWWGE0OEpiU3FXR1VzVy1IV2V5MGdVOWNMQXd4QS1pQVhfM1lucnNsLUxVTDRLdkJ6LVpjTDBKSko2MVRtUFo1dmM?oc=5",
@@ -380,10 +392,10 @@
    "at": "2026-12-09T14:46+09:00"
   },
   {
-   "title": "JALやANAの搭乗手続きでシステム不具合、羽田空港など－遅延発生も",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNGJ3b2NEZGFEX2hUYnBfb3pDbW5kazFrb2tLTmRHYUZSS0NHR1hrenBKME9FdmlPMmpQV21wamtDWWxLTEE2SEhDeGdPWDRaT3dNS1ZnWG5mRnF5M0ZQZlQyaFRCb2NBT3Vaa1BqeVliRlNEcVpEb1pTZk1QbmszNXJORVk3LXB5WUZxRjBn?oc=5",
-   "source": "Bloomberg.com",
-   "at": "2026-12-09T14:44+09:00"
+   "title": "JALとANAで空港システム不具合 羽田など保安検査場で遅れ (2026年12月9日掲載)",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ETW5sTkY0a184U1ZQbHRuR0U2UnpmZzl5ZzVYTF92ZHZPYy1BVVhXakh4S1lsbzdDTjVlSnRGSDlNZVI0VHhZRFhSWjUwWDJnTUcxb1pIaUJDQnFSWkE?oc=5",
+   "source": "ライブドアニュース",
+   "at": "2026-12-09T14:36+09:00"
   },
   {
    "title": "JALやANAなど5社でシステム不具合 羽田空港などで便に遅れも（朝日新聞）",
@@ -400,7 +412,7 @@
   {
    "title": "JALグループやANAグループの国内線でシステム障害 多数の出発便に遅れ このあと欠航便が生じる可能性",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96cWhpVTZ2NmVnUHYwRndUZ2VsSHlzRXdaZ2ZzR3Iwa3g4cmNRTEJoMmtxa1BrcUhMXzJ5b08zLUxaVG9DQTgxNVJiM0NkZWFVMl8wZlVsVmhqUEJBX1JQWEtqT1hIblpZZzUyN0VwUE0?oc=5",
-   "source": "newsdigest.jp",
+   "source": "https://newsdigest.j",
    "at": "2026-12-09T14:04+09:00"
   },
   {
@@ -412,7 +424,7 @@
   {
    "title": "【速報】JAL国内線でシステム障害か 保安検査場や搭乗口の改札機で読み取りエラーの情報",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fNGNON20zc1pYUm11VllWZy1qRDlIOE5nOUFxTmJtTHUzZWkxVVJ6cDdYMjZyT1JPTWJpR0FJMFJXNnU4YWRBSFhCc2JkRlJEcnI1X0lEdmxSOVZZRDJ0YTNDNEh1UmNiaThCM0ljY0Y?oc=5",
-   "source": "newsdigest.jp",
+   "source": "https://newsdigest.j",
    "at": "2026-12-09T13:28+09:00"
   },
   {
@@ -426,23 +438,18 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6VTZxVno0aDlBU1paTV9MVURVa3VCSE5aSGVLLXdjQzlTT21FUzlIT0RmaVNjNlNoNFgzV3VnZ2V1QVJfSmVCMU9jdGNFZzBTaktkYzhoV2hLU3RxLUM5TzkzWjkyZWR3QWo2aDB1NDBmUQ?oc=5",
    "source": "テレ朝NEWS",
    "at": "2026-12-09T13:03+09:00"
-  },
-  {
-   "title": "バンコク病院運営のBDMSにサイバー攻撃 患者の氏名や連絡先が流出か",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kOTFjQXN3bVU4eDBOV2pTajF5Z1ZJbnRVZHJSRVV3akg3Ti0tdHhMMjAweE5hRTE2OFBEVDNRRVZRSHpUMEJ2U0VGemNFUlNpUk14T0FsWG16Zw?oc=5",
-   "source": "newsclip.be",
-   "at": "2026-12-09T14:51+09:00"
-  },
-  {
-   "title": "モンベル、不正アクセスで延べ約439万件の個人情報漏えい カード番号の一部やパスワードも対象",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEXzl1U3RROHVSQWJPWU8xZ1BTQ2N2UjlzS1NSUWZUNEotdVBDZTlnSlVKanF2Unk3dlMySUdYSHZUQ0VLRGJWNWw4T3B3X2hkZ21pT3I5ek1mLUI0T3k5cDR1LTk0VF9OWlE?oc=5",
-   "source": "NOVAIST",
-   "at": "2026-12-09T14:48+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "この半年間で約30万人もの人的損失、ロシア軍はいつまで攻勢を続けられるのか",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yNUhYRnF1RDNENEhPanRsMUZ3V3JQeVlxWGJhb1N5Vi04bGF6R19HajBxSW16dmJRSGd3dGh5dEN6UlBCb0JMWmk0M0hrR1FjbDRCRzJ3?oc=5",
+   "source": "JBpress",
+   "at": "2026-12-09T15:00+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "米国が対北朝鮮の情報共有制限を大幅緩和…韓国安保室長が訪米、原潜協議の再開探る",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yamFRbmZaTndBZ3o4eXVrbU5ac1VSLXdUUzdwY3FnVWlXRFY5UDBPUDdUT3lIR0p6QkpleVppY09xZy15dmxyUEZmYUxvbjV0YlV6Wnl1cDBvcFR3Y3NOSm5oVG8wNmYxMjNrRnk4d2V0QdIBVEFVX3lxTE8yYjBHdzFySWV5dEh5ZGR3ZnF1RE9qNTBlMTVDN3ZySDdma0JJcXFwbFg3QVR6eUk5QnNkLXI1RmtxVUJXcUhDeUgwSTlJM0pzN1Fvdw?oc=5",
@@ -504,7 +511,7 @@
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sTzZjMllud25POW5mU1MzT2htMjFPemxsb2FOYy1lR1ZFTlpiTlZTcDl6Z2MyYUZpQ3QtQkxXMlVXc0MwSlBQbXlRQXZjTXlNaDMyLWJGaktkdEs0alk2R1pTZ9IBaEFVX3lxTFBBTnhoeDk5N2xra2x2TDJBSVpKUFBvMXlyMkRYcjVnZllhc0locEVHN1Jib1owQzRPcFBFMEJqR1o1cXNiTjAtR1dZUjcyMVowMThNbkJueFlUSzZWdDNmT0lNTGpURTV3?oc=5",
    "source": "財経新聞",
    "at": "2026-12-09T11:07+09:00",
-   "topic": "ロシア"
+   "topic": "欧州・NATO"
   },
   {
    "title": "[写真]欧州NATOの防空、ロシアの大規模攻撃に耐えられるのは「最長1週間」―エストニア国防相が警告",
@@ -575,13 +582,6 @@
    "source": "Laodong.vn",
    "at": "2026-12-09T09:44+09:00",
    "topic": "欧州・NATO"
-  },
-  {
-   "title": "ウクライナ2都市で全域停電、ロシアがエネ施設攻撃強化",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZVA0Z1NmcjlvVmVtMzlLTWE5WjN2dTdVM0R5bFZCdmNFNTRYSWJiaWFkbkFUdG5HZUVvaF9iZnVhYjQ3cXFVTFpKdWM2bXNzanJuLU5BUDJRM1FxREtGSGY1RU14QWdkUTZfNm0tVlotYjR6am55b0c2aXMzUVU5LTZmQjQ0Zw?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-09T09:38+09:00",
-   "topic": "ロシア"
   }
  ],
  "status": {
@@ -602,7 +602,7 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」「空爆」3件",
     "中国・台湾：「侵攻」1件",
-    "ロシア：「攻撃」3件",
+    "ロシア：「攻撃」2件",
     "欧州・NATO：「攻撃」2件"
    ],
    "items": [
