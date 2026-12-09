@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T10:00+09:00",
+ "updated": "2026-12-09T10:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -197,6 +197,12 @@
      "at": "2026-12-09T06:41+09:00"
     },
     {
+     "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DZVBtWXVKYkpOZWVSZFhfSmRRY2MyVDgxaGZBMVlXOF9kdGxYQW1YZ3NJVEpidTZGU2hzalpXVldUX1Z1dUtnTHR1YUtLd0NzUTdvRDhGZ2RoTkJEWGp2MGc2cw?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-09T06:16+09:00"
+    },
+    {
      "title": "「こんなゴミいらない」前線のロシア軍に北朝鮮への不満…摩擦のタネは尽きない（金賢） - エキスパート",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWDhvOGdoMWlPVURfdjVnZFpWM1o3bFEzeTNOa2U1Z3lUa3B0UDhHQXR1dHB3TkJ1VmVVenpTZFZxSjlwRk9IMDJ1b095Y1N6WTVDTHR0Q1UxUjcyWGhDRnV1R29BTFlXcWtGRXhyWVBtdkFIZzZIT3MteDhncFQwa1VlX2duVHhB?oc=5",
      "source": "Yahoo!ニュース",
@@ -207,12 +213,6 @@
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hVmpXTGFqcERhQU1teWtfR0pUeTlVa0ZHdXpDa05ZckRoOFF3Nll2SktpQWxZcDJ5b2ZmNUxObjlBTjhqSC1OTmJCODJrUERqamc?oc=5",
      "source": "山陽新聞",
      "at": "2026-12-09T06:10+09:00"
-    },
-    {
-     "title": "【独自】ＧＭＯ攻撃、北朝鮮ハッカーか 複数の痕跡、政府に報告",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqMWdKQmJsWTlvVDRDNmpubWZCN0hhVjkwbms4RmJfRjdXWEU2LXdiZjNZOGwweENaTjVIQVFYc0xBc3E4aXhGT1YxME1HYlRFeWpHMmVmNWdsa0d6dFp5YXhyUTExVUQ5ZDRJSm1VY0FrYW9NWEd0RVNncWk?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-09T06:05+09:00"
     }
    ]
   },
@@ -245,16 +245,16 @@
      "at": "2026-12-09T06:15+09:00"
     },
     {
-     "title": "ロシア、キーウの橋を相次ぎ攻撃 大動脈が寸断「深刻な状況」",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90eW1ESG82R0xGdEFVTU5Bd2NEekliYkk5c0R3cGdnQW1VMzBBQjhSZU5MNy1wU3BjOU1GYWpkcHFxMkpFM2JDRElzYU1BX3hJalN5UFhVRE9HMlg1RTQtdVR2anM0N29DbC1GUXFpeENkcTA?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-09T05:59+09:00"
-    },
-    {
      "title": "正面衝突でロシア高速無人機迎撃 ウクライナ、ＡＩ技術で初成功",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xS3l6WlRfU2tqSlNMZU0xZzNTRk10alBXb0dYU2dDTzZPVU8wc1dMWU4zRnlvNjZiMnJnaktSRHB0Q0h1anBabm4xTWkyX3d6SENQbFZIT0dLT2tKaFE?oc=5",
      "source": "沖縄タイムス社",
      "at": "2026-12-09T05:40+09:00"
+    },
+    {
+     "title": "侵攻ロシア側死者３９万人か ハッカー集団が公表",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GVTd0MHZZNnBMOEJ3WWswcVpuaDZhZDg2RklINFY4TFkxUGdESVdoSk5NRnFqSGNaWlVFOS13bURqbzRHTGZ2LTRCc2prWnhPY2lQd09ETFZNZU5zUURGb3hCY09SSkppMDYxUm16VmZvd1U?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-09T03:12+09:00"
     }
    ]
   },
@@ -303,9 +303,9 @@
  ],
  "nankai": [
   {
-   "title": "「不祥事続いているが…」 浜岡原発で南海トラフ想定の防災訓練",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6TE9rXy1yWVhsd3kxQ1ljOWJNZFMtT2dldl9NU3BrWElid1BzVkxxbEJYLUZGUDkzUEg0QThvNm5WekFrODFmS2FFMk1LdXV5eVRZaEVWQnFicDg4OS0yUENOTUxXN1Q1VGRlMVRB?oc=5",
-   "source": "au Webポータル",
+   "title": "「不祥事続いているが…」 浜岡原発で南海トラフ想定の防災訓練（毎日新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OQVNBMGVmaElTRWVxV25HM1hXYzVNenpqM3JiRVNlb0VtdzlqZnRqeC15RGs4UnltNzYxUVJrV2Qyam5sVTM1NzJwUGV1bzZ3WGhCSFVBMi1YSnRwb3ZmUXdtbk9KaUhfZ0FLV05QUFBrb1NQZHZMV3NSSElLOTg?oc=5",
+   "source": "Yahoo!ニュース",
    "at": "2026-12-09T09:42+09:00"
   },
   {
@@ -340,8 +340,21 @@
   }
  ],
  "outage": [],
- "japan": [],
+ "japan": [
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DZVBtWXVKYkpOZWVSZFhfSmRRY2MyVDgxaGZBMVlXOF9kdGxYQW1YZ3NJVEpidTZGU2hzalpXVldUX1Z1dUtnTHR1YUtLd0NzUTdvRDhGZ2RoTkJEWGp2MGc2cw?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-09T06:16+09:00"
+  }
+ ],
  "cyber": [
+  {
+   "title": "ウールワース株が急落、サイバー攻撃で2日連続のシステム障害",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzU1BJX0pua3ZIbUExbVgtWmtkUlVXSUlHeGxHN0VLY1hwSV84Vzg0bzhkUWhXYzJlS09NMkNtV2JDVmxSVjFDTnhRaE1xcXE4WXp4SUtsd29mLTMzUy02SVFBZEpSX2tHSlU0WTJOMG1zZUV1M2Fj?oc=5",
+   "source": "Investing.com - FX",
+   "at": "2026-12-09T09:56+09:00"
+  },
   {
    "title": "システム障害でテレビ欄変更",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84ZC1uQWJVWmxLZFBRdDR2RzJmd3ZMbVhRbmc0Mm5wR1FlYmp1aXY1YjlCdDNPOUxyd2x0VGIwVVFZMGdjYmFqZ1RhNTVqempDUjRBTWtnaTVqejBVek40Xw?oc=5",
@@ -379,16 +392,10 @@
    "at": "2026-12-09T02:09+09:00"
   },
   {
-   "title": "大手401(k)プロバイダーのシステム障害、約1週間が経過も復旧時期は未定",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRak1pbTktYmxIS1FUWlhVNXY3T0NJbjdZbE51S0UxV1AyemZUb0tmMWphYVdSYmx0VWNzMXdmMjljRXNUc2c2clV1Yko5aV9tcl96QzNqb21nUVZJNVVXTHN0ajFiMG9RMmhnY0hRVHE?oc=5",
-   "source": "Investing.com - FX",
-   "at": "2026-12-09T00:31+09:00"
-  },
-  {
-   "title": "英スタンチャート、システム障害でサービス停止",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1peHB6bGhhckRKNDUzWURtbU4teHhPUWI1RHFFTWRQcXFQS3ZWUHB6TXpkajQ0cE5JLXB0YkpwSFM3YUY3VlE?oc=5",
-   "source": "NNAアジア",
-   "at": "2026-12-09T00:00+09:00"
+   "title": "新潟県運営の婚活マッチングシステムで情報漏洩 退会者含む全員分が不正アクセスで（テレビ朝日系（ANN））",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SaVNadWVLLW53TFZ0RnZ4UnlyWVRQNU5nMm54U1ZBMEpQbk1PeHVHTHYxTDlydjhNT2NvWDNJNGd0cGRkR29jR3F0UG9iQWhINy1xWFBrMTJ5TjRBZUIyTmp1VGpxVFhJTjNzdXN1akI5N1dGOGIzTWxORE1BX1E?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-09T09:57+09:00"
   },
   {
    "title": "ウールワースの株価、サイバー攻撃でオンラインサービス停止し約2カ月ぶり安値に",
@@ -528,6 +535,13 @@
    "topic": "北朝鮮"
   },
   {
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DZVBtWXVKYkpOZWVSZFhfSmRRY2MyVDgxaGZBMVlXOF9kdGxYQW1YZ3NJVEpidTZGU2hzalpXVldUX1Z1dUtnTHR1YUtLd0NzUTdvRDhGZ2RoTkJEWGp2MGc2cw?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-09T06:16+09:00",
+   "topic": "北朝鮮"
+  },
+  {
    "title": "「こんなゴミいらない」前線のロシア軍に北朝鮮への不満…摩擦のタネは尽きない（金賢） - エキスパート",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWDhvOGdoMWlPVURfdjVnZFpWM1o3bFEzeTNOa2U1Z3lUa3B0UDhHQXR1dHB3TkJ1VmVVenpTZFZxSjlwRk9IMDJ1b095Y1N6WTVDTHR0Q1UxUjcyWGhDRnV1R29BTFlXcWtGRXhyWVBtdkFIZzZIT3MteDhncFQwa1VlX2duVHhB?oc=5",
    "source": "Yahoo!ニュース",
@@ -556,23 +570,16 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "【独自】ＧＭＯ攻撃、北朝鮮ハッカーか 複数の痕跡、政府に報告",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqMWdKQmJsWTlvVDRDNmpubWZCN0hhVjkwbms4RmJfRjdXWEU2LXdiZjNZOGwweENaTjVIQVFYc0xBc3E4aXhGT1YxME1HYlRFeWpHMmVmNWdsa0d6dFp5YXhyUTExVUQ5ZDRJSm1VY0FrYW9NWEd0RVNncWk?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-09T06:05+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "ロシア、キーウの橋を相次ぎ攻撃 大動脈が寸断「深刻な状況」",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90eW1ESG82R0xGdEFVTU5Bd2NEekliYkk5c0R3cGdnQW1VMzBBQjhSZU5MNy1wU3BjOU1GYWpkcHFxMkpFM2JDRElzYU1BX3hJalN5UFhVRE9HMlg1RTQtdVR2anM0N29DbC1GUXFpeENkcTA?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-09T05:59+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "核の禁制解除と経済封鎖100日・ 米イラン対立が招く原油危機と世界経済への衝撃",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91NHowSE5SaHlwOVlsMjVhdW13V2VUeHowa1BvZFVWN0g5R2FnNEtieXM4djlnR3VoeWxXSWdEX2d3RmJSN3hVcEtVQlZTSEEyT3RCeHcxcG91WUxnbzZaak1zRnZIT0lz0gFuQVVfeXFMTVU5YXBRMVlTWm4wdGFTRXNOZU12YXB3NzVrZDJ5RVd2ZDdDWkR4RnRwMFRqbDJuQXJlc0NBN3VWQTBKanE1ZVJrYU9BNmpTTF9MUVdDd3ZzQUY0MzYtckdBeTJ3ZmREeElOQWFaNnc?oc=5",
    "source": "Infoseek",
+   "at": "2026-12-09T05:45+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "米ベッセント財務長官 イラン原油標的に経済制裁強化",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13NjgwUV9IekxndTVOMkV1VkozNlNVLVRjWTVRWndSZjZlQ1lFLXdtN0h4Q200LWdkM0gyM3JrVVVVWm5rVmdZSThtVDVKUWRmQnp5a2VyanE0OGhOZmc?oc=5",
+   "source": "テレ東BIZ",
    "at": "2026-12-09T05:45+09:00",
    "topic": "イラン・アメリカ"
   }
@@ -585,9 +592,9 @@
    ]
   },
   "japan": {
-   "level": "green",
+   "level": "yellow",
    "reasons": [
-    "大きな地震やミサイルの報道なし"
+    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か）"
    ]
   },
   "world": {
@@ -595,8 +602,8 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」「空爆」3件",
     "中国・台湾：「侵攻」1件",
-    "北朝鮮：「攻撃」2件",
-    "ロシア：「攻撃」2件"
+    "北朝鮮：「攻撃」「ミサイル」2件",
+    "ロシア：「攻撃」「侵攻」2件"
    ],
    "items": [
     {
