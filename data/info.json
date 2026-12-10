@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-10T13:00+09:00",
- "errors": [],
+ "updated": "2026-12-10T13:15+09:00",
+ "errors": [
+  "outage"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -287,16 +289,16 @@
      "at": "2026-12-09T03:24+09:00"
     },
     {
-     "title": "セルビアの検察当局は、ロシアからEUへの爆発物およびFPVドローンの密輸の容疑で7人を起訴した",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMHJQN3FwQ21aUFhGaHZ4MlVxWkkxRXdDcTZnOGU0MjBWZVJPTE9UbDVzZVZIWG15ODFOUWRhRkQ5a0Mzd3hKT0JNZ3l2Vm9OQV9BZ0h5YXFvZjkxVzlIZnh1LUZBTWxVOXluTk9PWjBZbjhsV1BrMEIyN3VwYzZRRnU1b1h6ckp6QjdEa3QwcEhWZFp5YUg0aTBTRmNmejd1N0FSQnFZU3ROak9oTzVJdWFUMHlQaGs?oc=5",
+     "title": "ゼレンスキー氏、ルーマニアでのロシア製ドローンによる事件と欧州の領空侵犯を受けたNATOの対応不足を批判",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUWxmVU91Vl83dXA0NjZpMmUxb1NWQm1QTl9YUTFFa2FqUzVSdDFWRUJOSWRuYlJLdDd1MVpWTUpHUE1LcG44SmpNWnY1VTZhR1VhOERuRW56ZUxFU0hRRktPaElmMGphd3JDY09oYjVaeVBReTFHUTZISWlEZ0hYVlF2cE1HcGVqSHM1WWxZaElIa1ZuLXMxWGZfWUNEUVFpQS05eTR2NXg0RWgxSmc?oc=5",
      "source": "Informat.ro",
-     "at": "2026-12-09T03:01+09:00"
+     "at": "2026-12-08T22:59+09:00"
     },
     {
-     "title": "「ウクライナの次はわれわれ」リトアニア、ドローン大量生産で現代戦猛勉強",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWlGbEFpNXR6cmg1WGdsQ2oxVUhWOUpMNS1mckg2eGx6dTNlQWxXTnZlcXJoRjBHa05XeEhZYmFlVWRZVHQ4RnVWTnlBMERibTg5NjI1emQzMGpFN3FsaVVPdFRfcTBPdHg4R1B4V1U1cFJkdkpVTjJJOWpvRUpkOUNhSkdBVGZz?oc=5",
-     "source": "조선일보",
-     "at": "2026-12-09T00:49+09:00"
+     "title": "ゼレンスキー大統領が訪英、イギリスへのロシアの脅威を「厳しく」警告",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wekxtS2tQZzdIdUJDT3hIdFVNSDdDRGt5SUpIa2Jnb3VOU0JQZU5jbDdDak94cFNrZTFQQ0xNZk95VGNOTlFDYjA5eDlZZTd4T3ZELVJYVEJWeWlk?oc=5",
+     "source": "BBC",
+     "at": "2026-12-08T13:11+09:00"
     }
    ]
   }
@@ -386,10 +388,16 @@
    "at": "2026-12-10T12:33+09:00"
   },
   {
+   "title": "空港システム障害 116便が欠航で影響は1万4000人超",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iaHpIRmpadnlQR3o0N0FmbGc5MU1wcHNNcUQ4TFNkUDlNdko1YnMwdE9DSTBsMjFnR1hGR2xJM0dQYWJCYnU0NWtoV2Y0SE5hQUpGQmRJb1pZVFE?oc=5",
+   "source": "ABEMA",
+   "at": "2026-12-10T12:15+09:00"
+  },
+  {
    "title": "日航・全日空 システム不具合で欠航や遅れ相次ぎ空港混乱も「完全復旧」",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2eGlqRzJjWF9lbFVpUW4zUzVJQ2VDV01YUlNCZFdsZzNXekI1amh6ejZHSU8yRTh6emtvcEF4WWdsWDlrMUNxbWFEZWh6ZG56bWpkMA?oc=5",
-   "source": "ABEMA TIMES",
-   "at": "2026-12-10T12:00+09:00"
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oTDJ4eW5DU1FzakJrS0lUR003LWIyaWZOV2toWUtZTkQzdTQyQ0tMLWRWYl9YYnY0c1F3ZTVRcTIxckM5NTRLNXExb1Rqb0c2STNsaWE4bllLWTdGeVhvR0d5VDc4TDVScExFcXJtSk1uQQ?oc=5",
+   "source": "テレ朝NEWS",
+   "at": "2026-12-10T11:46+09:00"
   },
   {
    "title": "長崎空港でも搭乗システム障害…ＪＡＬ７便が欠航、遅延【９日】",
@@ -410,16 +418,16 @@
    "at": "2026-12-10T08:49+09:00"
   },
   {
-   "title": "空港システム障害 116便が欠航で影響は1万4000人超",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObzNzSm5qNUFRd2MwYVVYNW1XVVVJNXZxWnc3WDlmd0JGbDE0Nmtqb3F0NW42OGhXVTZ0RnJSSXR5UHlfTTRham1RTVpKY1hrWllCWnBtd3htZWxXbWdTSnZVRFpvTU9Nd0lFaW41NHI3MU9vcUJ1Z0h3Mk03SmlxVWhCZDlobDdMaHlKVDlxS3dvUUt3MXF3aFJaeXBmWGN0amhGWkNxTXNzanlkWExiaVZ1a3VDcWRZX0NuMGFkbl9GalZHRV9HQm81MW1wVmxZa2JCR3dpRlQ4M2Q2Q1JiRGJJTHB2SjBr?oc=5",
-   "source": "ABEMA",
-   "at": "2026-12-10T08:30+09:00"
+   "title": "「サイバー攻撃か」――国税庁サイト、アクセス不能に e-Taxログインや申告書作成は利用可能（ITmedia Mobile）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DeEE3SzhFU1ppMFRRdllYUEJKdTdCUkhxR1UwMWdtV0FQTEhuLU1ZUmRIWHZGaGpvVk0zalZhWG8zM1d5RmlGeHFYMFJXN3VTZm5DYkVGeEEtQmJvdGtPcm1YUTlweS1zY181YzdrT2g1alJTODBzT29MbnNvNGc?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-10T13:06+09:00"
   },
   {
-   "title": "日刊スポーツ新聞東京本社で新聞製作システム障害 番組表を受託する約30社に影響、約20社は9日午後に通常提供へ回復",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQSzl1eXpwVDZfT29ubkhlWEdFandrUUpxaVRCVE5NdWZuMTNKNEp0OHdOM3ZWM2NmUE5rMGFhaDFlUTk0RUdYaWF6WXBwUEVoTUR3?oc=5",
-   "source": "東京報道新聞",
-   "at": "2026-12-10T08:27+09:00"
+   "title": "ランサムウェア対策「うちの会社は大丈夫なのか？」- ガートナーが説く備えの優先順位",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVDBRQ3M2akhleUhGaU9aa083UU9hS2RpeEtPVmpUVzhEU2diYTZJMUJIOU9kRjlSR25zWGFOcGpuZFV4cDdYQ3hyVFBPRmRhbmd4bnBUMDYyalVXT0lJZ3BzMmJLa1RNWlkyREtLUW81d0dRWDVaLUtQUnlSNVdDZ2l3TUM0VlE3a3fSAXxBVV95cUxNNmtHU3pUS20zeUFvYTlHem5vd1czWEZnVEdhNngtTTNHb3dBLWM3bkowbl84V0hrdmUxVnJaRlZxMVpjLTZ4VWdXZEdOQzhqUE5ZeGdnRTlnQjNVTDZlYzJLNEYtdFc1dWIxQ1pYWFcxS2tzZ0o0Mm90NVFf?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-10T13:00+09:00"
   },
   {
    "title": "豪首相、ＡＩ悪用のサイバー攻撃で対応呼びかけ Ｇ２０で議論へ",
@@ -460,12 +468,6 @@
   {
    "title": "英政府、7月のサイバー攻撃は「イランの可能性が極めて高い」―国家サイバー行動計画に25億ポンド",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0UlNuWFZKUVIwNkc1cG82S3M3Rlh5UWJEZjFUMnctcHdma0xkMFVSMUxDalM1SHU0Skp5OEtNQklna1IxMHc0d3J4RnVNM3hTZllKVTJDX0pZWFFvLUt1N2NNRdIBaEFVX3lxTE9DenB2bklocXVTNF90ZURybjNpOHhtZzRUSGU2TThpMzYtMjlCUGJkeXEzanUzaExVX0l2RVd3Qng3bHN3VWxsU24ySVctYVhtT1VGZjZobzN5QjhtZWNBRVJITnd3bmdN?oc=5",
-   "source": "財経新聞",
-   "at": "2026-12-10T11:42+09:00"
-  },
-  {
-   "title": "[写真]英政府、7月のサイバー攻撃は「イランの可能性が極めて高い」―国家サイバー行動計画に25億ポンド",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfT2NrMU80Mko3LVlEUmdBQjFXZndIM0J1WGxRdkN2bWxlZE9BX2thYUhkYWpvYi05enlwU3ZJNnM3TDVwUjJ3RFRCWEttSFZVbGRpcg?oc=5",
    "source": "財経新聞",
    "at": "2026-12-10T11:42+09:00"
   }
