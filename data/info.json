@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:15+09:00",
+ "updated": "2026-12-10T12:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -221,16 +221,16 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "ロシア南部クラスノダールで大規模火災、ウクライナが石油施設攻撃と発表",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WSk9qOVJKcEhkWHdzYktyS0xUdEc0ajlmdG8tdmpkdlNGbVgyM1Q3bzJTNWJ1LTN6LS1XQ2lCQURsdnh0aXY5OG5iT0RJVHVVT0pMMzhhWU9UMC1CcHEzaFgwUG41VkxHaVNucVREQlRlbzduTDhQb1lBdWJBQQ?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-10T12:15+09:00"
+    },
+    {
      "title": "ロシア、ウクライナ北部チェルニヒウの商業施設などを攻撃 女性1人死亡、子ども含む35人負傷",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RN3otSXJCQnRhUWNBSDNkVzltVEZEQzllMUQyaFc1dEtfRkxWbjE2dmE4LTZKQmNjZ1JvS25hQkVqSlJuVkJiQkVpSHdMd2NrOTQ4YTQ4Q2VUdG5vcjJUT0k2azVjMkpXUVE?oc=5",
      "source": "NOVAIST",
      "at": "2026-12-10T11:24+09:00"
-    },
-    {
-     "title": "ロシア南部クラスノダールで大規模火災、ウクライナが石油施設攻撃と発表（ロイター）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LQl9lYUl2MzF1UHhoRm84bkdBajNDUkx6cEdQMTlqLS0zOFR3X3RiTktCekJOdmUxOEdHWVVGbDFZY01mUVVESlRLNFVweHZyM1dxejB2V0dhWTVFWWhuaENZMDBMc1dLcm1IU3VYRV9yY3gyVVB3TmVPUnotTms?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-10T11:23+09:00"
     },
     {
      "title": "ウクライナ、ロシア南部の石油貯蔵施設2カ所を攻撃と発表 地方当局は6人の負傷を報告",
@@ -321,6 +321,12 @@
    "at": "2026-12-09T18:00+09:00"
   },
   {
+   "title": "南海トラフ、特段変化なし 気象庁の評価検討会",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmFtNHd6dWpYV0R3NjhaUmpnLTZ4ZXVudEZLMUJvMmZ1WHQwUlpQQU56NWFYNnlQT284UW5TQmRZWjJNeTVodGdBT3ZCV1MtN0F5WnVIWmI5bE9ndWVXTzd2R1FqQ1ZNNkpkUElPaDRWUnVHUTU3ZTl3dU5pLVk3UlIwdjVsNUJPdlE?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-09T09:54+09:00"
+  },
+  {
    "title": "「不祥事続いているが…」 浜岡原発で南海トラフ想定の防災訓練（毎日新聞）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OQVNBMGVmaElTRWVxV25HM1hXYzVNenpqM3JiRVNlb0VtdzlqZnRqeC15RGs4UnltNzYxUVJrV2Qyam5sVTM1NzJwUGV1bzZ3WGhCSFVBMi1YSnRwb3ZmUXdtbk9KaUhfZ0FLV05QUFBrb1NQZHZMV3NSSElLOTg?oc=5",
    "source": "Yahoo!ニュース",
@@ -331,12 +337,6 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vanppclZRSVVQWGlRS2NITElvVk44ZDAzUm5aYXVxMERYTmphakx3dVlETElyM0NYVmpfVGNwXzY4MnUtWU5ab1BXbW1GMFFOWkMzdGpVdnE2dW52amFhZ2Y0aXYtbnNR?oc=5",
    "source": "毎日新聞",
    "at": "2026-12-09T05:01+09:00"
-  },
-  {
-   "title": "中電が全社防災訓練 南海トラフ地震を想定",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tRnA3Vkx0NWlpOGxyU2dxUEotMVVSekUtaG5zbUhLVk9CRkhtSkYtLV9HS0tzWjBnQ25DT3YxbHl1WWU3eWNDVVFFai1ZcE51Uy15c1VianlaVVl0YVlvNkZZZWk3TkJjWTRnZ2JnZVdIb1E?oc=5",
-   "source": "中部経済新聞",
-   "at": "2026-12-09T05:00+09:00"
   }
  ],
  "outage": [],
@@ -422,8 +422,14 @@
    "at": "2026-12-10T12:06+09:00"
   },
   {
+   "title": "GMOインターネットグループ、「サイバー・イージス構想」第3回 AIの悪用で広がるサイバー攻撃と企業の脆弱性対応が間に合わないリスクを解説",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBSjBHS2w0M3IxeHlVMjFzcTJBYVA0Um5GUmNWVmpKbWJvazZWM0F1X0ZaUnlUWjYxdEJnSFhrdkdVS2xvSTFWNGxvZC04NktLMmlpbmg2QVZPMnM2T096V1JVMUI1c3lWZHc?oc=5",
+   "source": "PR TIMES",
+   "at": "2026-12-10T12:00+09:00"
+  },
+  {
    "title": "重要インフラへの攻撃、日本も標的に 「人命失われる事態、現実的」 [情報漏洩・個人情報流出の最新ニュース]",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRXVsY1pQQ2pnMDFEMkJSZl80dTdmLU50aTctbDN1ckt1dkxMRnRPazZtMjVIbFY4X0hibU9MQzhGczh1dWstNFYwMTAxMGJoSHFzVWhwbzRsQ1Fvb3hoMW1MUU1SSl9uUDZKODRsazg1LVdHVlphbFJPeTJybmpxcWptSUY1dzg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BaVI5dFlUb1hrcmdfbEZCUWxmbGgtYVpLbTFhRGRXSWhIdUlnYUZkUlhURjdFaFdPNGFZY1pPVzZka0lXOE1fRk9uY3d5T0VkNGR5dXhJQmZybFZoN3JHVE5idlFlaEE?oc=5",
    "source": "朝日新聞",
    "at": "2026-12-10T12:00+09:00"
   },
@@ -462,17 +468,18 @@
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBORWNYTkxLb2dxclFuVTNRbkloQVI2Nk5VRGlZTmJFM1NKS3dMSmYzTkJJUnp3V3phN1ZuZEZucjlEMzNGZkI4NHNWaw?oc=5",
    "source": "47NEWS",
    "at": "2026-12-10T11:30+09:00"
-  },
-  {
-   "title": "WOWOW、顧客情報531万2081件に漏えいの可能性 KARTE不正アクセスの調査結果を公表",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpV0Y2MlV2eHVvZ2JfeW1ELTdhY1I2NGR2cWJZOVJCYlV6OVIzZ2xqVU5NVGJxdDk3TFVHYmxobHpsZ2hXSUlkUF9oRlFwQ215NUFtQ1VKQ2dsQmktR2xkU0hZYw?oc=5",
-   "source": "NOVAIST",
-   "at": "2026-12-10T11:29+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "ロシア南部クラスノダールで大規模火災、ウクライナが石油施設攻撃と発表",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WSk9qOVJKcEhkWHdzYktyS0xUdEc0ajlmdG8tdmpkdlNGbVgyM1Q3bzJTNWJ1LTN6LS1XQ2lCQURsdnh0aXY5OG5iT0RJVHVVT0pMMzhhWU9UMC1CcHEzaFgwUG41VkxHaVNucVREQlRlbzduTDhQb1lBdWJBQQ?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-10T12:15+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "元在韓米軍司令官、「常設多国籍計画チーム」を提案…韓半島・台湾同時危機に対応（中央日報日本語版）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOWkQwVTFzX1FvUG9jZGJEZ2FORVgtZEVldEdsY2ttN0h4WF9DaXluZHJCZnVSUVZXc2V6WnJyQzNBendHN3ctTlpEMUxmX2E4QnZHd1IyRmw4bkNpbWNZWW01RW1hMjRxRG5NUTlPR3lWZzlFTFVjcVhHOE4wMjA?oc=5",
@@ -492,13 +499,6 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RN3otSXJCQnRhUWNBSDNkVzltVEZEQzllMUQyaFc1dEtfRkxWbjE2dmE4LTZKQmNjZ1JvS25hQkVqSlJuVkJiQkVpSHdMd2NrOTQ4YTQ4Q2VUdG5vcjJUT0k2azVjMkpXUVE?oc=5",
    "source": "NOVAIST",
    "at": "2026-12-10T11:24+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "ロシア南部クラスノダールで大規模火災、ウクライナが石油施設攻撃と発表（ロイター）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LQl9lYUl2MzF1UHhoRm84bkdBajNDUkx6cEdQMTlqLS0zOFR3X3RiTktCekJOdmUxOEdHWVVGbDFZY01mUVVESlRLNFVweHZyM1dxejB2V0dhWTVFWWhuaENZMDBMc1dLcm1IU3VYRV9yY3gyVVB3TmVPUnotTms?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-10T11:23+09:00",
    "topic": "ロシア"
   },
   {
