@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:15+09:00",
+ "updated": "2026-12-10T14:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -380,16 +380,28 @@
  ],
  "cyber": [
   {
+   "title": "12月９日付愛媛新聞、システム障害で番組表変更のおわび",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00R21KNjJLU28wXzc3QjFaajVJUklDR0N0eksyXzN6S3U2TmIwYU1wLVB0Zm9uNm9DQzNaVjB2SThaamd4N2hadUMwUkR2V0FXajBZMWFTWFBNbmR4SGRlNQ?oc=5",
+   "source": "愛媛新聞",
+   "at": "2026-12-10T14:19+09:00"
+  },
+  {
+   "title": "世界のサイバー攻撃・障害、何が起きたのか－最近の28事例で振り返る、JPモルガンやネスレ、ソフトバンクも被害",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYV8yYnVWYlBQSVNIM3d0Nm92TW1fb1BodG1vaUNJNWY3M3J4dWt0S1BBSEUtQ2VUdGF2OW9QbTVVSkhLamZROFYwRWM0Q0M4TDBYWmU5cjA3czQtLS1PMXo4blJ6di1tcTFtVlhIWUhROVQtSFpQVHExaVNEeDRncEVoQzV2S3U4bGY2dTJ3?oc=5",
+   "source": "Bloomberg",
+   "at": "2026-12-10T14:14+09:00"
+  },
+  {
+   "title": "空港システム障害の影響で「ゆうパック」配達に一部遅れ（画像）",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CNEd4WUJnNW14V0Z4Z0ZsQTcwQ09rX3pjMm51RkVEbGxrcGJtSHdaX2w3WWJyMDlqR3lhUm84X2NCSzc1ckFCQTlwTWpibzBwQm9UN21XY0h6Q1hvLU8tLUFGMFZJRnpUUDYwTzFBbEd3cEV3bGJuYmYxTkxxZw?oc=5",
+   "source": "ITmedia",
+   "at": "2026-12-10T13:03+09:00"
+  },
+  {
    "title": "PECS、システム障害で全機能停止",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5LWXYtb0NySkswbzZsTXg2TVZmMmQ2WUVzekFxV3VlQlctcUdZb2VUMlktYlRjZW5qZXVRZHBxS1IzeUNhanFxb09R0gFPQVVfeXFMTW91WjFuaF9Ha3U0YThVcnlqVVdBR2ZSdndLbUx2bnRjTUJEaHNHRnZfdmVUNGtYY0pCeDk2N0liYUw2aUlxcHhVNWhZWnFvSQ?oc=5",
    "source": "PHARMACY NEWSBREAK",
    "at": "2026-12-10T12:46+09:00"
-  },
-  {
-   "title": "空港システム障害の影響で「ゆうパック」配達に一部遅れ",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRR2M5b0pLcy1oZkFQV05lbjQxOEM3Q0Znb1lnZU5aVThUVE13bTB6cmpPak1fZWQxLTh3R2FkLTBVZkpWR2YzMkYyMXpRWDNjUWtNU3dacnFPcWhSVmh1c0hBTHlqLVpQNFE?oc=5",
-   "source": "ITmedia",
-   "at": "2026-12-10T12:33+09:00"
   },
   {
    "title": "空港システム障害 116便が欠航で影響は1万4000人超",
@@ -404,10 +416,10 @@
    "at": "2026-12-10T11:48+09:00"
   },
   {
-   "title": "長崎空港でも搭乗システム障害…ＪＡＬ７便が欠航、遅延【９日】",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb2x6M2gzelNZc1BmeG5qX1NOX0ItelBlbWtmRUtnWmk1Zm1KakFvaXZySUh1UVV4VlNzODdSLXQ0S1piaFpMS1lYQVMzeDY4c19TQ2tjU2tZTHZhVEJLdkZMUDhrUnIzMFV0LWJlWHpiS2pDczN3dFlrYUFOcVNHeFBGcFF0Z9IBiwFBVV95cUxQNkxRTmNPTjhIcmsyMmswOXdNeTFRVTFqXzlQaXRUQVdHUms3SFdNNThuVkZrNE4yaGZmSU5haW1KeHM0V2tEU0xSdWtETDgzeHdncXI5OC1jdVZxTVNQX0RtYjJkSTVQUDFPOGlZUWtQQWw4MTJ6bjVsaGF3YW9UcnBnalluN1B6ckRj?oc=5",
+   "title": "出光興産のカーシェアサービスが不正アクセス、運転免許証番号など２９９７件が漏えい",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR1pWN2RtbC1XLTBOSWJaUnRlaEVRRm00UHpLanRNVTg5VFdiNkdrN3dDWnFXMGUtLXR6S1RtR2VkSXlRV0psa0xJQTUxWmMwYkJSdnRBUWhTQ1pEaGFsZXdFY2RCajRsdERvemhvcmxBa0VhY1NDN0Rwc2h5VnVVbTNQTHVzRWVTMUxzbNIBkgFBVV95cUxOb2pqT3d4Y1Y3MXNWc3lsUElQUEpBX2RKQ2drVXhUR2p2TWdqRjNkejNfQ1FKektJVlY5clFiRFUzWkIyUW1yWXBncG81VkQwSTRFeUlRMldzalUtZmhTWTUzVGFvNXV5M3hEeGhQY05GNXRLd0JIdVhLcjlBbXI5NFNiSEM0THZ1WEVxd3pOTlp2dw?oc=5",
    "source": "ｄメニューニュース",
-   "at": "2026-12-10T10:29+09:00"
+   "at": "2026-12-10T14:13+09:00"
   },
   {
    "title": "AIを悪用したサイバー攻撃で3社のSSO認証基盤に侵入、約9,000件の多要素認証用秘密情報を窃取 Apereo CASのCVE未採番の脆弱性を悪用した可能性|セキュリティニュースのセキュリティ対策Lab",
@@ -456,18 +468,6 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DeEE3SzhFU1ppMFRRdllYUEJKdTdCUkhxR1UwMWdtV0FQTEhuLU1ZUmRIWHZGaGpvVk0zalZhWG8zM1d5RmlGeHFYMFJXN3VTZm5DYkVGeEEtQmJvdGtPcm1YUTlweS1zY181YzdrT2g1alJTODBzT29MbnNvNGc?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-10T13:06+09:00"
-  },
-  {
-   "title": "ランサムウェア対策「うちの会社は大丈夫なのか？」- ガートナーが説く備えの優先順位",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvVEdxV0JWU2ZQbUJlZ1lkajBTbVNtUFlMaVBTSFVRYXFTdEZ0OXpNeXhoLWFoMm84Uy1QbXRGMklNaHZEOTY0azk5dUZCQzQzbUp3S2htOGg5Y3ZKOC1YMFVWRHVHbmZm?oc=5",
-   "source": "マイナビニュース",
-   "at": "2026-12-10T13:00+09:00"
-  },
-  {
-   "title": "南ア主要港、サイバー攻撃後に荷役再開",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBSRENVQ0JaTEZ5WUY4U1VnM3ZoaHgzOFZsUWxaYUlIbzhId1M2X3NUX2xFcXNJalVXVHJjcnVHTmJoTkRGdkdvRmZB?oc=5",
-   "source": "LOGISTICS TODAY",
-   "at": "2026-12-10T12:58+09:00"
   }
  ],
  "tokyo": [],
@@ -616,9 +616,9 @@
  ],
  "status": {
   "osaka": {
-   "level": "green",
+   "level": "yellow",
    "reasons": [
-    "警報なし・大きな揺れや停電の報道なし"
+    "「世界のサイバー攻撃・障害、何が起きたのか－最近の28事例で振り返る、JPモルガン」"
    ]
   },
   "japan": {
