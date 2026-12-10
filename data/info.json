@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:00+09:00",
+ "updated": "2026-12-10T20:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -179,15 +179,9 @@
    "label": "北朝鮮",
    "items": [
     {
-     "title": "北朝鮮が連日の短距離弾道ミサイル発射 平壌周辺から数発、900キロ超飛行",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWjVSZXROZHMwTmY3N0pUdHUyTVlpMy1GOWhOem1PUFlVSnl6ZTNub3NaeEpDRDNlSzZ5aENqb1V2bmhwVEtjTWhtd1RLcHFpVWpIdC13TllzZS1yQlBoRVhMSGRhMlRLZEd0UXNJZk9fQjNVVWQ0SUM2UmF6TUtZS2pfTjZ4MmdJbEo0Xw?oc=5",
-     "source": "産経ニュース",
-     "at": "2026-12-10T19:54+09:00"
-    },
-    {
      "title": "北朝鮮が2日連続で弾道ミサイル発射 EEZ外の日本海に落下したと推定",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aNzZqVjdqUkhXQXZydTFoT2lZbHhoTVhvcU5xQmlMWTBDTFpmX2t6YmxGbWZ0RmR4Z0RvYXRqbWpISk5CcVJkYkU1SlB3RWs?oc=5",
-     "source": "khb東日本放送",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtNXBxUXJhdE82TjRuNjhoYllVNGo2eThQTzRDVFBXNzc5NXRRcFRjSjAwNWpwaFBMV3NuRGtvTGNJcnZZMENXZ2RJeF9WZk9QMG1DUS1n?oc=5",
+     "source": "KSBニュース",
      "at": "2026-12-10T19:48+09:00"
     },
     {
@@ -213,6 +207,12 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aSk1ZSEJPb0NtUVpfVFMtaGM3QklSbTA4TmlsQzFvR0NwYi00X2o1TU4xYTBkZGlpV0pUZ1FVWEdyUEJhdWpHQy1qUXBVeFVaSFBSQXZWa0tPZFZEdEQzR3NkZTJZV1E?oc=5",
      "source": "朝日新聞",
      "at": "2026-12-10T19:23+09:00"
+    },
+    {
+     "title": "北朝鮮が短距離ミサイル数発発射 900キロ以上飛行か 発射は2日連続 韓国軍",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiU2FpRFhxOGs5NXQ3eFZiUzU2MzRsVnFsZlR0WWRYemZrWmZPSDMyLXczeWtYRHppNEsxYjdIQ1lsZE4xTDdyeUI5bk1Hb0U5dDZsTDFoTnJpcXhEZ00tcmJVcGRySnhJcjV3QUJTSmFweUdoVVFrNHd3?oc=5",
+     "source": "テレ朝NEWS",
+     "at": "2026-12-10T18:55+09:00"
     }
    ]
   },
@@ -221,22 +221,22 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "ウクライナ西部チェルニウツィーでロシア軍攻撃により大型ホームセンターが破壊",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbkVHWGZMeE9saFp5dHlrSFBoN3Q0Zkk5bkhLbXd5ZS1HSHdUeEJreXo5Y3RUUFB2Uk4tWGVvLXhzZ1hEN1hKb0tESzc1SUJWQ09SUkxkZnVndDlFT0FHclgwV3M2YXZ2dG1VQWdmclBQRFBQS0ZFSkUtZzdhQmtYdmtTczFWd0xhdFZMdzRtUmM2ZFl0a1l1cjJrbmVxa01kUHdxV3dPZnhDd0xma3NQbXMxcUctMFZsTzdQZ0ZfdXVfNElGTXJ30gHMAUFVX3lxTE9MaE0tV1VIdlgzX1J5VWlUZ1V1SWl6STh6U05pVmZ0MG81d2h6Sk9oRWphWnM5Um41SU1EVjUwcUQwV2lJNl9jMWFBZ2QwVElIcG9xUmZKazlNZ09hTzZVaHpUZkVSdnBuRk5QcndzZmJudUxtWGFfVmZJRDRacVByeGlsTUl0WVBNS2RHaUtfZlJRTFZPek8wdXUwdld3cWJJUDNheGE1WC11djVncENyOWVkZGVvdEdGTktfS2g4cGpxbFpZZ0RoMVU3Tg?oc=5",
+     "source": "ウクルインフォルム通信",
+     "at": "2026-12-10T20:00+09:00"
+    },
+    {
+     "title": "画像・写真：侵攻「主導権はロシアに」：時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KeVlEam1zZTl0ZlVENnpkVUpibVpZY2ozb2ZnUVNJaHY5SlM3SV8wQ1BQRzJ1N1ZLWC1kaGlocjUyVFZlX1ZNSlpTWHZGNlFBRmJfRFpDMWZ4Yk12R2ZSbmZJMEQ?oc=5",
+     "source": "時事ドットコム",
+     "at": "2026-12-10T19:54+09:00"
+    },
+    {
      "title": "プーチン大統領 ウクライナ侵攻「成果は良好」年末記者会見",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FUTVMbGROa0ZFOWxGVjhUVHFwbFV1QmdpRHAxeFp1UUNIdmhvTy1qaDhaUmlTQXdyZ0tMa1dKWUZNdnFLYWlYX0w2MDZhVVVnOTI0MFNicVo4TUxhaE44?oc=5",
      "source": "NHKニュース",
      "at": "2026-12-10T19:53+09:00"
-    },
-    {
-     "title": "プーチン氏、年次会見で核戦力誇示 ウクライナ紛争終結の見通しは示さず",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYUDZWLS16XzVwbktnN1B5aFpCa0t1QzBVMlpBaW50QlR1Q1dsb0VBMmJ6SEpXYWhjVVBqb0JpMHpxVG8wc3J0eWQ5cXd1LVJPalI2VWR1WFltQWJNWjQxQUNQcGZLc2FpekZpeGRfVFR2TkXSAXhBVV95cUxOcXZBNFVOUXB3VGpKVUQxOFJicFZXRzRRNHkxVzIwRWMxTW9pcWxDdnM3R3Z0S2JZVlZQb2hKa09uazdNOTN4YnMwbl9iUEVhNGtLWGYwblZaN1IwWHRlZHJmcUVPa0JVbFJ4dHNwN1MtWGZMUEthbFE?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-10T19:49+09:00"
-    },
-    {
-     "title": "画像・写真：侵攻「主導権はロシアに」：時事ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFUWtqMkZrX0pCOHN3ejNHNDJwazBucTVXY2xVMmV2bF9Kcld1N3pOZTBXbnFKVUNiOHVLY1h0RWJ4Z3QteGZRVW9LZHFMM0N5U0lucHcxSU5iUDVsUTAzOXhDdi0?oc=5",
-     "source": "時事ドットコム",
-     "at": "2026-12-10T19:41+09:00"
     },
     {
      "title": "侵攻「主導権はロシアに」＝プーチン氏、モスクワで内外記者会見",
@@ -303,6 +303,12 @@
  ],
  "nankai": [
   {
+   "title": "令和8年度南海トラフ地震についての県民意識調査",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mSk1jcVJycFNoR2txMHhobnJ5RnlyVzdZNlZTdDBRN25FN0NLdkdVQlh1YTNiOXJNa0FyZklLYjlBZnJRRU1kU0lPcWgyNTUzdG5wbnJDRVFVcjRMUk9KX2tDd3d0d1N1U3VTVFpKUGJBRHBRdlE?oc=5",
+   "source": "静岡県公式ホームページ",
+   "at": "2026-12-10T18:24+09:00"
+  },
+  {
    "title": "内陸部だからこそ...高知県三原村が南海トラフ地震対策で庁内ＰＴ",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50MmNIMVMzMXhhUzRoX0IzaVBjdzcybHRPQ2hvNTVoMW9xakhRa2RubmZ6eXUwTnI0SzRpR3dtYV9OaWFzMVF1RC00QmE3ZThLQmZpU2hHVXFBR3dPUHUw?oc=5",
    "source": "高知新聞",
@@ -331,12 +337,6 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OQVNBMGVmaElTRWVxV25HM1hXYzVNenpqM3JiRVNlb0VtdzlqZnRqeC15RGs4UnltNzYxUVJrV2Qyam5sVTM1NzJwUGV1bzZ3WGhCSFVBMi1YSnRwb3ZmUXdtbk9KaUhfZ0FLV05QUFBrb1NQZHZMV3NSSElLOTg?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-09T09:42+09:00"
-  },
-  {
-   "title": "南海トラフ想定した全社防災訓練 中部電力：ニュース",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42b3dwVkNzMUF2STk4QlZLNVZHN2ZWbV9SWDBodVBQUEJDU2hyRTlTRmt6NXZXYnZZR2xuUmFic1Q0azdkaFlGTUt5VGF2d0RQS1JITGtENFNGekF6Y2I4?oc=5",
-   "source": "中日BIZナビ",
-   "at": "2026-12-09T06:22+09:00"
   }
  ],
  "outage": [
@@ -355,15 +355,21 @@
  ],
  "japan": [
   {
-   "title": "北朝鮮が連日の短距離弾道ミサイル発射 平壌周辺から数発、900キロ超飛行",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWjVSZXROZHMwTmY3N0pUdHUyTVlpMy1GOWhOem1PUFlVSnl6ZTNub3NaeEpDRDNlSzZ5aENqb1V2bmhwVEtjTWhtd1RLcHFpVWpIdC13TllzZS1yQlBoRVhMSGRhMlRLZEd0UXNJZk9fQjNVVWQ0SUM2UmF6TUtZS2pfTjZ4MmdJbEo0Xw?oc=5",
-   "source": "産経ニュース",
+   "title": "“2日連続”北朝鮮が弾道ミサイル数発発射 900キロ以上飛行…日本のEEZへの飛来は確認されず",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Kc2hwUzVHbmdlR1JGalZLTWVCcHk5VW5tbG5ETmllYnl4a0h4LS0xeERLQU56SXF5SlRTVHZUY1hVdThiZzRqYXBxaw?oc=5",
+   "source": "TVer",
+   "at": "2026-12-10T20:14+09:00"
+  },
+  {
+   "title": "北朝鮮が連日の短距離弾道ミサイル発射　平壌周辺から数発、900キロ超飛行",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTlB5S2ptVlVJdGRqOWw2ZThuODRPMVdObVdxLVd4SEdEU0V1M21UN1lXR1MzdmdrenFwVGZlQ1A2RjR1cDdHTlptbnNFb3FPTGptNFlNeFIzTUJyY3RUQ3JoMFZQR1ExWEpWUW1oRHJWcmJ1VHdjeTBlQUppY1F0Um0xSnlmeGlYajVmSThRbWlGNmhvMlJWRWtpSk1ncjY40gGmAUFVX3lxTE12MHY3QzNoYkJ1SzJZNjdTY0NtWWJYMjFKWFluXzRlVzFyaWlCUnJfbXAwcGNoOWY4c0VyNWhpZ085THVWU0UzWUFRUlZVYjdLQ3YwZndHbVpRU0NRSDhJenFWNWhraGY0UzZ4VW9hV3hjbEJkYzJ4WUVocGZIMEJ3aFk4X3hrVGMwRmhwdFBSbml4aW02dXNVd1hxQTNwaFZPdHA3MlE?oc=5",
+   "source": "ｄメニューニュース",
    "at": "2026-12-10T19:54+09:00"
   },
   {
    "title": "北朝鮮が2日連続で弾道ミサイル発射 EEZ外の日本海に落下したと推定",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aNzZqVjdqUkhXQXZydTFoT2lZbHhoTVhvcU5xQmlMWTBDTFpmX2t6YmxGbWZ0RmR4Z0RvYXRqbWpISk5CcVJkYkU1SlB3RWs?oc=5",
-   "source": "khb東日本放送",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtNXBxUXJhdE82TjRuNjhoYllVNGo2eThQTzRDVFBXNzc5NXRRcFRjSjAwNWpwaFBMV3NuRGtvTGNJcnZZMENXZ2RJeF9WZk9QMG1DUS1n?oc=5",
+   "source": "KSBニュース",
    "at": "2026-12-10T19:48+09:00"
   },
   {
@@ -383,12 +389,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0ycE5EcnZOYUx0OTdVeHV5MGFCYWlNSmtvc1VqaWJraUdoUGdwUjJBZy1CeDhHLUE2QzZKOGV4TEVYOGxJaGtMN0pDSS1ET1U5TUtmc0pTZ0tCX2toeE5oVmYxLXBXUQ?oc=5",
    "source": "読売新聞",
    "at": "2026-12-10T19:36+09:00"
-  },
-  {
-   "title": "北朝鮮が日本海に向け飛翔体 弾道ミサイルなら2日連続 韓国軍",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aSk1ZSEJPb0NtUVpfVFMtaGM3QklSbTA4TmlsQzFvR0NwYi00X2o1TU4xYTBkZGlpV0pUZ1FVWEdyUEJhdWpHQy1qUXBVeFVaSFBSQXZWa0tPZFZEdEQzR3NkZTJZV1E?oc=5",
-   "source": "朝日新聞",
-   "at": "2026-12-10T19:23+09:00"
   }
  ],
  "cyber": [
@@ -399,9 +399,15 @@
    "at": "2026-12-10T19:36+09:00"
   },
   {
+   "title": "【速報】サントリーグループの「出荷管理システム」で障害 不正アクセスかどうかや出荷への影響については「調査中」",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xRmotb29ILTdqUGFKYXJfajVScGgxZUdlVWVWS09rbzZZYWJnNTFLNzA5djVmam5ZY3V3VFBhMk9nX0doTUU1anFENnN1cDgtRUdWRmRmRFM4YjVqYjRVcGJ6OE03eTEzQkh3YWhCbWZkYkE2MUFmRlFXLVBnRUE?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-10T18:47+09:00"
+  },
+  {
    "title": "サントリーグループで出荷管理システムに障害 詳細は調査中 不正アクセスかは不明",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xVW1CTFdFaXFuM2dQUXZORXNjNWlyUkEyUkN5OEVlel9SOThEM1FLQ21UYjNEZ3dsUWlJbGozOXIzb1hjUEQ0Q2UwNnZGbzRNYXd5a1FZZ3ZkVHRTclpBTHY2a2oyeUp2V2pDUFdEOVVCQQ?oc=5",
-   "source": "テレ朝NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DYXZmcTRPTHZxR2NrSTkteHd1MzVRVkZyREVOMlVrc2p4UVdvb1hKRjIydGtPNVMta0tFRXNRSW53a1FGU1l1cHBhOTVuSEk?oc=5",
+   "source": "khb東日本放送",
    "at": "2026-12-10T18:10+09:00"
   },
   {
@@ -423,6 +429,30 @@
    "at": "2026-12-10T17:20+09:00"
   },
   {
+   "title": "アニメイト 通販にサイバー攻撃、少なくとも9,873件の個人情報漏洩を確認 過去の購入商品や従業員情報も流出、非公開ファイルを第三者が取得|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeGdQYXBhNGlVajVHcFQ5YTlsUEFNNjA4ejdkV200cGF0LUd0TnZOcTg3UVQ5R1hpV19weTY3LWtqSUtVcVNJSkcwRzYzaTE4akZqWm9SN21ucFBtTC1RcUJyaTBMSkczb1FqbDc0c0ZqbUtwN1BCek8zZGlrOGJEV1gzYU80STIxZkJ2cExCQ05tZ1FXYlZ2RWpB?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-10T20:10+09:00"
+  },
+  {
+   "title": "テレ朝の業務システムに不正アクセス、保有する個人情報流出の可能性",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Cc1ZuMFpHdFRnQlJhVXlCeWZxRUJnSE5yLTNPa3oyTjNzRVFneWU1WDZnS0xXYTQ1TkRtMzgxLTdXa0h5VGh3eVFrQ01JNGFTVDRPZE9pYlBaLVRkY016dVFfRWxpdw?oc=5",
+   "source": "読売新聞",
+   "at": "2026-12-10T20:10+09:00"
+  },
+  {
+   "title": "デリッシュキッチンにサイバー攻撃、4,289名の個人情報漏洩を確認 認証の仕組みに不備、ポイント残高やお気に入り情報も流出",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaVRsdzU1clRZTUViSEZRUHhZY0EzUF9KQ1NoQm5OTnNkeTNpQjBaNEtvUkRDVUNHdmc4a2p6dnNtd3AxNEFpRlVJRnFNN2V5Yk52YnhzYVMzWVhCd3lGMDZKV1NuMERLMXpROXZXbW5EdkdzczRJZHluS2tBNThGX1ZaQ3ZSdktYNWVocmR6Snp2NE5QYl9UMmc3b194VHlENmpZQjRZOXVuQzg?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-10T20:03+09:00"
+  },
+  {
+   "title": "テレビ朝日のシステムに不正アクセス 個人情報漏えいの恐れ",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RNldqOUxYRmpXaFFNYzdhMEx2OEpsMEFvTTFld1hwdV9VZTBXWE9Pd3Z2NWFSam04aWlNc2dfUXBHRVh4c1hyajJ3cmU3cW9hVjdJdS1FS2QzMG1EXzFjM3gzQUM1Y25OdnVMSXEwa01Ddw?oc=5",
+   "source": "テレ朝NEWS",
+   "at": "2026-12-10T19:55+09:00"
+  },
+  {
    "title": "カカクコム、個人情報を含むデータが漏洩 不正アクセスで",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zWG9OWHdzTXdNTktMQUhRVlNfM2l0YUpKeS1JLXYzNkZiUnZVdkpSeXpUZHBURVEtRkFzTzUtZ2MwcURwb3hBZW5UcFk4ZVdVSTdNMDFjS0FVLWd4MHBXOXYzMERrSjRsNEJ2VQ?oc=5",
    "source": "日本経済新聞",
@@ -436,8 +466,8 @@
   },
   {
    "title": "コダック、マイクロフィルムの製造再開 サイバー攻撃に備え",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CLXVJWnljX04wY0Y2QTJrZWZ1UmUwY0c4WDJMdi1jX2Y5LTJYRGY3RjM5X3BZcDVQRWo5bWZ6QkRBbV9qYTY2STdOdGFpWUlkNWpRODRnbEZOSjl3bTl1bjRuQTFKNEpsbDEtRHRLNnlXcDB1blZLZGdFNXp4Nkk?oc=5",
-   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iVldvaVFqZVFuakVUaW1pWGFOODNjZmtoLWplMTNQTGI0OGNBaVZ4cmZZSTJkWU8wTlhfYnJneExMTkRuYXc5N0xLUm83bjkyQXc?oc=5",
+   "source": "CNET Japan",
    "at": "2026-12-10T19:25+09:00"
   },
   {
@@ -451,47 +481,24 @@
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wUnZ4MlI4dVlfYnU4UHhxdi02N3FheFcwNnl2akZlSXFQdDdiVkU4NVF0d1ZiZ190eDRuZldLWnFYYnNYQnJlSHRLUm15V2RXMkYwMmJMVWhNTURXeVFkTkMzT2pLVHdrMVNSVFJISmVKMkR2?oc=5",
    "source": "BigGo ファイナンス",
    "at": "2026-12-10T19:05+09:00"
-  },
-  {
-   "title": "【速報】サントリーグループの出荷関連システムで障がい…詳細「調査中」 サイバー攻撃かはわからず（日テレNEWS NNN）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsdHRkVl8wLWctUks2WDV2SnNueWQtcXJMS1JmTUdDV2k5SVQ3UndtWE5jTmk4VDFJYWo2bXhyeFRXVlhWTXpsTmZyM1JQOGZLQUFLeG5TMUlkNjNheUFhREJrZ1pVelNuOHdBNmtSOUFwVHBhZE1xeUMzcjIyVHc?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-10T19:04+09:00"
-  },
-  {
-   "title": "サイバー攻撃の脅威に対応するための合同演習を前にあいさつする古川サイバー安保相＝10日午後、東京都千代田区 - 政府がサイバー脅威対応官民演習 過去最多の千事業者が参加 - 写真・画像(1/1)",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QZEVkWnllNE9Kdk1sbWpKM0hOR0xuTjczcTRjVVE5bTM0V3FHZW5PdEZRWFE2SmNuVXlxOXFfNXI5bWUtQ0VtMnJTVUhXWFNWb09xMElaNA?oc=5",
-   "source": "西日本新聞me",
-   "at": "2026-12-10T19:02+09:00"
-  },
-  {
-   "title": "学研に不正アクセス 未成年者含む個人情報のべ約260万件漏えい",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50TnNKMkxkbzhlcjhUcGVYWF9ablhuRmlDWHFQenF4Z0NMRFNudEltSEZDQ3g5cUhXTXdNR3RqVU1rQ0RGZThoZHJKY2JOOTNxYmVzeldhcjNIX2pUWnhF?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-10T19:00+09:00"
-  },
-  {
-   "title": "学究社[9769]：当社連結子会社における不正アクセスによる個人情報漏えいに関するお知らせ 2026年12月10日(適時開示) ：日経会社情報DIGITAL",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YaDVCUmgzWU5RS3pYczdydkZpQ0U5MzRoY2M1T2VmSFdLd0xoYUVSTTRSeklqWTZQNmhMTnBqNTZGLTN4ek9VUXc3cjhRZzhXUGxMMkF3bVZoRDlEaHp3SDZjZWxHbE11alE?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-10T19:00+09:00"
-  },
-  {
-   "title": "Cygames、不正アクセスでゲーム利用データ漏えい ウマ娘など5作品はAWSに移行（Impress Watch）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjLW02RXM5d2dKNEZ4S1lRZU4yRXFwQnR6VVVNeXZRNVRyMUI5cnVpRUk1dDNDT2VYMC0yTFdSaWg2NzEyaFZnUVlqT2lvSDRYZjZNdHhJdDlKelFqckVULUVkRkZXdmh4ak1KWlZhTF9oZGxXVk03Z0JuenVfU1k?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-10T18:53+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
   {
-   "title": "北朝鮮が連日の短距離弾道ミサイル発射 平壌周辺から数発、900キロ超飛行",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWjVSZXROZHMwTmY3N0pUdHUyTVlpMy1GOWhOem1PUFlVSnl6ZTNub3NaeEpDRDNlSzZ5aENqb1V2bmhwVEtjTWhtd1RLcHFpVWpIdC13TllzZS1yQlBoRVhMSGRhMlRLZEd0UXNJZk9fQjNVVWQ0SUM2UmF6TUtZS2pfTjZ4MmdJbEo0Xw?oc=5",
-   "source": "産経ニュース",
+   "title": "ウクライナ西部チェルニウツィーでロシア軍攻撃により大型ホームセンターが破壊",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbkVHWGZMeE9saFp5dHlrSFBoN3Q0Zkk5bkhLbXd5ZS1HSHdUeEJreXo5Y3RUUFB2Uk4tWGVvLXhzZ1hEN1hKb0tESzc1SUJWQ09SUkxkZnVndDlFT0FHclgwV3M2YXZ2dG1VQWdmclBQRFBQS0ZFSkUtZzdhQmtYdmtTczFWd0xhdFZMdzRtUmM2ZFl0a1l1cjJrbmVxa01kUHdxV3dPZnhDd0xma3NQbXMxcUctMFZsTzdQZ0ZfdXVfNElGTXJ30gHMAUFVX3lxTE9MaE0tV1VIdlgzX1J5VWlUZ1V1SWl6STh6U05pVmZ0MG81d2h6Sk9oRWphWnM5Um41SU1EVjUwcUQwV2lJNl9jMWFBZ2QwVElIcG9xUmZKazlNZ09hTzZVaHpUZkVSdnBuRk5QcndzZmJudUxtWGFfVmZJRDRacVByeGlsTUl0WVBNS2RHaUtfZlJRTFZPek8wdXUwdld3cWJJUDNheGE1WC11djVncENyOWVkZGVvdEdGTktfS2g4cGpxbFpZZ0RoMVU3Tg?oc=5",
+   "source": "ウクルインフォルム通信",
+   "at": "2026-12-10T20:00+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "画像・写真：侵攻「主導権はロシアに」：時事ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KeVlEam1zZTl0ZlVENnpkVUpibVpZY2ozb2ZnUVNJaHY5SlM3SV8wQ1BQRzJ1N1ZLWC1kaGlocjUyVFZlX1ZNSlpTWHZGNlFBRmJfRFpDMWZ4Yk12R2ZSbmZJMEQ?oc=5",
+   "source": "時事ドットコム",
    "at": "2026-12-10T19:54+09:00",
-   "topic": "北朝鮮"
+   "topic": "ロシア"
   },
   {
    "title": "プーチン大統領 ウクライナ侵攻「成果は良好」年末記者会見",
@@ -501,25 +508,11 @@
    "topic": "ロシア"
   },
   {
-   "title": "プーチン氏、年次会見で核戦力誇示 ウクライナ紛争終結の見通しは示さず",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYUDZWLS16XzVwbktnN1B5aFpCa0t1QzBVMlpBaW50QlR1Q1dsb0VBMmJ6SEpXYWhjVVBqb0JpMHpxVG8wc3J0eWQ5cXd1LVJPalI2VWR1WFltQWJNWjQxQUNQcGZLc2FpekZpeGRfVFR2TkXSAXhBVV95cUxOcXZBNFVOUXB3VGpKVUQxOFJicFZXRzRRNHkxVzIwRWMxTW9pcWxDdnM3R3Z0S2JZVlZQb2hKa09uazdNOTN4YnMwbl9iUEVhNGtLWGYwblZaN1IwWHRlZHJmcUVPa0JVbFJ4dHNwN1MtWGZMUEthbFE?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-10T19:49+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "北朝鮮が2日連続で弾道ミサイル発射 EEZ外の日本海に落下したと推定",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aNzZqVjdqUkhXQXZydTFoT2lZbHhoTVhvcU5xQmlMWTBDTFpmX2t6YmxGbWZ0RmR4Z0RvYXRqbWpISk5CcVJkYkU1SlB3RWs?oc=5",
-   "source": "khb東日本放送",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtNXBxUXJhdE82TjRuNjhoYllVNGo2eThQTzRDVFBXNzc5NXRRcFRjSjAwNWpwaFBMV3NuRGtvTGNJcnZZMENXZ2RJeF9WZk9QMG1DUS1n?oc=5",
+   "source": "KSBニュース",
    "at": "2026-12-10T19:48+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "画像・写真：侵攻「主導権はロシアに」：時事ドットコム",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFUWtqMkZrX0pCOHN3ejNHNDJwazBucTVXY2xVMmV2bF9Kcld1N3pOZTBXbnFKVUNiOHVLY1h0RWJ4Z3QteGZRVW9LZHFMM0N5U0lucHcxSU5iUDVsUTAzOXhDdi0?oc=5",
-   "source": "時事ドットコム",
-   "at": "2026-12-10T19:41+09:00",
-   "topic": "ロシア"
   },
   {
    "title": "【更新中】北朝鮮 9日に引き続き弾道ミサイル発射 すでに落下か 韓国軍 「短距離弾道ミサイル数発発射」",
@@ -576,6 +569,13 @@
    "source": "Switch news",
    "at": "2026-12-10T19:05+09:00",
    "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "北朝鮮が短距離ミサイル数発発射 900キロ以上飛行か 発射は2日連続 韓国軍",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiU2FpRFhxOGs5NXQ3eFZiUzU2MzRsVnFsZlR0WWRYemZrWmZPSDMyLXczeWtYRHppNEsxYjdIQ1lsZE4xTDdyeUI5bk1Hb0U5dDZsTDFoTnJpcXhEZ00tcmJVcGRySnhJcjV3QUJTSmFweUdoVVFrNHd3?oc=5",
+   "source": "テレ朝NEWS",
+   "at": "2026-12-10T18:55+09:00",
+   "topic": "北朝鮮"
   },
   {
    "title": "エヌビディアの台湾向け輸出、管理規定違反で巨額制裁の恐れ | 財経センター | ニュース",
@@ -638,7 +638,7 @@
   "japan": {
    "level": "yellow",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮が連日の短距離弾道ミサイル発射 平壌周辺から数発、90）"
+    "弾道ミサイルの報道（“2日連続”北朝鮮が弾道ミサイル数発発射 900キロ以上飛行）"
    ]
   },
   "world": {
@@ -646,7 +646,7 @@
    "reasons": [
     "中国・台湾：「侵攻」1件",
     "北朝鮮：「ミサイル」6件",
-    "ロシア：「攻撃」「侵攻」4件",
+    "ロシア：「攻撃」「侵攻」5件",
     "欧州・NATO：「攻撃」「ハイブリッド攻撃」1件"
    ],
    "items": [
@@ -657,16 +657,16 @@
      "at": "2026-12-10T10:49+09:00"
     },
     {
-     "title": "北朝鮮が連日の短距離弾道ミサイル発射 平壌周辺から数発、900キロ超飛行",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWjVSZXROZHMwTmY3N0pUdHUyTVlpMy1GOWhOem1PUFlVSnl6ZTNub3NaeEpDRDNlSzZ5aENqb1V2bmhwVEtjTWhtd1RLcHFpVWpIdC13TllzZS1yQlBoRVhMSGRhMlRLZEd0UXNJZk9fQjNVVWQ0SUM2UmF6TUtZS2pfTjZ4MmdJbEo0Xw?oc=5",
-     "source": "産経ニュース",
-     "at": "2026-12-10T19:54+09:00"
+     "title": "北朝鮮が2日連続で弾道ミサイル発射 EEZ外の日本海に落下したと推定",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtNXBxUXJhdE82TjRuNjhoYllVNGo2eThQTzRDVFBXNzc5NXRRcFRjSjAwNWpwaFBMV3NuRGtvTGNJcnZZMENXZ2RJeF9WZk9QMG1DUS1n?oc=5",
+     "source": "KSBニュース",
+     "at": "2026-12-10T19:48+09:00"
     },
     {
-     "title": "プーチン大統領 ウクライナ侵攻「成果は良好」年末記者会見",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FUTVMbGROa0ZFOWxGVjhUVHFwbFV1QmdpRHAxeFp1UUNIdmhvTy1qaDhaUmlTQXdyZ0tMa1dKWUZNdnFLYWlYX0w2MDZhVVVnOTI0MFNicVo4TUxhaE44?oc=5",
-     "source": "NHKニュース",
-     "at": "2026-12-10T19:53+09:00"
+     "title": "ウクライナ西部チェルニウツィーでロシア軍攻撃により大型ホームセンターが破壊",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbkVHWGZMeE9saFp5dHlrSFBoN3Q0Zkk5bkhLbXd5ZS1HSHdUeEJreXo5Y3RUUFB2Uk4tWGVvLXhzZ1hEN1hKb0tESzc1SUJWQ09SUkxkZnVndDlFT0FHclgwV3M2YXZ2dG1VQWdmclBQRFBQS0ZFSkUtZzdhQmtYdmtTczFWd0xhdFZMdzRtUmM2ZFl0a1l1cjJrbmVxa01kUHdxV3dPZnhDd0xma3NQbXMxcUctMFZsTzdQZ0ZfdXVfNElGTXJ30gHMAUFVX3lxTE9MaE0tV1VIdlgzX1J5VWlUZ1V1SWl6STh6U05pVmZ0MG81d2h6Sk9oRWphWnM5Um41SU1EVjUwcUQwV2lJNl9jMWFBZ2QwVElIcG9xUmZKazlNZ09hTzZVaHpUZkVSdnBuRk5QcndzZmJudUxtWGFfVmZJRDRacVByeGlsTUl0WVBNS2RHaUtfZlJRTFZPek8wdXUwdld3cWJJUDNheGE1WC11djVncENyOWVkZGVvdEdGTktfS2g4cGpxbFpZZ0RoMVU3Tg?oc=5",
+     "source": "ウクルインフォルム通信",
+     "at": "2026-12-10T20:00+09:00"
     }
    ]
   }
