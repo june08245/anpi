@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:15+09:00",
+ "updated": "2026-12-10T11:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -179,6 +179,12 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "米韓、北朝鮮の非核化目標を再確認 核協議グループ会合",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVzBmcklBcHIybzZRMVRSbVZlbkdYUTBZNFFseTM3MExXSnhuVUk0QXhOR21wMm9ZT1RaT1VPajlsWUNoVG96SnB3eUQ2ZFhWZjYtc0RNcWYwcFRTcEFQbk9FNkNMTi1mN3R1YUtyZEpZdzlITk9DT1lwY2ROUkU1ZzBua0RIeEU?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-10T11:18+09:00"
+    },
+    {
      "title": "北朝鮮、弾道ミサイル少なくとも2発を発射 日本海に落下か、日米韓が変則軌道を分析",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yRTJGSjZ5dTU5cnY1VjFGdklmSW1RRlNoS0w0NjF2SVQyR0VhcG1tRGUtWDJocG13b3dZQzJuNzZMeWQzNUM2SUNxTk51QkdZbzQ1anJ0djBEUy1rX1dWbVh0aGR1WjdH?oc=5",
      "source": "NOVAIST",
@@ -207,12 +213,6 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSX1ItaUpMQkZ2akRJZzBrMVZNb3ZtSm5xRXpWYXRReFZOdzJ5ZDZsQkNuM294SEpDVzBvNE00UGZQUEdqUXUzRWItalBvQUIyQkRpdV9rNWdNZw?oc=5",
      "source": "聯合ニュース",
      "at": "2026-12-10T08:36+09:00"
-    },
-    {
-     "title": "北朝鮮、G20控え弾道ミサイル挑発…核弾頭搭載用の可能性（中央日報日本語版）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVSDNoeGtyRlVyZnNwSDE2cGkyNXU1VDhLemt4RmtHcGY3emVWZlY5MnBaM0d1ZVoxZUJTcFJBLVdBUVJSZTB5MExNTkQ5TmtRYldvci1kSjdQVHU2bWVsV3o0dFowejZkU200VVFhanVJZ1o4aGMyRGhjRnJnUk0?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-10T06:56+09:00"
     }
    ]
   },
@@ -220,6 +220,24 @@
    "key": "russia",
    "label": "ロシア",
    "items": [
+    {
+     "title": "ロシア、ウクライナ北部チェルニヒウの商業施設などを攻撃 女性1人死亡、子ども含む35人負傷",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RN3otSXJCQnRhUWNBSDNkVzltVEZEQzllMUQyaFc1dEtfRkxWbjE2dmE4LTZKQmNjZ1JvS25hQkVqSlJuVkJiQkVpSHdMd2NrOTQ4YTQ4Q2VUdG5vcjJUT0k2azVjMkpXUVE?oc=5",
+     "source": "NOVAIST",
+     "at": "2026-12-10T11:24+09:00"
+    },
+    {
+     "title": "ロシア南部クラスノダールで大規模火災、ウクライナが石油施設攻撃と発表（ロイター）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LQl9lYUl2MzF1UHhoRm84bkdBajNDUkx6cEdQMTlqLS0zOFR3X3RiTktCekJOdmUxOEdHWVVGbDFZY01mUVVESlRLNFVweHZyM1dxejB2V0dhWTVFWWhuaENZMDBMc1dLcm1IU3VYRV9yY3gyVVB3TmVPUnotTms?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-10T11:23+09:00"
+    },
+    {
+     "title": "ウクライナ、ロシア南部の石油貯蔵施設2カ所を攻撃と発表 地方当局は6人の負傷を報告",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KYnVuS1VYRW5YT0tNWHhSR2tpZF9SclVSbTNXRHp5b0pOSHp6UHhfeFotNXBJNGJOWDRFQk4zdlJQejVWbHJGYUQwU1FHMFJFVl8taUZRMlVuRDhZVmJ1MGYyNUt4WEx3R2JudmR3?oc=5",
+     "source": "NOVAIST",
+     "at": "2026-12-10T11:16+09:00"
+    },
     {
      "title": "米FBI長官、13年ぶりにモスクワ訪問と報道―ロシア情報機関トップと会談",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZMnlJMU1wdEpjWGpLcHBFR2VZbVZVWUdkQWtub1MwZURYTEkwSlFLR3Q4Y2JKMV9mRkx6UlBDSjRxTk1wbDJPVmo5S0R6cGZjVWFDUFJJcEZNd2ZUaUdBMmtLc9IBaEFVX3lxTFBVQVQ2VGpDTlZUc29JdmNoOFZ0dDc4QVFxamRaUl9VOG9TNWg4YTUyVFJEY1Q0N2haRkpTN0VOc0hqOVR3MXhyc0ZaSG1UNGE2b1VtX24yMDcwRFZuWG5PbVJRejZsajhz?oc=5",
@@ -237,24 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GLXNremc4VmlCZ2VwQ2hfSDZCdHBEZ2xLU2ZZTTUxLW5TS1laZHRMdkFnMk5yOHdoajFjTTU0N2ltVWswYk5Mbk9EVFROTmk5b21yUHBWb3dDTXdVOHZrVENBanBaUEoyd0Fsa2s5XzFEaGxuanc?oc=5",
      "source": "産経ニュース",
      "at": "2026-12-10T07:33+09:00"
-    },
-    {
-     "title": "9日、モスクワでロシア軍のゲラシモフ参謀総長（左）からウクライナ侵攻の戦果報告を受けるプーチン大統領（ロシア大統領府提供・タス＝共同） - ロシア軍「南部州都に2キロ」 ウクライナ軍は否定 - 写真・画像(1/1)",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5Q21MVll6bmZ4YUdOeldNTlhFSk5ldktiZldLdkpuOTFFUHN0SGU2ZnY3MHV1YUVnNFRLSDUyOTBKaDBQX3dLYjctWktvd1lKWkRiMTR2VQ?oc=5",
-     "source": "西日本新聞me",
-     "at": "2026-12-10T07:31+09:00"
-    },
-    {
-     "title": "ロシア軍がウクライナ東部ハルキウのバスターミナルをミサイル攻撃して民間人6名死亡13名負傷（JSF）のコメント一覧",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNEY2Z0JhdjJYNEphdEd3YzZkTVVXUWFGdHRKU3B2QmtLREhLaFBiM2FjLTd6SlY0OTg5c2pJWjdfSmtzazFyNFZJU3AtYWt3WTRvUFZhX1ZfN19iU3RWOWtqQTloemRpUlY0RXg5bmFIeGJnOWZGbEFnZkFuMVpXZEVGOHA4eWZuMjJ1aGFwWlNUalV3?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-10T07:14+09:00"
-    },
-    {
-     "title": "ロシア軍「南部州都に２キロ」",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZmpPNjFZTHo5QjVDckc5dGhUU3VXcTNzX0FJN1F6ZEQ4VUFSWGY0V1J1UHVtUGNxSmRjT3l6N2V1cXY2M1ZjVmY4RFJRcS1oZDJySnJxMFdMRTRrSVFvNWNlSWlLb0xxRUJtcko0dHVUR29wckVvYzlmdzQ2cVBHM2FkYV_SAYQBQVVfeXFMTWZqTzYxWUx6OUI1Q3JHOXRoVFN1V3Ezc19BSTdRemREOFVBUlhmNFdSdVB1bVBjcUpkY095ejdldXF2NjNWY1ZmOERSUXEtaGQyckpycTBXTEU0a0lRbzVjZUlpS29McUVCbXJKNHR1VEdvcHJFb2M5Znc0NnFQRzNhZGFf?oc=5",
-     "source": "大分合同新聞",
-     "at": "2026-12-10T07:02+09:00"
     }
    ]
   },
@@ -321,6 +321,12 @@
    "at": "2026-12-09T18:00+09:00"
   },
   {
+   "title": "南海トラフ、特段変化なし 気象庁の評価検討会",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmFtNHd6dWpYV0R3NjhaUmpnLTZ4ZXVudEZLMUJvMmZ1WHQwUlpQQU56NWFYNnlQT284UW5TQmRZWjJNeTVodGdBT3ZCV1MtN0F5WnVIWmI5bE9ndWVXTzd2R1FqQ1ZNNkpkUElPaDRWUnVHUTU3ZTl3dU5pLVk3UlIwdjVsNUJPdlE?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-09T09:54+09:00"
+  },
+  {
    "title": "「不祥事続いているが…」 浜岡原発で南海トラフ想定の防災訓練（毎日新聞）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OQVNBMGVmaElTRWVxV25HM1hXYzVNenpqM3JiRVNlb0VtdzlqZnRqeC15RGs4UnltNzYxUVJrV2Qyam5sVTM1NzJwUGV1bzZ3WGhCSFVBMi1YSnRwb3ZmUXdtbk9KaUhfZ0FLV05QUFBrb1NQZHZMV3NSSElLOTg?oc=5",
    "source": "Yahoo!ニュース",
@@ -331,12 +337,6 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vanppclZRSVVQWGlRS2NITElvVk44ZDAzUm5aYXVxMERYTmphakx3dVlETElyM0NYVmpfVGNwXzY4MnUtWU5ab1BXbW1GMFFOWkMzdGpVdnE2dW52amFhZ2Y0aXYtbnNR?oc=5",
    "source": "毎日新聞",
    "at": "2026-12-09T05:01+09:00"
-  },
-  {
-   "title": "中電が全社防災訓練 南海トラフ地震を想定",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tRnA3Vkx0NWlpOGxyU2dxUEotMVVSekUtaG5zbUhLVk9CRkhtSkYtLV9HS0tzWjBnQ25DT3YxbHl1WWU3eWNDVVFFai1ZcE51Uy15c1VianlaVVl0YVlvNkZZZWk3TkJjWTRnZ2JnZVdIb1E?oc=5",
-   "source": "中部経済新聞",
-   "at": "2026-12-09T05:00+09:00"
   }
  ],
  "outage": [],
@@ -410,6 +410,12 @@
    "at": "2026-12-10T08:26+09:00"
   },
   {
+   "title": "複数空港でシステム障害 JAL 1万4000人超に影響",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE50RjEtTHk2am1kSEp1emt3YXBOdV9QT1NOUnJ3MkJ1RUNsYlN4X0l4S3RFN2szVEhfMmFKaU5QRzZQSzdvbzZXbDBvbTN3YmpEUldzQ3VRc2FZRm10NEZ3VHNKU1JoX0JJSUVCcl8wZDF4Zw?oc=5",
+   "source": "テレ朝NEWS",
+   "at": "2026-12-10T07:30+09:00"
+  },
+  {
    "title": "【情報まとめ】JALのシステムで一時障害発生 116便が欠航、1万4000人超に影響 ANAでも一時不具合が発生",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YbkgtbGdJZ1pBOFh1dWt3Nnc5SzV2bFlCdHJiTjV1SE84dElYOXQxVi1Ja1FCSW5WLTVGcWdwcTliOUZVVVBqc1IzX19tc2FyYU5QbDZneUFBRlBxYTFacWtqc0tVbUdiM0tTRjhobWo3QQ?oc=5",
    "source": "テレ朝NEWS",
@@ -420,6 +426,12 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pUlBaSEtTLXdteldCeEdHUHNWSmtMcGUwcUxQTVJtbGdEZ1JfcVRvUV9iZVdpUk00emxsLUNGUE0zbkVNNjB0OFFBWU5JXzkwemfSAVRBVV95cUxObXNMMUpqUllHV0ZPazBLTThiRUM3MGdpSjhvdDJ6TUJQV013bDVaSkIwNUEyclAwd1RKYXZvR04zWG11M202ZWtuN1lKME43dXcyX3M?oc=5",
    "source": "AFPBB News",
    "at": "2026-12-10T10:54+09:00"
+  },
+  {
+   "title": "国民民主党、サイバー攻撃で個人情報漏洩 玉木代表が謝罪「心よりお詫び申し上げます」",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY196MllWcUNUUVdibVJaU21uSjA4OU40LTBENmhSS1dXRFFpY3hPRXl2cC05R1c1TzR5eHNVM3dyYmFaLXdXNEtTY0ZfRF9FbUdiLWZtSFJSczRpdEVfbExOOFAtTHo2Y2szNkkwQ3IxRExiVGg5eFRRbDdXem4xcw?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-10T10:37+09:00"
   },
   {
    "title": "SCREENグループの「警告ラベル.com」にサイバー攻撃、最大3,187件の個人情報や1万2,371件の受注明細が漏洩の恐れ",
@@ -456,23 +468,39 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQm1EOUxvN3hmRHN4STdYcmxLVHhhN1kya3YyNnVJZWVGcFJxQzRuQkh6ckd6amNZM29DOW1IYnMyM0hJZUF3OEdlVGg3NS10N0xZQ19vSmNJWmNQLTlwMnFIbnBRdVlmWE9DY2d6a2FKcWN0U2kxTUpqUENSUF9lY2lCdFNZb0NWRGFmeks5TFBleVdZNC0tQXlkYmg?oc=5",
    "source": "合同会社ロケットボーイズ",
    "at": "2026-12-10T10:00+09:00"
-  },
-  {
-   "title": "「ウマ娘」サービス停止続く 不正アクセス影響、再開のめど立たず（アスキー）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rZkREQ3JnbjU1cEhYZDlkWmZYc09vcVhwNnBCRnBpenJoNm11b2ttNWtseWVzLXpKM3dFN1dNQlBaMnUyaUE2TDhRQWZQc1VqeW9BUGlTbU1oMnVOc29LUXBHV2hNTnhmMjFaUklTZ2o4TTZ3eWpid25iMTNialk?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-10T10:00+09:00"
-  },
-  {
-   "title": "日本パーカライジングの製品情報サイトにサイバー攻撃、最大1,360件の個人情報漏洩の恐れ 技報ダウンロード登録者の会社名・部署名・ログインIDなどが対象|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSVhnTjgyQmdKdjNiTmM3b0lCMTgyWmZ0ZHQ5cWlaam9PSE9ZMVZWejFUOWFQSVN1dm1iNldtc1hvVk5RWVF1WEVnd2theXJXTy0yeFRSa1Q1NGZUbmwtMVg1WndnTHVkazY5aFlRWklxY2RUa2JYcUZ0YTZGaWhCQUxadGVreUoxSmhlZnlURWkwVXBIanl0WWNKSTI?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-10T09:30+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "ロシア、ウクライナ北部チェルニヒウの商業施設などを攻撃 女性1人死亡、子ども含む35人負傷",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RN3otSXJCQnRhUWNBSDNkVzltVEZEQzllMUQyaFc1dEtfRkxWbjE2dmE4LTZKQmNjZ1JvS25hQkVqSlJuVkJiQkVpSHdMd2NrOTQ4YTQ4Q2VUdG5vcjJUT0k2azVjMkpXUVE?oc=5",
+   "source": "NOVAIST",
+   "at": "2026-12-10T11:24+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "ロシア南部クラスノダールで大規模火災、ウクライナが石油施設攻撃と発表（ロイター）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LQl9lYUl2MzF1UHhoRm84bkdBajNDUkx6cEdQMTlqLS0zOFR3X3RiTktCekJOdmUxOEdHWVVGbDFZY01mUVVESlRLNFVweHZyM1dxejB2V0dhWTVFWWhuaENZMDBMc1dLcm1IU3VYRV9yY3gyVVB3TmVPUnotTms?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-10T11:23+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "米韓、北朝鮮の非核化目標を再確認 核協議グループ会合",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVzBmcklBcHIybzZRMVRSbVZlbkdYUTBZNFFseTM3MExXSnhuVUk0QXhOR21wMm9ZT1RaT1VPajlsWUNoVG96SnB3eUQ2ZFhWZjYtc0RNcWYwcFRTcEFQbk9FNkNMTi1mN3R1YUtyZEpZdzlITk9DT1lwY2ROUkU1ZzBua0RIeEU?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-10T11:18+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "ウクライナ、ロシア南部の石油貯蔵施設2カ所を攻撃と発表 地方当局は6人の負傷を報告",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KYnVuS1VYRW5YT0tNWHhSR2tpZF9SclVSbTNXRHp5b0pOSHp6UHhfeFotNXBJNGJOWDRFQk4zdlJQejVWbHJGYUQwU1FHMFJFVl8taUZRMlVuRDhZVmJ1MGYyNUt4WEx3R2JudmR3?oc=5",
+   "source": "NOVAIST",
+   "at": "2026-12-10T11:16+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "北朝鮮、弾道ミサイル少なくとも2発を発射 日本海に落下か、日米韓が変則軌道を分析",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yRTJGSjZ5dTU5cnY1VjFGdklmSW1RRlNoS0w0NjF2SVQyR0VhcG1tRGUtWDJocG13b3dZQzJuNzZMeWQzNUM2SUNxTk51QkdZbzQ1anJ0djBEUy1rX1dWbVh0aGR1WjdH?oc=5",
@@ -558,39 +586,11 @@
    "topic": "ロシア"
   },
   {
-   "title": "9日、モスクワでロシア軍のゲラシモフ参謀総長（左）からウクライナ侵攻の戦果報告を受けるプーチン大統領（ロシア大統領府提供・タス＝共同） - ロシア軍「南部州都に2キロ」 ウクライナ軍は否定 - 写真・画像(1/1)",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5Q21MVll6bmZ4YUdOeldNTlhFSk5ldktiZldLdkpuOTFFUHN0SGU2ZnY3MHV1YUVnNFRLSDUyOTBKaDBQX3dLYjctWktvd1lKWkRiMTR2VQ?oc=5",
-   "source": "西日本新聞me",
-   "at": "2026-12-10T07:31+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "ロシア軍がウクライナ東部ハルキウのバスターミナルをミサイル攻撃して民間人6名死亡13名負傷（JSF）のコメント一覧",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNEY2Z0JhdjJYNEphdEd3YzZkTVVXUWFGdHRKU3B2QmtLREhLaFBiM2FjLTd6SlY0OTg5c2pJWjdfSmtzazFyNFZJU3AtYWt3WTRvUFZhX1ZfN19iU3RWOWtqQTloemRpUlY0RXg5bmFIeGJnOWZGbEFnZkFuMVpXZEVGOHA4eWZuMjJ1aGFwWlNUalV3?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-10T07:14+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "中国が軍用「人型ロボット」を公開…武装した四足歩行ロボットと連携する「ロボット兵士」の姿（ニューズウィーク日本版）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zOXRBbzJYdDNpTWhuUlBEbDhnNFFNTWVwWVNmSHA0dUEtU3NvUG41V2xYaTUzQXRiU2xTUTRMVmhDLTdBVnJ3dWlHT1J1MHRBWjlmUG1wOTJFYXFnUF9fSW94bjNZaGRfaDNtMUYxaUk5Z294WnUzTFQ4UzVudWc?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-10T07:11+09:00",
    "topic": "中国・台湾"
-  },
-  {
-   "title": "ロシア軍「南部州都に２キロ」",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZmpPNjFZTHo5QjVDckc5dGhUU3VXcTNzX0FJN1F6ZEQ4VUFSWGY0V1J1UHVtUGNxSmRjT3l6N2V1cXY2M1ZjVmY4RFJRcS1oZDJySnJxMFdMRTRrSVFvNWNlSWlLb0xxRUJtcko0dHVUR29wckVvYzlmdzQ2cVBHM2FkYV_SAYQBQVVfeXFMTWZqTzYxWUx6OUI1Q3JHOXRoVFN1V3Ezc19BSTdRemREOFVBUlhmNFdSdVB1bVBjcUpkY095ejdldXF2NjNWY1ZmOERSUXEtaGQyckpycTBXTEU0a0lRbzVjZUlpS29McUVCbXJKNHR1VEdvcHJFb2M5Znc0NnFQRzNhZGFf?oc=5",
-   "source": "大分合同新聞",
-   "at": "2026-12-10T07:02+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "北朝鮮、G20控え弾道ミサイル挑発…核弾頭搭載用の可能性（中央日報日本語版）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVSDNoeGtyRlVyZnNwSDE2cGkyNXU1VDhLemt4RmtHcGY3emVWZlY5MnBaM0d1ZVoxZUJTcFJBLVdBUVJSZTB5MExNTkQ5TmtRYldvci1kSjdQVHU2bWVsV3o0dFowejZkU200VVFhanVJZ1o4aGMyRGhjRnJnUk0?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-10T06:56+09:00",
-   "topic": "北朝鮮"
   },
   {
    "title": "米大型無人機、台湾に納入=中国軍を監視",
@@ -632,8 +632,8 @@
    "reasons": [
     "イラン・アメリカ：「封鎖」1件",
     "中国・台湾：「侵攻」1件",
-    "北朝鮮：「ミサイル」3件",
-    "ロシア：「攻撃」「ミサイル」3件"
+    "北朝鮮：「ミサイル」2件",
+    "ロシア：「攻撃」4件"
    ],
    "items": [
     {
