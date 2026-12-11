@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:00+09:00",
+ "updated": "2026-12-11T22:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-11T21:58:00+09:00",
+   "place": "浦河沖",
+   "mag": "5.0",
+   "maxi": "4",
+   "maxiRank": 4,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-11T16:52:00+09:00",
    "place": "網走地方",
@@ -72,16 +82,6 @@
    "at": "2026-12-10T17:17:00+09:00",
    "place": "種子島近海",
    "mag": "3.1",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-10T10:00:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "mag": "2.8",
    "maxi": "1",
    "maxiRank": 1,
    "osaka": "",
@@ -309,10 +309,10 @@
    "at": "2026-12-11T21:09+09:00"
   },
   {
-   "title": "南海トラフ地震に備え電気火災を防ぐ感震ブレーカーの設置を呼びかけ",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fZFkzb2ZCTjR2WnZSUWNNcWN6R01HUEgzaUk1SlRIeC1DWEZNYk12Yk55TFFFbnJQVjB2QzJqS1BKUUUtSG1jRGw4Zw?oc=5",
-   "source": "TVer",
-   "at": "2026-12-11T21:02+09:00"
+   "title": "南海トラフ地震に備え電気火災を防ぐ感震ブレーカーの設置を呼びかけ（2026年12月11日掲載）",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SbHJvT2Q1ek45YzJ0Mmdzb1VxUzIzMmxfYzlrSHdHMUVBVkVuOER3LS01ZEVZbGlpU3M3TFR3MXQteko1eTREaF9DY21XaUNNdjU4T25aQmhDMnJNS3pRRUZneENNZHRwLV9oSW83SmtVVDZGZEIwY3J4SQ?oc=5",
+   "source": "日テレNEWS NNN",
+   "at": "2026-12-11T18:51+09:00"
   },
   {
    "title": "徳島の今を5分でお届けする「5分で徳島」－南海トラフに備え 大規模防災訓練を実施、県立学校の体育館 エアコン設置100%へ",
@@ -404,6 +404,12 @@
    "at": "2026-12-11T19:01+09:00"
   },
   {
+   "title": "国税庁の公売ホームページに不正アクセス、入札参加者５人の氏名や住所など漏えい",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrRlI5bkprZWF1aU1nUlpHM1JoYmdQM3dsT1NudExseHhtSXhLMGI2VXNhMUpxWTRieDRmS1RSaFdvbjlESWtPenJQNTFEZWpUSVZrWWZjQ0pGd3Y2ZzJZa2xmYXZ4UQ?oc=5",
+   "source": "読売新聞",
+   "at": "2026-12-11T21:43+09:00"
+  },
+  {
    "title": "「ウマ娘」など人気ゲーム、サービス停止 委託先不正アクセスで",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zWWR4cHJSaGNwZGM3X3pseHlRVmR1OTJPZ3UwWWNZOHlCN1NJWVhaQll4X2lxRk5sTzE0cjV1ZkM4UDd1TzMtUnI3YXo1RXVGNHJ5a1hvLWtIdFkzRUttamptUS1aaEJlOWFUcQ?oc=5",
    "source": "日本経済新聞",
@@ -462,12 +468,6 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOelp5ZWNlUl9xOUZXQW9Hc0YyS0VVZTR1em5faXgtTWI2ZWFzeGJDb2tDdkFJZWNfeTl6YXRzakxlT3E3bUdkc3FuOUdLWDZId0djZnlSOTN5RUpJYUNwMk0xRjNFYWp3WFNrNFZRTlZ5NjlxSW5tV0J3NXROQW04ZGlXZXJ2Y1htbnJ2WHRNemFCS3ZzTl9EUF9BbGNJdw?oc=5",
    "source": "合同会社ロケットボーイズ",
    "at": "2026-12-11T20:51+09:00"
-  },
-  {
-   "title": "国税庁HPなどに不正アクセス 「公売」に参加した5人分の個人情報漏えい",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vZGtrVVFWcGwyenZrV001NE5tSTQweGhuT0dOTzNQcDhNWlc4ckFaOGJCVnpsTWY5dmEzVlpkeHpnWUFUUENQTVJUdDdkZGJTbFB3ck82T0tDXzVFX002TnlnZWZhc05KN2xjTWFaMzBQUQ?oc=5",
-   "source": "テレ朝NEWS",
-   "at": "2026-12-11T20:47+09:00"
   }
  ],
  "tokyo": [],
