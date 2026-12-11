@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:30+09:00",
+ "updated": "2026-12-12T00:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-12T00:34:00+09:00",
+   "place": "能登半島沖",
+   "mag": "3.2",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-11T21:58:00+09:00",
    "place": "浦河沖",
@@ -72,16 +82,6 @@
    "at": "2026-12-11T02:31:00+09:00",
    "place": "鹿児島県薩摩地方",
    "mag": "2.2",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-10T17:17:00+09:00",
-   "place": "種子島近海",
-   "mag": "3.1",
    "maxi": "1",
    "maxiRank": 1,
    "osaka": "",
@@ -316,9 +316,9 @@
   },
   {
    "title": "南海トラフ地震に備え電気火災を防ぐ感震ブレーカーの設置を呼びかけ",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11dkdwTkxoeDRjNFNyRDdxcUFVd2NSbzFNX1VqemxmVkt5TUtRWi02Y1ZLTThFaUxNTWgtTjdpZVQ5N3EzWnBZS0xFS0RTOVNPSWJFcVlzQzNWM0NacC1IR0x6alduSWh6QlUwajNn?oc=5",
-   "source": "Excite エキサイト",
-   "at": "2026-12-11T18:59+09:00"
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fZFkzb2ZCTjR2WnZSUWNNcWN6R01HUEgzaUk1SlRIeC1DWEZNYk12Yk55TFFFbnJQVjB2QzJqS1BKUUUtSG1jRGw4Zw?oc=5",
+   "source": "TVer",
+   "at": "2026-12-11T21:02+09:00"
   },
   {
    "title": "徳島の今を5分でお届けする「5分で徳島」－南海トラフに備え 大規模防災訓練を実施、県立学校の体育館 エアコン設置100%へ",
@@ -360,12 +360,6 @@
    "at": "2026-12-11T17:48+09:00"
   },
   {
-   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sZ0xjNks0bWtHd05Jc3RlUjZia0JZQkp0d2lGRm01MVA3MDVnNzF0cThJTUoxY3BnU21zT05JSHpHdUNaQUUzdGNwMDQxN0tVdHZ1OXVkY2N2VG9UN05LT0Q3YThRVTNjZHhNTmVKSQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-11T11:30+09:00"
-  },
-  {
    "title": "北朝鮮、2日連続で短距離弾道ミサイル発射…米韓が非核化目標を再確認",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sOGxCSThyWm10aGNLLVppNnRZWmdLWWFPZWxEY3ZlZzAzcVV3UmlOTllzWkw4ZDlURmo1azY0X0pNcHp2ZWJ6UUlBREVNNGY4dWwwZ3dlR1hSSlNNaVF6d3U5bC1vZy1jZWVDWWxDQ3hGd9IBVEFVX3lxTFBBZ1MtSlJDZVJSMF9XVzhJTFhXajY2WExCWFdoVGNuYlFwQUtpMXgzT0dYd1dTTlNlOGhGNnJnSDRjQUNpd0FOYkltekJHWmZZb0dEeg?oc=5",
    "source": "AFPBB News",
@@ -376,6 +370,12 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KaXo2R1RZRDNoUF9tUWtFNHhUaE9MR3U3MnRybEdDYWlBREZreTdsVG9kZVBSNnhEeElLSXEtb0trTE53ZGRmLWw3X1VyTTNiYldZanlyQXJiVHQ4US1NWEpLYzgxMjhxTl9LX1dST1hLMjJ6dWw5aHdjNkMtRTTSAYQBQVVfeXFMT2NUUm42eE9zQ3lIaldvRGpnS0JXXzEzSVR2QklMdnFRQmUyX3BoSWYyRTFWWWRwMXhnVTFvd0FRVFhnQjMwWGlVakJ1d2NlNUxBcnNYcTdIclRZT2FNcFh5cEkwZ1BvYmh4WkxNdHRoYzVYdm5TZmtkSkgzelZ3NFl4cjBy?oc=5",
    "source": "ｄメニューニュース",
    "at": "2026-12-11T09:58+09:00"
+  },
+  {
+   "title": "北、G20を控え2日連続で弾道ミサイル発射",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kVllkN0F1OW01NHlBNGRUWlUzZUwyanVHXzVudnBYckFqLVFQWXYtSkZraG9KM3Nzd3hycTVfbVpyZWZoLWZRZ0hvdWZnZjZpdld4VUxFYTBnRldhZ1FOZGpBQQ?oc=5",
+   "source": "재경일보",
+   "at": "2026-12-11T05:50+09:00"
   }
  ],
  "cyber": [
@@ -384,6 +384,12 @@
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95d0RjTFV0eTVrdHozU1RoN01LWndfOTY1NVVSTEZiWW9FMWZKRmdJTkhJUnRGVmxneFhPSXRRZ1lzMkE5RGVPSEVONkRCTXNCZWtJMzBBaEhHZWF2dG9PcndkNnFQTWIxQXVRSzlyVEtDQjBj?oc=5",
    "source": "BigGo ファイナンス",
    "at": "2026-12-11T22:35+09:00"
+  },
+  {
+   "title": "サントリー、すべての飲料の出荷停止…システム障害原因がサイバー攻撃で",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VcmxLcjZpaHRDUUhncFdTdUN4cy1JTkdQWDNjNDM2b2RXdG1WWXFDbWs0NVlYVUl2VFV1bUdsMXo1dTZIdHdVTm5QZw?oc=5",
+   "source": "TVer",
+   "at": "2026-12-11T22:31+09:00"
   },
   {
    "title": "【画像・写真2枚目】《1.4万人超に影響》羽田空港システム障害で116便欠航の大混乱…「疲労困憊です」現場で悲鳴",
@@ -398,10 +404,16 @@
    "at": "2026-12-11T19:12+09:00"
   },
   {
-   "title": "校務支援システム 不具合の修正終了、１２月県議会",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tVGc4bzhmbS1IVTd4T1NOMkhzaW9ZZXhmczdHdlphYlZ1SkVnenZvWXdndWxRZmZUcGJtM3VrU3BqdjhmWTRSckdRLTJBUU0wckVpbVVHbDI4THh3YzdIa0NveHA?oc=5",
-   "source": "sannichi.co.jp",
-   "at": "2026-12-11T19:01+09:00"
+   "title": "画像・写真：サントリー、サイバー攻撃で出荷停止：時事ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NVE9vUnNKaGpPcWpIdGxuU2RpSWx5RDl5QlJkYUlfS0ZjYWIwZkRlY2Q2bWZBTFpKTVc5V0V1THZlNjAzaV9FY0dPRlBidDgzYnNnUXNOamNZVEFGc2VMaU15ZHc?oc=5",
+   "source": "時事ドットコム",
+   "at": "2026-12-12T00:33+09:00"
+  },
+  {
+   "title": "中国の教育大手ガオトゥ、業務システムに不正アクセス ユーザーの携帯番号や注文情報が流出か",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzanl3QXNsc2NLOHRvY2s3NXZMZHF4RTdGTVZjQjJSSjA2VkR0am0tcmIzSzFQN21PdTktYmlmbDZ0dkFkX015WGl4U0ZJMVkxTlJ2NmZZNHNiTjh5RkxJcVpBNnI2aG1XZlVlTG9aai1xV1VN?oc=5",
+   "source": "BigGo ファイナンス",
+   "at": "2026-12-12T00:31+09:00"
   },
   {
    "title": "国税庁HPに不正アクセス ネット公売参加者の個人情報漏えい",
@@ -422,10 +434,10 @@
    "at": "2026-12-11T23:10+09:00"
   },
   {
-   "title": "画像・写真：サントリー、サイバー攻撃で出荷停止：時事ドットコム",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NVE9vUnNKaGpPcWpIdGxuU2RpSWx5RDl5QlJkYUlfS0ZjYWIwZkRlY2Q2bWZBTFpKTVc5V0V1THZlNjAzaV9FY0dPRlBidDgzYnNnUXNOamNZVEFGc2VMaU15ZHc?oc=5",
-   "source": "時事ドットコム",
-   "at": "2026-12-11T23:03+09:00"
+   "title": "証明書発行サービスへの不正アクセスに関するお知らせ｜ニュース一覧",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzcnhhQXRHRnZ4Q1lIM1R0MHdnVlBPbFVFOTFueW84VEs1MmY4UjRIWmVRVkMwYjdDSFhXUXFOUE5hZU96YmgyVWxzajFhQUlZVmNWMkhldFVLYnJE?oc=5",
+   "source": "京都産業大学",
+   "at": "2026-12-11T22:53+09:00"
   },
   {
    "title": "はてなブログにサイバー攻撃、最大18,835名の通信情報が漏洩の恐れ 128名のアカウント乗っ取りを確認、非公開記事や画像にも被害|セキュリティニュースのセキュリティ対策Lab",
@@ -456,18 +468,6 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfQUdwN2JMU1hCdTctelJaNEFzQVBuZHBoSHppVlpxNGxvWURrWXBKUG1TTmJRTmpqRmt6U0JkSExNNjFQZVpHcG5nRUdUNEhuamQzOURlUVBGbGd0VTBQVWhJU0NHdmRVYW9kUQ?oc=5",
    "source": "日本経済新聞",
    "at": "2026-12-11T21:32+09:00"
-  },
-  {
-   "title": "全銀協、個人情報12万件漏えいの恐れ謝罪 「本体システムへ不正アクセスはない」",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GVXFvLWNicGxJV0c2VzB2aGdSX3Rjb19UM3NxVjFaTlljMldRMkZ6MTNrYkxsWndQR1kwcjd4eFVNX3ZDY3Y5SDk1VWstUGJWa09oVHJR?oc=5",
-   "source": "ニッキンONLINE",
-   "at": "2026-12-11T21:31+09:00"
-  },
-  {
-   "title": "国税庁システムに不正アクセス、入札者の情報漏洩",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvazd2bWowMHdVd0RIalVUTlJZSUk4QmFnY0hqbDlmLW5lZW1jcHlaZkxjeFNLVkxnUUhrejFvQU45dFN2cllkMktOczNWRHNQZmtDUEtLbENaM3JWdzJnM2hqZ2QxcGpGMnlieg?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-11T21:30+09:00"
   }
  ],
  "tokyo": [],
