@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:30+09:00",
+ "updated": "2026-12-11T22:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -303,6 +303,12 @@
  ],
  "nankai": [
   {
+   "title": "令和8年度南海トラフ地震についての県民意識調査",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qVjcwVEllUFNfU3JPcmo5V0l3NTlxSVVmX1NwYzYtVEhENUFEbkw3U284MU9oMjRyVjlBMjNNcEt3TzNuT1ZfeW1LYlJmU1ZDZGowNVNFNFp1TlZxNVEycHdEVVU1MGUyTnc?oc=5",
+   "source": "裾野市",
+   "at": "2026-12-11T21:11+09:00"
+  },
+  {
    "title": "南海トラフ想定した全社防災訓練 中部電力：ニュース",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42b3dwVkNzMUF2STk4QlZLNVZHN2ZWbV9SWDBodVBQUEJDU2hyRTlTRmt6NXZXYnZZR2xuUmFic1Q0azdkaFlGTUt5VGF2d0RQS1JITGtENFNGekF6Y2I4?oc=5",
    "source": "中日BIZナビ",
@@ -331,12 +337,6 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50MmNIMVMzMXhhUzRoX0IzaVBjdzcybHRPQ2hvNTVoMW9xakhRa2RubmZ6eXUwTnI0SzRpR3dtYV9OaWFzMVF1RC00QmE3ZThLQmZpU2hHVXFBR3dPUHUw?oc=5",
    "source": "高知新聞",
    "at": "2026-12-10T08:44+09:00"
-  },
-  {
-   "title": "南海トラフ巨大地震の評価検討会「特段の変化は観測されず」",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BdmdtaWt1cHZkcEJkMkd5S1ViQV8wWkdLdk81cjFua1AtSm82RERkQXhfNzhIa0psN3loNTA3dzNSMmVlZmhJQWI2RXdVUUYwd0lOdU9Kdy1yYTZVcURr?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-09T18:47+09:00"
   }
  ],
  "outage": [],
@@ -380,6 +380,18 @@
  ],
  "cyber": [
   {
+   "title": "米プリンシパル・ファイナンシャルのシステム障害が2週目に突入、アメックスやマコーミックの従業員が401(k)にアクセス不能に",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95d0RjTFV0eTVrdHozU1RoN01LWndfOTY1NVVSTEZiWW9FMWZKRmdJTkhJUnRGVmxneFhPSXRRZ1lzMkE5RGVPSEVONkRCTXNCZWtJMzBBaEhHZWF2dG9PcndkNnFQTWIxQXVRSzlyVEtDQjBj?oc=5",
+   "source": "BigGo ファイナンス",
+   "at": "2026-12-11T22:35+09:00"
+  },
+  {
+   "title": "【画像・写真2枚目】《1.4万人超に影響》羽田空港システム障害で116便欠航の大混乱…「疲労困憊です」現場で悲鳴",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03b2RRWTlOcEM3dDlrSGFHcUczM3RVTDhlWl9mRk5oMS1XSVhkMU11QVFReHNMOG1yMVVkbWxtSzFtOEZaeHBOclAySW9GXzk1MDdlOQ?oc=5",
+   "source": "女性自身",
+   "at": "2026-12-11T21:22+09:00"
+  },
+  {
    "title": "アイリスオーヤマも悩んだ「無線LANがつながりにくい」問題 何を変えて解決した？：年末年始に振り返る2026年ニュース",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwN2NGNGU4ZUNWQ1FJcnUwZjNnSnMzaGJpbHJ0bHFJOEEtZUFpQ0VZUEc1OXBZclAwNnlONU1fZjQwS2hSMUdRSHhGYTJEYnpZa1QyYS13Vms4OXVqMWlVRjdVZXN3QXdoendpeHBCQXJDdw?oc=5",
    "source": "ITmedia",
@@ -402,6 +414,12 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tVGc4bzhmbS1IVTd4T1NOMkhzaW9ZZXhmczdHdlphYlZ1SkVnenZvWXdndWxRZmZUcGJtM3VrU3BqdjhmWTRSckdRLTJBUU0wckVpbVVHbDI4THh3YzdIa0NveHA?oc=5",
    "source": "sannichi.co.jp",
    "at": "2026-12-11T19:01+09:00"
+  },
+  {
+   "title": "はてなブログにサイバー攻撃、最大18,835名の通信情報が漏洩の恐れ 128名のアカウント乗っ取りを確認、非公開記事や画像にも被害|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOam1vb293STFhSHlZb3hmM1lDV2lwNm1iQWVZUGNVOWltMjNGcU0zeTNkY19oMGVldGFFTUxCSEx2Q1ptcGU2U2FQQU9xa0tGNFo0T0VDR1NpcVZjLXhGM0xHNGJQVkJSMUxFazBxNnpVVnBod1ZhVWRoUFJLMVVBVjJXNGU1MTJFWGc2T1VXanF5REQyamlfeTRGYUtjcEdYMUFB?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-11T22:38+09:00"
   },
   {
    "title": "国税庁の公売ホームページに不正アクセス、入札参加者５人の氏名や住所など漏えい",
@@ -450,24 +468,6 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdmRPaGhyVUIxb1JOZUFKdWZHZ2poOUduNXJfZURtME45ZlJVcTJjbXEzRjRkQ0k1aDRDNjF0UnN6UElNbG45aXB6cnVKeEJvbko1Qms3ZGdlVWpmTkR5d2NsbkZPVTBOUG1leUJJejE5WFVXMHlOZWdicXcwYThTZlpuSjYxeVpPWHlYQTJR?oc=5",
    "source": "Unite.AI",
    "at": "2026-12-11T21:06+09:00"
-  },
-  {
-   "title": "ビル・ゲイツ氏が警告、AIがハッカーを支援 今後1年は「毎週のように」サイバー攻撃が発生",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBZVRBZUZsWjZKSTdHTHpiTjdqSFdrbWJUdlFWVFptTkMwMVR6Q0JxSnVLS0oyd3d5OTJIVEl5MERJWEk1MXBoaTJQS2hxeFN5QmlvMGt1UTJPNThOWVhfcHBSQXZMUzJGdUxya0JnaGdnb2h3?oc=5",
-   "source": "BigGo ファイナンス",
-   "at": "2026-12-11T21:05+09:00"
-  },
-  {
-   "title": "不正アクセス 全銀協「重く受け止め 責任もって取り組む」",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZTzNGckd6c2Z4S2gtS2dhZ0JJUWl0WGVXRXZtcHdDeERJOXFEZnRORzduNGR1SWxHMUVjdGVheDcySmozbjh0UFM2a3JhUy04bXlTeFcyMk9SNmM2ZEpN?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-11T21:01+09:00"
-  },
-  {
-   "title": "J-CASTニュース運営のジェイ・キャストにランサムウェア攻撃、ランサムウェア グループ Qilinが犯行声明-586件程度の個人情報漏洩|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOelp5ZWNlUl9xOUZXQW9Hc0YyS0VVZTR1em5faXgtTWI2ZWFzeGJDb2tDdkFJZWNfeTl6YXRzakxlT3E3bUdkc3FuOUdLWDZId0djZnlSOTN5RUpJYUNwMk0xRjNFYWp3WFNrNFZRTlZ5NjlxSW5tV0J3NXROQW04ZGlXZXJ2Y1htbnJ2WHRNemFCS3ZzTl9EUF9BbGNJdw?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-11T20:51+09:00"
   }
  ],
  "tokyo": [],
