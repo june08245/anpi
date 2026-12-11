@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:15+09:00",
+ "updated": "2026-12-11T22:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -309,10 +309,10 @@
    "at": "2026-12-11T21:09+09:00"
   },
   {
-   "title": "南海トラフ地震に備え電気火災を防ぐ感震ブレーカーの設置を呼びかけ（2026年12月11日掲載）",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SbHJvT2Q1ek45YzJ0Mmdzb1VxUzIzMmxfYzlrSHdHMUVBVkVuOER3LS01ZEVZbGlpU3M3TFR3MXQteko1eTREaF9DY21XaUNNdjU4T25aQmhDMnJNS3pRRUZneENNZHRwLV9oSW83SmtVVDZGZEIwY3J4SQ?oc=5",
-   "source": "日テレNEWS NNN",
-   "at": "2026-12-11T18:51+09:00"
+   "title": "南海トラフ地震に備え電気火災を防ぐ感震ブレーカーの設置を呼びかけ",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fZFkzb2ZCTjR2WnZSUWNNcWN6R01HUEgzaUk1SlRIeC1DWEZNYk12Yk55TFFFbnJQVjB2QzJqS1BKUUUtSG1jRGw4Zw?oc=5",
+   "source": "TVer",
+   "at": "2026-12-11T21:02+09:00"
   },
   {
    "title": "徳島の今を5分でお届けする「5分で徳島」－南海トラフに備え 大規模防災訓練を実施、県立学校の体育館 エアコン設置100%へ",
@@ -342,6 +342,12 @@
  "outage": [],
  "japan": [
   {
+   "title": "北朝鮮から弾道ミサイルの可能性あるもの発射、すでに落下か＝海上保安庁",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc2YwQkpZRHJJVC13eDhEcDIzX3pVNDhuOHY0RHBXbEYtZ2RSbzI1NXllNzRHX0liQTZiZUM3UEZGWTNaWUZPMjAxY1RGWG11V0RLVlhldWN0WWVuRkVWQkt4cnV0czU1Q1dmd2djM2tiVWhKdzM1SW1qbFd1NjRpQW1SZVdzaG8?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-11T20:54+09:00"
+  },
+  {
    "title": "北朝鮮が弾道ミサイルを少なくとも2発発射、日本海に落下と推定（12月10日）",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvcG8tOEFOTU1CMktzRjdRa2w5c2NudGVka1RDNDFUbEFQbUJUakhSSnREN3lLdk1udnBFXzE0UUs5TGpsTWhmY3NOOW9aZVVpR0JoOTY4dm1hY0ty?oc=5",
    "source": "J ディフェンス ニュース",
@@ -370,12 +376,6 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00WUZoTXNHVzhvRHhPNGs0c3oyaGpkUGs3TWMzZVd3NWJtNVJRRFhFUVgtbTZqbU1MWjZFclRkaHF4SGVqVDFsTTFfQVE2S2FvWUx5THpIQXJVLUk?oc=5",
    "source": "ABEMA",
    "at": "2026-12-11T08:40+09:00"
-  },
-  {
-   "title": "北、G20を控え2日連続で弾道ミサイル発射",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kVllkN0F1OW01NHlBNGRUWlUzZUwyanVHXzVudnBYckFqLVFQWXYtSkZraG9KM3Nzd3hycTVfbVpyZWZoLWZRZ0hvdWZnZjZpdld4VUxFYTBnRldhZ1FOZGpBQQ?oc=5",
-   "source": "재경일보",
-   "at": "2026-12-11T05:50+09:00"
   }
  ],
  "cyber": [
@@ -624,7 +624,7 @@
   "japan": {
    "level": "yellow",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮が弾道ミサイルを少なくとも2発発射、日本海に落下と推定）"
+    "弾道ミサイルの報道（北朝鮮から弾道ミサイルの可能性あるもの発射、すでに落下か＝海）"
    ]
   },
   "world": {
