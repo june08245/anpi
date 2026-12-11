@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:30+09:00",
+ "updated": "2026-12-11T10:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -179,6 +179,12 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "北朝鮮、2日連続で短距離弾道ミサイル発射…米韓が非核化目標を再確認",
+     "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOcmlkaE9fcS1jTG02emUxMzUyUllFY1RzZF94LU9EMG1WdFRWUzFHTW5zaDRCeHd5QUtRdzNuTEJ2TFNxUG5hdy1QUUgyTE9IU0FlZWdJa0dma2hDeWN4emptU01yVE1zMy1iTzVWclZLZDBoZWlVWFhmYWpTZGxYRUl2OEY5T0FlRkxIRzVwV08tZFNXempxU1dqa3Ixa3BJM29WUkN3eDNKeldtbHJmajFUVzRoOW5ZRy05SHVsNXlJTTduOFdxZVphekJzWU05OUUyT0xoNE5BN21WYUdaVDFZbHlVV3NLeFRqZmdfSm5JRENscUF4Z2xyc0JjNnFEY2lhdTFjWWxNZXJUekkycGpidlNRYlBxb2RlZFZGdHMtOFM5WDVpQm8zVWwteEJWY1B0b05YTQ?oc=5",
+     "source": "KOREA WAVE",
+     "at": "2026-12-11T10:35+09:00"
+    },
+    {
      "title": "北朝鮮メディア 連日の弾道ミサイル発射報じず＝米の対話提案踏まえ調整か",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CbVNoS2VyX09KbkNCSDBBb3hiam4zYlBISy1NbFhveGxqbUJfQ2hUR2ZvZ2Z2VnYxMFVEdTNKYUpsalZqaklIOWRUaWFBd0EwcWdVdm9LNlZMdkt1enpoUkNfbWVRdVdjUDBpd2hlZHVaM241SE1PM0NYRjRrb0k?oc=5",
      "source": "Yahoo!ニュース",
@@ -207,12 +213,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBySXZ2WTZDaVpPdWFjbzBJLXRscGpaLUhpN3hqNklJSjJvckNYU3BmNFF4dUtHV1AyX2NiVDY5YkZ1QUtrZE5fSGw2OVFVamd1TjZFZWZGOWhiYVV5by1NaURCa1VKV0s2cG51MzExUE1pUE1kT0Y3bXRCaldFaFk?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-11T07:55+09:00"
-    },
-    {
-     "title": "北朝鮮、核保有の意思を重ねて表明 米韓の拡大抑止会合に反発（時事通信）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwc2k2SWpXNThtOHF4WVp1NEppVEdSb05yZFRWTEhRRk91b210OTV1VjRtVEN0Nm1obzVwQXVyYVVaMWJyV3dyMEFyQXE4endCdmhhajRtVXdIdllnMkdtZUIwQWx4bkVKUThVeFNxTFVhcVY1QUR0Z3hfOUVDeHc?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-11T07:35+09:00"
     }
    ]
   },
@@ -393,6 +393,12 @@
    "at": "2026-12-11T10:13+09:00"
   },
   {
+   "title": "サントリーが出荷業務を停止、サイバー攻撃の影響でシステム障害が発生 (2026年12月11日掲載)",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iSmRvOUNhblhtU2xlSl9pUG1nTVN3cG5Mc2NPc00tSGVmRmJuVWdUZ3dpWmtXdUNXbkxoMGJjZjN3c2xTTWZaMVhxZHIxZnYwNXNUOTVLUWNZWHBVS1E?oc=5",
+   "source": "ライブドアニュース",
+   "at": "2026-12-11T10:13+09:00"
+  },
+  {
    "title": "サントリーＨＤ、出荷管理システムの障害で酒類と食品の業務停止…サイバー攻撃が原因",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iUE8xU1g0M01UQ2ctcktHRkMxV0JkdFU2LUU4OWRVcGZPRmgtYlV2clJuYlRFWUFkZ0FPOUpGUjBiUEJScWlwZmZUbGM3Q25CQm55aDlzMUw5a3U3ZFFiLWZCdWg?oc=5",
    "source": "読売新聞",
@@ -417,9 +423,27 @@
    "at": "2026-12-11T07:50+09:00"
   },
   {
+   "title": "サントリー、サイバー攻撃で１１日の出荷停止",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54U2FCMUQxQi1MUXcyNWhNVWQ3MVhNYXhLMUxnb1FOZlNhY1VvYnlUTEIzdGNEeVJnNDRsblF5aC1ka1BuMUVTV3RZOTBMS25pcEY4X0ZsRWhrTVplSVE?oc=5",
+   "source": "沖縄タイムス社",
+   "at": "2026-12-11T10:39+09:00"
+  },
+  {
+   "title": "相次ぐサイバー攻撃、経済や消費者心理に悪影響 豪政府指摘",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ2dvSXpaQUtIeGpxOHlrVDYzZndENDhoTDJIbjBwSDdMZjg5TTdOZmkweEg0eHBEc2JQZzJzWE1mSHBXUUM4YmxVS052eFVSTzZiOEN6Z2EzVUJFRFpNUG10MzZKRFZhM0hGbldHWTVFZFNCMXNWRFozbU9ScDBsZzZ3Ql9uVFk?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-11T10:34+09:00"
+  },
+  {
+   "title": "【楽天証券】外部委託先サービスへ不正アクセス、年齢・性別など最大156万件超漏えい",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VU1ZBYmJndG5JNDM3TWZyRXJqc2dqd2ZKLW9rcnh4NDF3all1cWJ6Q19vLWF3ZTMwUlBrZ0VKQk9oZkRzM3ZzZmp3UGV6WTAxT2c?oc=5",
+   "source": "株探",
+   "at": "2026-12-11T10:27+09:00"
+  },
+  {
    "title": "不正アクセス影響の109シネマズ 全劇場再開 オンラインチケットも順次",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaRE15TVdUM2ItS1d6blZDV3pGS0ZXMzlJU1NjZmRaTkVfb2JHUHMwOGJ5RDZ4MER1aGU4Q09XLW42OVgyNk1FN2pRWVVheFk?oc=5",
-   "source": "khb東日本放送",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vajdCak5TYjRESzN0ekN6OHBVODA2WFpRaG5GNENMLW5Pck1RbDA5TlVNRk4zYkZ4X2Z2WXRScl9sLXY2R1BlQUU2YmE0bzFHeVQ3SlFxR1NlWUdtbVZzOHFWZ2VXeGlOQVVzd2FSbXN6Zw?oc=5",
+   "source": "テレ朝NEWS",
    "at": "2026-12-11T10:21+09:00"
   },
   {
@@ -429,9 +453,9 @@
    "at": "2026-12-11T10:19+09:00"
   },
   {
-   "title": "サイバー攻撃による情報漏洩件数 今年は6億件超 去年の13倍超 夏以降に件数が急拡大｜Quebee キュエビー",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDdTh1TmJyQWRZeTZpYTZDZTVuSFFlRTA4YlpzV0RwMEhqM3ZJaDNJdnhWY0ZhLTB5R1cwOVBnTzUwZV8wWXRPR3ozRE02NmpKNW5ya3JjbVQ?oc=5",
-   "source": "QAB 琉球朝日放送",
+   "title": "サイバー攻撃による情報漏洩件数 今年は6億件超 去年の13倍超 夏以降に件数が急拡大",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vc2VfeFhPMnJCYVh4dTVhdU1lLU1wemhMNWg0RTgzTHg5aXI4emdGa3owOVhsQ0Z6RWw0M3BxSTUwaG5YcElrZl9fQWdEUDlOR19jLThUN3MwRFFwdnB0YnpKcTRQRTlPRGZIbHVCcHhrdw?oc=5",
+   "source": "テレ朝NEWS",
    "at": "2026-12-11T10:18+09:00"
   },
   {
@@ -448,38 +472,21 @@
   },
   {
    "title": "【速報】サントリー「出荷システム」の障害はサイバー攻撃 11日の酒類や清涼飲料の出荷業務を停止 個人情報の漏えいは確認中",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jTFdvci1PRU5UQUR2U0lpRng3WFcxUElnVDdONW1QTkFTaXFUU3VMWk9IMUtjOTBQdDVuYUZkT2o5bmlUQldMazFzWmxCelA5Q2N2elZzZi1zX29ZRWs2Uk5pRlB5X01idDJPRUIzUDlFOGw0UWJxVHNscXY0QkU?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-11T10:08+09:00"
-  },
-  {
-   "title": "「食べログ」開発環境に不正アクセス 氏名など8.5万件流出の恐れ 開発パートナー向けゲートウェイから侵入（ITmedia NEWS）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ERFExT2Qxd21iR1p5LUpHLTNseVB6aGt6czZ5dy1sQnJCbU43MER1aExSd3VmZU81UndScXEwdkl6SXpnOFJWeEpuVzNHM3dJLWUwSFRxMXY0bXJlVVE1S3Q5WTd0Z1Zwd1p5cnJZVmNaMmQ4eTRfZ3R0cGVFSm8?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-11T10:03+09:00"
-  },
-  {
-   "title": "オートバックスの不正アクセス事案を他人事にしない！工場の「アカウント防衛術」",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBldGJxbEZib2JaSjUzSnBZU2E0aC1IN053cDdpSXFnWVlEZjZMZlRXQW1aUjljQzdEaEE3MHJESEFvVnNsV29v?oc=5",
-   "source": "MSRweb",
-   "at": "2026-12-11T10:01+09:00"
-  },
-  {
-   "title": "楽天証券、KARTEへの不正アクセスで顧客の年代や性別など最大約156.8万件が漏えい",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CeUNqd0gzZC11M25mX1FJcnZHaVBXQ0VMRWhGazVUcnhTVW9JeTViVGxIejNvWFhRdVF2S2Z5QlYxa3F3TGlwVVZhaVAtVXhOX3BYeGtkSnM3V3JlczZBeWc5eVFzaHVHTExmUUN3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NS0lKN0dfU2lFbC1BVUFKNDBvRmlUV1Qtenl4cXMxNkJzYXVrZ1Y2b0RmbXJabVhjaHEyR3pOb2NGUl9DWVRTWmQ3OHZRR2xtampvWlFIeU9LeFk4Y0J3LXZFQk5xVlB6aV9Ub3Vn?oc=5",
    "source": "au Webポータル",
-   "at": "2026-12-11T09:56+09:00"
-  },
-  {
-   "title": "GMOグローバルサインHD「WADAX」にサイバー攻撃、712契約に影響 管理者権限を奪取されWordPress設定やメール本文、バックアップも流出|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRTdXV2EtX0hObFF6eWFDQUNyOXFONDF3dmVSeHNpQnYxb0YtRUlQWTZIZFV5WklpMzd6NjU5Mkh3cmFpdWRBblczdmhfUnV1NHAySm5ObmNZYzh5d2dMNTliYm5KZmY3cU92bzNhUE1IYjU3WG9maXR1ZWxicFRyUGFyUWR5QVhUT3pPSFdQMVRtVk9tNk9EdU9VbnNmdEhSZ1E?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-11T09:39+09:00"
+   "at": "2026-12-11T10:10+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "北朝鮮、2日連続で短距離弾道ミサイル発射…米韓が非核化目標を再確認",
+   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOcmlkaE9fcS1jTG02emUxMzUyUllFY1RzZF94LU9EMG1WdFRWUzFHTW5zaDRCeHd5QUtRdzNuTEJ2TFNxUG5hdy1QUUgyTE9IU0FlZWdJa0dma2hDeWN4emptU01yVE1zMy1iTzVWclZLZDBoZWlVWFhmYWpTZGxYRUl2OEY5T0FlRkxIRzVwV08tZFNXempxU1dqa3Ixa3BJM29WUkN3eDNKeldtbHJmajFUVzRoOW5ZRy05SHVsNXlJTTduOFdxZVphekJzWU05OUUyT0xoNE5BN21WYUdaVDFZbHlVV3NLeFRqZmdfSm5JRENscUF4Z2xyc0JjNnFEY2lhdTFjWWxNZXJUekkycGpidlNRYlBxb2RlZFZGdHMtOFM5WDVpQm8zVWwteEJWY1B0b05YTQ?oc=5",
+   "source": "KOREA WAVE",
+   "at": "2026-12-11T10:35+09:00",
+   "topic": "北朝鮮"
+  },
   {
    "title": "【舞台裏】日台の軍事交流を担った元戦闘機パイロット 台湾空軍の「防空の目」 を率いる宋岳暾少将とは",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6bjFmaVVLRU1xdmtkbHFacHFiMkt1cWU5Q2lUMEFWZDB0S2tITXVkMzJZTVBkeDRxNGlxT3FDbGZMcEJJU1ptOWtvZ2w1WTU4?oc=5",
@@ -593,13 +600,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "北朝鮮、核保有の意思を重ねて表明 米韓の拡大抑止会合に反発（時事通信）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwc2k2SWpXNThtOHF4WVp1NEppVEdSb05yZFRWTEhRRk91b210OTV1VjRtVEN0Nm1obzVwQXVyYVVaMWJyV3dyMEFyQXE4endCdmhhajRtVXdIdllnMkdtZUIwQWx4bkVKUThVeFNxTFVhcVY1QUR0Z3hfOUVDeHc?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-11T07:35+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "「高市首相は八方ふさがり」 中国が台湾侵攻を検討する中、なぜ防衛費を縮小？（デイリー新潮）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IR19KbGF5a1dLNkt1cDdzcV9sbHd5bzB1b2xBWngxc1puM1NCS0lFZjFMNmJRWVREa19HTlVqb3JUWk5oZnRpbUFkSk45Y0pQV0FxVnJiLUFxUGFWVkZOODNnel9IR0diZWtOVXRNX25BVll4Ykl5R1FRTEpIWmc?oc=5",
    "source": "Yahoo!ニュース",
@@ -639,7 +639,7 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」「封鎖」3件",
     "中国・台湾：「侵攻」1件",
-    "北朝鮮：「ミサイル」2件",
+    "北朝鮮：「ミサイル」3件",
     "ロシア：「攻撃」「ミサイル」4件",
     "欧州・NATO：「攻撃」「ハイブリッド攻撃」1件"
    ],
@@ -657,10 +657,10 @@
      "at": "2026-12-11T05:55+09:00"
     },
     {
-     "title": "北朝鮮メディア 連日の弾道ミサイル発射報じず＝米の対話提案踏まえ調整か",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CbVNoS2VyX09KbkNCSDBBb3hiam4zYlBISy1NbFhveGxqbUJfQ2hUR2ZvZ2Z2VnYxMFVEdTNKYUpsalZqaklIOWRUaWFBd0EwcWdVdm9LNlZMdkt1enpoUkNfbWVRdVdjUDBpd2hlZHVaM241SE1PM0NYRjRrb0k?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-11T09:58+09:00"
+     "title": "北朝鮮、2日連続で短距離弾道ミサイル発射…米韓が非核化目標を再確認",
+     "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOcmlkaE9fcS1jTG02emUxMzUyUllFY1RzZF94LU9EMG1WdFRWUzFHTW5zaDRCeHd5QUtRdzNuTEJ2TFNxUG5hdy1QUUgyTE9IU0FlZWdJa0dma2hDeWN4emptU01yVE1zMy1iTzVWclZLZDBoZWlVWFhmYWpTZGxYRUl2OEY5T0FlRkxIRzVwV08tZFNXempxU1dqa3Ixa3BJM29WUkN3eDNKeldtbHJmajFUVzRoOW5ZRy05SHVsNXlJTTduOFdxZVphekJzWU05OUUyT0xoNE5BN21WYUdaVDFZbHlVV3NLeFRqZmdfSm5JRENscUF4Z2xyc0JjNnFEY2lhdTFjWWxNZXJUekkycGpidlNRYlBxb2RlZFZGdHMtOFM5WDVpQm8zVWwteEJWY1B0b05YTQ?oc=5",
+     "source": "KOREA WAVE",
+     "at": "2026-12-11T10:35+09:00"
     }
    ]
   }
