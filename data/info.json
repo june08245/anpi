@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:45+09:00",
+ "updated": "2026-12-12T01:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-12T00:53:00+09:00",
+   "place": "福島県沖",
+   "mag": "4.7",
+   "maxi": "2",
+   "maxiRank": 2,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-12T00:34:00+09:00",
    "place": "能登半島沖",
@@ -72,16 +82,6 @@
    "at": "2026-12-11T11:54:00+09:00",
    "place": "長野県北部",
    "mag": "2.3",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-11T02:31:00+09:00",
-   "place": "鹿児島県薩摩地方",
-   "mag": "2.2",
    "maxi": "1",
    "maxiRank": 1,
    "osaka": "",
@@ -221,6 +221,12 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "ロシア軍、ウクライナ南部ザポリッジャのバスを攻撃 ２０名死亡、１１名負傷",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUGdkcmhER29WQVo0QW5KbjAzemxNZWplMmtMdUlpSGxLNVZMTmNyWFlRNzYtamtOSVhYRG5oZ0lHWmNLQnRhWHpSNW1EbWd3Rk0xeDEzUDl1elZBaTdTdDg3QWp6aVFEa1J2NEtkdWFfWlVCelJFREp6dFhCSkw1MDVDYVEyMGFCZE5YY0w0Nkd3OVpEWE5iWVdsX0VhWnJpTFZpQlRwc0hscXlkb1M2QWo5czY5VUNTZW1RWUk0RkREUW_SAcgBQVVfeXFMUEUzR0lhZzNieXZRRnhWZHlqOG9xandkWFV3VXpQcElFRG9xbktRclEyRWNPcXh3UXNQc0luT3J3MXk4bG9zQW8tNWZUMW9iZy1UU25UZE9oNmNIWEtFN2NHVFRpTTNpRWgtMG8yRHpId0ljcE1QUmNvcm53MVAxT1dlaWd6b2JMV2RubGhiMGt1SDdhdXJSdldwaUVfSG9JRlY2bWphLURWWEk4MDNBaEZ1SHZIZTQtbmZMMlNwNWl4c21QS2p6MXQ?oc=5",
+     "source": "ウクルインフォルム通信",
+     "at": "2026-12-12T00:23+09:00"
+    },
+    {
      "title": "ロシア軍、バス攻撃20人死亡 ウクライナ南部、11人負傷",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PYjlaNE95MTAyenRQXzBEeVpQT0xtb2h6U0g4RTdQSDdDMEtkZGRTRkxpMkhiSUJqalBnUTVOZjlGekl3bDg4NExkVkcxU0taV1FFWTBrRmdiZw?oc=5",
      "source": "北海道新聞デジタル",
@@ -249,12 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ISlNORGFzQlVnWGJJanRRQmJhMkMxNUNVRUw2SzJZaEpIV2JteHFWaDlxcnM0V3Nic1h5VEhzZjA4Q19fNjNBOTJDZnFORDVhellZOEE5QlhHNDAtcl9R?oc=5",
      "source": "NHKニュース",
      "at": "2026-12-11T20:11+09:00"
-    },
-    {
-     "title": "【プーチン氏、年末会見の締めで国歌が出ず\"異例の沈黙\"】防衛研究所・兵頭慎治／来春以降は戦闘から外交交渉へ？／\"怪文書\"を口実にカリーニングラード増強か／欧州で不測の事態も【1on1】",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PMFAzRl9yNFNKUktQbEhGdUE1UXlONDNvd0U2a0RGcmVSZVJaZHZfZGdpTnZkdndnZTlsNGMzblNzV0dEZmx2UzQyQ1FXR29LSEUyX1l4R0Y4NDZwV2FGMVhCZTZxSDFuZnJkZjl3ckI5bkgw?oc=5",
-     "source": "TBS NEWS DIG",
-     "at": "2026-12-11T20:00+09:00"
     }
    ]
   },
@@ -360,6 +360,12 @@
    "at": "2026-12-11T17:48+09:00"
   },
   {
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sZ0xjNks0bWtHd05Jc3RlUjZia0JZQkp0d2lGRm01MVA3MDVnNzF0cThJTUoxY3BnU21zT05JSHpHdUNaQUUzdGNwMDQxN0tVdHZ1OXVkY2N2VG9UN05LT0Q3YThRVTNjZHhNTmVKSQ?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-11T11:30+09:00"
+  },
+  {
    "title": "北朝鮮、2日連続で短距離弾道ミサイル発射…米韓が非核化目標を再確認",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sOGxCSThyWm10aGNLLVppNnRZWmdLWWFPZWxEY3ZlZzAzcVV3UmlOTllzWkw4ZDlURmo1azY0X0pNcHp2ZWJ6UUlBREVNNGY4dWwwZ3dlR1hSSlNNaVF6d3U5bC1vZy1jZWVDWWxDQ3hGd9IBVEFVX3lxTFBBZ1MtSlJDZVJSMF9XVzhJTFhXajY2WExCWFdoVGNuYlFwQUtpMXgzT0dYd1dTTlNlOGhGNnJnSDRjQUNpd0FOYkltekJHWmZZb0dEeg?oc=5",
    "source": "AFPBB News",
@@ -370,12 +376,6 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KaXo2R1RZRDNoUF9tUWtFNHhUaE9MR3U3MnRybEdDYWlBREZreTdsVG9kZVBSNnhEeElLSXEtb0trTE53ZGRmLWw3X1VyTTNiYldZanlyQXJiVHQ4US1NWEpLYzgxMjhxTl9LX1dST1hLMjJ6dWw5aHdjNkMtRTTSAYQBQVVfeXFMT2NUUm42eE9zQ3lIaldvRGpnS0JXXzEzSVR2QklMdnFRQmUyX3BoSWYyRTFWWWRwMXhnVTFvd0FRVFhnQjMwWGlVakJ1d2NlNUxBcnNYcTdIclRZT2FNcFh5cEkwZ1BvYmh4WkxNdHRoYzVYdm5TZmtkSkgzelZ3NFl4cjBy?oc=5",
    "source": "ｄメニューニュース",
    "at": "2026-12-11T09:58+09:00"
-  },
-  {
-   "title": "北、G20を控え2日連続で弾道ミサイル発射",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kVllkN0F1OW01NHlBNGRUWlUzZUwyanVHXzVudnBYckFqLVFQWXYtSkZraG9KM3Nzd3hycTVfbVpyZWZoLWZRZ0hvdWZnZjZpdld4VUxFYTBnRldhZ1FOZGpBQQ?oc=5",
-   "source": "재경일보",
-   "at": "2026-12-11T05:50+09:00"
   }
  ],
  "cyber": [
@@ -398,10 +398,16 @@
    "at": "2026-12-11T21:22+09:00"
   },
   {
-   "title": "ChatGPTが動かない、サーバー障害か自分の問題か確認する方法",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTXZuT2c2MHMwNWlFeWxDOUFuU0JUaUM0S0hXMkV5OEwzWXcxNFoyRTNscUcxS2tGaGlBMGZrZUszQWRBRXVPMjFVTlc5TDBjLUdjVDFUOThkMDdzM2E4UXlqN2M2S21va3ozckw4VFFwcjc2ZTJFVngzNnpTTFpnU0hRNWVnQkJKb1pLNE1RUjk0aUN1Z2pkS2Npcmxiam5ES0RpZHhxUzBaT0lCcFE?oc=5",
-   "source": "Meteora Web",
-   "at": "2026-12-11T19:12+09:00"
+   "title": "アイリスオーヤマも悩んだ「無線LANがつながりにくい」問題 何を変えて解決した？：年末年始に振り返る2026年ニュース",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwN2NGNGU4ZUNWQ1FJcnUwZjNnSnMzaGJpbHJ0bHFJOEEtZUFpQ0VZUEc1OXBZclAwNnlONU1fZjQwS2hSMUdRSHhGYTJEYnpZa1QyYS13Vms4OXVqMWlVRjdVZXN3QXdoendpeHBCQXJDdw?oc=5",
+   "source": "ITmedia",
+   "at": "2026-12-11T21:19+09:00"
+  },
+  {
+   "title": "総務省の統計申出システムに不正アクセス、2,274件が漏えい 認証ソフトの脆弱性を悪用",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91X2RUWkw4ZkhMbFNDQVBhUU10Y0c2TW5PSzdjQi1ORzZrS2tCdWxCb2twaU9vOXB6MmhmRV9jMGJ2bjg2YXdqT2dick8tN2JwRk1J?oc=5",
+   "source": "ビジネス+IT",
+   "at": "2026-12-12T00:45+09:00"
   },
   {
    "title": "画像・写真：サントリー、サイバー攻撃で出荷停止：時事ドットコム",
@@ -458,21 +464,22 @@
    "at": "2026-12-11T22:25+09:00"
   },
   {
-   "title": "「ウマ娘」など人気ゲーム、サービス停止 委託先不正アクセスで",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zWWR4cHJSaGNwZGM3X3pseHlRVmR1OTJPZ3UwWWNZOHlCN1NJWVhaQll4X2lxRk5sTzE0cjV1ZkM4UDd1TzMtUnI3YXo1RXVGNHJ5a1hvLWtIdFkzRUttamptUS1aaEJlOWFUcQ?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-11T21:32+09:00"
-  },
-  {
-   "title": "プリファードのシステムに不正アクセス 一部情報が漏洩",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfQUdwN2JMU1hCdTctelJaNEFzQVBuZHBoSHppVlpxNGxvWURrWXBKUG1TTmJRTmpqRmt6U0JkSExNNjFQZVpHcG5nRUdUNEhuamQzOURlUVBGbGd0VTBQVWhJU0NHdmRVYW9kUQ?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-11T21:32+09:00"
+   "title": "スタートアップイベント「テックガラ」個人情報漏えいか 愛知県と名古屋市発表、不正アクセスで約3800人分",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZQU1ZaTg1dk1tcldaVzdCTTlzV1NNcTVKM3ZpWUJGV3ZMdkR3YWplV2pNejgwQTJqZTJMd0hteVBRX25HVUhUZ0tkZjJmMjV5RDl5Rw?oc=5",
+   "source": "中日新聞Web",
+   "at": "2026-12-11T22:16+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "ロシア軍、ウクライナ南部ザポリッジャのバスを攻撃 ２０名死亡、１１名負傷",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUGdkcmhER29WQVo0QW5KbjAzemxNZWplMmtMdUlpSGxLNVZMTmNyWFlRNzYtamtOSVhYRG5oZ0lHWmNLQnRhWHpSNW1EbWd3Rk0xeDEzUDl1elZBaTdTdDg3QWp6aVFEa1J2NEtkdWFfWlVCelJFREp6dFhCSkw1MDVDYVEyMGFCZE5YY0w0Nkd3OVpEWE5iWVdsX0VhWnJpTFZpQlRwc0hscXlkb1M2QWo5czY5VUNTZW1RWUk0RkREUW_SAcgBQVVfeXFMUEUzR0lhZzNieXZRRnhWZHlqOG9xandkWFV3VXpQcElFRG9xbktRclEyRWNPcXh3UXNQc0luT3J3MXk4bG9zQW8tNWZUMW9iZy1UU25UZE9oNmNIWEtFN2NHVFRpTTNpRWgtMG8yRHpId0ljcE1QUmNvcm53MVAxT1dlaWd6b2JMV2RubGhiMGt1SDdhdXJSdldwaUVfSG9JRlY2bWphLURWWEk4MDNBaEZ1SHZIZTQtbmZMMlNwNWl4c21QS2p6MXQ?oc=5",
+   "source": "ウクルインフォルム通信",
+   "at": "2026-12-12T00:23+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "米下院、イラン戦争終結求める決議を可決―213対208、共和党4人が賛成",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56NG4zdEpMdTVMUVl6ZFV1UExhZ0J5a2Jsc1Z3b2JoZE1CdkwtU0tFUGVTenRvWWpCSGE4anRRQ3pNSFZpNEgyNGRaYUM5ZE9IckR4ZUZmMTJDMHM5Ylh3Skpwd9IBaEFVX3lxTE1SekhCRWphUU1zYWhTM204QTc2VzlmR1dIbGdScVVCZHV4REhoZWRfcXpLS2RjNE92cGR0ZXNOSnVONjRqSE1xUndHWE1vci1PelRDNEJ4RXVFYVA2WnpBZWlLM00ySWZU?oc=5",
@@ -520,13 +527,6 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ISlNORGFzQlVnWGJJanRRQmJhMkMxNUNVRUw2SzJZaEpIV2JteHFWaDlxcnM0V3Nic1h5VEhzZjA4Q19fNjNBOTJDZnFORDVhellZOEE5QlhHNDAtcl9R?oc=5",
    "source": "NHKニュース",
    "at": "2026-12-11T20:11+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "【プーチン氏、年末会見の締めで国歌が出ず\"異例の沈黙\"】防衛研究所・兵頭慎治／来春以降は戦闘から外交交渉へ？／\"怪文書\"を口実にカリーニングラード増強か／欧州で不測の事態も【1on1】",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PMFAzRl9yNFNKUktQbEhGdUE1UXlONDNvd0U2a0RGcmVSZVJaZHZfZGdpTnZkdndnZTlsNGMzblNzV0dEZmx2UzQyQ1FXR29LSEUyX1l4R0Y4NDZwV2FGMVhCZTZxSDFuZnJkZjl3ckI5bkgw?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-11T20:00+09:00",
    "topic": "ロシア"
   },
   {
@@ -633,7 +633,7 @@
     "イラン・アメリカ：「攻撃」1件",
     "中国・台湾：「ミサイル」3件",
     "北朝鮮：「ミサイル」2件",
-    "ロシア：「攻撃」「侵攻」4件",
+    "ロシア：「攻撃」「侵攻」5件",
     "欧州・NATO：「ミサイル」1件"
    ],
    "items": [
