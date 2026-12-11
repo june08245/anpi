@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:15+09:00",
+ "updated": "2026-12-11T23:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -315,10 +315,10 @@
    "at": "2026-12-11T21:09+09:00"
   },
   {
-   "title": "南海トラフ地震に備え電気火災を防ぐ感震ブレーカーの設置を呼びかけ",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fZFkzb2ZCTjR2WnZSUWNNcWN6R01HUEgzaUk1SlRIeC1DWEZNYk12Yk55TFFFbnJQVjB2QzJqS1BKUUUtSG1jRGw4Zw?oc=5",
-   "source": "TVer",
-   "at": "2026-12-11T21:02+09:00"
+   "title": "南海トラフ地震に備え電気火災を防ぐ感震ブレーカーの設置を呼びかけ（2026年12月11日掲載）",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SbHJvT2Q1ek45YzJ0Mmdzb1VxUzIzMmxfYzlrSHdHMUVBVkVuOER3LS01ZEVZbGlpU3M3TFR3MXQteko1eTREaF9DY21XaUNNdjU4T25aQmhDMnJNS3pRRUZneENNZHRwLV9oSW83SmtVVDZGZEIwY3J4SQ?oc=5",
+   "source": "日テレNEWS NNN",
+   "at": "2026-12-11T18:51+09:00"
   },
   {
    "title": "徳島の今を5分でお届けする「5分で徳島」－南海トラフに備え 大規模防災訓練を実施、県立学校の体育館 エアコン設置100%へ",
@@ -342,12 +342,6 @@
  "outage": [],
  "japan": [
   {
-   "title": "北朝鮮 弾道ミサイル2発発射 いずれも日本のEEZ外に落下か 被害確認されず 防衛省",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjUV80VDBFVlJCOU53eUlCLTNKR1UxSXlCTlRJVUVKX1ZxeEs3SVRXclEya1RCeFRoeFM5aU93UmJkZWJia3hsZll4bWxYZW5fejFQbGFkbnFKd28?oc=5",
-   "source": "ABEMA",
-   "at": "2026-12-11T22:11+09:00"
-  },
-  {
    "title": "北朝鮮から弾道ミサイルの可能性あるもの発射、すでに落下か＝海上保安庁",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc2YwQkpZRHJJVC13eDhEcDIzX3pVNDhuOHY0RHBXbEYtZ2RSbzI1NXllNzRHX0liQTZiZUM3UEZGWTNaWUZPMjAxY1RGWG11V0RLVlhldWN0WWVuRkVWQkt4cnV0czU1Q1dmd2djM2tiVWhKdzM1SW1qbFd1NjRpQW1SZVdzaG8?oc=5",
    "source": "Reuters",
@@ -370,6 +364,12 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KaXo2R1RZRDNoUF9tUWtFNHhUaE9MR3U3MnRybEdDYWlBREZreTdsVG9kZVBSNnhEeElLSXEtb0trTE53ZGRmLWw3X1VyTTNiYldZanlyQXJiVHQ4US1NWEpLYzgxMjhxTl9LX1dST1hLMjJ6dWw5aHdjNkMtRTTSAYQBQVVfeXFMT2NUUm42eE9zQ3lIaldvRGpnS0JXXzEzSVR2QklMdnFRQmUyX3BoSWYyRTFWWWRwMXhnVTFvd0FRVFhnQjMwWGlVakJ1d2NlNUxBcnNYcTdIclRZT2FNcFh5cEkwZ1BvYmh4WkxNdHRoYzVYdm5TZmtkSkgzelZ3NFl4cjBy?oc=5",
    "source": "ｄメニューニュース",
    "at": "2026-12-11T09:58+09:00"
+  },
+  {
+   "title": "北朝鮮から発射された弾道ミサイルの可能性があるもの すでに落下か 防衛省",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00WUZoTXNHVzhvRHhPNGs0c3oyaGpkUGs3TWMzZVd3NWJtNVJRRFhFUVgtbTZqbU1MWjZFclRkaHF4SGVqVDFsTTFfQVE2S2FvWUx5THpIQXJVLUk?oc=5",
+   "source": "ABEMA",
+   "at": "2026-12-11T08:40+09:00"
   },
   {
    "title": "北、G20を控え2日連続で弾道ミサイル発射",
@@ -624,7 +624,7 @@
   "japan": {
    "level": "yellow",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮 弾道ミサイル2発発射 いずれも日本のEEZ外に落下か）"
+    "弾道ミサイルの報道（北朝鮮から弾道ミサイルの可能性あるもの発射、すでに落下か＝海）"
    ]
   },
   "world": {
