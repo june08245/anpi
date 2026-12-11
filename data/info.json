@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:00+09:00",
+ "updated": "2026-12-11T23:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -342,6 +342,12 @@
  "outage": [],
  "japan": [
   {
+   "title": "北朝鮮 弾道ミサイル2発発射 いずれも日本のEEZ外に落下か 被害確認されず 防衛省",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjUV80VDBFVlJCOU53eUlCLTNKR1UxSXlCTlRJVUVKX1ZxeEs3SVRXclEya1RCeFRoeFM5aU93UmJkZWJia3hsZll4bWxYZW5fejFQbGFkbnFKd28?oc=5",
+   "source": "ABEMA",
+   "at": "2026-12-11T22:11+09:00"
+  },
+  {
    "title": "北朝鮮から弾道ミサイルの可能性あるもの発射、すでに落下か＝海上保安庁",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc2YwQkpZRHJJVC13eDhEcDIzX3pVNDhuOHY0RHBXbEYtZ2RSbzI1NXllNzRHX0liQTZiZUM3UEZGWTNaWUZPMjAxY1RGWG11V0RLVlhldWN0WWVuRkVWQkt4cnV0czU1Q1dmd2djM2tiVWhKdzM1SW1qbFd1NjRpQW1SZVdzaG8?oc=5",
    "source": "Reuters",
@@ -352,12 +358,6 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvcG8tOEFOTU1CMktzRjdRa2w5c2NudGVka1RDNDFUbEFQbUJUakhSSnREN3lLdk1udnBFXzE0UUs5TGpsTWhmY3NOOW9aZVVpR0JoOTY4dm1hY0ty?oc=5",
    "source": "J ディフェンス ニュース",
    "at": "2026-12-11T17:48+09:00"
-  },
-  {
-   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sZ0xjNks0bWtHd05Jc3RlUjZia0JZQkp0d2lGRm01MVA3MDVnNzF0cThJTUoxY3BnU21zT05JSHpHdUNaQUUzdGNwMDQxN0tVdHZ1OXVkY2N2VG9UN05LT0Q3YThRVTNjZHhNTmVKSQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-11T11:30+09:00"
   },
   {
    "title": "北朝鮮、2日連続で短距離弾道ミサイル発射…米韓が非核化目標を再確認",
@@ -372,10 +372,10 @@
    "at": "2026-12-11T09:58+09:00"
   },
   {
-   "title": "北朝鮮から発射された弾道ミサイルの可能性があるもの すでに落下か 防衛省",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00WUZoTXNHVzhvRHhPNGs0c3oyaGpkUGs3TWMzZVd3NWJtNVJRRFhFUVgtbTZqbU1MWjZFclRkaHF4SGVqVDFsTTFfQVE2S2FvWUx5THpIQXJVLUk?oc=5",
-   "source": "ABEMA",
-   "at": "2026-12-11T08:40+09:00"
+   "title": "北、G20を控え2日連続で弾道ミサイル発射",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kVllkN0F1OW01NHlBNGRUWlUzZUwyanVHXzVudnBYckFqLVFQWXYtSkZraG9KM3Nzd3hycTVfbVpyZWZoLWZRZ0hvdWZnZjZpdld4VUxFYTBnRldhZ1FOZGpBQQ?oc=5",
+   "source": "재경일보",
+   "at": "2026-12-11T05:50+09:00"
   }
  ],
  "cyber": [
@@ -624,7 +624,7 @@
   "japan": {
    "level": "yellow",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮から弾道ミサイルの可能性あるもの発射、すでに落下か＝海）"
+    "弾道ミサイルの報道（北朝鮮 弾道ミサイル2発発射 いずれも日本のEEZ外に落下か）"
    ]
   },
   "world": {
