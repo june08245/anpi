@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:30+09:00",
+ "updated": "2026-12-11T16:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-11T16:40:00+09:00",
+   "place": "宮城県沖",
+   "mag": "4.3",
+   "maxi": "2",
+   "maxiRank": 2,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-11T15:14:00+09:00",
    "place": "熊本県天草・芦北地方",
@@ -72,16 +82,6 @@
    "at": "2026-12-10T00:12:00+09:00",
    "place": "石川県能登地方",
    "mag": "2.6",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-09T23:12:00+09:00",
-   "place": "宮古島近海",
-   "mag": "3.4",
    "maxi": "1",
    "maxiRank": 1,
    "osaka": "",
@@ -221,6 +221,12 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "プーチン氏、JTなど暫定管理は「ロシアで得た金をウクライナ軍に送っているから」と主張（産経新聞）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JNXdObmhlYm5sX3BIU2dZWEVjME95N05PdU5yR2o3aHFWQlJhOGhFUHBwWGZpSzF5cVhmRWlRemQzT3JJVFhGVkxLTGltbURWTElsb1Byel83SnpSWE92QUxjck9SRzQ4UmxPLUY4bFBqZjY0N2VoRlNWX3lfT0U?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-11T16:07+09:00"
+    },
+    {
      "title": "ロシア軍、ウクライナに対する大規模ミサイル攻撃　死者計５名、負傷者多数",
      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTlpKVkJnUUI5N2plN3RncDd0VU9nOWFlRDZ1eGdVQ3JWWk54NjJjSGRGaDJrOGpNZjdOdXZPeWJSMVZPYmk2VXEwRnN3U3lzSUFuc0I3aTNxRWZlY0l5Umx5cEtUWHJTV2xPZ0dVeTJYeE90cU11LW1ZWkRCTC1kV3pqLUtTWjRKeDdqSUxGTHFFWlBobVJqd0tpQnlOa2dScWdZSjl3R0hRU1JiU0lSbXAzYlJxRl9vTUhLSFg4NkxIRG5rY2xaRFB5MVFJZjBLLXfSAdcBQVVfeXFMUDRXdFN0TS1iUzJDN1g3aFRVOU9xRmtoazhqMXZMbGpEcUJ4UTlDdHhoVkhoY0dyNlA2ZlYtTV83cmVtdmFjbFJvbVhlRHIway1kTWI4R2otc01qNGlPSXRVdnlQTlNzMEtGcDNfYzlsMHdkejFiUEFYWkY1Z1NlNjRES0VrR1hLN1A0SHhZUHJjckprNXlHRUZvSmhHSzQ1czJkUC04ZnNaYnBjT05hMXlwWGREOHJWSFF5em50NGNfT044blpaWHU2QUNmbnhCVmZOWUFuVFE?oc=5",
      "source": "ウクルインフォルム通信",
@@ -231,12 +237,6 @@
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DX19iaEVHSEFod1prWDhyc1BFWE5GYnEtZjhINzR2QlBZZXJmVkNLZ3ZKbFNPaGxrWmxQOW5palhoY3prYWY0UUt6N3BMTndiYUpv?oc=5",
      "source": "CNN.co.jp",
      "at": "2026-12-11T16:03+09:00"
-    },
-    {
-     "title": "プーチン氏、JTなど暫定管理は「ロシアで得た金をウクライナ軍に送っているから」と主張",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZEVndzV5UlVDUjN3VG5iM2kxX1NJdnEyYTdNQjB6N19ZdkhvbEg0NHAwUFh0WGYwSFdtSGhoWjVkekMwTm9vZEg1TkFBR2w2U240VXBsbGF4VzZnSEhkQ1kxS1RndHBBRm8wLWR2WHZUZThRa0lhX2FhZzJvUmFtSFN4cUhmUVhBei1mSkowWk9RWFY1QkpXVUVaTC1EVHdDOXfSAacBQVVfeXFMTVhmVzF1LWJCdy1VNkUxRjduMTE0N1kyRURfR0k4WjlFT3Rtd0lON0VHNU9wNmZCZzVsakplS3ZsYjJoR1J5VWNJVXI5TDk0cEtLOTliblduLXpGeUhQdlJJRzFUSHB0d0RITmo2S1FRUm8yempISDdaWUhMbTdmQjFkanhkUmVBZnFjRGpkYlNEREs3a09ZRUliS015T2Z5bVg0Y0Z6cjg?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-11T15:56+09:00"
     },
     {
      "title": "ロシアの飛び地で4万人超の部隊編成計画 ウクライナが軍事情報を公表、欧州の緊張高まる",
@@ -404,14 +404,32 @@
    "at": "2026-12-11T14:01+09:00"
   },
   {
+   "title": "日銀が決済基盤の接続やデジタル円をめぐる考え方を説明、資金移動の効率化や実用化段階を見極める目安に",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hYlhUWUg3dDlLc0hDV3dPcGlpaWRBZm1VSlhNaFh5bzZDblJmV093WmZZRUM1SGNSTjZtSng3cnJrWG82UV9YTjJqT1RNeUFq?oc=5",
+   "source": "DXマガジン",
+   "at": "2026-12-11T16:32+09:00"
+  },
+  {
+   "title": "【速報】楽天証券への不正アクセス 資産情報漏えいの顧客に対し見舞金2000円",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CQnpHdVBZMVF4cXlhX2RhbkRHY2trOGRUeGJxMVhEYWNHcWFIZUdJSGRSSFFiQVJRYjFBZUY3WFN6dGtjRTJKZWNPdWhKYlE?oc=5",
+   "source": "khb東日本放送",
+   "at": "2026-12-11T16:30+09:00"
+  },
+  {
+   "title": "ゴールドウインが不正アクセス被害 クレカ情報を含む顧客情報が外部に流出か",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVHFOS2pYUmRZWDM1M2hNS01HZkNmM3hJbnlKMVRMal9PQmlpVjhaXzlEcWhsUEVzTjZTRlpsVEx5aDVSekhlRkVKbWhHeVdRUkRFOV9Pbkh3cUpGMUFtVnp3NnZsSU1IMXNKeklrdUxjWC1qdXhGcHZyQkFmbkRUbA?oc=5",
+   "source": "Fashionsnap.com",
+   "at": "2026-12-11T16:27+09:00"
+  },
+  {
    "title": "【億り人オブ・ザ・イヤー2026を発表】1年弱で約2.2倍に爆騰のセキュリティ株を資産3億円超の会社員投資家はなぜ見抜けたのか サイバー攻撃の増加で「買い直す可能性」も（マネーポストWEB）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91Wl85SnZGN3VQYUtMdEFWOWxCV2ZtSks4d3FnMEtRdzdhSVltUS1zcUItc1Nzd0RneFhuNk1uR0VaMTFJMGVfeE80aFpvRUp3S0VRV1NiN09BN2NHUFl0ZzBSaUVpcGtQeWplc0tOMkJfdG5taWxDRHlhdDdHeUk?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-11T16:19+09:00"
   },
   {
-   "title": "【速報】楽天証券への不正アクセス 資産情報漏えいの顧客に対し見舞金2000円（テレビ朝日系（ANN））",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMRjZJcHBJMDcyYXdLU3JPVmZWaXB3Q1VMeEJ6a0J2eGRJREdteFN5WkgzOXNnYW00aVozQVBIRnM3cFk3cUtCYXhZSmNqMEY1NzA0NXQ4SXlKMTNFUjVOdzYySk5WNWNuVENjdklIOFJMdGZDU1pWTW1OU3liRW8?oc=5",
+   "title": "109シネマズ オンラインチケットの販売再開を発表 不正アクセス影響で一時停止していた（スポニチアネックス）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pbkxxUjc0TVUwN1RBYUFkUG9xNHNwcnl1Ym8tQlo0aTg1UGlnRXZ5M2E2TmhrTTZzYVJzZFpLRndmQW5Ua0tDNGUwTjl4Y0FrdURUS1UtZURYZk1fdzE2ZVpnWWRSeEs5dWRJMU5OMG9DM0c4TTlTUWdjR082Q2c?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-11T16:17+09:00"
   },
@@ -429,8 +447,8 @@
   },
   {
    "title": "全銀協、不正アクセスを謝罪",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByMHNyTWtmZUVRajFBMWhGdnlHWm9ld200ZVRISUVhLWU3UnZaclZCXzRPc010UWZyVXNpci1nby1jaHloQnctMW5abHFtdXNKcGFoekpPU2g?oc=5",
-   "source": "京都新聞デジタル",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5LXJFZjBvanpPMkJ4SFA1T3lrMkpuMkZreS13eVBmTlJIajR3TEhCNHB4djNTUldIVXItWmcwdFVPb2Q1dFhyT1p4OW9UT0ZFZHlFWlVZTFpreWlTMHc?oc=5",
+   "source": "沖縄タイムス社",
    "at": "2026-12-11T16:13+09:00"
   },
   {
@@ -450,24 +468,6 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMY3lJSkZjX0RMYTFfQ0ZGMTM3YVozdDUyYkZHYVFmc1cxbnJ3aXN6Y2tXUWpocjZzVHJaREdqOVdBUkQ0YWZMclhORnBNUktseTFnOTVTSHJORTV2bF9BRmhGUTl3YWg1c0E?oc=5",
    "source": "日本経済新聞",
    "at": "2026-12-11T16:00+09:00"
-  },
-  {
-   "title": "東急リゾーツ＆ステイ、予約システム「talkappi」へのサイバー攻撃で8,842件の個人情報漏洩の恐れ スキー場やホテルの送迎バス予約・問い合わせ情報が対象|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVE9CQS1nLVl0amkxYmN0S0RtMXV2WTcwU3U4Y05QbDhCT1M5ZjhCbFRLZlNoNnhfaWxpYVc3cVA4YzVuUDh4b3IxS1B2VHN1SWJGZnFWRjhhVzNtdU54ZU95RW93Zlo2dkxUNUpSSnVZbkRzRTRGVFpwOFVUcmlRdlRjWGY5S3BIeTN6c29XcVNaQkpVRVVYLUYxSzlpYnc?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-11T15:58+09:00"
-  },
-  {
-   "title": "シンガポール・チャンギ空港にサイバー攻撃 約170万人のパスポート情報が流出",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KWEpNLTRqYndaT1hfSzh5bC1wQlFKajkxNkl1cG5HeVg5U2Y0NmpFNVVtdjNZWFp2c2YzX05scnZxODRJZDUwcVA1UmM1Rkd6dUFDb29JUQ?oc=5",
-   "source": "TRAICY（トライシー）",
-   "at": "2026-12-11T15:51+09:00"
-  },
-  {
-   "title": "北陸電力「ほくリンク」に不正アクセス 「ポイント交換受付完了」メールで発覚、45件個人情報漏えい確認（石川テレビ）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WRVpPdEVCX3dONS1QNFp6dDVsRW5aeTFmc1VTblhEeDRXRElobi1qanppTW9CNnlweWQ1SzV2TDBuSk1FXzloTnE5ZGlSS041aUEtNDJaYlJaaGVWWF9ybjlxczNiNEVCZkVKUWh4S1d1ZEJaN0s3dmVHVE4xTWc?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-11T15:47+09:00"
   }
  ],
  "tokyo": [],
@@ -481,6 +481,13 @@
    "topic": "イラン・アメリカ"
   },
   {
+   "title": "プーチン氏、JTなど暫定管理は「ロシアで得た金をウクライナ軍に送っているから」と主張（産経新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JNXdObmhlYm5sX3BIU2dZWEVjME95N05PdU5yR2o3aHFWQlJhOGhFUHBwWGZpSzF5cVhmRWlRemQzT3JJVFhGVkxLTGltbURWTElsb1Byel83SnpSWE92QUxjck9SRzQ4UmxPLUY4bFBqZjY0N2VoRlNWX3lfT0U?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-11T16:07+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "ロシア軍、ウクライナに対する大規模ミサイル攻撃　死者計５名、負傷者多数",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTlpKVkJnUUI5N2plN3RncDd0VU9nOWFlRDZ1eGdVQ3JWWk54NjJjSGRGaDJrOGpNZjdOdXZPeWJSMVZPYmk2VXEwRnN3U3lzSUFuc0I3aTNxRWZlY0l5Umx5cEtUWHJTV2xPZ0dVeTJYeE90cU11LW1ZWkRCTC1kV3pqLUtTWjRKeDdqSUxGTHFFWlBobVJqd0tpQnlOa2dScWdZSjl3R0hRU1JiU0lSbXAzYlJxRl9vTUhLSFg4NkxIRG5rY2xaRFB5MVFJZjBLLXfSAdcBQVVfeXFMUDRXdFN0TS1iUzJDN1g3aFRVOU9xRmtoazhqMXZMbGpEcUJ4UTlDdHhoVkhoY0dyNlA2ZlYtTV83cmVtdmFjbFJvbVhlRHIway1kTWI4R2otc01qNGlPSXRVdnlQTlNzMEtGcDNfYzlsMHdkejFiUEFYWkY1Z1NlNjRES0VrR1hLN1A0SHhZUHJjckprNXlHRUZvSmhHSzQ1czJkUC04ZnNaYnBjT05hMXlwWGREOHJWSFF5em50NGNfT044blpaWHU2QUNmbnhCVmZOWUFuVFE?oc=5",
    "source": "ウクルインフォルム通信",
@@ -492,13 +499,6 @@
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DX19iaEVHSEFod1prWDhyc1BFWE5GYnEtZjhINzR2QlBZZXJmVkNLZ3ZKbFNPaGxrWmxQOW5palhoY3prYWY0UUt6N3BMTndiYUpv?oc=5",
    "source": "CNN.co.jp",
    "at": "2026-12-11T16:03+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "プーチン氏、JTなど暫定管理は「ロシアで得た金をウクライナ軍に送っているから」と主張",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZEVndzV5UlVDUjN3VG5iM2kxX1NJdnEyYTdNQjB6N19ZdkhvbEg0NHAwUFh0WGYwSFdtSGhoWjVkekMwTm9vZEg1TkFBR2w2U240VXBsbGF4VzZnSEhkQ1kxS1RndHBBRm8wLWR2WHZUZThRa0lhX2FhZzJvUmFtSFN4cUhmUVhBei1mSkowWk9RWFY1QkpXVUVaTC1EVHdDOXfSAacBQVVfeXFMTVhmVzF1LWJCdy1VNkUxRjduMTE0N1kyRURfR0k4WjlFT3Rtd0lON0VHNU9wNmZCZzVsakplS3ZsYjJoR1J5VWNJVXI5TDk0cEtLOTliblduLXpGeUhQdlJJRzFUSHB0d0RITmo2S1FRUm8yempISDdaWUhMbTdmQjFkanhkUmVBZnFjRGpkYlNEREs3a09ZRUliS015T2Z5bVg0Y0Z6cjg?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-11T15:56+09:00",
    "topic": "ロシア"
   },
   {
