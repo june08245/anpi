@@ -1,6 +1,9 @@
 {
- "updated": "2026-12-12T00:00+09:00",
- "errors": [],
+ "updated": "2026-12-12T00:15+09:00",
+ "errors": [
+  "nankai",
+  "osaka"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -167,10 +170,10 @@
      "at": "2026-12-11T17:18+09:00"
     },
     {
-     "title": "頼総統「台湾スマート国家行動計画」を発表 ハイテク製造の強み、中核技術開発に拡大へ（中央社フォーカス台湾）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZZG5JLUNQd18yNkUtMHoyZHhoUEd4ejhfbjBDRHBFV2h0Z3VIUXRIODdsRE1xU05Eck5HaXQ3allQUkp3d2NDVmZJOTQxN1FqcTNwWlJqS3pwcnhzVzdieVJFSFVfRmRSbE1ERXdBSHZRWFNwQS16NGdvLU5mclU?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-11T16:56+09:00"
+     "title": "中国、国際航空ショーで軍事力誇示 業界関係者向け期間が終了",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMjNXd0JENDQ3c2xPSHRtMEg0Z2pfRTNRU0stX3FYR242b1hIbVV6d05XWkxiaXRkbThFaUljUE1ZUFNhQmt3UExlblJueGlMSDNsbS0zVWdNTVhDUTZseVl5WktSbFZINERpQVRzMVpVcTVSemlGLVJPVnUtMm5td1VtOEY?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-11T15:01+09:00"
     }
    ]
   },
@@ -221,6 +224,18 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "ロシア軍、バス攻撃20人死亡 ウクライナ南部、11人負傷",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PYjlaNE95MTAyenRQXzBEeVpQT0xtb2h6U0g4RTdQSDdDMEtkZGRTRkxpMkhiSUJqalBnUTVOZjlGekl3bDg4NExkVkcxU0taV1FFWTBrRmdiZw?oc=5",
+     "source": "北海道新聞デジタル",
+     "at": "2026-12-12T00:07+09:00"
+    },
+    {
+     "title": "キーウ中心部で車爆発 ウクライナ軍高官ら4人死亡 「ロシアの空襲とは無関係」",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51YzNBaGRUcnZ2M1Bjb2ZOdHpLaGxlbE5zdmo4RWZFcFpMc1VSM2JmMUROUWRGaE5qUG5zclU0T0JWNWdrZ3FxRVRGbVdvNVhFeEY3cklR?oc=5",
+     "source": "KSBニュース",
+     "at": "2026-12-11T23:58+09:00"
+    },
+    {
      "title": "キーウで車爆発し4人死亡、ロシアのインフラ攻撃で各地で停電",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbFpVWWhqRDF6MUMtMGxFVWdtRm1GeElrQnhQTWxsWEpiZVYwZXNjaVZhSlN1OS1pUzdNSzN1Z3pfV3JmX0JnOTN3NU41OTBsajNtS2dhUmx2bjBZV1podG5YQmpybl9yNHJLLWZ0SllJb2Qyc3NBWEhWaUo3MHhiMlJXTC11QQ?oc=5",
      "source": "Reuters",
@@ -243,18 +258,6 @@
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PMFAzRl9yNFNKUktQbEhGdUE1UXlONDNvd0U2a0RGcmVSZVJaZHZfZGdpTnZkdndnZTlsNGMzblNzV0dEZmx2UzQyQ1FXR29LSEUyX1l4R0Y4NDZwV2FGMVhCZTZxSDFuZnJkZjl3ckI5bkgw?oc=5",
      "source": "TBS NEWS DIG",
      "at": "2026-12-11T20:00+09:00"
-    },
-    {
-     "title": "コカ・コーラのロシア事業資産は一時管理対象外…プーチン大統領「トランプ氏は対応を約束した」",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KTXhhQjFXY0t1eFBCUWhjVEFjWGVoNXRBcVhmbTEtUVA4ZmNNWTkwNm5SUXVFc21OWjJFR252NlRKc2EyZkN0eVhFS24tcEFEVUhTSDVVanExRS1mTExvcHhpZGpQYXI3YUgzdl93?oc=5",
-     "source": "au Webポータル",
-     "at": "2026-12-11T19:54+09:00"
-    },
-    {
-     "title": "ロシア軍、未明にキーウやウクライナ１２州を攻撃　死者５名",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2tka1UyMDhMODY1UnpBSHc4blZrbkU0UW9uMllkRkVFek9OZ0VkeG9ENnJaRHNNbTZRMTFKa0NDN0l0WUhJd3U4ZHp3YUhTQlBldFp6Q1RKNVRGRXZoLWtWeC1rVHZHUF9QQ0F5XzVzWmtic3d0Y2h6R3N1bUIxQlBtTEFhSkRsTHFDdUJCNFB4UHdqdEdOYTNMdTBDaUZ1Sm1sWUJyYVB0dkHSAbABQVVfeXFMTmdTTW55emFRVUxkeDM2eDhic2pHN0h3UGw1SVYxdkZNUzhxTDZZcWl4REo0c3dnVjhzLS1xWk5XRndMam5aUGJrZ1J1R201a3JNWXlPTHdQSV9SMkJiSDRJZjNqYkk4aEpUMHhyT1NhMXVKcXNBYV9Kc0xRMWJBZkg0ak9KSWowdXZkcHV0UDRCX0E5SFEtZ3E0WFFYTDBoVC0zNlhBTW8xMU1qeXA1SW4?oc=5",
-     "source": "ウクルインフォルム通信",
-     "at": "2026-12-11T19:41+09:00"
     }
    ]
   },
@@ -281,12 +284,6 @@
      "at": "2026-12-11T05:08+09:00"
     },
     {
-     "title": "ロシア外務省：ルーマニアは2024年の大統領選挙の無効化を正当化するため、「ロシアによるハイブリッド攻撃」に関する非難を人為的に誇張した",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU25BaHVfeFdLRzlaT0MxVnU5Z3dZU01XSGxEc3dxa1lDYWlSd1IySTNVOXZpZENLUl9fZWd1eDlMVUUwXzl5REZrNG1MOEZ5eHptem5aY3JRSEtjSmlRQnEtRHdXMEhybHlnbE9VaEh4bUlmcU5FU2dvbTJuc1IybURLMVdQd001ZnJfMFZTRVFsQ1hoT3lWMi1UdG9zSkxMOUlqRl9XcnI0WHFHMUlEdkVabmxYU0tVOVkxRTd3?oc=5",
-     "source": "Informat.ro",
-     "at": "2026-12-10T15:05+09:00"
-    },
-    {
      "title": "独占：ルーマニアの関連オンライン情報源における国別ランキング：ロシアはウクライナ戦争と、東欧からのNATO軍の撤退要求によって外交議題を支配",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80UW1vQWtqd1Q1SXVtRy05X2VibEpvMWtlbURrNUVhSWZUeE5RRUI5aVNOQ0JEblNDQU9yWW9TVEtOb01QcXZGMUNPN3pSMkxHdXQ2Qk9hSUxFYTNtaV93NGhOUDN0TGh0aFow?oc=5",
      "source": "Informat.ro",
@@ -297,6 +294,12 @@
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sTzZjMllud25POW5mU1MzT2htMjFPemxsb2FOYy1lR1ZFTlpiTlZTcDl6Z2MyYUZpQ3QtQkxXMlVXc0MwSlBQbXlRQXZjTXlNaDMyLWJGaktkdEs0alk2R1pTZ9IBaEFVX3lxTFBBTnhoeDk5N2xra2x2TDJBSVpKUFBvMXlyMkRYcjVnZllhc0locEVHN1Jib1owQzRPcFBFMEJqR1o1cXNiTjAtR1dZUjcyMVowMThNbkJueFlUSzZWdDNmT0lNTGpURTV3?oc=5",
      "source": "財経新聞",
      "at": "2026-12-09T11:07+09:00"
+    },
+    {
+     "title": "セルビアの検察当局は、ロシアからEUへの爆発物およびFPVドローンの密輸の容疑で7人を起訴した",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMHJQN3FwQ21aUFhGaHZ4MlVxWkkxRXdDcTZnOGU0MjBWZVJPTE9UbDVzZVZIWG15ODFOUWRhRkQ5a0Mzd3hKT0JNZ3l2Vm9OQV9BZ0h5YXFvZjkxVzlIZnh1LUZBTWxVOXluTk9PWjBZbjhsV1BrMEIyN3VwYzZRRnU1b1h6ckp6QjdEa3QwcEhWZFp5YUg0aTBTRmNmejd1N0FSQnFZU3ROak9oTzVJdWFUMHlQaGs?oc=5",
+     "source": "Informat.ro",
+     "at": "2026-12-09T03:01+09:00"
     }
    ]
   }
@@ -416,10 +419,40 @@
    "at": "2026-12-11T19:01+09:00"
   },
   {
-   "title": "「ブレイブソフト」不正アクセス 約198万件情報漏えいのおそれ",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tTFhVelB1UEp0TFh3cmpLSVpHT0drRjM5d1RUQ3BPeVZFWWxmTm5malFWdkpua2g4SDlhWURxcGtsYU1FSEl2ajJ0aFhTREpVNE1mV1NvNmVVa0VWOHJB?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-11T23:34+09:00"
+   "title": "Windows 11で「Bluetoothヘッドセット」が正常に使えない事象が発生　12月セキュリティ更新の適用後 - ITmedia PC USER",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iYVNZMF9QWjFZWXMxaklOeFN3TXA5eU90MkgwTl9CNWdPOFJ5cTg5a0dyNkFGVFlYRE9YaVo2T1phZ1FkN3NwMXRxNTBldnNXZHEtNktWRWtIWlAtMHJmWlZQbGVjNkVrcWw3Sjk0Z9IBaEFVX3lxTE90SFJmb2kxYTRfMk9rSXVZc1FHVmMwQ2RXQ2toVm14dDh6cEpkejY2UTQyc3BYZGduUFNrcXZZWWRvZWNzRnEwbHkyR3JCd2FrRjNzZkE0VUpRLTdXeWU4c01LLU16bTdh?oc=5",
+   "source": "ITmedia",
+   "at": "2026-12-11T18:00+09:00"
+  },
+  {
+   "title": "サントリー、すべての飲料の出荷停止…システム障害原因がサイバー攻撃で",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOEpHNFJ1b1BoWjVHWGVoaVFRdURicFdqbEVVc0ZpRmxWRHFuaUYtb24yaVlPY1ktd2RnUGlVZS1NV05Dc2ZiNjZQRU5rUXA5SU0xMF9YMWdDODhMdVEyd3Fzdmk2S18yMHNibmlCR2l5a2dlUkQwQ0pmNERhUGlxeQ?oc=5",
+   "source": "UQライフ",
+   "at": "2026-12-11T17:26+09:00"
+  },
+  {
+   "title": "【速報】香川県立中央病院でシステム障害発生 手書きカルテで対応など大きな影響 【11日午後5時現在】",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2MDZIVkVhXy1sd2tYYUd0dFRKdW5kVU9qVGtrUmdTT3kxNUN0Y2hRdC1EanY1cWNOVEdudlp3Q0oyNnVla1RvakpBQzFHWHJCMWd1R0MzemV6eFY3dWQxQ0Q4YVM4eERFaDZSWTZR?oc=5",
+   "source": "Excite エキサイト",
+   "at": "2026-12-11T17:26+09:00"
+  },
+  {
+   "title": "【ほの暮しの庭】アップデート・不具合情報まとめ",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yQlMzZVdsUk1zaFNIbGxySVRMVEpKMjk5VVRoaVdFR3VQS0J0ODZfVjhtOGt5dVp4Z3FMZ1ZkSHNzbzhNcldRbjZnMzh5b0V2MGc?oc=5",
+   "source": "AppMedia",
+   "at": "2026-12-11T17:02+09:00"
+  },
+  {
+   "title": "iOS版LINEでアプリを開かないと通知が来ない不具合、LINEが確認中（2026年12月）",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jVWlLamg5UU01ODEzT25RY2VMY09zTGt3eTl4YnB4aEZKV1Yyb1BjZHB0YjFrZHN1TThabW92cHZuMzExdEpZRWUxN2J0LXRsWnl5ODZZYmpQMUt3enFYSkllZnh6bDJsMXN1UU42RmxEMmR3ZEE?oc=5",
+   "source": "https://sbapp.net/",
+   "at": "2026-12-11T16:04+09:00"
+  },
+  {
+   "title": "Microsoftの大規模障害で明らかに 企業は重要業務をどう守る？",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYSWVMaDQxZ3pYYlRjalowU0xhdTI3amZuV3V3SDFqaElMY2lsc0NnSTRxaUUxa3hzVjZ5eU5OOFZmcGx6dmFZWjJiaGl4X0M2WmxPejgyRzY?oc=5",
+   "source": "リスク対策.com",
+   "at": "2026-12-11T16:00+09:00"
   },
   {
    "title": "INDUSTRIAL-X、サイバー攻撃を受けた企業の「初動調査」と「経営判断」を一体で支援する新サービスを提供開始",
@@ -434,45 +467,29 @@
    "at": "2026-12-11T23:03+09:00"
   },
   {
-   "title": "証明書発行サービスへの不正アクセスに関するお知らせ｜ニュース一覧",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzcnhhQXRHRnZ4Q1lIM1R0MHdnVlBPbFVFOTFueW84VEs1MmY4UjRIWmVRVkMwYjdDSFhXUXFOUE5hZU96YmgyVWxzajFhQUlZVmNWMkhldFVLYnJE?oc=5",
-   "source": "京都産業大学",
-   "at": "2026-12-11T22:53+09:00"
-  },
-  {
    "title": "はてなブログにサイバー攻撃、最大18,835名の通信情報が漏洩の恐れ 128名のアカウント乗っ取りを確認、非公開記事や画像にも被害|セキュリティニュースのセキュリティ対策Lab",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOam1vb293STFhSHlZb3hmM1lDV2lwNm1iQWVZUGNVOWltMjNGcU0zeTNkY19oMGVldGFFTUxCSEx2Q1ptcGU2U2FQQU9xa0tGNFo0T0VDR1NpcVZjLXhGM0xHNGJQVkJSMUxFazBxNnpVVnBod1ZhVWRoUFJLMVVBVjJXNGU1MTJFWGc2T1VXanF5REQyamlfeTRGYUtjcEdYMUFB?oc=5",
    "source": "合同会社ロケットボーイズ",
    "at": "2026-12-11T22:38+09:00"
-  },
-  {
-   "title": "ゴールドウインに再び不正アクセス、氏名やハッシュ化パスワードが流出か 1カ月で2度目",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBraXBOQlBCeERMRi02cVprcVRkc1lwS1NiOVRBbTl5cFZDYWh5WXlfUDRuX1dhMlptUDN3U1QtcGdDNEtDOHRnVUt2SUk1LVB4NU1WV09kRVhoejJ4Wk5BQjY0YkZkWEo1VjZfVTg0blpWaXMw?oc=5",
-   "source": "BigGo ファイナンス",
-   "at": "2026-12-11T22:25+09:00"
-  },
-  {
-   "title": "スタートアップイベント「テックガラ」個人情報漏えいか 愛知県と名古屋市発表、不正アクセスで約3800人分",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZQU1ZaTg1dk1tcldaVzdCTTlzV1NNcTVKM3ZpWUJGV3ZMdkR3YWplV2pNejgwQTJqZTJMd0hteVBRX25HVUhUZ0tkZjJmMjV5RDl5Rw?oc=5",
-   "source": "中日新聞Web",
-   "at": "2026-12-11T22:16+09:00"
-  },
-  {
-   "title": "「ウマ娘」など人気ゲーム、サービス停止 委託先不正アクセスで",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zWWR4cHJSaGNwZGM3X3pseHlRVmR1OTJPZ3UwWWNZOHlCN1NJWVhaQll4X2lxRk5sTzE0cjV1ZkM4UDd1TzMtUnI3YXo1RXVGNHJ5a1hvLWtIdFkzRUttamptUS1aaEJlOWFUcQ?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-11T21:32+09:00"
-  },
-  {
-   "title": "プリファードのシステムに不正アクセス 一部情報が漏洩",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfQUdwN2JMU1hCdTctelJaNEFzQVBuZHBoSHppVlpxNGxvWURrWXBKUG1TTmJRTmpqRmt6U0JkSExNNjFQZVpHcG5nRUdUNEhuamQzOURlUVBGbGd0VTBQVWhJU0NHdmRVYW9kUQ?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-11T21:32+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "ロシア軍、バス攻撃20人死亡 ウクライナ南部、11人負傷",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PYjlaNE95MTAyenRQXzBEeVpQT0xtb2h6U0g4RTdQSDdDMEtkZGRTRkxpMkhiSUJqalBnUTVOZjlGekl3bDg4NExkVkcxU0taV1FFWTBrRmdiZw?oc=5",
+   "source": "北海道新聞デジタル",
+   "at": "2026-12-12T00:07+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "キーウ中心部で車爆発 ウクライナ軍高官ら4人死亡 「ロシアの空襲とは無関係」",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51YzNBaGRUcnZ2M1Bjb2ZOdHpLaGxlbE5zdmo4RWZFcFpMc1VSM2JmMUROUWRGaE5qUG5zclU0T0JWNWdrZ3FxRVRGbVdvNVhFeEY3cklR?oc=5",
+   "source": "KSBニュース",
+   "at": "2026-12-11T23:58+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "北朝鮮から弾道ミサイルの可能性あるもの発射、すでに落下か＝海上保安庁",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc2YwQkpZRHJJVC13eDhEcDIzX3pVNDhuOHY0RHBXbEYtZ2RSbzI1NXllNzRHX0liQTZiZUM3UEZGWTNaWUZPMjAxY1RGWG11V0RLVlhldWN0WWVuRkVWQkt4cnV0czU1Q1dmd2djM2tiVWhKdzM1SW1qbFd1NjRpQW1SZVdzaG8?oc=5",
@@ -509,25 +526,11 @@
    "topic": "ロシア"
   },
   {
-   "title": "コカ・コーラのロシア事業資産は一時管理対象外…プーチン大統領「トランプ氏は対応を約束した」",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KTXhhQjFXY0t1eFBCUWhjVEFjWGVoNXRBcVhmbTEtUVA4ZmNNWTkwNm5SUXVFc21OWjJFR252NlRKc2EyZkN0eVhFS24tcEFEVUhTSDVVanExRS1mTExvcHhpZGpQYXI3YUgzdl93?oc=5",
-   "source": "au Webポータル",
-   "at": "2026-12-11T19:54+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "米空軍の開発基盤に中国企業のコード　日本の多重下請けにも死角",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5SWRjS09janJEZmhZTm5lSjVGZ2dlcVVFc0FfWTNHUy1Vakp4Smk3Rks3aW1BeTU5LXlKM3YyWFZBS3p1bXd2YWJXTUthb3hSZ3lWQkpIeWLSAV5BVV95cUxNN0hsN1JhQ3ByRzhZbVk2TlpZVWZQNTh6RFVENjdRR0VpcVdUQlhTR2g4M1ZuSVVvY1c4T2NmYldPX0RFS1NhMGFwd1BsZEtjRjNzelhYTlRINzd3MFFB?oc=5",
    "source": "大紀元 エポックタイムズ",
    "at": "2026-12-11T19:48+09:00",
    "topic": "中国・台湾"
-  },
-  {
-   "title": "ロシア軍、未明にキーウやウクライナ１２州を攻撃　死者５名",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2tka1UyMDhMODY1UnpBSHc4blZrbkU0UW9uMllkRkVFek9OZ0VkeG9ENnJaRHNNbTZRMTFKa0NDN0l0WUhJd3U4ZHp3YUhTQlBldFp6Q1RKNVRGRXZoLWtWeC1rVHZHUF9QQ0F5XzVzWmtic3d0Y2h6R3N1bUIxQlBtTEFhSkRsTHFDdUJCNFB4UHdqdEdOYTNMdTBDaUZ1Sm1sWUJyYVB0dkHSAbABQVVfeXFMTmdTTW55emFRVUxkeDM2eDhic2pHN0h3UGw1SVYxdkZNUzhxTDZZcWl4REo0c3dnVjhzLS1xWk5XRndMam5aUGJrZ1J1R201a3JNWXlPTHdQSV9SMkJiSDRJZjNqYkk4aEpUMHhyT1NhMXVKcXNBYV9Kc0xRMWJBZkg0ak9KSWowdXZkcHV0UDRCX0E5SFEtZ3E0WFFYTDBoVC0zNlhBTW8xMU1qeXA1SW4?oc=5",
-   "source": "ウクルインフォルム通信",
-   "at": "2026-12-11T19:41+09:00",
-   "topic": "ロシア"
   },
   {
    "title": "米政府閉鎖なら海外駐留軍撤収も　トランプ氏、イラン戦費巡り民主党けん制",
@@ -579,13 +582,6 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "頼総統「台湾スマート国家行動計画」を発表 ハイテク製造の強み、中核技術開発に拡大へ（中央社フォーカス台湾）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZZG5JLUNQd18yNkUtMHoyZHhoUEd4ejhfbjBDRHBFV2h0Z3VIUXRIODdsRE1xU05Eck5HaXQ3allQUkp3d2NDVmZJOTQxN1FqcTNwWlJqS3pwcnhzVzdieVJFSFVfRmRSbE1ERXdBSHZRWFNwQS16NGdvLU5mclU?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-11T16:56+09:00",
-   "topic": "中国・台湾"
-  },
-  {
    "title": "ネタニヤフ氏退陣で…私たちの暮らしや世界はどう変わる？ 「イラン戦争再燃の可能性が大幅に低下」との見方も イスラエル・アイゼンコット新政権",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kY05JNWpkbXEyVkNCU2U0VHFmWDN3dzZMazBfOGVlLTFoUUlJV0g5RU5meU1QTFVGeHp0a05fVGdkZlBFMEVabTFfR3JtSUNuSksydlBEcTVqNlBxb1RjMkpaSTBrVDRQN3JBdks1enRDU1px?oc=5",
    "source": "TBS NEWS DIG",
@@ -612,13 +608,20 @@
    "source": "日テレNEWS NNN",
    "at": "2026-12-11T15:48+09:00",
    "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "陸軍DMZ捜索隊出身のキム・スヒョン、北朝鮮の地雷で負傷した第25師団の将兵らに3億ウォン寄付 【独自】",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LSVV5UHBRVlJxMmhvdndKN1RSR0xhVWwxYUpiREpsR1FSV0hMdEhHSFZCQ3BlSmJDMVcxbHRYNjRxRG1kWlNXRG5UempWd1dtQTZXbUVKdW5DYllGNkJIbjkyNVFWNXdtUXRPekE5eDAzQjJLTjJjeU5KaTFlQ3c?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-11T15:45+09:00",
+   "topic": "北朝鮮"
   }
  ],
  "status": {
   "osaka": {
-   "level": "green",
+   "level": "yellow",
    "reasons": [
-    "警報なし・大きな揺れや停電の報道なし"
+    "「Microsoftの大規模障害で明らかに 企業は重要業務をどう守る？」"
    ]
   },
   "japan": {
