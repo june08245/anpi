@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:45+09:00",
+ "updated": "2026-12-12T21:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -233,15 +233,15 @@
      "at": "2026-12-12T19:21+09:00"
     },
     {
-     "title": "【速報】ロシア軍のバス攻撃、死者27人に",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzbTlQeDIzdlJ2Mms1REpiM0VPNHFMUVpRQVRTODJmaEN3TnlxMmZBbmYwVTl4d0lWdEdyOEtzMlJqTXFLNG84ODdWUQ?oc=5",
-     "source": "47NEWS",
-     "at": "2026-12-12T17:50+09:00"
-    },
-    {
      "title": "ロシア軍のバス攻撃、死者２７人に",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xVUNvNjB3X21yc1VINzhWNmZHSzAwcHBvLVowbmhYOFhtazJzLXE0eDZ4V1ZrcThlWUVieThLM3M5QlBOUXZWSXZDZC1ZSTNSSEtwQ0kxWm8?oc=5",
      "source": "京都新聞デジタル",
+     "at": "2026-12-12T17:50+09:00"
+    },
+    {
+     "title": "【速報】ロシア軍のバス攻撃、死者27人に",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzbTlQeDIzdlJ2Mms1REpiM0VPNHFMUVpRQVRTODJmaEN3TnlxMmZBbmYwVTl4d0lWdEdyOEtzMlJqTXFLNG84ODdWUQ?oc=5",
+     "source": "47NEWS",
      "at": "2026-12-12T17:50+09:00"
     },
     {
@@ -364,12 +364,6 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oQVp2WmFHQlAxcXZiT0NQdEFuUXZHS3NQdUkzYlhhS0YtSEZXZGowQVItdExpaHV5X3dYa2ZPVHBSbzNFNlhuWmN5V1VBeFJnRUViWkZ6X2sxU2U2YjlSakszMXlhMHp5aEVSVkRyazlHZF9TSEE?oc=5",
    "source": "産経ニュース",
    "at": "2026-12-12T08:17+09:00"
-  },
-  {
-   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OVHAzQXVHTDBOVkVSWUpHcXJQQUpTSENIS2FQNmc5MjU4d0F6b0VoZC1ZNjFSZW1GaVJCSmlyUS05RE1LU2lpRFVVbUcxdl91TlVJRVY4YWJ5Z2lKa0xrWS1RTQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-12T06:15+09:00"
   }
  ],
  "cyber": [
@@ -384,6 +378,12 @@
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyV1JzekZaSjdDeGt1N1puc2VFN1FxdDBmUmMtM0lKc3kxb1d2WTFqb1N1NXNGY21tbUJuWUcwRnotUzN1VjZ3UXh4amlfYWhIZ2NFRQ?oc=5",
    "source": "時事通信ニュース",
    "at": "2026-12-12T19:38+09:00"
+  },
+  {
+   "title": "【速報】日本航空 伊丹空港で羽田行きの便などで搭乗見合わせ システム不具合が全国の空港で発生か…詳しい状況を確認中",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3OFluLTNVVHoyeFJsUTNqdHlOaEdhZUk3d2V3azE4SFJsVG5neFB2T2NLNC1nblJFSGRodGNlTDVnVktPZjEzWjcyeUEzVEdOdHdiSg?oc=5",
+   "source": "ktv.jp",
+   "at": "2026-12-12T18:53+09:00"
   },
   {
    "title": "ANA、システム不具合で予約など一部停止 サイバー攻撃の有無調査",
@@ -402,12 +402,6 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yOU4tNk54c1JvalRvVEFtc2ZBUkJjQ3BmTHZkLThGZDB6cXBLTUVjVmpNRTNadG9WYnBSdWtuQlJFRE1QdTQ2NWxGcktKSkRJcklxVG42R3VMY2VrVnB3?oc=5",
    "source": "NHKニュース",
    "at": "2026-12-12T15:47+09:00"
-  },
-  {
-   "title": "【速報】日本航空 伊丹空港で羽田行きの便などで搭乗見合わせ システム不具合が全国の空港で発生か…詳しい状況を確認中",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3OFluLTNVVHoyeFJsUTNqdHlOaEdhZUk3d2V3azE4SFJsVG5neFB2T2NLNC1nblJFSGRodGNlTDVnVktPZjEzWjcyeUEzVEdOdHdiSg?oc=5",
-   "source": "ktv.jp",
-   "at": "2026-12-12T15:43+09:00"
   },
   {
    "title": "MS、更新プログラムのインストールに失敗する不具合を調査中。KB5143899、KB5143579、KB5135566で発生",
@@ -489,16 +483,16 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "【速報】ロシア軍のバス攻撃、死者27人に",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzbTlQeDIzdlJ2Mms1REpiM0VPNHFMUVpRQVRTODJmaEN3TnlxMmZBbmYwVTl4d0lWdEdyOEtzMlJqTXFLNG84ODdWUQ?oc=5",
-   "source": "47NEWS",
+   "title": "ロシア軍のバス攻撃、死者２７人に",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xVUNvNjB3X21yc1VINzhWNmZHSzAwcHBvLVowbmhYOFhtazJzLXE0eDZ4V1ZrcThlWUVieThLM3M5QlBOUXZWSXZDZC1ZSTNSSEtwQ0kxWm8?oc=5",
+   "source": "京都新聞デジタル",
    "at": "2026-12-12T17:50+09:00",
    "topic": "ロシア"
   },
   {
-   "title": "ロシア軍のバス攻撃、死者２７人に",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xVUNvNjB3X21yc1VINzhWNmZHSzAwcHBvLVowbmhYOFhtazJzLXE0eDZ4V1ZrcThlWUVieThLM3M5QlBOUXZWSXZDZC1ZSTNSSEtwQ0kxWm8?oc=5",
-   "source": "京都新聞デジタル",
+   "title": "【速報】ロシア軍のバス攻撃、死者27人に",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzbTlQeDIzdlJ2Mms1REpiM0VPNHFMUVpRQVRTODJmaEN3TnlxMmZBbmYwVTl4d0lWdEdyOEtzMlJqTXFLNG84ODdWUQ?oc=5",
+   "source": "47NEWS",
    "at": "2026-12-12T17:50+09:00",
    "topic": "ロシア"
   },
