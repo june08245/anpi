@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:00+09:00",
+ "updated": "2026-12-12T10:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -203,16 +203,16 @@
      "at": "2026-12-11T15:45+09:00"
     },
     {
+     "title": "北朝鮮「非核化はわれわれの敵」…キム・ヨジョンに続き外務省も韓米NCGに反発",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Ud19IMUNLLUVraWFEV3ZhazhfVWZHdGs5eDdiWUh2cDZSNG9FcTZiSW40Qzc0YVZXX0NRTXh1TUZTVnVnY1JrN096Z1NhdTRQWG9J?oc=5",
+     "source": "매일경제",
+     "at": "2026-12-11T15:22+09:00"
+    },
+    {
      "title": "北朝鮮のキム・ヨジョン氏、韓米核協議グループに反発…「核保有国の地位は不可侵」（ハンギョレ新聞）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xLXM5VGhsaUZlY0hHUlpqRko4TGRTRGJwTXg0MEd4ZUR2dExlbmNiQkEzTnBwNkw5cDZBRXpsM2V1dUpSWkd2UVp0ZHM0c2tGeUhOZm43eFp4WVJWY3pNa254TjZtdjgzRGV1cER2WUpiQzEyc2lLb0RyNzZmZmc?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-11T14:19+09:00"
-    },
-    {
-     "title": "俳優キム・スヒョン、北朝鮮軍が埋設した地雷の爆発事故で負傷した将兵らに3億ウォンを寄付（中央日報日本語版）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pQWVQcDMyY1NzSkJiN2g1SEJ5eWp3THA2UTRaTjA0UFl6c3ppSFVKV0lxaGctTmRsb0txT2RkWlh0UFdMdG9DcHNkWl80a1lqNl9oTmZ6WjNuazQtZ1pxU2dLZHBlcWg5N2Z1UTY5QWVhT1Qzd2M2YjU2M1VEcE0?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-11T14:02+09:00"
     }
    ]
   },
@@ -220,6 +220,12 @@
    "key": "russia",
    "label": "ロシア",
    "items": [
+    {
+     "title": "ウクライナ首都で爆弾テロ 軍幹部殺害 ロシア軍、南部でもバス攻撃 25人死亡",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xb29TNXBmcTVtWjNITk10NHZRemdpMVYyRnpzNFZYdFBUM2RjT3JUelZrY2FsekFkZVNXakE4VDJkRGM2bEZNOVotcDdDdXFOZWh6dzk0ZkJ6TFM1Q2hhQVhvcGJzT3JhMzBsY3hwVDVscUtYN1E?oc=5",
+     "source": "産経ニュース",
+     "at": "2026-12-12T10:01+09:00"
+    },
     {
      "title": "トランプ氏、年末年始の2度の停戦でプーチン氏と合意 ゼレンスキー氏「支持する」",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KOHlkVzRGU0xhUkpTTHA3Vm9uRUloZWtZSkIzeHRkMmRRVk93T0N6WUhkM2hwS3ZhZkRMR081RXN3ZkhxTVdKM3ZZTmoxcUEwems0?oc=5",
@@ -243,12 +249,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPel9XX2VOQk9RVTg2bnNVSU9UalR0TVZpcWxIVVl2c2hNMkh1T0pnWGlfWUlLZnpiRS1YcHl4YnNaR3Nack0tWU5jUG4xVy1VaWFUdGlfSmVKbUJzRnNidWFtME1fTmZqQ3FSdmxNZ0RJTkY3bUZiTno5MUhlMHM?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-12T08:30+09:00"
-    },
-    {
-     "title": "ロシアのプーチン大統領、トランプ米大統領（いずれもロイター＝共同）",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVhKVkhtWmZlNzFKdUQ1RVhFeDJYTDBvR2N0dENDWHB2ZlM5dEdTY2JLVjM1bktjT2ZhRzlWck9MM2ZHcW5uTEdUTGhHTnZDczVHUE04N2VfMTlRemY2OGplSUlSbFl3ZTNVTVg5Q0YtRmdyZVU1QnhFSjFwaWtJVzR5bE4ta3FGZVRQYUl5c3lXX0MtenJlZ1JtdGtLQzJmZlE?oc=5",
-     "source": "産経ニュース",
-     "at": "2026-12-12T08:22+09:00"
     },
     {
      "title": "ウクライナの首都キーウで爆弾テロ軍幹部殺害 ロシア軍、バス攻撃で計25人死亡",
@@ -354,6 +354,12 @@
    "at": "2026-12-11T17:48+09:00"
   },
   {
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sZ0xjNks0bWtHd05Jc3RlUjZia0JZQkp0d2lGRm01MVA3MDVnNzF0cThJTUoxY3BnU21zT05JSHpHdUNaQUUzdGNwMDQxN0tVdHZ1OXVkY2N2VG9UN05LT0Q3YThRVTNjZHhNTmVKSQ?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-11T11:30+09:00"
+  },
+  {
    "title": "北朝鮮、2日連続で短距離弾道ミサイル発射…米韓が非核化目標を再確認",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sOGxCSThyWm10aGNLLVppNnRZWmdLWWFPZWxEY3ZlZzAzcVV3UmlOTllzWkw4ZDlURmo1azY0X0pNcHp2ZWJ6UUlBREVNNGY4dWwwZ3dlR1hSSlNNaVF6d3U5bC1vZy1jZWVDWWxDQ3hGd9IBVEFVX3lxTFBBZ1MtSlJDZVJSMF9XVzhJTFhXajY2WExCWFdoVGNuYlFwQUtpMXgzT0dYd1dTTlNlOGhGNnJnSDRjQUNpd0FOYkltekJHWmZZb0dEeg?oc=5",
    "source": "AFPBB News",
@@ -361,6 +367,12 @@
   }
  ],
  "cyber": [
+  {
+   "title": "佐賀空港発の全日空便、システム障害で遅れ | 事件・事故 | 佐賀県のニュース",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qTVdTbXNOX2RFREplR042T1RxZTlES3o5QjA4aFFuWHBNaW10NERub0JjNE5NTVoteFp5QlJXRHVuc1hlTWMtSkp5X2FvMWV1R3E4QUFR?oc=5",
+   "source": "佐賀新聞",
+   "at": "2026-12-12T09:34+09:00"
+  },
   {
    "title": "エバラス・コンストラクション・グループ、システム障害受け401(k)プランに取引制限期間を設定",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fYXRta1cweS1oTTFQY1V3c2xIT0JqVDdBLXhSRFp6OFYtcTBFOHBTd0xMYjFzODlpNTMwUVFaN2xzZzJGQ0NhOGx3cGZ6LU9JQ3dNbmVub1Itc0xnVUFkUVRBTndCb1lRVEl4OWxJOA?oc=5",
@@ -392,6 +404,12 @@
    "at": "2026-12-11T22:08+09:00"
   },
   {
+   "title": "JR四国、顧客情報漏えいなし 10月に不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UU1d1eEVTckt5WUM5UktxcnV4SUhNOTM1N2hzZUV3V0xJUUFMdFdNNmowaWJCbExJQmN4Nzhfb0llRTBxQWVfVmc0OG9tSFl3dTZwaFl3?oc=5",
+   "source": "徳島新聞デジタル",
+   "at": "2026-12-12T10:01+09:00"
+  },
+  {
    "title": "米政府、サイバー防御強化へ　攻撃で給与・給付に支障",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbXpOemlxZEZoV1BEU19sRS1mXzVnQm00dWJvUGVzWEF5Vjk0dm55X181NVkxakRzSUxMNXhnVkxzUm9wT1g3Q0xuR1BUR1F6Z3Fadk1KMWFaOFZQeUhxcGJTUEZuSnJjZkQyTWFjYnhCdkhEQTVseGpzbmFDZVpTNGRTZVBSV2Jr0gGcAUFVX3lxTFA1SF9JNlJ1b1NuUGNEUWxmMllOSjBrSk9oSUFWdG8tNmZOdHVoRDFuenQwNjd2eHlwN0p1VWZUZC1zT1g0YTA5SkhvcVlhYVFXOWtJdF95OEZyU1BpUVNXVGhmODV3eHJZS2EtVU9oeUdYb1BPZFdLN3BMWnM2RnNldGxKTGFxdWFhNmxHOF9QUXBCXzBJT1dQM1R6QQ?oc=5",
    "source": "Chosunbiz",
@@ -404,16 +422,16 @@
    "at": "2026-12-12T09:27+09:00"
   },
   {
-   "title": "BGF Retail、CU顧客センターで個人情報流出 不正アクセスで497件",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNGNnai1XdmNmbE5mYmN0bXljcHdpaTV5QVN6Sk1fOXBBdTl1NkdHekNWamtJWWxYMVN1NEc3cVNUWXFJN1E3VmJNM2dvLUlIQlpjSHg1ek8xcWRraFE2U2VJeEZfalhzTWNqbEVlY29iMlVhTFBMZmRfeDRiT2ZDQlFiOU9Na1pVRDMtdWZSbGZ0UlN1bjFpbWNJNndSTjJCZUhZZ216U3cyQ2NEdDNEWkh3dmRFQWJuQ3VFWHEzbw?oc=5",
-   "source": "디지털투데이",
-   "at": "2026-12-12T09:01+09:00"
-  },
-  {
    "title": "《サイバー攻撃》米マサチューセッツ工科大学の専門家が警鐘！ 「3秒の音声」で家族になりすます、最新AI詐欺の恐怖と7つの防衛策",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83TXFFQ1l3Z2ZWZk5OOUtTaDRURm9QYUxwM1hEeC1tN2pPRXQ3bFM4RElBaVN6S0VubVFWRF8yUllwVWhta1B1dUs5TXNJZFk?oc=5",
    "source": "週刊女性PRIME",
    "at": "2026-12-12T09:00+09:00"
+  },
+  {
+   "title": "（2026年12月11日追記）JFAクラウドファンディングをご利用の皆様へ（外部サービス「KARTE」への不正アクセスに関するご報告）｜JFA｜公益財団法人日本サッカー協会",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFByVG1mU3V2VVdhMnRTSzRpRktINmdpbEhyTmE2WmVFbFlWWmgzZ2swRklrT0pUNnJ1LWtKUU5MVDliUlFQOTV2NA?oc=5",
+   "source": "JFA",
+   "at": "2026-12-12T08:44+09:00"
   },
   {
    "title": "AI登場で『日本語の壁』完全に消えた…日本企業はサイバー攻撃に狙われやすい？　サントリーは早期出荷再開めど「同業アサヒの被害見て対応策を準備か」セキュリティ専門家が解説",
@@ -422,39 +440,34 @@
    "at": "2026-12-12T08:10+09:00"
   },
   {
-   "title": "米コダック、マイクロフィルム生産再開＝サイバー攻撃対策で需要期待",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vWjhueWk0eWMzX083UmhjT0Q1YlA4YW9tSnk3N3ZNZUJNNzFrRXdYTlVBYTlrMV9EaXI3djNOZmRteWVGWGJ6SDh2Qmp1aDJQYkYyaFlUOUJnczZ4di1wRXVPTG50anRycUJB0gFrQVVfeXFMTW9aOG55aTR5YzNfTzdSaGNPRDViUDhhb21KeTc3dk1lQk03MWtFd1hOVUFhOWsxX0Rpcjd2M05mZG15ZUZYYnpIOHZCanVoMlBiRjJoWVQ5QmdzNnh2LXBFdU9MbnRqdHJxQkE?oc=5",
-   "source": "Infoseek",
+   "title": "米コダック、マイクロフィルム生産再開 サイバー攻撃対策で需要期待",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nWEQ3Z1FTelBTTFBYdzA3dFBGd1pRS0ZhNFk1U09TYVVoQUpKcXFRblMydS1UWVBOTDVRRWhzR2JFV2J2YUJJU3A3VHV1VkxJREQ3TzFXVDVVN3FPOXp4VFBVbw?oc=5",
+   "source": "時事ドットコム",
    "at": "2026-12-12T07:36+09:00"
+  },
+  {
+   "title": "サイバー攻撃で非常事態宣言",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KakVuamUzN0hmZDhjQ1FnWnRYc1Back9KNkQ3UmlCc1kzYnF3M29BM1dfbWdwVy1QcDNXem1PeVVGSEk2NmdxcVh6bEtLalJLdV84MEtJYlh6WW9ONEtFaVVtaXpBMEtOSDVpbEdBNTd6NUNhWDNEc9IBhAFBVV95cUxNNjh3aHUwakZ5OXRhaU4wMkVkZ0t2VXFxS21uaGhsYTljRGlyWTZGenZ2S0h2SXVQRXROT3RPRGFQejk4SEdxT1hDVG1yZ2lITWZ0Q1A4Zm9uVzdnQ3pXbFJqYms0bkE3UC1fMWlZbHViMnB4TWQ5ZkRWWDZwZlpKdWhldVU?oc=5",
+   "source": "大分合同新聞",
+   "at": "2026-12-12T07:14+09:00"
   },
   {
    "title": "徳島県の看護職員向け研修で約1,500件の個人情報漏洩の恐れ manaableへのサイバー攻撃で180事業に影響、徳島県看護協会は利用を一時停止|セキュリティニュースのセキュリティ対策Lab",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFdvdTVOTlBzZ3VQZEFEVkRXbjJuQnkyMFFnMC1aZjIwSTB5cnRQYXpNQUtZbWdtQTJfTlZQWmhEdDVSSHl3ZDRVaXhfVkltT2RxUmMteHUybzBjRVhoYmZJS2lIaks2Sjgyb2hYdFdvaUY4VG1JeUtxOWJBY1VhcjI1YWIzdS1seHpjN0FYUUQzQkpoMFNuZU5MRG9iaWlFd0RWaHRhY3VLR1ZGbFZ0OXRhbzF6QQ?oc=5",
    "source": "合同会社ロケットボーイズ",
    "at": "2026-12-12T07:00+09:00"
-  },
-  {
-   "title": "不正アクセスでイベント参加・応募の7万人分情報流出 本社利用のサービス",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HUjMwdjlTMW83UHdUbTktUDdQdDM4VkkzOUhQd1VDcWFkcUhzS3puMzdYbF93dUtvRDh0Sm1xSFFXakZXOThHZGhKbmxjR09xYjVLaDkzSS1QZw?oc=5",
-   "source": "中国新聞デジタル",
-   "at": "2026-12-12T07:00+09:00"
-  },
-  {
-   "title": "サイバー攻撃で非常事態宣言 米メリーランド州、２５州で確認",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16cWhjT3djNHpkRGlZZExPeTNrYm5scHYyNzZmbjF5dzdDTG1mT0t1SWFFYVhsYlpENHdxZFA4WTRhQ1lxV3o5R1lOMGsyalFp?oc=5",
-   "source": "日本海新聞",
-   "at": "2026-12-12T06:50+09:00"
-  },
-  {
-   "title": "サイバー攻撃で非常事態宣言",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jeTVBMUxVa2N0RUNSYk9oWkt5T051QUR4NjNIQzVVRmRmSmtEbmhtd0NhQk1zNUNTa2stZnJxTWVNTzBBdlc5Q2ViZEUzSkx4UnV3NGN6dGh6QQ?oc=5",
-   "source": "中国新聞デジタル",
-   "at": "2026-12-12T06:50+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "ウクライナ首都で爆弾テロ 軍幹部殺害 ロシア軍、南部でもバス攻撃 25人死亡",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xb29TNXBmcTVtWjNITk10NHZRemdpMVYyRnpzNFZYdFBUM2RjT3JUelZrY2FsekFkZVNXakE4VDJkRGM2bEZNOVotcDdDdXFOZWh6dzk0ZkJ6TFM1Q2hhQVhvcGJzT3JhMzBsY3hwVDVscUtYN1E?oc=5",
+   "source": "産経ニュース",
+   "at": "2026-12-12T10:01+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "トランプ氏、年末年始の2度の停戦でプーチン氏と合意 ゼレンスキー氏「支持する」",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KOHlkVzRGU0xhUkpTTHA3Vm9uRUloZWtZSkIzeHRkMmRRVk93T0N6WUhkM2hwS3ZhZkRMR081RXN3ZkhxTVdKM3ZZTmoxcUEwems0?oc=5",
@@ -488,13 +501,6 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPel9XX2VOQk9RVTg2bnNVSU9UalR0TVZpcWxIVVl2c2hNMkh1T0pnWGlfWUlLZnpiRS1YcHl4YnNaR3Nack0tWU5jUG4xVy1VaWFUdGlfSmVKbUJzRnNidWFtME1fTmZqQ3FSdmxNZ0RJTkY3bUZiTno5MUhlMHM?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-12T08:30+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "ロシアのプーチン大統領、トランプ米大統領（いずれもロイター＝共同）",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVhKVkhtWmZlNzFKdUQ1RVhFeDJYTDBvR2N0dENDWHB2ZlM5dEdTY2JLVjM1bktjT2ZhRzlWck9MM2ZHcW5uTEdUTGhHTnZDczVHUE04N2VfMTlRemY2OGplSUlSbFl3ZTNVTVg5Q0YtRmdyZVU1QnhFSjFwaWtJVzR5bE4ta3FGZVRQYUl5c3lXX0MtenJlZ1JtdGtLQzJmZlE?oc=5",
-   "source": "産経ニュース",
-   "at": "2026-12-12T08:22+09:00",
    "topic": "ロシア"
   },
   {
