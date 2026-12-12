@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:15+09:00",
+ "updated": "2026-12-12T12:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-12T12:22:00+09:00",
+   "place": "山口県北部",
+   "mag": "3.3",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-12T04:44:00+09:00",
    "place": "熊本県熊本地方",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-11T12:41:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "mag": "2.3",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -96,8 +96,8 @@
    "items": [
     {
      "title": "米原子力空母ジョージ・ワシントンが横須賀に帰港 イラン海上封鎖など任務",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YdmU5R01LMGNWbTItR3ZDYnItNFk4MHdZWkg4UDNWNW0waTJMQXg4ZERUdzJxckNOR1hjc0hZSXFaVHZiWTlqM3VQS0J5ZXQtMWhYeTZVdUJnbUpPMm8tX0t6bVhZU1hGMDVGbzE2UHM5cDNBM3hfY0Fn?oc=5",
-     "source": "テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwZlVXa3pLeXd5Uy1heWFWSVZWWmdhdnZ2NDE2cFRIVjhGb2VoWkhwRXhxUWEwME9qTG56RHhidEFxRDNQbDQyaUYwWUxISk56T3MxX3FB?oc=5",
+     "source": "KSBニュース",
      "at": "2026-12-12T12:09+09:00"
     },
     {
@@ -125,10 +125,10 @@
      "at": "2026-12-12T00:09+09:00"
     },
     {
-     "title": "原油急落、ブレント5%安―ネタニヤフ氏退陣と米下院のイラン戦争停止決議で",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wTjV3WlJoSk1seGQzbTdDN0tOd0ZxMURtUFU1S1d4YjN2ZEVWRjdjdUVOWjRoLVZndkNXR2NwVVg1bUtqb1RWcF84YWxfdmV3Q2R4LWtGU3haZVU4djRJcUZ1MNIBaEFVX3lxTE1TMWlCLWVRbmR4ZmxoSFlMWDNUNy1jXzdRUWZCajVxVTU0N0UxbmhjTUEyOXZYeThIZGJmUzdkbk9KQ2hGd0lHeUU5QmlqRk1SZmZ6WE9jWGtRR0Z0VjhrcThHZE0zTjBq?oc=5",
-     "source": "財経新聞",
-     "at": "2026-12-11T23:32+09:00"
+     "title": "米政府閉鎖なら海外駐留軍撤収も　トランプ氏、イラン戦費巡り民主党けん制",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sSGpPVFdTZzVWMllsMG0xa1FZNEw1ekhBbUZRRjBLT2w1WE5US1FXbzNFT1NSU1lxVXpmazBUam8yeVhVMjBMam1UQkdjT2tvYnp0NUpheURHNERWZkotQVRJNEUwNTVBMzVWb2ItN3R6bzhmc2RValZrLWbSAXxBVV95cUxPbEhqT1RXU2c1VjJZbDBtMWtRWTRMNXpIQW1GUUYwS09sNVhOVEtRV28zRU9TUlNZcVV6ZmswVGpvMnlYVTIwTGptVEJHY09rb2J6dDVKYXlERzREVmZKLUFUSTRFMDU1QTM1Vm9iLTd0em84ZnNkVWpWay1m?oc=5",
+     "source": "Infoseek",
+     "at": "2026-12-11T19:15+09:00"
     }
    ]
   },
@@ -162,9 +162,9 @@
     },
     {
      "title": "米空軍の開発基盤に中国企業のコード　日本の多重下請けにも死角",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03SGw3UmFDcHJHOFltWTZOWllVZlA1OHpEVUQ2N1FHRWlxV1RCWFNHaDgzVm5JVW9jVzhPY2ZiV09fREVLU2EwYXB3UGxkS2NGM3N6WFhOVEg3N3cwUUHSAV5BVV95cUxNN0hsN1JhQ3ByRzhZbVk2TlpZVWZQNTh6RFVENjdRR0VpcVdUQlhTR2g4M1ZuSVVvY1c4T2NmYldPX0RFS1NhMGFwd1BsZEtjRjNzelhYTlRINzd3MFFB?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5SWRjS09janJEZmhZTm5lSjVGZ2dlcVVFc0FfWTNHUy1Vakp4Smk3Rks3aW1BeTU5LXlKM3YyWFZBS3p1bXd2YWJXTUthb3hSZ3lWQkpIeWLSAV5BVV95cUxNN0hsN1JhQ3ByRzhZbVk2TlpZVWZQNTh6RFVENjdRR0VpcVdUQlhTR2g4M1ZuSVVvY1c4T2NmYldPX0RFS1NhMGFwd1BsZEtjRjNzelhYTlRINzd3MFFB?oc=5",
      "source": "大紀元 エポックタイムズ",
-     "at": "2026-12-11T20:12+09:00"
+     "at": "2026-12-11T19:48+09:00"
     },
     {
      "title": "北海道へのミサイル配備に反発＝「専守防衛を逸脱」―中国",
@@ -197,6 +197,12 @@
      "at": "2026-12-12T08:46+09:00"
     },
     {
+     "title": "北朝鮮製ミサイル使用か ロシア軍、ウクライナに",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qUlI3bV9iTHl1UmFJclBXMG5ObDVsbmlIR01YSE1WbFNFNWxlZWR3SDFucG91OHR1UVZ2bnkzWk9QdUtSVXNRdHZWMWduVkpiWkZkMjI3cmZvYk5kUzI2dFFTMHhPaGl1Mk5BQXFjMGNlWEVs?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-12T07:59+09:00"
+    },
+    {
      "title": "【独自】北朝鮮スパイ組織トップ知らぬカン・グムシル氏",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVnRWU0FkOHIzdzVIVE1HcVliVVZ5RHc4clFLM1ZmbHZWX2NySlFlRnRHQl8zWVhpM21YZnZZWVRINXJ4Z01oMzBDYnloT21wTjBDdWlaUXI0SlRPbWN4d0VTU0JqWVJ1RTkyQjlVbnBlU2NBc1ZnNXc5T2IyenQ5QmE3d1hpX2x0MTdZT0VR?oc=5",
      "source": "조선일보",
@@ -207,12 +213,6 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQmc5U3h0R1MtYnhZX3lEcEJVdFpXT1hycHYzX2dURGY3V2pRUTVDLTl1WjVCZ1pMQ3VQbE0yRXd2T2M0SzBpajZwMXZWV19tOVMtV1BSczR5S2VpM2JRbkJVZnBxUDNiR0JaTHBJb0hybG55SmI4eU5FamlkTXp1LTdzbDNxeUZK?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-11T16:35+09:00"
-    },
-    {
-     "title": "北朝鮮「非核化はわれわれの敵」…キム・ヨジョンに続き外務省も韓米NCGに反発",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Ud19IMUNLLUVraWFEV3ZhazhfVWZHdGs5eDdiWUh2cDZSNG9FcTZiSW40Qzc0YVZXX0NRTXh1TUZTVnVnY1JrN096Z1NhdTRQWG9J?oc=5",
-     "source": "매일경제",
-     "at": "2026-12-11T15:22+09:00"
     }
    ]
   },
@@ -220,6 +220,12 @@
    "key": "russia",
    "label": "ロシア",
    "items": [
+    {
+     "title": "米ロ首脳が電話協議、ロシア人記者解放へ 年末年始にウクライナ停戦",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TSFBDdFpvU2dKNFVFTzJKNW1GQk85ZDV4NnI5NkE0RXQ3RUphZUM0dkRMS1RmTGRoWjUwQzNZSTVXQjlPZDEtVFpiaGpSeTV6cEEzWXNDVWhVQWR4OVdzSU1fQk5BOUdXQ2lRRQ?oc=5",
+     "source": "日本経済新聞",
+     "at": "2026-12-12T12:13+09:00"
+    },
     {
      "title": "トランプ大統領「ロシアが年末年始の停戦で合意」プーチン大統領と協議 一方、ウクライナ南部ではバス2台に攻撃 26人死亡",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xWG0tWGFuR0pxSUFGSUVhUDl0RE5zV0RVZU01R2FrNDZ1NW84akdFYTVzTG1kbERRRFpWcWZjRVppNDV3NURGTmRtcTlVeUlvUmRtaHhUTTB3N1RSeEprZFEyakczM3MxN2Z5TUttSGZTZjl2?oc=5",
@@ -249,12 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFS0t0cnc2dzV2QmxtdnFZSE1HS3FfMlNJajB2WVFKbndfU2FybjE1bUQ1VE5xLUtJblpfLVJaUGM4UWtlS1ZSZUlEZnR4eTBUaUV3SWxieWk?oc=5",
      "source": "NCC長崎文化放送",
      "at": "2026-12-12T11:00+09:00"
-    },
-    {
-     "title": "【速報】ウクライナ侵攻 ロシアが年末年始の停戦で合意 トランプ大統領が発表 12月31日から開始 プーチン大統領との協議で",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tMUJ4N1g4ZDNBVnRxb3IteFpFSzlVbFdKLWRZTDUzRmNsRzVPclUyTnRJNklCcXFySGIxYkJjSGpncVo3RDZHODItMEg2UllfcDRGTXdBLTVyaElr?oc=5",
-     "source": "TBS NEWS DIG",
-     "at": "2026-12-12T10:57+09:00"
     }
    ]
   },
@@ -303,9 +303,9 @@
  ],
  "nankai": [
   {
-   "title": "南海トラフ地震で浜岡原発４号機に異常が出たとの想定 中部電力が原発防災訓練 静岡・御前崎市",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VNzk5akVmUFRyRDNfbkZ2TWItUld0U1Y4T1FVLS1INWo3Tk8wQzhJUmk0TGVvVGRSNTJuRU9HWlRZTFhDODhaUjlTZ2I3UWRuNFdlQnlQVGltc1BUMjFjRUpR?oc=5",
-   "source": "LOOK 静岡朝日テレビ",
+   "title": "南海トラフ地震で浜岡原発４号機に異常が出たとの想定 中部電力が原発防災訓練 静岡・御前崎市（静岡朝日テレビ）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMNFExYVcyZFBPUHhiR3ktVHZ0NU1ESHJ1Q09VZ1g3Z1g2QnZpYk9XLUUxUGpfelRTYlJuZ3NYQU1hQXI2T1FQUE5zMUw3dWNzOTgxTUpKbmsxOVJINVBwRzQ0TThpN3E5LVR5YkxRRTQ2dHFUYVc3cmVYVjhha1E?oc=5",
+   "source": "Yahoo!ニュース",
    "at": "2026-12-12T12:03+09:00"
   },
   {
@@ -341,12 +341,6 @@
  ],
  "outage": [],
  "japan": [
-  {
-   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OVHAzQXVHTDBOVkVSWUpHcXJQQUpTSENIS2FQNmc5MjU4d0F6b0VoZC1ZNjFSZW1GaVJCSmlyUS05RE1LU2lpRFVVbUcxdl91TlVJRVY4YWJ5Z2lKa0xrWS1RTQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-12T06:15+09:00"
-  },
   {
    "title": "北朝鮮 弾道ミサイル2発発射 いずれも日本のEEZ外に落下か 被害確認されず 防衛省",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjUV80VDBFVlJCOU53eUlCLTNKR1UxSXlCTlRJVUVKX1ZxeEs3SVRXclEya1RCeFRoeFM5aU93UmJkZWJia3hsZll4bWxYZW5fejFQbGFkbnFKd28?oc=5",
@@ -404,6 +398,12 @@
    "at": "2026-12-12T05:10+09:00"
   },
   {
+   "title": "不正アクセス 「アララ」提供のメール配信サービス 八戸市でアドレス1219件が漏えい 南部町でも確認 青森県（ＡＴＶ青森テレビ）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XdmtyVThyQi1GOGpaVG1lUUlJY242ZTV6NE9Wd3ZfNVBGbHlOanJyZlJoWk50UDRjdnhhek9TdjNSMzIzR1luVTFHak51THE4b1pEbjNYUUxpNW1SSVhSSlg4YXQ2a21fdl8zY3JtenN4WVlvaFNycmEtY0otdHM?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-12T12:23+09:00"
+  },
+  {
    "title": "【会員の個人情報】佐渡汽船に不正アクセス、氏名やメールアドレスが漏えいのおそれ",
    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBSMzhmN212cEVnb1ZIU0M4NXZhdXFtb3ZrLUF2aVN5cHJmUDVxZThCQ25jTExmU05kN19CcTc4dGNLcmhO?oc=5",
    "source": "にいがた経済新聞",
@@ -444,21 +444,22 @@
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UU1d1eEVTckt5WUM5UktxcnV4SUhNOTM1N2hzZUV3V0xJUUFMdFdNNmowaWJCbExJQmN4Nzhfb0llRTBxQWVfVmc0OG9tSFl3dTZwaFl3?oc=5",
    "source": "徳島新聞デジタル",
    "at": "2026-12-12T10:01+09:00"
-  },
-  {
-   "title": "米政府、サイバー防御強化へ　攻撃で給与・給付に支障",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbXpOemlxZEZoV1BEU19sRS1mXzVnQm00dWJvUGVzWEF5Vjk0dm55X181NVkxakRzSUxMNXhnVkxzUm9wT1g3Q0xuR1BUR1F6Z3Fadk1KMWFaOFZQeUhxcGJTUEZuSnJjZkQyTWFjYnhCdkhEQTVseGpzbmFDZVpTNGRTZVBSV2Jr0gGcAUFVX3lxTFA1SF9JNlJ1b1NuUGNEUWxmMllOSjBrSk9oSUFWdG8tNmZOdHVoRDFuenQwNjd2eHlwN0p1VWZUZC1zT1g0YTA5SkhvcVlhYVFXOWtJdF95OEZyU1BpUVNXVGhmODV3eHJZS2EtVU9oeUdYb1BPZFdLN3BMWnM2RnNldGxKTGFxdWFhNmxHOF9QUXBCXzBJT1dQM1R6QQ?oc=5",
-   "source": "Chosunbiz",
-   "at": "2026-12-12T09:36+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
   {
+   "title": "米ロ首脳が電話協議、ロシア人記者解放へ 年末年始にウクライナ停戦",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TSFBDdFpvU2dKNFVFTzJKNW1GQk85ZDV4NnI5NkE0RXQ3RUphZUM0dkRMS1RmTGRoWjUwQzNZSTVXQjlPZDEtVFpiaGpSeTV6cEEzWXNDVWhVQWR4OVdzSU1fQk5BOUdXQ2lRRQ?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-12T12:13+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "米原子力空母ジョージ・ワシントンが横須賀に帰港 イラン海上封鎖など任務",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YdmU5R01LMGNWbTItR3ZDYnItNFk4MHdZWkg4UDNWNW0waTJMQXg4ZERUdzJxckNOR1hjc0hZSXFaVHZiWTlqM3VQS0J5ZXQtMWhYeTZVdUJnbUpPMm8tX0t6bVhZU1hGMDVGbzE2UHM5cDNBM3hfY0Fn?oc=5",
-   "source": "テレ朝NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwZlVXa3pLeXd5Uy1heWFWSVZWWmdhdnZ2NDE2cFRIVjhGb2VoWkhwRXhxUWEwME9qTG56RHhidEFxRDNQbDQyaUYwWUxISk56T3MxX3FB?oc=5",
+   "source": "KSBニュース",
    "at": "2026-12-12T12:09+09:00",
    "topic": "イラン・アメリカ"
   },
@@ -505,13 +506,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "【速報】ウクライナ侵攻 ロシアが年末年始の停戦で合意 トランプ大統領が発表 12月31日から開始 プーチン大統領との協議で",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tMUJ4N1g4ZDNBVnRxb3IteFpFSzlVbFdKLWRZTDUzRmNsRzVPclUyTnRJNklCcXFySGIxYkJjSGpncVo3RDZHODItMEg2UllfcDRGTXdBLTVyaElr?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-12T10:57+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "【Infographie】中国の空軍 2026年 (時事通信)",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObGtWVkl2cE9ldHE4S0twRmJLaUxCTlJKM3F0VUhCYnVhekgyNFo3b2EzT3JfRFctUURZOTBKZU4teUpfcXJfby14MzVTd0ZROHlpeEItWDhFLU5HNXJEWXZPRWNwOExEN3J5aEVQanFtNTZrVGVvZUVDSkFzby12MEhtYzd3VDVyYklyQ0l3?oc=5",
    "source": "Yahoo!ニュース",
@@ -537,6 +531,13 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UMEVaRG00UlcxbDNZWnFJQ1RpcWR1aVJvMnF2bW5iY1Z1VnpQaFVtZUhBa2t2U1ZreVRzTTgybmFYcGFaZExDcXByVzlDdFdtYjdBTm5QM0dYUTZXS0U1c0ktV202dw?oc=5",
    "source": "동아일보",
    "at": "2026-12-12T08:46+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "北朝鮮製ミサイル使用か ロシア軍、ウクライナに",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qUlI3bV9iTHl1UmFJclBXMG5ObDVsbmlIR01YSE1WbFNFNWxlZWR3SDFucG91OHR1UVZ2bnkzWk9QdUtSVXNRdHZWMWduVkpiWkZkMjI3cmZvYk5kUzI2dFFTMHhPaGl1Mk5BQXFjMGNlWEVs?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-12T07:59+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -587,13 +588,6 @@
    "source": "財経新聞",
    "at": "2026-12-12T00:09+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "原油急落、ブレント5%安―ネタニヤフ氏退陣と米下院のイラン戦争停止決議で",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wTjV3WlJoSk1seGQzbTdDN0tOd0ZxMURtUFU1S1d4YjN2ZEVWRjdjdUVOWjRoLVZndkNXR2NwVVg1bUtqb1RWcF84YWxfdmV3Q2R4LWtGU3haZVU4djRJcUZ1MNIBaEFVX3lxTE1TMWlCLWVRbmR4ZmxoSFlMWDNUNy1jXzdRUWZCajVxVTU0N0UxbmhjTUEyOXZYeThIZGJmUzdkbk9KQ2hGd0lHeUU5QmlqRk1SZmZ6WE9jWGtRR0Z0VjhrcThHZE0zTjBq?oc=5",
-   "source": "財経新聞",
-   "at": "2026-12-11T23:32+09:00",
-   "topic": "イラン・アメリカ"
   }
  ],
  "status": {
@@ -606,7 +600,7 @@
   "japan": {
    "level": "yellow",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か）"
+    "弾道ミサイルの報道（北朝鮮 弾道ミサイル2発発射 いずれも日本のEEZ外に落下か）"
    ]
   },
   "world": {
