@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:15+09:00",
+ "updated": "2026-12-12T17:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -162,9 +162,9 @@
     },
     {
      "title": "米空軍の開発基盤に中国企業のコード　日本の多重下請けにも死角",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03SGw3UmFDcHJHOFltWTZOWllVZlA1OHpEVUQ2N1FHRWlxV1RCWFNHaDgzVm5JVW9jVzhPY2ZiV09fREVLU2EwYXB3UGxkS2NGM3N6WFhOVEg3N3cwUUHSAV5BVV95cUxNN0hsN1JhQ3ByRzhZbVk2TlpZVWZQNTh6RFVENjdRR0VpcVdUQlhTR2g4M1ZuSVVvY1c4T2NmYldPX0RFS1NhMGFwd1BsZEtjRjNzelhYTlRINzd3MFFB?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5SWRjS09janJEZmhZTm5lSjVGZ2dlcVVFc0FfWTNHUy1Vakp4Smk3Rks3aW1BeTU5LXlKM3YyWFZBS3p1bXd2YWJXTUthb3hSZ3lWQkpIeWLSAV5BVV95cUxNN0hsN1JhQ3ByRzhZbVk2TlpZVWZQNTh6RFVENjdRR0VpcVdUQlhTR2g4M1ZuSVVvY1c4T2NmYldPX0RFS1NhMGFwd1BsZEtjRjNzelhYTlRINzd3MFFB?oc=5",
      "source": "大紀元 エポックタイムズ",
-     "at": "2026-12-11T20:12+09:00"
+     "at": "2026-12-11T19:48+09:00"
     },
     {
      "title": "北海道へのミサイル配備に反発＝「専守防衛を逸脱」―中国",
@@ -246,7 +246,7 @@
     },
     {
      "title": "ロシアとウクライナが年末年始の一時停戦で合意 トランプ大統領が発表 ウクライナではロシア軍によるバス攻撃相次ぐ41人死傷",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96dzZYekNDcEZOWTJzN3RnOFpOU0s5NFlUWTM4cl9PTkU1Ni1xTFYyYkZHZE9PR04tWGdJY2pYM2pQbXBqNjc5aktGTTRrbk9DTW5JX0Exd2ZBdWpMR1hB?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05YzdWdkU3TjdxSzQtZ3BrWlFiY2hIbVo3NFdHR2lLSUpBczRWenAzVFhhdWJaeDcteVNZMmJOY1dzZk52YmRKQ0tGSUFRSWJkbndnM1p0TXA0UlRjWkdqd2xSOUY?oc=5",
      "source": "千葉テレビ放送株式会社",
      "at": "2026-12-12T12:31+09:00"
     },
@@ -368,6 +368,12 @@
  ],
  "cyber": [
   {
+   "title": "ANA、システム不具合で予約など一部停止 サイバー攻撃の有無調査",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TS0JuTVlTT2tpWDNBRGZXZGpnVF9SRnE1aF84b3pjY3E1LWwwM1hNZll5eVVVNXdNY2FPcDdpLVlBaTQ0bF9yaVpSZUZZQ3pJMFFQZ0RxaWlfUFNYZ2l1R2hSbGN3RzZzVUVUTg?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-12T17:28+09:00"
+  },
+  {
    "title": "香川県立中央病院のシステム障害復旧 通常どおりの診療可能に",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yOU4tNk54c1JvalRvVEFtc2ZBUkJjQ3BmTHZkLThGZDB6cXBLTUVjVmpNRTNadG9WYnBSdWtuQlJFRE1QdTQ2NWxGcktKSkRJcklxVG42R3VMY2VrVnB3?oc=5",
    "source": "NHKニュース",
@@ -378,6 +384,12 @@
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3OFluLTNVVHoyeFJsUTNqdHlOaEdhZUk3d2V3azE4SFJsVG5neFB2T2NLNC1nblJFSGRodGNlTDVnVktPZjEzWjcyeUEzVEdOdHdiSg?oc=5",
    "source": "ktv.jp",
    "at": "2026-12-12T15:43+09:00"
+  },
+  {
+   "title": "MS、更新プログラムのインストールに失敗する不具合を調査中。KB5143899、KB5143579、KB5135566で発生",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mcmtmTVYyNE51WElJeGFQUlktSFF3NE1acWxxOE1VTm41dVZrb2FQRlFpYWRZSjBwMXh4MExZVl94QWJDSW9adVg1VlY2czM1TWFoYXVmU2FYblJQZHdyZW05ckk?oc=5",
+   "source": "ニッチなPCゲーマーの環境構築Z",
+   "at": "2026-12-12T12:32+09:00"
   },
   {
    "title": "【中継】「私の便は欠航です」 混乱続く新千歳空港 長蛇の列、途切れることなく… システム不具合 北海道 ｜ ニュース",
@@ -416,12 +428,6 @@
    "at": "2026-12-12T09:20+09:00"
   },
   {
-   "title": "Amazonでシステム障害か「エラーで購入できない」",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MdUt3WnVOUXNsTzZac3dWa2pTczVLTEEzQ1FDdkVaOGwyOW5QTWZCLW1mcnBDeTJhTkZUbndOUUprYllNNjNTVmdoYTFYcUJpdElqRUlRajV3U0VDQnItUUpRN2VqSzF3U0xXOGRab24?oc=5",
-   "source": "newsdigest.jp",
-   "at": "2026-12-12T08:22+09:00"
-  },
-  {
    "title": "ディズニー顧客情報流出か",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jcVlQRHkyaTJGU3JJdHdSbzFCVDJDdW9wWW1fR0dUSEZ2LXJEMndpSDBWaWc2aVJwdTdrcHd6b2lPaXkxOW8zTElPbVlDaUFiZ1N5TS1DdGRkaVYyYkE?oc=5",
    "source": "下野新聞社",
@@ -431,6 +437,12 @@
    "title": "ディズニー顧客情報流出か 外部委託先に不正アクセス（共同通信）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zODNfVFNnUXpYOFo0bGl1QlVNZ0duNUhNZGE0eVBqOEpwWlJTMG5oSHc2N0g2bHpGZHR3X3NSY08wLU96bTF4UVgzRGVPVWktQmlFbk5RUDNSQm9IdUlldERiRlhHalk2U2xsVUZOVV9VNUJkXzJRcnBmbmlEckk?oc=5",
    "source": "Yahoo!ニュース",
+   "at": "2026-12-12T16:50+09:00"
+  },
+  {
+   "title": "米政府サーバー81台がAIでハッキング被害、13時間足らずで",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN0hSeGtFZ0dGUVgtX0MydnhLeFhSUmJaSU5iTFpYSk1XemNuQ3ExaWxqQ2xadG42Zm1XbVBmTDFQR18xdHFGMmM3NnVkQXhtTHFkRGxIVTNmSXZhYTR1WVI4YkNJSm9ZdHQ5a3FYS2wtM2R1OFltcjZqLWphQVVJempqYlh5R2llelZKdjRB?oc=5",
+   "source": "Pasquale Pillitteri",
    "at": "2026-12-12T16:50+09:00"
   },
   {
@@ -444,18 +456,6 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JWk1pbEw4NjN5QTdzdjJzVXpUM1Fxb0ozSmJ2WnMtT05VMWsyZ25tRVRicjhKckxYMTUwb1RpSFRnYkt0SjJnX1dBbDVObndYSEt3dlVnMFBJb0tXSlNxYWhrRlVrVjBYeXZ1Y014R0RuanA5VlNBTFF2QV9Fam8?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-12T15:29+09:00"
-  },
-  {
-   "title": "【速報】楽天証券への不正アクセス 資産情報漏えいの顧客に対し見舞金2000円（テレビ朝日系（ANN））",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jRjVxSjlycmkyeFozdmJWaW9IamZrV3c3QWJ5dklZd2NKOXdKUUJPSlV0b25sMktzQXlpTFJfSG1zOEY3SDltSWd2YmpXYkxDblpldUJuTmNaY0dtRTlCOVZKaUhmZUFRSDhPVFMxbjhsUHFSQ1RFVTB6dF83c00?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-12T15:15+09:00"
-  },
-  {
-   "title": "ビル・ゲイツ氏「サイバー攻撃が毎週起きる」―AI高度化で2027年に激化と警告",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83eUJaakJIMVlQZ3MwelBaZUlkNFZveUk2dXp0czU4a2ZlcmVJWmt5MGpHb1B1b1UyZGdfTGFaaDBmU04xdXJoTGN5U3JUZFRuSmt5STNXeTIxeDNHS1QyTm4wa9IBaEFVX3lxTFA5TEtSNXp0dlVWTUpXZUNSYUs0Zl9YZGlNQVVoVEMxeUxRcG4yUU5hdnNRTjFkblpHck9uUlZMbzlDSkhCc0ZQc1pMdlcyazhsUE5QdDRqVkxxbjdKSUZaWVNlNXN2S1dH?oc=5",
-   "source": "財経新聞",
-   "at": "2026-12-12T14:57+09:00"
   }
  ],
  "tokyo": [],
@@ -491,7 +491,7 @@
   },
   {
    "title": "ロシアとウクライナが年末年始の一時停戦で合意 トランプ大統領が発表 ウクライナではロシア軍によるバス攻撃相次ぐ41人死傷",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96dzZYekNDcEZOWTJzN3RnOFpOU0s5NFlUWTM4cl9PTkU1Ni1xTFYyYkZHZE9PR04tWGdJY2pYM2pQbXBqNjc5aktGTTRrbk9DTW5JX0Exd2ZBdWpMR1hB?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05YzdWdkU3TjdxSzQtZ3BrWlFiY2hIbVo3NFdHR2lLSUpBczRWenAzVFhhdWJaeDcteVNZMmJOY1dzZk52YmRKQ0tGSUFRSWJkbndnM1p0TXA0UlRjWkdqd2xSOUY?oc=5",
    "source": "千葉テレビ放送株式会社",
    "at": "2026-12-12T12:31+09:00",
    "topic": "ロシア"
