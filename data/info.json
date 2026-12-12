@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:00+09:00",
+ "updated": "2026-12-13T02:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-13T01:57:00+09:00",
+   "place": "北海道東方沖",
+   "mag": "4.2",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-13T01:29:00+09:00",
    "place": "茨城県沖",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-11T16:52:00+09:00",
-   "place": "網走地方",
-   "mag": "2.7",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -95,16 +95,16 @@
    "label": "イラン・アメリカ",
    "items": [
     {
-     "title": "イラン革命防衛隊；「ホルモズ海峡で違反タンカー2隻が爆発、米無人機を捕獲」",
-     "link": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxOcFdGVWpVU1NSMmMwbG9yZHFhSnpjcTdVWE1JaHl1QnRiRWhId2xnRVZ6MmJHSDJjWlp1S29rc2p0enlNejZKUXpmalVoSGhjYUYzU0k4aXlnLWswZEE3SWtSVVN6SVVnY2JidXdOeVdUdURhOHgyM0RNNmF5VUZlaVlzM3ZIWVJiVGVtYlBiR3hTVXQyaUV0UWRxYUxsQ3dtb2t1MGFJMWZqdC1fdXNjd2xRZGRhWUZYdWpRNlhVYV92SVZtZXBkdVRocHRlRnBQWmdVS05zc2txcWpIemR3QWRaSlV4Unk2MHNJbF9rRUIyeXc2WF9YV3NySFJnQzVKWVVaNTRYSktkam9ocFpmQnRYTmtYVVhEOUFlNjAwLU44THlDeTNKQUFtRHZJMjBWY2I5b2JQQmRVV0lIU2lKSjBxbHBWSXZvOXluTXJJblVsVFBPNjJlRzZrTTkzckFyZlJiYVcxcXBPQXRoS25WSnBGb3NEUW0yV0djbVdrTzVIcjFiSF8xZUNWelo2STM0Qkp6STVBRjh4b0xMT3RsWGJXb2tfd1lUZGJfMjhnM19BY3QwZnFZX2JTQ1dMaC11Z3BNUXNtbHVXdHVCVVNlcTlsVlBhYXo3?oc=5",
-     "source": "Pars Today",
-     "at": "2026-12-12T19:26+09:00"
-    },
-    {
      "title": "米原子力空母ジョージ・ワシントンが横須賀に帰港 イラン海上封鎖など任務（テレビ朝日系（ANN））",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3THhLOTlfMFpqSkFWVzlFWld4dW4wd1dPWTc2aUhtakRHQnFsLV9YSDB4VXVHU0tyNW95Uk9XMjdiUGFhY19yWnRBOEZ2cjNtRjVsNW1Sc2FEOS1uT2k5S0NqYXRobkFMMER4ZUZ0ckVYWWU4MEw5bjluSUVlbzA?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-12T12:09+09:00"
+    },
+    {
+     "title": "米、６日連続でイラン攻撃 覚書違反主張、協議は継続",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jRktkMW5ONWtsTk11Rnpza3l4elphbGdnd3kwVDI0emZUYzRQQmJoeXlpMjV1c0lYNFViUzRfTXZuVTFndmtYUk0yN3dEUkNlc005WTRGbXJrWDFGeTItNlR4amxDZ181bUhud1Ewb3JJdw?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-12T08:19+09:00"
     },
     {
      "title": "イラン革命防衛隊 米政権の医薬品提供の申し出を「侮辱だ」として拒否",
@@ -354,6 +354,12 @@
    "at": "2026-12-12T14:05+09:00"
   },
   {
+   "title": "【速報】北朝鮮から発射された弾道ミサイルの可能性があるもの すでに落下か 防衛省",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XODFYZlBzd1VGT0loM01SanNhUC1tWER0Z211cXQzZGRpZE9xSGs5Z3c0d2w4cHZLbFAydm8weWppVThNdzY4RU9ycllXZ1hfUFlDY01yR2hyYU0?oc=5",
+   "source": "ABEMA",
+   "at": "2026-12-12T10:09+09:00"
+  },
+  {
    "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OVHAzQXVHTDBOVkVSWUpHcXJQQUpTSENIS2FQNmc5MjU4d0F6b0VoZC1ZNjFSZW1GaVJCSmlyUS05RE1LU2lpRFVVbUcxdl91TlVJRVY4YWJ5Z2lKa0xrWS1RTQ?oc=5",
    "source": "山陽新聞",
@@ -366,6 +372,12 @@
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3OFluLTNVVHoyeFJsUTNqdHlOaEdhZUk3d2V3azE4SFJsVG5neFB2T2NLNC1nblJFSGRodGNlTDVnVktPZjEzWjcyeUEzVEdOdHdiSg?oc=5",
    "source": "ktv.jp",
    "at": "2026-12-13T00:52+09:00"
+  },
+  {
+   "title": "【画像】ANAがシステム不具合で会員サービス停止 オンライン予約や変更などできず",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IczZXMlZzbmRBMGwtYkRQbm1jN25aWkJiQ0lJSmhVQTR3RER5ZE1hb254ckhaZ0RFN1FuSjI1RmdBYWtwNTkyM3dIVlRId1pBTUxRNUxhc05ZYS1qWWpBam1GY196Q0xNX1Z5Z291ZUtCNzFkTzFKbDJVOEs?oc=5",
+   "source": "ライブドアニュース",
+   "at": "2026-12-12T23:35+09:00"
   },
   {
    "title": "豪コモンウェルス銀行、土曜夜の障害からアプリとNetBankを復旧 サイバー攻撃を否定",
@@ -398,12 +410,6 @@
    "at": "2026-12-12T19:29+09:00"
   },
   {
-   "title": "ANAがシステム不具合で会員サービス停止 オンライン予約や変更などできず (2026年12月12日掲載)",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5La0ctWDBXdU5FZGNnOE5OOERXd3pXUFNGYktfZ1Z4SGlPZUpjUkJ3al85blZlc3k3VHQ1Ym9Ld0NKdXpSSlpqRVpxVzM1d2VuQnk2S1dQMTF1OGphdGc?oc=5",
-   "source": "ライブドアニュース",
-   "at": "2026-12-12T19:15+09:00"
-  },
-  {
    "title": "ANA、システム不具合で予約など一部停止 サイバー攻撃の有無調査",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TS0JuTVlTT2tpWDNBRGZXZGpnVF9SRnE1aF84b3pjY3E1LWwwM1hNZll5eVVVNXdNY2FPcDdpLVlBaTQ0bF9yaVpSZUZZQ3pJMFFQZ0RxaWlfUFNYZ2l1R2hSbGN3RzZzVUVUTg?oc=5",
    "source": "日本経済新聞",
@@ -428,12 +434,6 @@
    "at": "2026-12-12T15:47+09:00"
   },
   {
-   "title": "MS、更新プログラムのインストールに失敗する不具合を調査中。KB5143899、KB5143579、KB5135566で発生",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mcmtmTVYyNE51WElJeGFQUlktSFF3NE1acWxxOE1VTm41dVZrb2FQRlFpYWRZSjBwMXh4MExZVl94QWJDSW9adVg1VlY2czM1TWFoYXVmU2FYblJQZHdyZW05ckk?oc=5",
-   "source": "ニッチなPCゲーマーの環境構築Z",
-   "at": "2026-12-12T12:32+09:00"
-  },
-  {
    "title": "楽天証券、委託先「KARTE」への不正アクセスで顧客情報が最大約156.8万件漏えい",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sNERGVGM2MUNTTnRiV2ZJMFVZakFPLVZPUDZzcjRWQVQ1aF83dmt4Z19jZ2ItVHlvUVVSX1owR3h6eDFsZW1YUUFjTXpTMWJlalhv?oc=5",
    "source": "東京報道新聞",
@@ -450,6 +450,12 @@
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WWW9IM3VxeWVFMzZpekNsMWVRWTd4alNqaUNxa3Y0QWtDTVNMQjVzdHFETExyX1pPRFBJalZOQVhIa1hCS1NSM0ltVWJZTXBheHpZSXdrQXhiaW9JZFE?oc=5",
    "source": "下野新聞社",
    "at": "2026-12-13T00:34+09:00"
+  },
+  {
+   "title": "英原子力機関にサイバー攻撃 核融合炉に「影響なし」と報道（共同通信）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50XzZBZkllb3Y3SFBGTVRTdTRxWmNIRzRBaXJmdkpfSm9Kc2J1UUdCWnZjRDVKY1N3WkV1ZTI5eVdJNzJfb0ZYdldlbW83MUZsai1Jd2FlaTc0Tlc1QUdsLUdDUU01ZmFqOTFkdGdjOWg4MlZLOWFhS052LUJ2Rms?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-13T00:21+09:00"
   }
  ],
  "tokyo": [],
@@ -519,13 +525,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "イラン革命防衛隊；「ホルモズ海峡で違反タンカー2隻が爆発、米無人機を捕獲」",
-   "link": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxOcFdGVWpVU1NSMmMwbG9yZHFhSnpjcTdVWE1JaHl1QnRiRWhId2xnRVZ6MmJHSDJjWlp1S29rc2p0enlNejZKUXpmalVoSGhjYUYzU0k4aXlnLWswZEE3SWtSVVN6SVVnY2JidXdOeVdUdURhOHgyM0RNNmF5VUZlaVlzM3ZIWVJiVGVtYlBiR3hTVXQyaUV0UWRxYUxsQ3dtb2t1MGFJMWZqdC1fdXNjd2xRZGRhWUZYdWpRNlhVYV92SVZtZXBkdVRocHRlRnBQWmdVS05zc2txcWpIemR3QWRaSlV4Unk2MHNJbF9rRUIyeXc2WF9YV3NySFJnQzVKWVVaNTRYSktkam9ocFpmQnRYTmtYVVhEOUFlNjAwLU44THlDeTNKQUFtRHZJMjBWY2I5b2JQQmRVV0lIU2lKSjBxbHBWSXZvOXluTXJJblVsVFBPNjJlRzZrTTkzckFyZlJiYVcxcXBPQXRoS25WSnBGb3NEUW0yV0djbVdrTzVIcjFiSF8xZUNWelo2STM0Qkp6STVBRjh4b0xMT3RsWGJXb2tfd1lUZGJfMjhnM19BY3QwZnFZX2JTQ1dMaC11Z3BNUXNtbHVXdHVCVVNlcTlsVlBhYXo3?oc=5",
-   "source": "Pars Today",
-   "at": "2026-12-12T19:26+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
    "title": "バスに対する攻撃で20人が死亡 南東部ザポリージャ､ロシアが攻撃（AP通信）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TelZURzZIeDZoenQ3VGZTLU0xNi12NUhNVDZ1TWJiaU9lcldCTWl6aUpLclFkUHpyWUlFRHNBRmtYWldDVXM2dC1XdWh3b1BHUFAyODl4V0NLLVQzZkN4cFFFa1BGa3ZOeUNxOGMzcXQwcXEtcF9ERlYwRWs3RjA?oc=5",
    "source": "Yahoo!ニュース",
@@ -575,6 +574,13 @@
    "topic": "中国・台湾"
   },
   {
+   "title": "米、６日連続でイラン攻撃 覚書違反主張、協議は継続",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jRktkMW5ONWtsTk11Rnpza3l4elphbGdnd3kwVDI0emZUYzRQQmJoeXlpMjV1c0lYNFViUzRfTXZuVTFndmtYUk0yN3dEUkNlc005WTRGbXJrWDFGeTItNlR4amxDZ181bUhud1Ewb3JJdw?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-12T08:19+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
    "title": "ドイツがレーダー配備検討 英紙報道、東欧2カ国に ロシアの弾道ミサイルへの防衛体制",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oQVp2WmFHQlAxcXZiT0NQdEFuUXZHS3NQdUkzYlhhS0YtSEZXZGowQVItdExpaHV5X3dYa2ZPVHBSbzNFNlhuWmN5V1VBeFJnRUViWkZ6X2sxU2U2YjlSakszMXlhMHp5aEVSVkRyazlHZF9TSEE?oc=5",
    "source": "産経ニュース",
@@ -612,7 +618,7 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「封鎖」2件",
+    "イラン・アメリカ：「攻撃」「封鎖」3件",
     "中国・台湾：「ミサイル」1件",
     "北朝鮮：「攻撃」「ミサイル」6件",
     "ロシア：「攻撃」4件",
