@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:30+09:00",
+ "updated": "2026-12-13T01:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-13T01:29:00+09:00",
+   "place": "茨城県沖",
+   "mag": "3.3",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-13T00:13:00+09:00",
    "place": "熊本県天草・芦北地方",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-11T16:40:00+09:00",
-   "place": "宮城県沖",
-   "mag": "4.3",
-   "maxi": "2",
-   "maxiRank": 2,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -107,28 +107,28 @@
      "at": "2026-12-12T18:58+09:00"
     },
     {
+     "title": "米中央軍、攻撃停止を進言か 対イラン「効果は限定的」",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4akxSVzI3TGdJNURZbVBnMkZLeWJNQUhOLUktckE2Sm5CSncwbnp0U1l3dHJGNU15ZTZLTndBVXFqYkhkTExTdVBMTHhsMXFyQXJFOHprLTdPaTBaQzk2VjNvb1hjTnZkSVRnbjl1RQ?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-12T17:10+09:00"
+    },
+    {
+     "title": "米、６日連続でイラン攻撃 覚書違反主張、協議は継続",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00YV9FNS1kUlNHN2pVMVVjc3c4X2tYVlpoSkFrM2pzZ18xR1JvYTNydjRQLVdlbWZGNHdMZVY4b0NBRmlwZUpSVE1CNFhmeHlzWjdnWEhWUXpaOVRnOXRvMkJjTTlweGxBU2U3OFF3X3EwZzg?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-12T12:53+09:00"
+    },
+    {
      "title": "米原子力空母ジョージ・ワシントンが横須賀に帰港 イラン海上封鎖など任務（テレビ朝日系（ANN））",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3THhLOTlfMFpqSkFWVzlFWld4dW4wd1dPWTc2aUhtakRHQnFsLV9YSDB4VXVHU0tyNW95Uk9XMjdiUGFhY19yWnRBOEZ2cjNtRjVsNW1Sc2FEOS1uT2k5S0NqYXRobkFMMER4ZUZ0ckVYWWU4MEw5bjluSUVlbzA?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-12T12:09+09:00"
     },
     {
-     "title": "米、６日連続でイラン攻撃 覚書違反主張、協議は継続",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jRktkMW5ONWtsTk11Rnpza3l4elphbGdnd3kwVDI0emZUYzRQQmJoeXlpMjV1c0lYNFViUzRfTXZuVTFndmtYUk0yN3dEUkNlc005WTRGbXJrWDFGeTItNlR4amxDZ181bUhud1Ewb3JJdw?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-12T08:19+09:00"
-    },
-    {
      "title": "イラン革命防衛隊 米政権の医薬品提供の申し出を「侮辱だ」として拒否",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FN0NYMTNfa1NlcEstYUh5TWhGRWJncVd0dnBBNjUyZnFiRldISEdXWTNJWDJocTNDZUJnS0dRaVEzLTRmVjJyMEdtdGVXMUtNd2F1b1lOVQ?oc=5",
      "source": "TBS NEWS DIG",
      "at": "2026-12-12T07:42+09:00"
-    },
-    {
-     "title": "イラン革命防衛隊報道官、南部ゲシュム島上空での米軍MQM-170無人機の捕獲と米中央軍を揶揄",
-     "link": "https://news.google.com/rss/articles/CBMipwRBVV95cUxORTZ5c0FUazNiUzJGcEJjdDBXelRoR2hSLU5YZnpRNVZRSENSUlpLeDd4MnNKZGNSbVJ1M3NwMGdJNUtWUkhZdzBwQ3lsbUxEcmtKdGEwTGdCa0IyQU9IakVLcGo3YnJPenMwNmVMclZYd0lYWmRCYzkzRXRRRnpRQ09LZW1hOWhITGpmWnpFMGpWeFBRM0V3VGF4RE5uR2FMUzZWWnptdFUyQ2pSVWw5dUdWVTYtVXlHTkpReGRyMGNDOERMejl0VXFUUkJGMXNsUm1EZURfWTFvczEySTNXYkNicTYwNWZXVUtGSXdjZGRsbFdaM3hEZnI4TE5ISUJPQVFkZEhQVnBPQXZodHhZRERMZW5FdGhpdDNtUVMzVnkwQUdmdlFyY1NHM2hqUHllU0lVQ0hYOFdEdVdXTUlqa2pkckV6RGdkSU93SzgxV2diNXpRblNVMEZ4aDRwN0JkR3RLbTlfUkRvUGlvVnBDTlFMMDFmM0Q5YzVnSDd6QksyazhuTXpOcXdnWVJnbVhZRHBpd3NibkFFaXZPUFVTLUdaamFQS3cwWGF2bThSajVvMEk5cUJyY0Vnc3ZVbHNDXzNaMWhEOFFkNkR6TElIZXJVR1h2ZDdBX2ZEQV9oU2NnMWZrWXVLWVNVdVAtUTlKVS03dnZzN3Rpc3RlalEyV181ajFXdlFzXzJHWEJ4LWh4cVozQUJOcnpSSTNNM3FhNExNaVRRTQ?oc=5",
-     "source": "Pars Today",
-     "at": "2026-12-12T05:44+09:00"
     }
    ]
   },
@@ -185,10 +185,10 @@
      "at": "2026-12-13T01:02+09:00"
     },
     {
-     "title": "北朝鮮、北海道へのミサイル配備に反発 「重要標的に指定」と警告",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TbDdqNlNzNUw3N0M2Q0RHQkJLOXA2emJvbUdEVzIzRTJ1UW5CRFludW12S21MRnhpM2ZMX0FWSlZwUVd6bTdOV0ppZlBmQXp2VkFqeF9tSWFaNFhaX19weGw4eng1U2JzQ2EzQQ?oc=5",
-     "source": "日本経済新聞",
-     "at": "2026-12-12T23:59+09:00"
+     "title": "北朝鮮「日本を重要標的」 長射程ミサイル配備に反発",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QZkJ3czc5VWpieUxlMDBqZFNWbzRSWTRvdG1ZR0VKb19oVzQtZ091LURQSU1rYk4tVVNvZlFmV1dxblhfQmxXOFFFZw?oc=5",
+     "source": "47NEWS",
+     "at": "2026-12-12T23:46+09:00"
     },
     {
      "title": "北朝鮮、日本のミサイル配備に反発＝「重要標的に指定」",
@@ -293,10 +293,10 @@
      "at": "2026-12-11T04:20+09:00"
     },
     {
-     "title": "ロシア外務省：ルーマニアは2024年の大統領選挙の無効化を正当化するため、「ロシアによるハイブリッド攻撃」に関する非難を人為的に誇張した",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU25BaHVfeFdLRzlaT0MxVnU5Z3dZU01XSGxEc3dxa1lDYWlSd1IySTNVOXZpZENLUl9fZWd1eDlMVUUwXzl5REZrNG1MOEZ5eHptem5aY3JRSEtjSmlRQnEtRHdXMEhybHlnbE9VaEh4bUlmcU5FU2dvbTJuc1IybURLMVdQd001ZnJfMFZTRVFsQ1hoT3lWMi1UdG9zSkxMOUlqRl9XcnI0WHFHMUlEdkVabmxYU0tVOVkxRTd3?oc=5",
-     "source": "Informat.ro",
-     "at": "2026-12-10T15:05+09:00"
+     "title": "バルト3国の防衛強化を急げ ロシアの敗北が招く核エスカレーションを防ぐために",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pZUdHSmVXNTE2WHQyQlJyWEg5MTZzTk45ZGEwaWpQX2p3eVBpT2ppb2JTRFQ0WFRfQW9IX2NHX3hTUWNEMmJjMFhzRDZVTnFFcGU2RldjN3lwOVFlOUxwWTFPVGNYek92Z3MtUWYtUGpqalpVWmc?oc=5",
+     "source": "Meta-Defense",
+     "at": "2026-12-11T01:54+09:00"
     }
    ]
   }
@@ -358,6 +358,12 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XODFYZlBzd1VGT0loM01SanNhUC1tWER0Z211cXQzZGRpZE9xSGs5Z3c0d2w4cHZLbFAydm8weWppVThNdzY4RU9ycllXZ1hfUFlDY01yR2hyYU0?oc=5",
    "source": "ABEMA",
    "at": "2026-12-12T10:09+09:00"
+  },
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OVHAzQXVHTDBOVkVSWUpHcXJQQUpTSENIS2FQNmc5MjU4d0F6b0VoZC1ZNjFSZW1GaVJCSmlyUS05RE1LU2lpRFVVbUcxdl91TlVJRVY4YWJ5Z2lKa0xrWS1RTQ?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-12T06:15+09:00"
   }
  ],
  "cyber": [
@@ -463,10 +469,10 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "北朝鮮、北海道へのミサイル配備に反発 「重要標的に指定」と警告",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TbDdqNlNzNUw3N0M2Q0RHQkJLOXA2emJvbUdEVzIzRTJ1UW5CRFludW12S21MRnhpM2ZMX0FWSlZwUVd6bTdOV0ppZlBmQXp2VkFqeF9tSWFaNFhaX19weGw4eng1U2JzQ2EzQQ?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-12T23:59+09:00",
+   "title": "北朝鮮「日本を重要標的」 長射程ミサイル配備に反発",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QZkJ3czc5VWpieUxlMDBqZFNWbzRSWTRvdG1ZR0VKb19oVzQtZ091LURQSU1rYk4tVVNvZlFmV1dxblhfQmxXOFFFZw?oc=5",
+   "source": "47NEWS",
+   "at": "2026-12-12T23:46+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -561,6 +567,20 @@
    "topic": "ロシア"
   },
   {
+   "title": "米中央軍、攻撃停止を進言か 対イラン「効果は限定的」",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4akxSVzI3TGdJNURZbVBnMkZLeWJNQUhOLUktckE2Sm5CSncwbnp0U1l3dHJGNU15ZTZLTndBVXFqYkhkTExTdVBMTHhsMXFyQXJFOHprLTdPaTBaQzk2VjNvb1hjTnZkSVRnbjl1RQ?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-12T17:10+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "米、６日連続でイラン攻撃 覚書違反主張、協議は継続",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00YV9FNS1kUlNHN2pVMVVjc3c4X2tYVlpoSkFrM2pzZ18xR1JvYTNydjRQLVdlbWZGNHdMZVY4b0NBRmlwZUpSVE1CNFhmeHlzWjdnWEhWUXpaOVRnOXRvMkJjTTlweGxBU2U3OFF3X3EwZzg?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-12T12:53+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
    "title": "米原子力空母ジョージ・ワシントンが横須賀に帰港 イラン海上封鎖など任務（テレビ朝日系（ANN））",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3THhLOTlfMFpqSkFWVzlFWld4dW4wd1dPWTc2aUhtakRHQnFsLV9YSDB4VXVHU0tyNW95Uk9XMjdiUGFhY19yWnRBOEZ2cjNtRjVsNW1Sc2FEOS1uT2k5S0NqYXRobkFMMER4ZUZ0ckVYWWU4MEw5bjluSUVlbzA?oc=5",
    "source": "Yahoo!ニュース",
@@ -580,20 +600,6 @@
    "source": "IDNFinancials",
    "at": "2026-12-12T09:00+09:00",
    "topic": "中国・台湾"
-  },
-  {
-   "title": "米、６日連続でイラン攻撃 覚書違反主張、協議は継続",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jRktkMW5ONWtsTk11Rnpza3l4elphbGdnd3kwVDI0emZUYzRQQmJoeXlpMjV1c0lYNFViUzRfTXZuVTFndmtYUk0yN3dEUkNlc005WTRGbXJrWDFGeTItNlR4amxDZ181bUhud1Ewb3JJdw?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-12T08:19+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "ドイツがレーダー配備検討 英紙報道、東欧2カ国に ロシアの弾道ミサイルへの防衛体制",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oQVp2WmFHQlAxcXZiT0NQdEFuUXZHS3NQdUkzYlhhS0YtSEZXZGowQVItdExpaHV5X3dYa2ZPVHBSbzNFNlhuWmN5V1VBeFJnRUViWkZ6X2sxU2U2YjlSakszMXlhMHp5aEVSVkRyazlHZF9TSEE?oc=5",
-   "source": "産経ニュース",
-   "at": "2026-12-12T08:17+09:00",
-   "topic": "欧州・NATO"
   }
  ],
  "status": {
@@ -612,7 +618,7 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「封鎖」2件",
+    "イラン・アメリカ：「攻撃」「封鎖」3件",
     "中国・台湾：「ミサイル」1件",
     "北朝鮮：「攻撃」「ミサイル」6件",
     "ロシア：「攻撃」4件",
@@ -620,10 +626,10 @@
    ],
    "items": [
     {
-     "title": "米原子力空母ジョージ・ワシントンが横須賀に帰港 イラン海上封鎖など任務（テレビ朝日系（ANN））",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3THhLOTlfMFpqSkFWVzlFWld4dW4wd1dPWTc2aUhtakRHQnFsLV9YSDB4VXVHU0tyNW95Uk9XMjdiUGFhY19yWnRBOEZ2cjNtRjVsNW1Sc2FEOS1uT2k5S0NqYXRobkFMMER4ZUZ0ckVYWWU4MEw5bjluSUVlbzA?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-12T12:09+09:00"
+     "title": "米中央軍、攻撃停止を進言か 対イラン「効果は限定的」",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4akxSVzI3TGdJNURZbVBnMkZLeWJNQUhOLUktckE2Sm5CSncwbnp0U1l3dHJGNU15ZTZLTndBVXFqYkhkTExTdVBMTHhsMXFyQXJFOHprLTdPaTBaQzk2VjNvb1hjTnZkSVRnbjl1RQ?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-12T17:10+09:00"
     },
     {
      "title": "日本は北海道の島に長距離ミサイルを配置、 中国の反応はこうだ",
