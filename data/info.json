@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:00+09:00",
+ "updated": "2026-12-13T07:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-13T07:09:00+09:00",
+   "place": "岩手県内陸北部",
+   "mag": "3.2",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-13T01:57:00+09:00",
    "place": "北海道東方沖",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-11T21:58:00+09:00",
-   "place": "浦河沖",
-   "mag": "5.0",
-   "maxi": "4",
-   "maxiRank": 4,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -94,6 +94,12 @@
    "key": "iran",
    "label": "イラン・アメリカ",
    "items": [
+    {
+     "title": "米封鎖でイラン原油対中輸出停止か 燃料不足と反政府デモ拡大、中東危機深刻化",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBza1psV0ltblRzX0Jqd0twcC1vNVIycXdVY050N3lRNHFBM29LU0lUT0dvUkhoNFVNY3JFZXN6Q28zeTBHVEZjeHZRMUJ3aEVTdTZpMjhlV0VEblZMcW0zcUhTWHgwNEQ3Q01WTA?oc=5",
+     "source": "Excite エキサイト",
+     "at": "2026-12-13T07:00+09:00"
+    },
     {
      "title": "イラン革命防衛隊報道官、南部ゲシュム島上空での米軍MQM-170無人機の捕獲と米中央軍を揶揄",
      "link": "https://news.google.com/rss/articles/CBMipwRBVV95cUxORTZ5c0FUazNiUzJGcEJjdDBXelRoR2hSLU5YZnpRNVZRSENSUlpLeDd4MnNKZGNSbVJ1M3NwMGdJNUtWUkhZdzBwQ3lsbUxEcmtKdGEwTGdCa0IyQU9IakVLcGo3YnJPenMwNmVMclZYd0lYWmRCYzkzRXRRRnpRQ09LZW1hOWhITGpmWnpFMGpWeFBRM0V3VGF4RE5uR2FMUzZWWnptdFUyQ2pSVWw5dUdWVTYtVXlHTkpReGRyMGNDOERMejl0VXFUUkJGMXNsUm1EZURfWTFvczEySTNXYkNicTYwNWZXVUtGSXdjZGRsbFdaM3hEZnI4TE5ISUJPQVFkZEhQVnBPQXZodHhZRERMZW5FdGhpdDNtUVMzVnkwQUdmdlFyY1NHM2hqUHllU0lVQ0hYOFdEdVdXTUlqa2pkckV6RGdkSU93SzgxV2diNXpRblNVMEZ4aDRwN0JkR3RLbTlfUkRvUGlvVnBDTlFMMDFmM0Q5YzVnSDd6QksyazhuTXpOcXdnWVJnbVhZRHBpd3NibkFFaXZPUFVTLUdaamFQS3cwWGF2bThSajVvMEk5cUJyY0Vnc3ZVbHNDXzNaMWhEOFFkNkR6TElIZXJVR1h2ZDdBX2ZEQV9oU2NnMWZrWXVLWVNVdVAtUTlKVS03dnZzN3Rpc3RlalEyV181ajFXdlFzXzJHWEJ4LWh4cVozQUJOcnpSSTNNM3FhNExNaVRRTQ?oc=5",
@@ -107,28 +113,22 @@
      "at": "2026-12-12T18:58+09:00"
     },
     {
-     "title": "米、６日連続でイラン攻撃 覚書違反主張、協議は継続",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00YV9FNS1kUlNHN2pVMVVjc3c4X2tYVlpoSkFrM2pzZ18xR1JvYTNydjRQLVdlbWZGNHdMZVY4b0NBRmlwZUpSVE1CNFhmeHlzWjdnWEhWUXpaOVRnOXRvMkJjTTlweGxBU2U3OFF3X3EwZzg?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-12T12:53+09:00"
-    },
-    {
      "title": "米原子力空母ジョージ・ワシントンが横須賀に帰港 イラン海上封鎖など任務（テレビ朝日系（ANN））",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3THhLOTlfMFpqSkFWVzlFWld4dW4wd1dPWTc2aUhtakRHQnFsLV9YSDB4VXVHU0tyNW95Uk9XMjdiUGFhY19yWnRBOEZ2cjNtRjVsNW1Sc2FEOS1uT2k5S0NqYXRobkFMMER4ZUZ0ckVYWWU4MEw5bjluSUVlbzA?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-12T12:09+09:00"
     },
     {
+     "title": "米、６日連続でイラン攻撃 覚書違反主張、協議は継続",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jRktkMW5ONWtsTk11Rnpza3l4elphbGdnd3kwVDI0emZUYzRQQmJoeXlpMjV1c0lYNFViUzRfTXZuVTFndmtYUk0yN3dEUkNlc005WTRGbXJrWDFGeTItNlR4amxDZ181bUhud1Ewb3JJdw?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-12T08:19+09:00"
+    },
+    {
      "title": "イラン革命防衛隊 米政権の医薬品提供の申し出を「侮辱だ」として拒否",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FN0NYMTNfa1NlcEstYUh5TWhGRWJncVd0dnBBNjUyZnFiRldISEdXWTNJWDJocTNDZUJnS0dRaVEzLTRmVjJyMEdtdGVXMUtNd2F1b1lOVQ?oc=5",
      "source": "TBS NEWS DIG",
      "at": "2026-12-12T07:42+09:00"
-    },
-    {
-     "title": "対イラン戦闘 泥沼化を予見 米軍高官 攻撃直前に",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16LVZOeE4tczdleFVnZzFHYmhmbHZOWVc2MlNTNVBWbGxxSV94bkpjMjN6ci1kelN2S212ZDNNRTRfWUhwMHpMdjVOREZ5Y09mMUxIbEJoUjdLQ1E1cUE?oc=5",
-     "source": "沖縄タイムス社",
-     "at": "2026-12-12T03:57+09:00"
     }
    ]
   },
@@ -179,6 +179,18 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "北朝鮮高官 北海道の長射程ミサイル配備を批判「重要な標的に指定するしかない」と警告",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CR0JwWDYtRVQwZXoxSXQ5emFQcFpUQlNvWkNyeWtzdGhNTjNPNFMzOXRyRHF3YXJqMnZQaVBZOGozaEczcG9qLXFYalA1clFtYU1JeFNHZzBfVmpXTFc2YktQdHlKU2ItQ0MzcU9B?oc=5",
+     "source": "au Webポータル",
+     "at": "2026-12-13T07:08+09:00"
+    },
+    {
+     "title": "北朝鮮「日本重要標的に」 北海道への長射程ミサイル「25式高速滑空弾」配備で警告",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPMW5rZjEtTmRuMmtlM1ZNOGk5QUFiQnNkVHFpeEJsTk1pSUpkZXhLbXVBeVlaQTlYTE5KczJRcGpIVkdHQ3cwcVJjblNKdGhHeDhxMVRGM0tmR2V3Y1dSdVVZX1liSnNXWHhaLVc4Z21ZaWRPQnc?oc=5",
+     "source": "産経ニュース",
+     "at": "2026-12-13T06:59+09:00"
+    },
+    {
      "title": "北朝鮮、日本のミサイル拠点「標的」 北海道配備に反発（ロイター）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PakE5QVlLLWROSTdaV3VKZlJKeFo1Sk01bm9Da0JQbG1uVzlzdW9ZUlAyWjJWV2UxWG01LUFyVVBvRGVwVWg4MU9pSlItRjE4RHNRNTNzaEdrN0ViNXRlMHV6bWdod2Vtd2IzMVQtQWtVOG1ybmZBTzJGWEVKU3M?oc=5",
      "source": "Yahoo!ニュース",
@@ -191,12 +203,6 @@
      "at": "2026-12-13T06:52+09:00"
     },
     {
-     "title": "北朝鮮「日本を重要標的に指定するしかない」 富良野駐屯地への長射程ミサイルで警告",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRNld4bEdWcnNHUmtHWFF3T1E4TGpUWWd1UW5YSENlRGtZSHpva3RaTVdvamVhNnMtNGZXMzdnZ19iemlmSlBqbjZPWTBLZGVMNEI2X2NxTjZrNmxFUUZMSkc1akV5Y3VXb1Axd09WOXFZYkE5c0E?oc=5",
-     "source": "サンスポ",
-     "at": "2026-12-13T06:48+09:00"
-    },
-    {
      "title": "北朝鮮「日本を重要標的に」 長射程ミサイル配備で警告",
      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9wVUh6dUNiS08zcXpMeGp1MGM0N2lsTC14aE1DQ1VCZGJnUXRoNVk5SHYxWGg0c0FsekZ3?oc=5",
      "source": "Howl.Link",
@@ -207,12 +213,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Gd2lkamprX0JoTjJQVXRWMjFQajA1U3RrS29pb2ZuM2c0QV9mQmg2ZGNxMl9oeUpuSGhIZ1JxRXBZT0RiUW1yZDdmUGVfMUV3djN0ZkZ5TXVqRXlYdEpvZGEyc0RKTGlQclo4Yl9SMDZhZDdObXFMOEJENnloLTg?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-13T06:01+09:00"
-    },
-    {
-     "title": "なぜ北朝鮮は経済制裁を受けても生き延びられるのか、10年に及ぶ潜入調査でデンマーク人元シェフが見た抜け穴",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xUmRjRnpUSENyTnpKZEpabTd0Z2V6T0VsaXM1UWxZaGdaYXNvcmEyVUo3dnBxbUlNbG10cC1fLXFzTV93NlhSdkhlV3JhekdrTFRMamJ3?oc=5",
-     "source": "JBpress",
-     "at": "2026-12-13T06:00+09:00"
     }
    ]
   },
@@ -251,10 +251,10 @@
      "at": "2026-12-12T20:05+09:00"
     },
     {
-     "title": "バスに対する攻撃で20人が死亡 南東部ザポリージャ､ロシアが攻撃（AP通信）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TelZURzZIeDZoenQ3VGZTLU0xNi12NUhNVDZ1TWJiaU9lcldCTWl6aUpLclFkUHpyWUlFRHNBRmtYWldDVXM2dC1XdWh3b1BHUFAyODl4V0NLLVQzZkN4cFFFa1BGa3ZOeUNxOGMzcXQwcXEtcF9ERlYwRWs3RjA?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-12T19:21+09:00"
+     "title": "ロシア軍ドローン134機撃墜も9地点着弾でインフラ損壊、ウクライナ極寒の防空戦と終わらぬ猛威",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBSUhNVVBMV2U0a2huaHNXckJacDloVVNaVkNhZTNMdDFSYzFPVHlScHptRjM2NnY3SzU4MXN4REJkbzZRbTlhOUVzdC1acndKbS1oUzZLREtVWV9WYTNiXzBCbXdWQk1nd0xrSHhB0gFuQVVfeXFMUEFJSE1VUExXZTRraG5oc1dyQlpwOWhVU1pWQ2FlM0x0MVJjMU9UeVJwem1GMzY2djdLNTgxc3hEQmRvNlFtOWE5RXN0LVpyd0ptLWhTNktES1VZX1ZhM2JfMEJtd1ZCTWd3TGtIeEE?oc=5",
+     "source": "Infoseek",
+     "at": "2026-12-12T19:30+09:00"
     }
    ]
   },
@@ -416,6 +416,12 @@
    "at": "2026-12-12T15:47+09:00"
   },
   {
+   "title": "江東区、区立保育園27園で延べ9,797件の個人情報漏洩 ユニファが利用する「KARTE」へのサイバー攻撃で児童の生年月日も流出|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ2xJdlhfNFFMRHlzZVNRdnJsTkE0Z2FvS2ZTVUxmNGYwRWJiWGZ3T2FvdDEtX0lhODFCRDRiU1g4c1hyc0xIb2dJNmdYZmpBNVFqNThIZVV6Y2Z3V3FJV09YdHQwai1Za0ZHT1NkMGlNRnVUQXFueVZJbWZUVkJWbExrOHVzdXNmR2dnd2NacldTVWs2QUh1aW8wSXluOUZUQ3VyR1RWWQ?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-13T07:00+09:00"
+  },
+  {
    "title": "サイバー攻撃で非常事態　米東部州で宣言｜四国新聞WEB朝刊",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03RUNtRWFEdFotdFUxUzJMcy1zUk5WMTB6dDdKLU45cThPS3M4cEkwR1RqZEdCUEZOWHNqenVQemV4eXU2dk05X1djZENxSDBpZ0p4ZWV4SXd4U3VJdFlDM05oYUd4UlBlWlJsNUlGcjdLc3phbk1N0gF8QVVfeXFMTXFLMEJvVFVURGw0SlU4dTgwSEs5SmJZT3Q5MnlBUGxQUFpVXzN6RGgxQkdJd3A5Uy1mdk5uTldtV2QwSFpOU3laWHZLWXpETjZ2bW5VWXM3SUdaNy1Rc3l4TGRYaVV1UG4xT255NjFMWWpmbENmZkU2QnpTVw?oc=5",
    "source": "四国新聞",
@@ -432,17 +438,32 @@
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IRDhkaDlOT0pxUk9Dem4ybld6WWpjbUxvQVp2TW5WS29ySW1wbWFGRGxhRktOTEo4aldjQlZlSDVkc0NfaTNqcGVMSFRoR0xfdjFJ?oc=5",
    "source": "東京新聞",
    "at": "2026-12-13T05:00+09:00"
-  },
-  {
-   "title": "ＴＤＲ情報漏えい可能性 外部サービスに不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VX1ZPOUhKd05KN1BobXRldzVleU5tY3hwR2Z4UFNMZ2R5cWJQN3duMTZ1eDdNdTFfcVdjWi1kSnlTUXVaRVVrMzNrcmNpX0NVSmpTaDZjSHM?oc=5",
-   "source": "千葉日報オンライン",
-   "at": "2026-12-13T05:00+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "北朝鮮高官 北海道の長射程ミサイル配備を批判「重要な標的に指定するしかない」と警告",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CR0JwWDYtRVQwZXoxSXQ5emFQcFpUQlNvWkNyeWtzdGhNTjNPNFMzOXRyRHF3YXJqMnZQaVBZOGozaEczcG9qLXFYalA1clFtYU1JeFNHZzBfVmpXTFc2YktQdHlKU2ItQ0MzcU9B?oc=5",
+   "source": "au Webポータル",
+   "at": "2026-12-13T07:08+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "米封鎖でイラン原油対中輸出停止か 燃料不足と反政府デモ拡大、中東危機深刻化",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBza1psV0ltblRzX0Jqd0twcC1vNVIycXdVY050N3lRNHFBM29LU0lUT0dvUkhoNFVNY3JFZXN6Q28zeTBHVEZjeHZRMUJ3aEVTdTZpMjhlV0VEblZMcW0zcUhTWHgwNEQ3Q01WTA?oc=5",
+   "source": "Excite エキサイト",
+   "at": "2026-12-13T07:00+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "北朝鮮「日本重要標的に」 北海道への長射程ミサイル「25式高速滑空弾」配備で警告",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPMW5rZjEtTmRuMmtlM1ZNOGk5QUFiQnNkVHFpeEJsTk1pSUpkZXhLbXVBeVlaQTlYTE5KczJRcGpIVkdHQ3cwcVJjblNKdGhHeDhxMVRGM0tmR2V3Y1dSdVVZX1liSnNXWHhaLVc4Z21ZaWRPQnc?oc=5",
+   "source": "産経ニュース",
+   "at": "2026-12-13T06:59+09:00",
+   "topic": "北朝鮮"
+  },
   {
    "title": "北朝鮮、日本のミサイル拠点「標的」 北海道配備に反発（ロイター）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PakE5QVlLLWROSTdaV3VKZlJKeFo1Sk01bm9Da0JQbG1uVzlzdW9ZUlAyWjJWV2UxWG01LUFyVVBvRGVwVWg4MU9pSlItRjE4RHNRNTNzaEdrN0ViNXRlMHV6bWdod2Vtd2IzMVQtQWtVOG1ybmZBTzJGWEVKU3M?oc=5",
@@ -472,13 +493,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "北朝鮮「日本を重要標的に指定するしかない」 富良野駐屯地への長射程ミサイルで警告",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRNld4bEdWcnNHUmtHWFF3T1E4TGpUWWd1UW5YSENlRGtZSHpva3RaTVdvamVhNnMtNGZXMzdnZ19iemlmSlBqbjZPWTBLZGVMNEI2X2NxTjZrNmxFUUZMSkc1akV5Y3VXb1Axd09WOXFZYkE5c0E?oc=5",
-   "source": "サンスポ",
-   "at": "2026-12-13T06:48+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "北朝鮮「日本を重要標的に」 長射程ミサイル配備で警告",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9wVUh6dUNiS08zcXpMeGp1MGM0N2lsTC14aE1DQ1VCZGJnUXRoNVk5SHYxWGg0c0FsekZ3?oc=5",
    "source": "Howl.Link",
@@ -490,13 +504,6 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Gd2lkamprX0JoTjJQVXRWMjFQajA1U3RrS29pb2ZuM2c0QV9mQmg2ZGNxMl9oeUpuSGhIZ1JxRXBZT0RiUW1yZDdmUGVfMUV3djN0ZkZ5TXVqRXlYdEpvZGEyc0RKTGlQclo4Yl9SMDZhZDdObXFMOEJENnloLTg?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-13T06:01+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "なぜ北朝鮮は経済制裁を受けても生き延びられるのか、10年に及ぶ潜入調査でデンマーク人元シェフが見た抜け穴",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xUmRjRnpUSENyTnpKZEpabTd0Z2V6T0VsaXM1UWxZaGdaYXNvcmEyVUo3dnBxbUlNbG10cC1fLXFzTV93NlhSdkhlV3JhekdrTFRMamJ3?oc=5",
-   "source": "JBpress",
-   "at": "2026-12-13T06:00+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -535,10 +542,10 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "バスに対する攻撃で20人が死亡 南東部ザポリージャ､ロシアが攻撃（AP通信）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TelZURzZIeDZoenQ3VGZTLU0xNi12NUhNVDZ1TWJiaU9lcldCTWl6aUpLclFkUHpyWUlFRHNBRmtYWldDVXM2dC1XdWh3b1BHUFAyODl4V0NLLVQzZkN4cFFFa1BGa3ZOeUNxOGMzcXQwcXEtcF9ERlYwRWs3RjA?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-12T19:21+09:00",
+   "title": "ロシア軍ドローン134機撃墜も9地点着弾でインフラ損壊、ウクライナ極寒の防空戦と終わらぬ猛威",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBSUhNVVBMV2U0a2huaHNXckJacDloVVNaVkNhZTNMdDFSYzFPVHlScHptRjM2NnY3SzU4MXN4REJkbzZRbTlhOUVzdC1acndKbS1oUzZLREtVWV9WYTNiXzBCbXdWQk1nd0xrSHhB0gFuQVVfeXFMUEFJSE1VUExXZTRraG5oc1dyQlpwOWhVU1pWQ2FlM0x0MVJjMU9UeVJwem1GMzY2djdLNTgxc3hEQmRvNlFtOWE5RXN0LVpyd0ptLWhTNktES1VZX1ZhM2JfMEJtd1ZCTWd3TGtIeEE?oc=5",
+   "source": "Infoseek",
+   "at": "2026-12-12T19:30+09:00",
    "topic": "ロシア"
   },
   {
@@ -546,13 +553,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wdktpLTB0LVhIRV8yRVFfYXVnb1ZTbzdjNGxpZmxHeW8tS2pKaHgyRXcwWU82S3RLNUFMRU1KVzJVZXJTOXp5REtUQS0wOUJBb3c?oc=5",
    "source": "山陽新聞",
    "at": "2026-12-12T18:58+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "米、６日連続でイラン攻撃 覚書違反主張、協議は継続",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00YV9FNS1kUlNHN2pVMVVjc3c4X2tYVlpoSkFrM2pzZ18xR1JvYTNydjRQLVdlbWZGNHdMZVY4b0NBRmlwZUpSVE1CNFhmeHlzWjdnWEhWUXpaOVRnOXRvMkJjTTlweGxBU2U3OFF3X3EwZzg?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-12T12:53+09:00",
    "topic": "イラン・アメリカ"
   },
   {
@@ -577,11 +577,11 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "ドイツがレーダー配備検討 英紙報道、東欧2カ国に ロシアの弾道ミサイルへの防衛体制",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oQVp2WmFHQlAxcXZiT0NQdEFuUXZHS3NQdUkzYlhhS0YtSEZXZGowQVItdExpaHV5X3dYa2ZPVHBSbzNFNlhuWmN5V1VBeFJnRUViWkZ6X2sxU2U2YjlSakszMXlhMHp5aEVSVkRyazlHZF9TSEE?oc=5",
-   "source": "産経ニュース",
-   "at": "2026-12-12T08:17+09:00",
-   "topic": "欧州・NATO"
+   "title": "米、６日連続でイラン攻撃 覚書違反主張、協議は継続",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jRktkMW5ONWtsTk11Rnpza3l4elphbGdnd3kwVDI0emZUYzRQQmJoeXlpMjV1c0lYNFViUzRfTXZuVTFndmtYUk0yN3dEUkNlc005WTRGbXJrWDFGeTItNlR4amxDZ181bUhud1Ewb3JJdw?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-12T08:19+09:00",
+   "topic": "イラン・アメリカ"
   }
  ],
  "status": {
@@ -600,18 +600,18 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「封鎖」2件",
+    "イラン・アメリカ：「攻撃」「封鎖」3件",
     "中国・台湾：「攻撃」1件",
-    "北朝鮮：「攻撃」「ミサイル」5件",
-    "ロシア：「攻撃」「侵攻」5件",
+    "北朝鮮：「攻撃」「ミサイル」6件",
+    "ロシア：「攻撃」「侵攻」4件",
     "欧州・NATO：「ミサイル」「侵攻」2件"
    ],
    "items": [
     {
-     "title": "米、６日連続でイラン攻撃 覚書違反主張、協議は継続",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00YV9FNS1kUlNHN2pVMVVjc3c4X2tYVlpoSkFrM2pzZ18xR1JvYTNydjRQLVdlbWZGNHdMZVY4b0NBRmlwZUpSVE1CNFhmeHlzWjdnWEhWUXpaOVRnOXRvMkJjTTlweGxBU2U3OFF3X3EwZzg?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-12T12:53+09:00"
+     "title": "米封鎖でイラン原油対中輸出停止か 燃料不足と反政府デモ拡大、中東危機深刻化",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBza1psV0ltblRzX0Jqd0twcC1vNVIycXdVY050N3lRNHFBM29LU0lUT0dvUkhoNFVNY3JFZXN6Q28zeTBHVEZjeHZRMUJ3aEVTdTZpMjhlV0VEblZMcW0zcUhTWHgwNEQ3Q01WTA?oc=5",
+     "source": "Excite エキサイト",
+     "at": "2026-12-13T07:00+09:00"
     },
     {
      "title": "中国のサイバー攻撃集団、13カ国の通信事業者を標的に 半導体サプライチェーンにもリスク",
@@ -620,10 +620,10 @@
      "at": "2026-12-12T20:13+09:00"
     },
     {
-     "title": "北朝鮮、日本のミサイル拠点「標的」 北海道配備に反発（ロイター）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PakE5QVlLLWROSTdaV3VKZlJKeFo1Sk01bm9Da0JQbG1uVzlzdW9ZUlAyWjJWV2UxWG01LUFyVVBvRGVwVWg4MU9pSlItRjE4RHNRNTNzaEdrN0ViNXRlMHV6bWdod2Vtd2IzMVQtQWtVOG1ybmZBTzJGWEVKU3M?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-13T06:59+09:00"
+     "title": "北朝鮮高官 北海道の長射程ミサイル配備を批判「重要な標的に指定するしかない」と警告",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CR0JwWDYtRVQwZXoxSXQ5emFQcFpUQlNvWkNyeWtzdGhNTjNPNFMzOXRyRHF3YXJqMnZQaVBZOGozaEczcG9qLXFYalA1clFtYU1JeFNHZzBfVmpXTFc2YktQdHlKU2ItQ0MzcU9B?oc=5",
+     "source": "au Webポータル",
+     "at": "2026-12-13T07:08+09:00"
     }
    ]
   }
