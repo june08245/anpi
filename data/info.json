@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:30+09:00",
+ "updated": "2026-12-12T20:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -107,6 +107,12 @@
      "at": "2026-12-12T12:09+09:00"
     },
     {
+     "title": "米、６日連続でイラン攻撃 覚書違反主張、協議は継続",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jRktkMW5ONWtsTk11Rnpza3l4elphbGdnd3kwVDI0emZUYzRQQmJoeXlpMjV1c0lYNFViUzRfTXZuVTFndmtYUk0yN3dEUkNlc005WTRGbXJrWDFGeTItNlR4amxDZ181bUhud1Ewb3JJdw?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-12T08:19+09:00"
+    },
+    {
      "title": "イラン革命防衛隊 米政権の医薬品提供の申し出を「侮辱だ」として拒否",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FN0NYMTNfa1NlcEstYUh5TWhGRWJncVd0dnBBNjUyZnFiRldISEdXWTNJWDJocTNDZUJnS0dRaVEzLTRmVjJyMEdtdGVXMUtNd2F1b1lOVQ?oc=5",
      "source": "TBS NEWS DIG",
@@ -123,12 +129,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16LVZOeE4tczdleFVnZzFHYmhmbHZOWVc2MlNTNVBWbGxxSV94bkpjMjN6ci1kelN2S212ZDNNRTRfWUhwMHpMdjVOREZ5Y09mMUxIbEJoUjdLQ1E1cUE?oc=5",
      "source": "沖縄タイムス社",
      "at": "2026-12-12T03:57+09:00"
-    },
-    {
-     "title": "米下院、イラン戦争終結求める決議を可決―213対208、共和党4人が賛成",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56NG4zdEpMdTVMUVl6ZFV1UExhZ0J5a2Jsc1Z3b2JoZE1CdkwtU0tFUGVTenRvWWpCSGE4anRRQ3pNSFZpNEgyNGRaYUM5ZE9IckR4ZUZmMTJDMHM5Ylh3Skpwd9IBaEFVX3lxTE1SekhCRWphUU1zYWhTM204QTc2VzlmR1dIbGdScVVCZHV4REhoZWRfcXpLS2RjNE92cGR0ZXNOSnVONjRqSE1xUndHWE1vci1PelRDNEJ4RXVFYVA2WnpBZWlLM00ySWZU?oc=5",
-     "source": "財経新聞",
-     "at": "2026-12-12T00:09+09:00"
     }
    ]
   },
@@ -162,9 +162,9 @@
     },
     {
      "title": "米空軍の開発基盤に中国企業のコード　日本の多重下請けにも死角",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5SWRjS09janJEZmhZTm5lSjVGZ2dlcVVFc0FfWTNHUy1Vakp4Smk3Rks3aW1BeTU5LXlKM3YyWFZBS3p1bXd2YWJXTUthb3hSZ3lWQkpIeWLSAV5BVV95cUxNN0hsN1JhQ3ByRzhZbVk2TlpZVWZQNTh6RFVENjdRR0VpcVdUQlhTR2g4M1ZuSVVvY1c4T2NmYldPX0RFS1NhMGFwd1BsZEtjRjNzelhYTlRINzd3MFFB?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03SGw3UmFDcHJHOFltWTZOWllVZlA1OHpEVUQ2N1FHRWlxV1RCWFNHaDgzVm5JVW9jVzhPY2ZiV09fREVLU2EwYXB3UGxkS2NGM3N6WFhOVEg3N3cwUUHSAV5BVV95cUxNN0hsN1JhQ3ByRzhZbVk2TlpZVWZQNTh6RFVENjdRR0VpcVdUQlhTR2g4M1ZuSVVvY1c4T2NmYldPX0RFS1NhMGFwd1BsZEtjRjNzelhYTlRINzd3MFFB?oc=5",
      "source": "大紀元 エポックタイムズ",
-     "at": "2026-12-11T19:48+09:00"
+     "at": "2026-12-11T20:12+09:00"
     },
     {
      "title": "北海道へのミサイル配備に反発＝「専守防衛を逸脱」―中国",
@@ -183,12 +183,6 @@
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSDRadnlQNTJQUTFwVjZXVDBRdENtWWFoZUtfNnZSQmJRRDAwS2gtNVRyYTlIMWJXc3FBdmg5Zl9YMl9DdlZFQVpVd2MxZW50dXNubUNXbEZuSXZlZGtiRXJpYlIzWWk0X1ExOUphbURfdWEtS0RTS1ktUGtRY1BzXzdkb9IBfEFVX3lxTE95MW5DVzQ3dTdxNXk5VmtrMmd6MUFxYVg4UWUtNEVKcHBuNUE5UHdEOVF0Si1HSERLQVVyRVJudUhLcElOaDFaS3NWbENqYndmRTN5OUNxYTNDUDU3Qkx3cEtUR0JheW80cV93RWx2MENIcHU3dVpDOGdUOTA?oc=5",
      "source": "朝鮮日報",
      "at": "2026-12-12T11:33+09:00"
-    },
-    {
-     "title": "【速報】北朝鮮から発射された弾道ミサイルの可能性があるもの すでに落下か 防衛省",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XODFYZlBzd1VGT0loM01SanNhUC1tWER0Z211cXQzZGRpZE9xSGs5Z3c0d2w4cHZLbFAydm8weWppVThNdzY4RU9ycllXZ1hfUFlDY01yR2hyYU0?oc=5",
-     "source": "ABEMA",
-     "at": "2026-12-12T10:09+09:00"
     },
     {
      "title": "北朝鮮外務省「非核化要求は公然たる宣戦布告」",
@@ -213,6 +207,12 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pQWVQcDMyY1NzSkJiN2g1SEJ5eWp3THA2UTRaTjA0UFl6c3ppSFVKV0lxaGctTmRsb0txT2RkWlh0UFdMdG9DcHNkWl80a1lqNl9oTmZ6WjNuazQtZ1pxU2dLZHBlcWg5N2Z1UTY5QWVhT1Qzd2M2YjU2M1VEcE0?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-11T14:02+09:00"
+    },
+    {
+     "title": "任雄淳外交部長官候補者「米朝対話、北朝鮮核問題の唯一の代案…制裁緩和余地」（朝鮮日報日本語版）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5eldXdjNTMmg0dVp3VUhJT2hiZjBuTlRUX2NPN1I2ZTdSMkhNVGdRUl95Uk5FWU0xZEtLZlpVWmJ2Y3d3YXpCUzVuRERWX0J3bnBCLWJSRlFaYWpub0c4aXZhNTJsSk9qRVYtN1IzOGRCWmUxd1JjWXlRTGR2OUE?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-11T13:47+09:00"
     }
    ]
   },
@@ -374,16 +374,16 @@
  ],
  "cyber": [
   {
+   "title": "ANAがシステム不具合で会員サービス停止 オンライン予約や変更などできず (2026年12月12日掲載)",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5La0ctWDBXdU5FZGNnOE5OOERXd3pXUFNGYktfZ1Z4SGlPZUpjUkJ3al85blZlc3k3VHQ1Ym9Ld0NKdXpSSlpqRVpxVzM1d2VuQnk2S1dQMTF1OGphdGc?oc=5",
+   "source": "ライブドアニュース",
+   "at": "2026-12-12T20:15+09:00"
+  },
+  {
    "title": "全日空、システム不具合で会員サービス停止＝予約やチェックイン機能使えず",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyV1JzekZaSjdDeGt1N1puc2VFN1FxdDBmUmMtM0lKc3kxb1d2WTFqb1N1NXNGY21tbUJuWUcwRnotUzN1VjZ3UXh4amlfYWhIZ2NFRQ?oc=5",
    "source": "時事通信ニュース",
    "at": "2026-12-12T19:38+09:00"
-  },
-  {
-   "title": "【速報】日本航空 伊丹空港で羽田行きの便などで搭乗見合わせ システム不具合が全国の空港で発生か…詳しい状況を確認中",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3OFluLTNVVHoyeFJsUTNqdHlOaEdhZUk3d2V3azE4SFJsVG5neFB2T2NLNC1nblJFSGRodGNlTDVnVktPZjEzWjcyeUEzVEdOdHdiSg?oc=5",
-   "source": "ktv.jp",
-   "at": "2026-12-12T18:53+09:00"
   },
   {
    "title": "ANA、システム不具合で予約など一部停止 サイバー攻撃の有無調査",
@@ -402,6 +402,12 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yOU4tNk54c1JvalRvVEFtc2ZBUkJjQ3BmTHZkLThGZDB6cXBLTUVjVmpNRTNadG9WYnBSdWtuQlJFRE1QdTQ2NWxGcktKSkRJcklxVG42R3VMY2VrVnB3?oc=5",
    "source": "NHKニュース",
    "at": "2026-12-12T15:47+09:00"
+  },
+  {
+   "title": "【速報】日本航空 伊丹空港で羽田行きの便などで搭乗見合わせ システム不具合が全国の空港で発生か…詳しい状況を確認中",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3OFluLTNVVHoyeFJsUTNqdHlOaEdhZUk3d2V3azE4SFJsVG5neFB2T2NLNC1nblJFSGRodGNlTDVnVktPZjEzWjcyeUEzVEdOdHdiSg?oc=5",
+   "source": "ktv.jp",
+   "at": "2026-12-12T15:43+09:00"
   },
   {
    "title": "MS、更新プログラムのインストールに失敗する不具合を調査中。KB5143899、KB5143579、KB5135566で発生",
@@ -432,12 +438,6 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zaG5wRm54aThJWG0xUWFxUmNlZ2VCNVk0UEo3c28xbVNrVWQxSExGTVptdDRIZFVrT0FwS1NoS21JaTZEQnkxekEtTXBOdjlUUTY0SkpnVm80dmZMdlBF?oc=5",
    "source": "千葉テレビ放送株式会社",
    "at": "2026-12-12T11:02+09:00"
-  },
-  {
-   "title": "ＫＦＣ、納品に支障で臨時休業も ニチレイのシ ス テム障害影響",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ULXZrSDcxS2VKdTVnWkNpYnZFcWZWY0JmLUhJelFKRlRqTXZpbVIyTWVqZnM0VTYyNUVEVlZreWhOT1JBdHJpRmk2Y1VrNzJ3VGZ6QlBsVlFlRzllcVRJX3dCdw?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-12T09:54+09:00"
   },
   {
    "title": "中国のサイバー攻撃集団、13カ国の通信事業者を標的に 半導体サプライチェーンにもリスク",
@@ -538,13 +538,6 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "【速報】北朝鮮から発射された弾道ミサイルの可能性があるもの すでに落下か 防衛省",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XODFYZlBzd1VGT0loM01SanNhUC1tWER0Z211cXQzZGRpZE9xSGs5Z3c0d2w4cHZLbFAydm8weWppVThNdzY4RU9ycllXZ1hfUFlDY01yR2hyYU0?oc=5",
-   "source": "ABEMA",
-   "at": "2026-12-12T10:09+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "中国の軍事近代化、ワシントンが深刻な懸念",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQckxDaldUR1pXQkQyaXBBblFLYkI5Wm8yUnNPR2lLUnJPTHJuUkRoalFqb0pQZTNfMDdNUktINUg3VG50WjZmQ1NxTkRyY2NSeHRSTWd3X3lqVDBGM1dmV29GZmVlQjdnTXRLLWwyRzlkc2g5RnZmT0ZnSDZWN0k3YjhDQm1JNkhqQy1oUEZiU0VwaFVzek1rYg?oc=5",
    "source": "IDNFinancials",
@@ -557,6 +550,13 @@
    "source": "동아일보",
    "at": "2026-12-12T08:46+09:00",
    "topic": "北朝鮮"
+  },
+  {
+   "title": "米、６日連続でイラン攻撃 覚書違反主張、協議は継続",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jRktkMW5ONWtsTk11Rnpza3l4elphbGdnd3kwVDI0emZUYzRQQmJoeXlpMjV1c0lYNFViUzRfTXZuVTFndmtYUk0yN3dEUkNlc005WTRGbXJrWDFGeTItNlR4amxDZ181bUhud1Ewb3JJdw?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-12T08:19+09:00",
+   "topic": "イラン・アメリカ"
   },
   {
    "title": "ドイツがレーダー配備検討 英紙報道、東欧2カ国に ロシアの弾道ミサイルへの防衛体制",
@@ -601,11 +601,11 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "米下院、イラン戦争終結求める決議を可決―213対208、共和党4人が賛成",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56NG4zdEpMdTVMUVl6ZFV1UExhZ0J5a2Jsc1Z3b2JoZE1CdkwtU0tFUGVTenRvWWpCSGE4anRRQ3pNSFZpNEgyNGRaYUM5ZE9IckR4ZUZmMTJDMHM5Ylh3Skpwd9IBaEFVX3lxTE1SekhCRWphUU1zYWhTM204QTc2VzlmR1dIbGdScVVCZHV4REhoZWRfcXpLS2RjNE92cGR0ZXNOSnVONjRqSE1xUndHWE1vci1PelRDNEJ4RXVFYVA2WnpBZWlLM00ySWZU?oc=5",
-   "source": "財経新聞",
-   "at": "2026-12-12T00:09+09:00",
-   "topic": "イラン・アメリカ"
+   "title": "米空軍の開発基盤に中国企業のコード　日本の多重下請けにも死角",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03SGw3UmFDcHJHOFltWTZOWllVZlA1OHpEVUQ2N1FHRWlxV1RCWFNHaDgzVm5JVW9jVzhPY2ZiV09fREVLU2EwYXB3UGxkS2NGM3N6WFhOVEg3N3cwUUHSAV5BVV95cUxNN0hsN1JhQ3ByRzhZbVk2TlpZVWZQNTh6RFVENjdRR0VpcVdUQlhTR2g4M1ZuSVVvY1c4T2NmYldPX0RFS1NhMGFwd1BsZEtjRjNzelhYTlRINzd3MFFB?oc=5",
+   "source": "大紀元 エポックタイムズ",
+   "at": "2026-12-11T20:12+09:00",
+   "topic": "中国・台湾"
   }
  ],
  "status": {
