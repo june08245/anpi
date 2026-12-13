@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:30+09:00",
+ "updated": "2026-12-13T17:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -303,12 +303,6 @@
  ],
  "nankai": [
   {
-   "title": "南海トラフ、特段変化なし 気象庁の評価検討会",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMm9Kejl6NV83YldwTVlHWnM1eld4czNYWjdsQy1ScVhKbldrTGRCbEVJRmdLVk9DV2hoUDluVmNvMUhHZHJrZEhPNkVmeElyMS1TMHlUSFlhc0k?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-13T11:00+09:00"
-  },
-  {
    "title": "南海トラフ地震に備えてテレビ西日本が災害番組の訓練 福岡の民放４局とＮＨＫが「九州・四国モデル」で連携",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1McWdEdk8yX2lFUlVFdzNYQ1ZhYkJLRGw4ZUV4MHJvdVIwVmpIdmZPTXNJWUNMOHNZbWlEUTRsNVRLWTJwR285Nk9qbzJSMGs3dElxM3BXenNSRTAtblFlX0dBVkgweEJJM2sxMXFR?oc=5",
    "source": "Excite エキサイト",
@@ -337,6 +331,12 @@
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lOVl6ZHR4aEkzVVdBZi1odjNpSXYzTUF0VzNqX3dkT3JHdkFsTFZYTEtSNHRVNHlUbm5ROEFnOE5keEdmeEs1Y3AyS0NCTDhGTWRudlBR?oc=5",
    "source": "徳島新聞デジタル",
    "at": "2026-12-11T05:00+09:00"
+  },
+  {
+   "title": "内陸部だからこそ...高知県三原村が南海トラフ地震対策で庁内ＰＴ",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50MmNIMVMzMXhhUzRoX0IzaVBjdzcybHRPQ2hvNTVoMW9xakhRa2RubmZ6eXUwTnI0SzRpR3dtYV9OaWFzMVF1RC00QmE3ZThLQmZpU2hHVXFBR3dPUHUw?oc=5",
+   "source": "高知新聞",
+   "at": "2026-12-10T08:44+09:00"
   }
  ],
  "outage": [],
@@ -362,10 +362,22 @@
    "at": "2026-12-13T15:02+09:00"
   },
   {
+   "title": "全日空が不正アクセス試みで会員サービス一時停止 | スマートニュース",
+   "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOMXNTVUtyOUF2UEhfMGhHN3gzQ1dmV0ZNZFJTTkxuRWc2LWhVMTJoYWFLSmMzamdURlE4SjRQYk1UTGtmdkhlMU03QXVhUTlOVE5Rcndfb0J2V3FrLWhMcHpPZzNvWUVLV3hlczZfaTdyX1ZDUWhSLUVDOGRIdUtlWWVET0drY0Z2ZXRpaVprY3JzbHdIc3NwSmI4M20yb2I5YXRkVlFxaVI0eEJtZ0diTzU2V2didl9nUVVWVThXekNabmlEcnJFcTZFbi1DUFR5ekFIak84WG1oQTFyQ2RMSDRMSXQ2M0lSakh3Sk5PbDJMeFhJejh6LVpZbUk3YlVnYUtERzY3Mk40QTFlQXd2QnBMZUpReVlOejN2YUlvZE1tbnJQc252YkNaQThfYnUxWUgyZDB5RmxGU3ZLQnRfc3Vfc0c0d3B5bW1hcXhhMklaMDgzeEt5ZE10bXJmbnkzWUtkT0NlTERmbGlfZzVTQnFMWEZoMEJxTGNOX2lBdw?oc=5",
+   "source": "SmartNews",
+   "at": "2026-12-13T17:21+09:00"
+  },
+  {
    "title": "ANA、不正アクセスの試みを確認 会員向けサービスを停止、ANA Payのチャージもできず",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04VFA2QVlGVW96ZlYxcm5kb3dQTjRUUHhHVmZITlVFN2lYNDhmNnBSQnRTQ2FHRkd3QUl1Z3diSE1hbnN3T2E5NGlxajVuQQ?oc=5",
    "source": "ポイ探ニュース",
    "at": "2026-12-13T17:16+09:00"
+  },
+  {
+   "title": "ANAマイレージクラブサービスが停止 不正アクセス検知で予防措置 会員4700万人",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WVkJjdWxfVTY2UTh5NG9xODNBemNUdVBjeEVLM1BZdjhSTHYwLUNndUVLSnhabUtqX3V1eDNzYlBrSGg5V0RQdThHd3hhbEtMTS1iS19EUm51ZnUzSTRSRTV4bkFnakM2Q002UWx2WU9QWFZ6anc?oc=5",
+   "source": "産経ニュース",
+   "at": "2026-12-13T17:13+09:00"
   },
   {
    "title": "ANA不正アクセス検知、宅配便に遅れの恐れ 貨物受け付け停止 日本郵便・ヤマト・佐川",
@@ -414,18 +426,6 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCM0JqM1J6dXFYV0pQRDgyUVV0MVZEdHB3b1JNaFNZQ3QtOFUxWm5GSkRtUFFvX3hfb1pDWjNDeVdFeFNuam9QU3Z6MFV6dnBrU3Jvb3JQOXNDTTZqSXVR?oc=5",
    "source": "千葉テレビ放送株式会社",
    "at": "2026-12-13T14:27+09:00"
-  },
-  {
-   "title": "ＴＤＲ情報漏えい可能性 外部サービスに不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VX1ZPOUhKd05KN1BobXRldzVleU5tY3hwR2Z4UFNMZ2R5cWJQN3duMTZ1eDdNdTFfcVdjWi1kSnlTUXVaRVVrMzNrcmNpX0NVSmpTaDZjSHM?oc=5",
-   "source": "千葉日報オンライン",
-   "at": "2026-12-13T14:25+09:00"
-  },
-  {
-   "title": "全日空、会員サービス一時停止 不正アクセスで予防措置（共同通信）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMOERnbUdySlZhVUxjOXB5WldXLWs1RlJBTnV0QVRSS3ZPbVJ6cExDTW5vLWV4ZTF2TzFJNF9yNHhsT0xjeTNyN0wxaElQUjE5dXJEa3BhaTdvYk1lMHhIZlIzLVloaTdQQTFZMTE1ODJ5X1JSQVgyU3ZFR28xb28?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-13T14:01+09:00"
   },
   {
    "title": "ANA 不正アクセスの疑いで会員向けサービスを一時利用停止に 運航に大きな影響なし（テレビ朝日系（ANN））",
