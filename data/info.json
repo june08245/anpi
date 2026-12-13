@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:15+09:00",
+ "updated": "2026-12-13T17:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-13T17:14:00+09:00",
+   "place": "紀伊水道",
+   "mag": "2.7",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-13T16:46:00+09:00",
    "place": "京都府南部",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-12T04:44:00+09:00",
-   "place": "熊本県熊本地方",
-   "mag": "3.2",
-   "maxi": "2",
-   "maxiRank": 2,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -113,6 +113,12 @@
      "at": "2026-12-13T07:00+09:00"
     },
     {
+     "title": "米中央軍、攻撃停止を進言か 対イラン「効果は限定的」",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQUkwZzByU1JJS0x2RjRPZ1UwY0RaODlkZlBlSzlmVC1PSThZNXJ0NmxfRVVHUHIzbDZ0SGhSUzEzVHlQNjU3dmdLN1JXS3BzZUItaFVfVFdyMWJVZUdNS1JLY0loYnJodTNTUjZOa0tmX3QxWWE3cENlSXF1TlVYMFlUVHZJQzlm?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-13T06:51+09:00"
+    },
+    {
      "title": "イラン大統領、トランプ氏にイランの独立性を誇示/外務省報道官；「戦争での米の計算は失敗」",
      "link": "https://news.google.com/rss/articles/CBMirARBVV95cUxPYjZpcmRaRXF6Z0pRTzNuTjJuUmp2UGRJS0RkbTRQQjA0M29HWmJQcmRCUzMtZFFDeXMyemZaeG5IUVdCZTN1YWFpRzZfYmxYSTlrQkwyMFo1YXFVYzhyNnhVZ081cEpOV2ZLN2ZRVDFGN2diaGRCT1JfZUFqYVJRcEplVjB2SjR5M2wxUWRmYUpIZklkT1c0T19HNTdGUF9aenhyd3NKbW1ySkluNGlLU1kxSTZEMUFoN3hHY1lYVEhpalZxd0Y0bmplcGtpSzVfTEQ2RFZ3ejMwSTk5SV9RMkJtWEoxZFZ4Mk1rWS1fNFh1ZFRsSDRmMU1JN01SOUQ4OVpKZHg5cngzZXN0Y0ZacUd3QnFYdjNjdWNuUmsyb1Jqc05pVFpwUXcyQ1lrQXFPeTYtbzZKa0duaXMzanFwSnE1X0Z2R29oQ1FaeElJS0gyVGVfNHRUTzFibHM2ei1qVG5HWlFZMldLYXVRUWJWU1haWmpKMHZ1eU91aHN4REpraTA1ZlU1eGFxcUVJLUZQbmdpelBZd1lHT19ub2JhcVhPRkRyWlZUQ3JhemxsdklMc1VZeHMtYm9pUU5uX2JPOXJLWHNMNkU3N1hvSk9Ob1RkUENFR1VrakhCZ1lYeVRnTUpnOEU5c2JRRkROeTJrOU1xLURKNXFzTVRsZTJiX2JnNVpldlFDYlZybjJjcVJteEp6NVNMWW1IM0FwcEpRYWhSN0VMQnpHT1g4?oc=5",
      "source": "Pars Today",
@@ -123,12 +129,6 @@
      "link": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxOcFdGVWpVU1NSMmMwbG9yZHFhSnpjcTdVWE1JaHl1QnRiRWhId2xnRVZ6MmJHSDJjWlp1S29rc2p0enlNejZKUXpmalVoSGhjYUYzU0k4aXlnLWswZEE3SWtSVVN6SVVnY2JidXdOeVdUdURhOHgyM0RNNmF5VUZlaVlzM3ZIWVJiVGVtYlBiR3hTVXQyaUV0UWRxYUxsQ3dtb2t1MGFJMWZqdC1fdXNjd2xRZGRhWUZYdWpRNlhVYV92SVZtZXBkdVRocHRlRnBQWmdVS05zc2txcWpIemR3QWRaSlV4Unk2MHNJbF9rRUIyeXc2WF9YV3NySFJnQzVKWVVaNTRYSktkam9ocFpmQnRYTmtYVVhEOUFlNjAwLU44THlDeTNKQUFtRHZJMjBWY2I5b2JQQmRVV0lIU2lKSjBxbHBWSXZvOXluTXJJblVsVFBPNjJlRzZrTTkzckFyZlJiYVcxcXBPQXRoS25WSnBGb3NEUW0yV0djbVdrTzVIcjFiSF8xZUNWelo2STM0Qkp6STVBRjh4b0xMT3RsWGJXb2tfd1lUZGJfMjhnM19BY3QwZnFZX2JTQ1dMaC11Z3BNUXNtbHVXdHVCVVNlcTlsVlBhYXo3?oc=5",
      "source": "Pars Today",
      "at": "2026-12-12T19:26+09:00"
-    },
-    {
-     "title": "【イスラム３カ国が新協定】集団防衛、米抑止力補う イラン対抗狙い、効果不明",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wdktpLTB0LVhIRV8yRVFfYXVnb1ZTbzdjNGxpZmxHeW8tS2pKaHgyRXcwWU82S3RLNUFMRU1KVzJVZXJTOXp5REtUQS0wOUJBb3c?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-12T18:58+09:00"
     }
    ]
   },
@@ -263,6 +263,12 @@
    "label": "欧州・NATO",
    "items": [
     {
+     "title": "フィンランドがロシア国境近くに重要な防衛要塞を建設",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVzY2YlNYTEYzazhqNXVCX0xCdW1JNlhLTnVlZE92RG1KVXFrM051eTZaLWtTU25OcHhLUVQzY0JmdUJOd1JkYXdoUUZickJRSk9va0l6SXFJeV9NVjRBcGVpaGJVZElNMWJuV3RVX18tREpLc2xmcW13UWt2c1BCZ3QyVTVVY3czRWpyQ09jTnYxT0lZeXlzNGhxNXNFWHY0Nko0?oc=5",
+     "source": "Laodong.vn",
+     "at": "2026-12-13T17:12+09:00"
+    },
+    {
      "title": "日本の非核三原則、いま見直しが必要なのか？ 形骸化と、バルト3国から見えた「本質的な欠陥」",
      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8xNFVSX1p2VTFSYjhpQXJLZFlwRk56QW9LTUFvN1lzTjhIUDMtUFFGYzl6djNEdURmMGZF?oc=5",
      "source": "Howl.Link",
@@ -291,12 +297,6 @@
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ1lranRfclhNdDU1SUlxU2tvUkVXbHhBUWVvMEhNTXF2b3NzUWhmaThpVllnQUc3LTRYOFN2c0JaUUlfWURjTlNldXF3VUdMQ1BqWHFjbnVPbFFpazBlY3l4Z3RHMkQ2WmxoQmhFNGNGa2V4Z19KSGpiNDdmaGdneHNoOTlQUQ?oc=5",
      "source": "Reuters",
      "at": "2026-12-12T01:10+09:00"
-    },
-    {
-     "title": "ドイツはルーマニアとポーランドに弾道ミサイル防衛レーダーを設置したいと考えている",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQXlmWl9Vd29wTDZPMTdXUE9PbjRnUzlQVG1GY01uRHVwNG1ua29HUTNzZEV6a1NoeUt1LTU0enV4bkZqUW9tU1JKS2hWdXFMbllIa1FDMW1zMVJ4QjFGc1pQZTdzcDQ5aEg2YzRvUzIwMjF1OS1TOGFaNmFuZV9YTFpOa19xbkZhU2RmaU4xcnJUTkhMdnpNaDNDX3Rkb25WRlVkSFdBanV2b0psZUJwbXBTT2hQR1YzSmlYd1hyOEZCX2c?oc=5",
-     "source": "Informat.ro",
-     "at": "2026-12-11T18:44+09:00"
     }
    ]
   }
@@ -360,6 +360,12 @@
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FWnRfRENTQXoxVHFxQnBJRkpBZUEycFFWZkx6RzNKaWhCOF8xRW05eDB1M0NFdFFSbG9tYTJlU3g3YkV2MWsyVnNrbjZraTZEMkJEcTVB?oc=5",
    "source": "Aviation Wire",
    "at": "2026-12-13T15:02+09:00"
+  },
+  {
+   "title": "ANA、不正アクセスの試みを確認 会員向けサービスを停止、ANA Payのチャージもできず",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04VFA2QVlGVW96ZlYxcm5kb3dQTjRUUHhHVmZITlVFN2lYNDhmNnBSQnRTQ2FHRkd3QUl1Z3diSE1hbnN3T2E5NGlxajVuQQ?oc=5",
+   "source": "ポイ探ニュース",
+   "at": "2026-12-13T17:16+09:00"
   },
   {
    "title": "ANA不正アクセス検知、宅配便に遅れの恐れ 貨物受け付け停止 日本郵便・ヤマト・佐川",
@@ -438,17 +444,18 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4VkdkQk9BZWM4bnhwb3Y3RTZtQTh3MEFwVzlvTlZPdnB6YkVFNUZZYlVrVnY3V0RZY0I1b0V3ZVhSRWhCbXpoU1ZMRXFLTnhqcHc?oc=5",
    "source": "リヴプラス",
    "at": "2026-12-13T13:10+09:00"
-  },
-  {
-   "title": "全日空、会員向けサービスを一時停止－不正アクセスへの予防措置",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2ZHlSOUlMeHYxRWc3LTBiaVR2aGxiYnRYMktrSHNGVGFyaU8zejZWcU1FN2swSFU2UWlicGdsVDRYUjZGb2FGQ0V1UHdYUWgtS0VxcVdjUENyZDRJeFNuWWtuTk9YdW8?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-13T13:00+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "フィンランドがロシア国境近くに重要な防衛要塞を建設",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVzY2YlNYTEYzazhqNXVCX0xCdW1JNlhLTnVlZE92RG1KVXFrM051eTZaLWtTU25OcHhLUVQzY0JmdUJOd1JkYXdoUUZickJRSk9va0l6SXFJeV9NVjRBcGVpaGJVZElNMWJuV3RVX18tREpLc2xmcW13UWt2c1BCZ3QyVTVVY3czRWpyQ09jTnYxT0lZeXlzNGhxNXNFWHY0Nko0?oc=5",
+   "source": "Laodong.vn",
+   "at": "2026-12-13T17:12+09:00",
+   "topic": "欧州・NATO"
+  },
   {
    "title": "北朝鮮、北海道への長射程ミサイル配備に反発…自衛隊の配備先を「重要標的に」",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sbDh4cUdseDlTZFFLaUxkdEdWM2d4Wm9YTHZwcFctTHQwSHR1MXp2THdQZjRGZmM4b05WV1VOTUFkeTlXZUhHSE9GTjgwTjhSTmc3NjRlUkE2Q01WN3RJYXA5ZlFPSzN1VUJncmdQWl93UdIBVEFVX3lxTFBycy1HNW1nRktlWjZCbGFabGt5UE5USXNxTzJob3pCWVFHekczVHJhWGs3MTRHWkp2OTk4X0NVT0hFUFliV29UUWpzbmhvRm9aSW9zSQ?oc=5",
@@ -581,13 +588,6 @@
    "source": "Yahoo!ニュース",
    "at": "2026-12-13T07:00+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "米封鎖でイラン原油対中輸出停止か 燃料不足と反政府デモ拡大、中東危機深刻化",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ucFppVG03Mm9Oc0ZSSEtxUUdFcGp3S2hMcDRHUGRTTTdfWWt4c2RiMUJlN3BCWnFGNXVQLTF5d2JYaE5zVHFiRl9Kb0xZWU5YbnFWR1U0YVBkOTRzNUxHcjRwWEs4dlRuNVZPaDVn0gFuQVVfeXFMTm5wWmlUbTcyb05zRlJIS3FRR0VwandLaExwNEdQZFNNN19Za3hzZGIxQmU3cEJacUY1dVAtMXl3YlhoTnNUcWJGX0pvTFlZTlhucVZHVTRhUGQ5NHM1TEdyNHBYSzh2VG41Vk9oNWc?oc=5",
-   "source": "Infoseek",
-   "at": "2026-12-13T07:00+09:00",
-   "topic": "イラン・アメリカ"
   }
  ],
  "status": {
@@ -606,7 +606,7 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「封鎖」2件",
+    "イラン・アメリカ：「攻撃」「封鎖」3件",
     "中国・台湾：「攻撃」「侵攻」2件",
     "北朝鮮：「攻撃」「ミサイル」5件",
     "ロシア：「侵攻」2件",
