@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:45+09:00",
+ "updated": "2026-12-14T02:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-14T01:53:00+09:00",
+   "place": "岩手県沖",
+   "mag": "4.4",
+   "maxi": "3",
+   "maxiRank": 3,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-14T01:13:00+09:00",
    "place": "秋田県内陸北部",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-13T00:13:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "mag": "1.7",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -94,12 +94,6 @@
    "key": "iran",
    "label": "イラン・アメリカ",
    "items": [
-    {
-     "title": "「議会承認のないイラン戦争中断」決議案、米下院を通過",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYXhnRHNHV3lIY0xyOHhyOWFlcFZFakwyb0pJOWU3blFLU3RhdkNkalV6TGtkTF9KY2Nqa2lxMXp0SzM5c2VlYlZkclY3eUc2eGZrVTJaaFN2MVdleTVEM2QzUU1PRjQ5eHRaaHFJZGVjeFFSLUpzeGgyUk1aSm9DbUZkaTRDZw?oc=5",
-     "source": "中央日報",
-     "at": "2026-12-13T11:10+09:00"
-    },
     {
      "title": "イラン、米国の封鎖が続く場合、 ホルムズ海峡の海底ケーブルを切断できる",
      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1Vb2l6OFFEWXdxamtDNnRyRm9GS3pxd0lHTmttcWN6NjZxUkw0cVRHRThqaWpZQVpoeVJ2N1htMEN1UjQ?oc=5",
@@ -129,6 +123,12 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQUkwZzByU1JJS0x2RjRPZ1UwY0RaODlkZlBlSzlmVC1PSThZNXJ0NmxfRVVHUHIzbDZ0SGhSUzEzVHlQNjU3dmdLN1JXS3BzZUItaFVfVFdyMWJVZUdNS1JLY0loYnJodTNTUjZOa0tmX3QxWWE3cENlSXF1TlVYMFlUVHZJQzlm?oc=5",
      "source": "山陽新聞",
      "at": "2026-12-13T06:51+09:00"
+    },
+    {
+     "title": "イラン大統領、トランプ氏にイランの独立性を誇示/外務省報道官；「戦争での米の計算は失敗」",
+     "link": "https://news.google.com/rss/articles/CBMirARBVV95cUxPYjZpcmRaRXF6Z0pRTzNuTjJuUmp2UGRJS0RkbTRQQjA0M29HWmJQcmRCUzMtZFFDeXMyemZaeG5IUVdCZTN1YWFpRzZfYmxYSTlrQkwyMFo1YXFVYzhyNnhVZ081cEpOV2ZLN2ZRVDFGN2diaGRCT1JfZUFqYVJRcEplVjB2SjR5M2wxUWRmYUpIZklkT1c0T19HNTdGUF9aenhyd3NKbW1ySkluNGlLU1kxSTZEMUFoN3hHY1lYVEhpalZxd0Y0bmplcGtpSzVfTEQ2RFZ3ejMwSTk5SV9RMkJtWEoxZFZ4Mk1rWS1fNFh1ZFRsSDRmMU1JN01SOUQ4OVpKZHg5cngzZXN0Y0ZacUd3QnFYdjNjdWNuUmsyb1Jqc05pVFpwUXcyQ1lrQXFPeTYtbzZKa0duaXMzanFwSnE1X0Z2R29oQ1FaeElJS0gyVGVfNHRUTzFibHM2ei1qVG5HWlFZMldLYXVRUWJWU1haWmpKMHZ1eU91aHN4REpraTA1ZlU1eGFxcUVJLUZQbmdpelBZd1lHT19ub2JhcVhPRkRyWlZUQ3JhemxsdklMc1VZeHMtYm9pUU5uX2JPOXJLWHNMNkU3N1hvSk9Ob1RkUENFR1VrakhCZ1lYeVRnTUpnOEU5c2JRRkROeTJrOU1xLURKNXFzTVRsZTJiX2JnNVpldlFDYlZybjJjcVJteEp6NVNMWW1IM0FwcEpRYWhSN0VMQnpHT1g4?oc=5",
+     "source": "Pars Today",
+     "at": "2026-12-13T05:35+09:00"
     }
    ]
   },
@@ -179,12 +179,6 @@
    "label": "北朝鮮",
    "items": [
     {
-     "title": "平和ショーばかりで「非核化のゴールデンタイム」逃した…北朝鮮、核軍縮交渉に乗り出す",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYnMwd3BIbmNwdF9EY1VrSkF5NjBWWVZxWmQtR3dYeHZBOWRzUDJOMjF4VjY2aU1PLVA0ZmdTYUJIYTRwODVLazNHY3BNcGRrZzFwbDhkcFJvOXpmeWNhT3dwZVpMWkZrbE9HMEdwTHBKbl8wT1QwZ2p3Wmt3am12OQ?oc=5",
-     "source": "조선일보",
-     "at": "2026-12-13T23:31+09:00"
-    },
-    {
      "title": "北朝鮮 日本のミサイル配備に警告",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xWlhiZmtoMGxadkdtV3F6ZFc1cGI1a25kSXM2WHRVT1pDQTdZVUkyTnloMUIzRjlpQ3ZBVG5nLVdYWk40Tno5S0JaOWNIT1Rs?oc=5",
      "source": "Yahoo!ニュース",
@@ -213,6 +207,12 @@
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vZ1BrYVZMNXdKUmc5bEZrZ01ldWlBYVAzVW1abEdEd2hXekcxZU0yQV9xLXZUd3FRNzctSGJxdWtDaXpSdDJfNC1BaUdxQTJoeGNv?oc=5",
      "source": "매일경제",
      "at": "2026-12-13T14:30+09:00"
+    },
+    {
+     "title": "北朝鮮が日本の長射程ミサイル配備地域を「標的」と警告 北海道配備に反発 | スマートニュース",
+     "link": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxORW9Ob1haa0h4SVFXU0hJbmtfOWJ1MkxZQjFYV05kcDQzcHdyM0NVWWhQZXJKNTQ5Q2x5TURGR3MwLXJzUjV4Mi1DZDBPQUxuel9CdzJKdUgyZzJBd1lMX1FFSkk1WFQtVnhnZUpZY1dkQXdXY3ZEcXhWWkpBQnZOc0t1X0NhSFRKeVEzV3ZtUXBBR0ZlMnRUUjF6bHY3LWctZW9fLU13TEhMVjJwRkVHU1U5Q1JuNV83RG9OcTBOZkcwTXd2eDlsMmtBOE1WYXhweHZTdE9fb3JTWlltRnZKMlNyWFZUZzd0LXhLbkttMVhUNGt5QnpRdmwwdFhPZWdTSm9BdW1DMVlUZFVUOGpCMFdJVmpIT3Z3UnhJQTFUdTBPbWRocEpCcW4yRklScWV2Z1RuR3pfd2I2VHVySVpFdHRwZDJBd2h6S2RrUTNteUlFbmdHLXNYanZud0tjX0llZWRvY2dVLWJOaW02YmxaOFhDb21xVllmbEROenNkV2hhc2lQRjBmTC1QZGdnWFlReFNSdFF4S2VSTXdrSnl3UHZRWENlME5NRmpEWFpmNFEweVlSaDQ1Y05mallJaWRraVZWSVVrNWdoakZULXZZVm9oZ19RUlpTLTRWcjMtUWhtVVN6X2t5Y2RHZmxzOVFLSmpIYVF4ZG9jSHFSM0FnZ2txNElIbFNoSTdZ?oc=5",
+     "source": "SmartNews",
+     "at": "2026-12-13T14:07+09:00"
     }
    ]
   },
@@ -303,12 +303,6 @@
  ],
  "nankai": [
   {
-   "title": "南海トラフ、特段変化なし 気象庁の評価検討会",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMm9Kejl6NV83YldwTVlHWnM1eld4czNYWjdsQy1ScVhKbldrTGRCbEVJRmdLVk9DV2hoUDluVmNvMUhHZHJrZEhPNkVmeElyMS1TMHlUSFlhc0k?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-13T11:00+09:00"
-  },
-  {
    "title": "南海トラフ地震に備えてテレビ西日本が災害番組の訓練 福岡の民放４局とＮＨＫが「九州・四国モデル」で連携",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1McWdEdk8yX2lFUlVFdzNYQ1ZhYkJLRGw4ZUV4MHJvdVIwVmpIdmZPTXNJWUNMOHNZbWlEUTRsNVRLWTJwR285Nk9qbzJSMGs3dElxM3BXenNSRTAtblFlX0dBVkgweEJJM2sxMXFR?oc=5",
    "source": "Excite エキサイト",
@@ -337,6 +331,12 @@
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lOVl6ZHR4aEkzVVdBZi1odjNpSXYzTUF0VzNqX3dkT3JHdkFsTFZYTEtSNHRVNHlUbm5ROEFnOE5keEdmeEs1Y3AyS0NCTDhGTWRudlBR?oc=5",
    "source": "徳島新聞デジタル",
    "at": "2026-12-11T05:00+09:00"
+  },
+  {
+   "title": "内陸部だからこそ...高知県三原村が南海トラフ地震対策で庁内ＰＴ",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50MmNIMVMzMXhhUzRoX0IzaVBjdzcybHRPQ2hvNTVoMW9xakhRa2RubmZ6eXUwTnI0SzRpR3dtYV9OaWFzMVF1RC00QmE3ZThLQmZpU2hHVXFBR3dPUHUw?oc=5",
+   "source": "高知新聞",
+   "at": "2026-12-10T08:44+09:00"
   }
  ],
  "outage": [],
@@ -356,6 +356,18 @@
  ],
  "cyber": [
   {
+   "title": "【イナイレクロス】バグ・不具合報告掲示板【イナズマイレブンクロス】",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fRG1NQS1LcVZPQzU5T0x4MjZjQk5seDZzVWZCd050OEp6aWh2RHBJUWtETi1CSk1teEpJanZNS0diYkhxZWI2M0pKckFWTVhQemhLTw?oc=5",
+   "source": "AppMedia",
+   "at": "2026-12-14T00:41+09:00"
+  },
+  {
+   "title": "Microsoft、Windows 11の定例外（OOB）パッチをリリース ～今月はこれで2回目／Bluetoothハンズフリー通話の不具合に対処",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WVlhqYkpVZktCVlgzRFd5Y0dyUmVfTlVwSVFVVzlINFoxQUZfd3lhdDlRZXJFb0dDWDZtTUJFQzd1czVwTExTX1hUOVBRY0pqMG5wak91X2x3QkxuYlVKMm5DQXhacmtv?oc=5",
+   "source": "窓の杜",
+   "at": "2026-12-14T00:05+09:00"
+  },
+  {
    "title": "【写真・画像】佐賀空港発の全日空便、システム障害で遅れ 12月11日午後 | 事件・事故 | 佐賀県のニュース",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HbTJjXy1vdHFhR0pDWUxvV29RTDZvODl4SVYxYXg3YUs4V2lXcHB2LVVCNzZZUGRxWG84ZmlEM1ZyejV6a1AxZVVweGJUMkpKa3lfaFhJdEZWeWhTbGtCMHVrSTc?oc=5",
    "source": "佐賀新聞",
@@ -370,12 +382,6 @@
   {
    "title": "ＬＧ３社のサイバー攻撃、官民調査団設置",
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1nb0otVzRTM3AyUUR4MVZSeGNWTFRWWkdlc210bmIyek4xeHBRYk11X216cmQzSnNTRGNBSlBCUWJZUm9ka1E?oc=5",
-   "source": "NNAアジア",
-   "at": "2026-12-14T00:00+09:00"
-  },
-  {
-   "title": "上場企業へのサイバー攻撃続く、ＢＤＭＳも流出",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1PUVh5ZHJmdDRlNndBYmw0cHBmakNRNlZPOWxja2tYWGxEZmZDTTNiZ0hVZkFfU0V6dk1GV0tUWjIwcFF3ZWc?oc=5",
    "source": "NNAアジア",
    "at": "2026-12-14T00:00+09:00"
   },
@@ -438,12 +444,6 @@
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rcDBsUWlZMXBFUExUYnpndUUwT0dVVERyRWs5U3AzcjRFY29xel9fWXJhbWpXeTdGMzNsR0RoOVE1SExETmhoOWdubENuX2R2NURLX1Z4RQ?oc=5",
    "source": "TBS NEWS DIG",
    "at": "2026-12-13T20:37+09:00"
-  },
-  {
-   "title": "ANA、不正アクセス検知で会員サービス停止 宅配遅延の恐れ | スマートニュース",
-   "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxNamZ5cGtnOG1vT3RFdjdqVGdwQllyWlhzMTNtRFZieHdZV0pGUkRNaEhmYURMWWFoR0ZmME9lS2s0WGt0VlhCY0xzTUFMUW5SeXdpTGRjSjZCYm0wTEJfNTVUNU1wUUkwbXVqX1hOMHM3MVBVd3JGLUNtXzh3VzEzZXdORHVSRGl5ZDQ3WXBQNHJuMlN6LTUtdW9wekoxR3NRa0pQTEx6bU1HV0pNLXJOeHl1ZmFuSG9UU0ZLck5VbmVjZTB2a1pVZEVqLW5QZGRhcXNpWjFCM3FVcVZEbXB6d085MHJfMEpVTkRiTGcyeEdzYndlN2xELTlRRHk0X3ptR3Z1djlIY3Y5SGxLeGoyQnV1NlZ5YUg0Q2FCdTR4SXYwWmg4eXR0c0RiNHpRTTZ6Mk9IYUxrS1hlUlF4blNIb3UtNkhtU3ZhWU02dHVrNnZNNk8xdU9jMGhleVpSQ21WakhRMWw2Ynp4VEExSXB6MW8xTzBsX28yTDRLa3czV1NQUTdoSTViUGZhcmJnQjVFSFo5d19Ba2E2UXVRNUNF?oc=5",
-   "source": "SmartNews",
-   "at": "2026-12-13T20:16+09:00"
   }
  ],
  "tokyo": [],
@@ -455,13 +455,6 @@
    "source": "Bloomberg",
    "at": "2026-12-14T00:03+09:00",
    "topic": "ロシア"
-  },
-  {
-   "title": "平和ショーばかりで「非核化のゴールデンタイム」逃した…北朝鮮、核軍縮交渉に乗り出す",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYnMwd3BIbmNwdF9EY1VrSkF5NjBWWVZxWmQtR3dYeHZBOWRzUDJOMjF4VjY2aU1PLVA0ZmdTYUJIYTRwODVLazNHY3BNcGRrZzFwbDhkcFJvOXpmeWNhT3dwZVpMWkZrbE9HMEdwTHBKbl8wT1QwZ2p3Wmt3am12OQ?oc=5",
-   "source": "조선일보",
-   "at": "2026-12-13T23:31+09:00",
-   "topic": "北朝鮮"
   },
   {
    "title": "【ロシア軍が戦果水増しか】ウクライナが無人化で“反転攻勢”死傷者25％減の背景",
@@ -555,18 +548,18 @@
    "topic": "北朝鮮"
   },
   {
+   "title": "北朝鮮が日本の長射程ミサイル配備地域を「標的」と警告 北海道配備に反発 | スマートニュース",
+   "link": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxORW9Ob1haa0h4SVFXU0hJbmtfOWJ1MkxZQjFYV05kcDQzcHdyM0NVWWhQZXJKNTQ5Q2x5TURGR3MwLXJzUjV4Mi1DZDBPQUxuel9CdzJKdUgyZzJBd1lMX1FFSkk1WFQtVnhnZUpZY1dkQXdXY3ZEcXhWWkpBQnZOc0t1X0NhSFRKeVEzV3ZtUXBBR0ZlMnRUUjF6bHY3LWctZW9fLU13TEhMVjJwRkVHU1U5Q1JuNV83RG9OcTBOZkcwTXd2eDlsMmtBOE1WYXhweHZTdE9fb3JTWlltRnZKMlNyWFZUZzd0LXhLbkttMVhUNGt5QnpRdmwwdFhPZWdTSm9BdW1DMVlUZFVUOGpCMFdJVmpIT3Z3UnhJQTFUdTBPbWRocEpCcW4yRklScWV2Z1RuR3pfd2I2VHVySVpFdHRwZDJBd2h6S2RrUTNteUlFbmdHLXNYanZud0tjX0llZWRvY2dVLWJOaW02YmxaOFhDb21xVllmbEROenNkV2hhc2lQRjBmTC1QZGdnWFlReFNSdFF4S2VSTXdrSnl3UHZRWENlME5NRmpEWFpmNFEweVlSaDQ1Y05mallJaWRraVZWSVVrNWdoakZULXZZVm9oZ19RUlpTLTRWcjMtUWhtVVN6X2t5Y2RHZmxzOVFLSmpIYVF4ZG9jSHFSM0FnZ2txNElIbFNoSTdZ?oc=5",
+   "source": "SmartNews",
+   "at": "2026-12-13T14:07+09:00",
+   "topic": "北朝鮮"
+  },
+  {
    "title": "習近平氏がＧ２０サミット出席のため北京を出発、王毅外相ら同行…トランプ氏との４回目会談は１５日 (読売新聞オンライン)",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcksydk1FWTYyOWdJeWVJSjJidy1pc05wamtzTV9DdzBHTmcwZ1FSZDhiU2s3ek1BdXY3Q2pEbHFqU2hOWk5rSUpxN0NDWk13QUZCa2RUM1RkQlJvQ2Nid1F6ejN1NmNhdS0wN2lIdGhTMzJPNEZyeVRfam9NNmF5U0ttd1V6dmNLenRaU2ln?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-13T12:02+09:00",
    "topic": "中国・台湾"
-  },
-  {
-   "title": "「議会承認のないイラン戦争中断」決議案、米下院を通過",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYXhnRHNHV3lIY0xyOHhyOWFlcFZFakwyb0pJOWU3blFLU3RhdkNkalV6TGtkTF9KY2Nqa2lxMXp0SzM5c2VlYlZkclY3eUc2eGZrVTJaaFN2MVdleTVEM2QzUU1PRjQ5eHRaaHFJZGVjeFFSLUpzeGgyUk1aSm9DbUZkaTRDZw?oc=5",
-   "source": "中央日報",
-   "at": "2026-12-13T11:10+09:00",
-   "topic": "イラン・アメリカ"
   },
   {
    "title": "日本の非核三原則、いま見直しが必要なのか？ 形骸化と、バルト3国から見えた「本質的な欠陥」",
@@ -588,6 +581,13 @@
    "source": "Yahoo!ニュース",
    "at": "2026-12-13T08:15+09:00",
    "topic": "中国・台湾"
+  },
+  {
+   "title": "イラン、米国の封鎖が続く場合、 ホルムズ海峡の海底ケーブルを切断できる",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1Vb2l6OFFEWXdxamtDNnRyRm9GS3pxd0lHTmttcWN6NjZxUkw0cVRHRThqaWpZQVpoeVJ2N1htMEN1UjQ?oc=5",
+   "source": "VOI.ID",
+   "at": "2026-12-13T07:49+09:00",
+   "topic": "イラン・アメリカ"
   }
  ],
  "status": {
@@ -608,7 +608,7 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」「封鎖」4件",
     "中国・台湾：「侵攻」1件",
-    "北朝鮮：「攻撃」「ミサイル」4件",
+    "北朝鮮：「攻撃」「ミサイル」5件",
     "ロシア：「攻撃」2件",
     "欧州・NATO：「侵攻」2件"
    ],
