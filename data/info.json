@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:45+09:00",
+ "updated": "2026-12-13T09:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-13T08:48:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "mag": "2.9",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-13T07:09:00+09:00",
    "place": "岩手県内陸北部",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-12T00:34:00+09:00",
-   "place": "能登半島沖",
-   "mag": "3.2",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -95,22 +95,28 @@
    "label": "イラン・アメリカ",
    "items": [
     {
+     "title": "米軍主力MQ9また撃墜主張か イラン革命防衛隊が59機目と発表し緊張高まる",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03Q3RvcGwwZXpPSU5jdmIzc1FIQjhrcVJrZXRnWEttTFMyTjNMV0NmMldraGdqTjQ3ekROZWhSLVpmTC1TbzIxdHp5Snp3VVplVmVsVXJZSk5FU29PZV9FcHlOdzVwV2RGOFNuVDZB0gFuQVVfeXFMTTdDdG9wbDBlek9JTmN2YjNzUUhCOGtxUmtldGdYS21MUzJOM0xXQ2YyV2toZ2pONDd6RE5laFItWmZMLVNvMjF0enlKendVWmVWZWxVcllKTkVTb09lX0VweU53NXBXZEY4U25UNkE?oc=5",
+     "source": "Infoseek",
+     "at": "2026-12-13T07:15+09:00"
+    },
+    {
      "title": "米封鎖でイラン原油対中輸出停止か 燃料不足と反政府デモ拡大、中東危機深刻化",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ucFppVG03Mm9Oc0ZSSEtxUUdFcGp3S2hMcDRHUGRTTTdfWWt4c2RiMUJlN3BCWnFGNXVQLTF5d2JYaE5zVHFiRl9Kb0xZWU5YbnFWR1U0YVBkOTRzNUxHcjRwWEs4dlRuNVZPaDVn0gFuQVVfeXFMTm5wWmlUbTcyb05zRlJIS3FRR0VwandLaExwNEdQZFNNN19Za3hzZGIxQmU3cEJacUY1dVAtMXl3YlhoTnNUcWJGX0pvTFlZTlhucVZHVTRhUGQ5NHM1TEdyNHBYSzh2VG41Vk9oNWc?oc=5",
      "source": "Infoseek",
      "at": "2026-12-13T07:00+09:00"
     },
     {
-     "title": "【イスラム３カ国が新協定】集団防衛、米抑止力補う イラン対抗狙い、効果不明",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wdktpLTB0LVhIRV8yRVFfYXVnb1ZTbzdjNGxpZmxHeW8tS2pKaHgyRXcwWU82S3RLNUFMRU1KVzJVZXJTOXp5REtUQS0wOUJBb3c?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-12T18:58+09:00"
+     "title": "イラン大統領、トランプ氏にイランの独立性を誇示/外務省報道官；「戦争での米の計算は失敗」",
+     "link": "https://news.google.com/rss/articles/CBMirARBVV95cUxPYjZpcmRaRXF6Z0pRTzNuTjJuUmp2UGRJS0RkbTRQQjA0M29HWmJQcmRCUzMtZFFDeXMyemZaeG5IUVdCZTN1YWFpRzZfYmxYSTlrQkwyMFo1YXFVYzhyNnhVZ081cEpOV2ZLN2ZRVDFGN2diaGRCT1JfZUFqYVJRcEplVjB2SjR5M2wxUWRmYUpIZklkT1c0T19HNTdGUF9aenhyd3NKbW1ySkluNGlLU1kxSTZEMUFoN3hHY1lYVEhpalZxd0Y0bmplcGtpSzVfTEQ2RFZ3ejMwSTk5SV9RMkJtWEoxZFZ4Mk1rWS1fNFh1ZFRsSDRmMU1JN01SOUQ4OVpKZHg5cngzZXN0Y0ZacUd3QnFYdjNjdWNuUmsyb1Jqc05pVFpwUXcyQ1lrQXFPeTYtbzZKa0duaXMzanFwSnE1X0Z2R29oQ1FaeElJS0gyVGVfNHRUTzFibHM2ei1qVG5HWlFZMldLYXVRUWJWU1haWmpKMHZ1eU91aHN4REpraTA1ZlU1eGFxcUVJLUZQbmdpelBZd1lHT19ub2JhcVhPRkRyWlZUQ3JhemxsdklMc1VZeHMtYm9pUU5uX2JPOXJLWHNMNkU3N1hvSk9Ob1RkUENFR1VrakhCZ1lYeVRnTUpnOEU5c2JRRkROeTJrOU1xLURKNXFzTVRsZTJiX2JnNVpldlFDYlZybjJjcVJteEp6NVNMWW1IM0FwcEpRYWhSN0VMQnpHT1g4?oc=5",
+     "source": "Pars Today",
+     "at": "2026-12-13T05:35+09:00"
     },
     {
-     "title": "米中央軍、攻撃停止を進言か 対イラン「効果は限定的」",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4akxSVzI3TGdJNURZbVBnMkZLeWJNQUhOLUktckE2Sm5CSncwbnp0U1l3dHJGNU15ZTZLTndBVXFqYkhkTExTdVBMTHhsMXFyQXJFOHprLTdPaTBaQzk2VjNvb1hjTnZkSVRnbjl1RQ?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-12T17:10+09:00"
+     "title": "イラン革命防衛隊；「ホルモズ海峡で違反タンカー2隻が爆発、米無人機を捕獲」",
+     "link": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxOcFdGVWpVU1NSMmMwbG9yZHFhSnpjcTdVWE1JaHl1QnRiRWhId2xnRVZ6MmJHSDJjWlp1S29rc2p0enlNejZKUXpmalVoSGhjYUYzU0k4aXlnLWswZEE3SWtSVVN6SVVnY2JidXdOeVdUdURhOHgyM0RNNmF5VUZlaVlzM3ZIWVJiVGVtYlBiR3hTVXQyaUV0UWRxYUxsQ3dtb2t1MGFJMWZqdC1fdXNjd2xRZGRhWUZYdWpRNlhVYV92SVZtZXBkdVRocHRlRnBQWmdVS05zc2txcWpIemR3QWRaSlV4Unk2MHNJbF9rRUIyeXc2WF9YV3NySFJnQzVKWVVaNTRYSktkam9ocFpmQnRYTmtYVVhEOUFlNjAwLU44THlDeTNKQUFtRHZJMjBWY2I5b2JQQmRVV0lIU2lKSjBxbHBWSXZvOXluTXJJblVsVFBPNjJlRzZrTTkzckFyZlJiYVcxcXBPQXRoS25WSnBGb3NEUW0yV0djbVdrTzVIcjFiSF8xZUNWelo2STM0Qkp6STVBRjh4b0xMT3RsWGJXb2tfd1lUZGJfMjhnM19BY3QwZnFZX2JTQ1dMaC11Z3BNUXNtbHVXdHVCVVNlcTlsVlBhYXo3?oc=5",
+     "source": "Pars Today",
+     "at": "2026-12-12T19:26+09:00"
     },
     {
      "title": "米、６日連続でイラン攻撃 覚書違反主張、協議は継続",
@@ -123,12 +129,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3THhLOTlfMFpqSkFWVzlFWld4dW4wd1dPWTc2aUhtakRHQnFsLV9YSDB4VXVHU0tyNW95Uk9XMjdiUGFhY19yWnRBOEZ2cjNtRjVsNW1Sc2FEOS1uT2k5S0NqYXRobkFMMER4ZUZ0ckVYWWU4MEw5bjluSUVlbzA?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-12T12:09+09:00"
-    },
-    {
-     "title": "イラン革命防衛隊 米政権の医薬品提供の申し出を「侮辱だ」として拒否",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FN0NYMTNfa1NlcEstYUh5TWhGRWJncVd0dnBBNjUyZnFiRldISEdXWTNJWDJocTNDZUJnS0dRaVEzLTRmVjJyMEdtdGVXMUtNd2F1b1lOVQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "at": "2026-12-12T07:42+09:00"
     }
    ]
   },
@@ -137,10 +137,22 @@
    "label": "中国・台湾",
    "items": [
     {
+     "title": "CIA長官｢習近平は2027年までの侵攻準備を指示した｣…台湾戦争で日本が同時に断たれる\"2つの生命線\"",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfT1FsMTRLTExRdUVJRzRNRDFOUFU5ZHVqdjlMYko3bXMtc0hNdGtadjJEZVVXUmJsRjlCMXVDVURhZWIyU2EtTHJGbFNhbWJTVHBYZWNkcmJWT3ZvNC1GWlNOSUZXS1N6OXo1M1RHcW1BZ1Q1aW1xWDJORklsYlk?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-13T08:15+09:00"
+    },
+    {
      "title": "中国のサイバー攻撃集団、13カ国の通信事業者を標的に 半導体サプライチェーンにもリスク",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UaUgtWm9qZmNET2tOUVZHZVQ2NkF4cFd5LUswaHo4TG5wVXllUlFISURrOGUyRzByTG9EMXYyNGNqQmFvOS1DNFFHYkNnZzBZ?oc=5",
      "source": "風傳媒",
      "at": "2026-12-12T20:13+09:00"
+    },
+    {
+     "title": "【Infographie】中国の空軍 2026年 (時事通信)",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObGtWVkl2cE9ldHE4S0twRmJLaUxCTlJKM3F0VUhCYnVhekgyNFo3b2EzT3JfRFctUURZOTBKZU4teUpfcXJfby14MzVTd0ZROHlpeEItWDhFLU5HNXJEWXZPRWNwOExEN3J5aEVQanFtNTZrVGVvZUVDSkFzby12MEhtYzd3VDVyYklyQ0l3?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-12T10:30+09:00"
     },
     {
      "title": "中国の軍事近代化、ワシントンが深刻な懸念",
@@ -159,18 +171,6 @@
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Tak5yZ0o5ZnpNRDhYUTRQQnM1bmRQWUZYSjNEM0NIUnk1b1lZRFpyQ0hkb2JSc3JvZ0o4RFlpN2tqdmVzNnpuZkZhVWlzVFc1SGM1d2hUdFlHRTVFZXhHR0MwNA?oc=5",
      "source": "재경일보",
      "at": "2026-12-12T05:55+09:00"
-    },
-    {
-     "title": "米空軍の開発基盤に中国企業のコード　日本の多重下請けにも死角",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5SWRjS09janJEZmhZTm5lSjVGZ2dlcVVFc0FfWTNHUy1Vakp4Smk3Rks3aW1BeTU5LXlKM3YyWFZBS3p1bXd2YWJXTUthb3hSZ3lWQkpIeWLSAV5BVV95cUxNN0hsN1JhQ3ByRzhZbVk2TlpZVWZQNTh6RFVENjdRR0VpcVdUQlhTR2g4M1ZuSVVvY1c4T2NmYldPX0RFS1NhMGFwd1BsZEtjRjNzelhYTlRINzd3MFFB?oc=5",
-     "source": "大紀元 エポックタイムズ",
-     "at": "2026-12-11T19:48+09:00"
-    },
-    {
-     "title": "北海道へのミサイル配備に反発＝「専守防衛を逸脱」―中国",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1icE81a0V5cFF3RHQ4cTFpZ2x6b25UQnVaQml4VHdrVTlGWmxwMTNMeTBMWG56RkctZ2VzOTg1M1ZTWFVvNC1mWFgtb1Q2U25aYUQ2VGNIS2FnOXNfU0ZOX0gwT0J4cVVQNGJv0gFrQVVfeXFMTWJwTzVrRXlwUXdEdDhxMWlnbHpvblRCdVpCaXhUd2tVOUZabHAxM0x5MExYbnpGRy1nZXM5ODUzVlNYVW80LWZYWC1vVDZTblphRDZUY0hLYWc5c19TRk5fSDBPQnhxVVA0Ym8?oc=5",
-     "source": "Infoseek",
-     "at": "2026-12-11T18:59+09:00"
     }
    ]
   },
@@ -240,9 +240,9 @@
     },
     {
      "title": "トランプ大統領 ゼレンスキー大統領との電話会談で声を荒げて非難 英紙報道 ロシアとの和平を妨げていると主張",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hbERIa00zbU83eXE5bWNtRE9HSHphbDlLWS1rbzRDbi01OHlmUGZfaUdyMko5dmZzeXdUSVl2RmNTd0I5VXIxT2M3elpFdnNka2lZaEJuQXpKTmVnbEFIeXdDRWFuUVY5TGRKb0U4ZE9wUWZ0?oc=5",
-     "source": "TBS NEWS DIG",
-     "at": "2026-12-13T07:32+09:00"
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FRVIxc0F0dk1udGViR1pxR1BHX1ZaaHVTMU5OcEt4RUVIRTBwMFNxd1c2QW1QUUlGNnE2MzQ5cy1vejZmbUdoeVdlc0doZUR6UUdvM3RLdUhxREFMSGhOcmd0MVYySjFUYU1nbVRxSzllak9wZGJhNFN2QWFZMVU?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-13T07:33+09:00"
     },
     {
      "title": "ウクライナ　首都爆弾テロ、軍幹部死亡　ロシア、バス攻撃２７人犠牲｜四国新聞WEB朝刊",
@@ -422,10 +422,10 @@
    "at": "2026-12-12T15:47+09:00"
   },
   {
-   "title": "ANA、不正アクセス試み検知で一部サービス停止 情報漏洩の有無調査",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVMENGaE05aXgwRy0xV09yckFrR295Z2h6OEVFUGNYSnpBSm4tNFBVdV9aZkJhdE9ldkpZaHVCVkp0bzFVeVJzbTdkOC1hZjFxUmItc3M0eG5SRmhIYi1wSExiWDBqalZIenR0Rw?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-13T08:42+09:00"
+   "title": "学研「Gakken ID」に不正アクセス、最大262万5,279件漏えい 9社の連携サービス停止",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1T1FRc2hMVjFyUGwwWFlnUFQzQkZFNWxyMW9EUXUxcTk5SDNJX2EtQV9BNmRmbWlxMk1MU0R0dTlISFJCWEoyRHUxa0VCZ3B1aEFj?oc=5",
+   "source": "ビジネス+IT",
+   "at": "2026-12-13T08:45+09:00"
   },
   {
    "title": "不正アクセスで情報漏えい、二次被害から身を守ろう",
@@ -434,15 +434,22 @@
    "at": "2026-12-13T08:27+09:00"
   },
   {
-   "title": "学研「Gakken ID」に不正アクセス、最大262万件超が漏えい テレビ朝日も流出の可能性",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBQ1Y4VmlJeXFFMTJEV2ZYcExVdXkzNVVIZkVrbVFoTTVDaGFPdEIyakEyQjlpT0t3R1lRRzVEX2MyQlMycHdEM20zQ2pQWkREYVRtbTdFVGR0XzZSdkt6b0hJYjl3dDJranhHcXlteUk1S0U?oc=5",
+   "title": "全銀協の本人申告・開示システムに不正アクセス 約12万4000人の情報漏えいの可能性",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MazRVZTY2U1FoRHQtZzd3VEpEZ0RjbVFKb3Z5VVVOd1Z3Q2RNTWZFWDFFMXVjSU9mTFh3aFluaUx5MWI1SmM5R1hUbWJ3c2xxT3hlUmd1bGlUbUVLWHladW9nUDJzeWhaUWIxc0ZadmJaVmM?oc=5",
    "source": "innovaTopia",
-   "at": "2026-12-13T07:50+09:00"
+   "at": "2026-12-13T07:20+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "CIA長官｢習近平は2027年までの侵攻準備を指示した｣…台湾戦争で日本が同時に断たれる\"2つの生命線\"",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfT1FsMTRLTExRdUVJRzRNRDFOUFU5ZHVqdjlMYko3bXMtc0hNdGtadjJEZVVXUmJsRjlCMXVDVURhZWIyU2EtTHJGbFNhbWJTVHBYZWNkcmJWT3ZvNC1GWlNOSUZXS1N6OXo1M1RHcW1BZ1Q1aW1xWDJORklsYlk?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-13T08:15+09:00",
+   "topic": "中国・台湾"
+  },
   {
    "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月13日の動き）",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DU0hmbWNvcmNpVlpqdERnUjVEc2FYRHdBMVBlbnZiOGFYb2JsdjhVMTJzZTNyQnB2QkEtVXAxcUNoNFpyLVd0STV3LVRPV1VXRUJsOTBYUzRnRFhkQ3Bj?oc=5",
@@ -466,9 +473,9 @@
   },
   {
    "title": "トランプ大統領 ゼレンスキー大統領との電話会談で声を荒げて非難 英紙報道 ロシアとの和平を妨げていると主張",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hbERIa00zbU83eXE5bWNtRE9HSHphbDlLWS1rbzRDbi01OHlmUGZfaUdyMko5dmZzeXdUSVl2RmNTd0I5VXIxT2M3elpFdnNka2lZaEJuQXpKTmVnbEFIeXdDRWFuUVY5TGRKb0U4ZE9wUWZ0?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-13T07:32+09:00",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FRVIxc0F0dk1udGViR1pxR1BHX1ZaaHVTMU5OcEt4RUVIRTBwMFNxd1c2QW1QUUlGNnE2MzQ5cy1vejZmbUdoeVdlc0doZUR6UUdvM3RLdUhxREFMSGhOcmd0MVYySjFUYU1nbVRxSzllak9wZGJhNFN2QWFZMVU?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-13T07:33+09:00",
    "topic": "ロシア"
   },
   {
@@ -477,6 +484,13 @@
    "source": "ｄメニューニュース",
    "at": "2026-12-13T07:16+09:00",
    "topic": "北朝鮮"
+  },
+  {
+   "title": "米軍主力MQ9また撃墜主張か イラン革命防衛隊が59機目と発表し緊張高まる",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03Q3RvcGwwZXpPSU5jdmIzc1FIQjhrcVJrZXRnWEttTFMyTjNMV0NmMldraGdqTjQ3ekROZWhSLVpmTC1TbzIxdHp5Snp3VVplVmVsVXJZSk5FU29PZV9FcHlOdzVwV2RGOFNuVDZB0gFuQVVfeXFMTTdDdG9wbDBlek9JTmN2YjNzUUhCOGtxUmtldGdYS21MUzJOM0xXQ2YyV2toZ2pONDd6RE5laFItWmZMLVNvMjF0enlKendVWmVWZWxVcllKTkVTb09lX0VweU53NXBXZEY4U25UNkE?oc=5",
+   "source": "Infoseek",
+   "at": "2026-12-13T07:15+09:00",
+   "topic": "イラン・アメリカ"
   },
   {
    "title": "米封鎖でイラン原油対中輸出停止か 燃料不足と反政府デモ拡大、中東危機深刻化",
@@ -535,6 +549,13 @@
    "topic": "北朝鮮"
   },
   {
+   "title": "イラン大統領、トランプ氏にイランの独立性を誇示/外務省報道官；「戦争での米の計算は失敗」",
+   "link": "https://news.google.com/rss/articles/CBMirARBVV95cUxPYjZpcmRaRXF6Z0pRTzNuTjJuUmp2UGRJS0RkbTRQQjA0M29HWmJQcmRCUzMtZFFDeXMyemZaeG5IUVdCZTN1YWFpRzZfYmxYSTlrQkwyMFo1YXFVYzhyNnhVZ081cEpOV2ZLN2ZRVDFGN2diaGRCT1JfZUFqYVJRcEplVjB2SjR5M2wxUWRmYUpIZklkT1c0T19HNTdGUF9aenhyd3NKbW1ySkluNGlLU1kxSTZEMUFoN3hHY1lYVEhpalZxd0Y0bmplcGtpSzVfTEQ2RFZ3ejMwSTk5SV9RMkJtWEoxZFZ4Mk1rWS1fNFh1ZFRsSDRmMU1JN01SOUQ4OVpKZHg5cngzZXN0Y0ZacUd3QnFYdjNjdWNuUmsyb1Jqc05pVFpwUXcyQ1lrQXFPeTYtbzZKa0duaXMzanFwSnE1X0Z2R29oQ1FaeElJS0gyVGVfNHRUTzFibHM2ei1qVG5HWlFZMldLYXVRUWJWU1haWmpKMHZ1eU91aHN4REpraTA1ZlU1eGFxcUVJLUZQbmdpelBZd1lHT19ub2JhcVhPRkRyWlZUQ3JhemxsdklMc1VZeHMtYm9pUU5uX2JPOXJLWHNMNkU3N1hvSk9Ob1RkUENFR1VrakhCZ1lYeVRnTUpnOEU5c2JRRkROeTJrOU1xLURKNXFzTVRsZTJiX2JnNVpldlFDYlZybjJjcVJteEp6NVNMWW1IM0FwcEpRYWhSN0VMQnpHT1g4?oc=5",
+   "source": "Pars Today",
+   "at": "2026-12-13T05:35+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
    "title": "ウクライナ侵攻：対NATO、ナチス惨禍強調 ロシア最西端の飛び地・カリーニングラード",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FeW9LNHJRdVZlbTVzXzFGX0lTZGRpUTExek5yb19TUl9EY3BUUU5FVm1jR0hlRHd1WTRWMjVRRWRwYXVkbm1walZBRGhRaW11cWY4dk54ekxHQWk5MTBMVEJKMDgtdkps?oc=5",
    "source": "毎日新聞",
@@ -549,17 +570,10 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "【イスラム３カ国が新協定】集団防衛、米抑止力補う イラン対抗狙い、効果不明",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wdktpLTB0LVhIRV8yRVFfYXVnb1ZTbzdjNGxpZmxHeW8tS2pKaHgyRXcwWU82S3RLNUFMRU1KVzJVZXJTOXp5REtUQS0wOUJBb3c?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-12T18:58+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "米中央軍、攻撃停止を進言か 対イラン「効果は限定的」",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4akxSVzI3TGdJNURZbVBnMkZLeWJNQUhOLUktckE2Sm5CSncwbnp0U1l3dHJGNU15ZTZLTndBVXFqYkhkTExTdVBMTHhsMXFyQXJFOHprLTdPaTBaQzk2VjNvb1hjTnZkSVRnbjl1RQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-12T17:10+09:00",
+   "title": "イラン革命防衛隊；「ホルモズ海峡で違反タンカー2隻が爆発、米無人機を捕獲」",
+   "link": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxOcFdGVWpVU1NSMmMwbG9yZHFhSnpjcTdVWE1JaHl1QnRiRWhId2xnRVZ6MmJHSDJjWlp1S29rc2p0enlNejZKUXpmalVoSGhjYUYzU0k4aXlnLWswZEE3SWtSVVN6SVVnY2JidXdOeVdUdURhOHgyM0RNNmF5VUZlaVlzM3ZIWVJiVGVtYlBiR3hTVXQyaUV0UWRxYUxsQ3dtb2t1MGFJMWZqdC1fdXNjd2xRZGRhWUZYdWpRNlhVYV92SVZtZXBkdVRocHRlRnBQWmdVS05zc2txcWpIemR3QWRaSlV4Unk2MHNJbF9rRUIyeXc2WF9YV3NySFJnQzVKWVVaNTRYSktkam9ocFpmQnRYTmtYVVhEOUFlNjAwLU44THlDeTNKQUFtRHZJMjBWY2I5b2JQQmRVV0lIU2lKSjBxbHBWSXZvOXluTXJJblVsVFBPNjJlRzZrTTkzckFyZlJiYVcxcXBPQXRoS25WSnBGb3NEUW0yV0djbVdrTzVIcjFiSF8xZUNWelo2STM0Qkp6STVBRjh4b0xMT3RsWGJXb2tfd1lUZGJfMjhnM19BY3QwZnFZX2JTQ1dMaC11Z3BNUXNtbHVXdHVCVVNlcTlsVlBhYXo3?oc=5",
+   "source": "Pars Today",
+   "at": "2026-12-12T19:26+09:00",
    "topic": "イラン・アメリカ"
   },
   {
@@ -568,20 +582,6 @@
    "source": "山陽新聞",
    "at": "2026-12-12T12:53+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "米原子力空母ジョージ・ワシントンが横須賀に帰港 イラン海上封鎖など任務（テレビ朝日系（ANN））",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3THhLOTlfMFpqSkFWVzlFWld4dW4wd1dPWTc2aUhtakRHQnFsLV9YSDB4VXVHU0tyNW95Uk9XMjdiUGFhY19yWnRBOEZ2cjNtRjVsNW1Sc2FEOS1uT2k5S0NqYXRobkFMMER4ZUZ0ckVYWWU4MEw5bjluSUVlbzA?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-12T12:09+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "中国の軍事近代化、ワシントンが深刻な懸念",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQckxDaldUR1pXQkQyaXBBblFLYkI5Wm8yUnNPR2lLUnJPTHJuUkRoalFqb0pQZTNfMDdNUktINUg3VG50WjZmQ1NxTkRyY2NSeHRSTWd3X3lqVDBGM1dmV29GZmVlQjdnTXRLLWwyRzlkc2g5RnZmT0ZnSDZWN0k3YjhDQm1JNkhqQy1oUEZiU0VwaFVzek1rYg?oc=5",
-   "source": "IDNFinancials",
-   "at": "2026-12-12T09:00+09:00",
-   "topic": "中国・台湾"
   }
  ],
  "status": {
@@ -600,8 +600,8 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「封鎖」4件",
-    "中国・台湾：「攻撃」1件",
+    "イラン・アメリカ：「攻撃」「封鎖」3件",
+    "中国・台湾：「攻撃」「侵攻」2件",
     "北朝鮮：「ミサイル」6件",
     "ロシア：「攻撃」「侵攻」3件",
     "欧州・NATO：「侵攻」1件"
@@ -614,10 +614,10 @@
      "at": "2026-12-13T07:00+09:00"
     },
     {
-     "title": "中国のサイバー攻撃集団、13カ国の通信事業者を標的に 半導体サプライチェーンにもリスク",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UaUgtWm9qZmNET2tOUVZHZVQ2NkF4cFd5LUswaHo4TG5wVXllUlFISURrOGUyRzByTG9EMXYyNGNqQmFvOS1DNFFHYkNnZzBZ?oc=5",
-     "source": "風傳媒",
-     "at": "2026-12-12T20:13+09:00"
+     "title": "CIA長官｢習近平は2027年までの侵攻準備を指示した｣…台湾戦争で日本が同時に断たれる\"2つの生命線\"",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfT1FsMTRLTExRdUVJRzRNRDFOUFU5ZHVqdjlMYko3bXMtc0hNdGtadjJEZVVXUmJsRjlCMXVDVURhZWIyU2EtTHJGbFNhbWJTVHBYZWNkcmJWT3ZvNC1GWlNOSUZXS1N6OXo1M1RHcW1BZ1Q1aW1xWDJORklsYlk?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-13T08:15+09:00"
     },
     {
      "title": "北朝鮮高官　北海道の長射程ミサイル配備を批判「重要な標的に指定するしかない」と警告",
