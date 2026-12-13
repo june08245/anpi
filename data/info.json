@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:15+09:00",
+ "updated": "2026-12-14T02:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -356,6 +356,12 @@
  ],
  "cyber": [
   {
+   "title": "【イナイレクロス】バグ・不具合報告掲示板【イナズマイレブンクロス】",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fRG1NQS1LcVZPQzU5T0x4MjZjQk5seDZzVWZCd050OEp6aWh2RHBJUWtETi1CSk1teEpJanZNS0diYkhxZWI2M0pKckFWTVhQemhLTw?oc=5",
+   "source": "AppMedia",
+   "at": "2026-12-14T00:41+09:00"
+  },
+  {
    "title": "Microsoft、Windows 11の定例外（OOB）パッチをリリース ～今月はこれで2回目／Bluetoothハンズフリー通話の不具合に対処",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WVlhqYkpVZktCVlgzRFd5Y0dyUmVfTlVwSVFVVzlINFoxQUZfd3lhdDlRZXJFb0dDWDZtTUJFQzd1czVwTExTX1hUOVBRY0pqMG5wak91X2x3QkxuYlVKMm5DQXhacmtv?oc=5",
    "source": "窓の杜",
@@ -374,14 +380,14 @@
    "at": "2026-12-13T16:53+09:00"
   },
   {
-   "title": "上場企業へのサイバー攻撃続く、ＢＤＭＳも流出",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1PUVh5ZHJmdDRlNndBYmw0cHBmakNRNlZPOWxja2tYWGxEZmZDTTNiZ0hVZkFfU0V6dk1GV0tUWjIwcFF3ZWc?oc=5",
+   "title": "ＬＧ３社のサイバー攻撃、官民調査団設置",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1nb0otVzRTM3AyUUR4MVZSeGNWTFRWWkdlc210bmIyek4xeHBRYk11X216cmQzSnNTRGNBSlBCUWJZUm9ka1E?oc=5",
    "source": "NNAアジア",
    "at": "2026-12-14T00:00+09:00"
   },
   {
-   "title": "ＬＧ３社のサイバー攻撃、官民調査団設置",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1nb0otVzRTM3AyUUR4MVZSeGNWTFRWWkdlc210bmIyek4xeHBRYk11X216cmQzSnNTRGNBSlBCUWJZUm9ka1E?oc=5",
+   "title": "上場企業へのサイバー攻撃続く、ＢＤＭＳも流出",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1PUVh5ZHJmdDRlNndBYmw0cHBmakNRNlZPOWxja2tYWGxEZmZDTTNiZ0hVZkFfU0V6dk1GV0tUWjIwcFF3ZWc?oc=5",
    "source": "NNAアジア",
    "at": "2026-12-14T00:00+09:00"
   },
@@ -438,12 +444,6 @@
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fWUM4dFJRLS1HTGJEbmNjSXJjd0UxSE1WZEhubTZNNVpwX2x6Ry16Ylh2OGZaQ2FZU2tFRUVXQXNvb2dMMjBMUXR3UzZyWkNONGlPNUFlQQ?oc=5",
    "source": "X",
    "at": "2026-12-13T20:40+09:00"
-  },
-  {
-   "title": "ANA不正アクセス検知で“予防的措置”会員サービス停止 国内貨物便も荷物受付を一時停止に 日本郵便・ヤマト運輸・佐川急便などに影響も",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rcDBsUWlZMXBFUExUYnpndUUwT0dVVERyRWs5U3AzcjRFY29xel9fWXJhbWpXeTdGMzNsR0RoOVE1SExETmhoOWdubENuX2R2NURLX1Z4RQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-13T20:37+09:00"
   }
  ],
  "tokyo": [],
@@ -609,8 +609,7 @@
     "イラン・アメリカ：「攻撃」「封鎖」2件",
     "中国・台湾：「侵攻」1件",
     "北朝鮮：「攻撃」「ミサイル」4件",
-    "ロシア：「攻撃」1件",
-    "欧州・NATO：「侵攻」1件"
+    "ロシア：「攻撃」1件"
    ],
    "items": [
     {
