@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:00+09:00",
+ "updated": "2026-12-14T05:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -179,12 +179,6 @@
    "label": "北朝鮮",
    "items": [
     {
-     "title": "北朝鮮 日本のミサイル配備に警告",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xWlhiZmtoMGxadkdtV3F6ZFc1cGI1a25kSXM2WHRVT1pDQTdZVUkyTnloMUIzRjlpQ3ZBVG5nLVdYWk40Tno5S0JaOWNIT1Rs?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-13T19:33+09:00"
-    },
-    {
      "title": "北朝鮮「日本重要標的に」上富良野駐屯地に長射程ミサイル配備で警告 日本の「軍事大国化」批判",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSHBWVktMQVp3LUl4V0xMemI1ZVdLTXlwSDBEUGhGY2JXZE40SHdqcjQwRE1UVFlUN1VnV3l0ek13bXF4S2tIYTFldkl5YlNxT2t2QVU3SC1ubnQtaWQyVTVGckVmdnNjMnEwajRHMFQ0RHQ0M0M4Uk5LYnZ6dUxZME5fcHpfVHJTZVJ3OEtR?oc=5",
      "source": "日刊スポーツ",
@@ -213,6 +207,12 @@
      "link": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxORW9Ob1haa0h4SVFXU0hJbmtfOWJ1MkxZQjFYV05kcDQzcHdyM0NVWWhQZXJKNTQ5Q2x5TURGR3MwLXJzUjV4Mi1DZDBPQUxuel9CdzJKdUgyZzJBd1lMX1FFSkk1WFQtVnhnZUpZY1dkQXdXY3ZEcXhWWkpBQnZOc0t1X0NhSFRKeVEzV3ZtUXBBR0ZlMnRUUjF6bHY3LWctZW9fLU13TEhMVjJwRkVHU1U5Q1JuNV83RG9OcTBOZkcwTXd2eDlsMmtBOE1WYXhweHZTdE9fb3JTWlltRnZKMlNyWFZUZzd0LXhLbkttMVhUNGt5QnpRdmwwdFhPZWdTSm9BdW1DMVlUZFVUOGpCMFdJVmpIT3Z3UnhJQTFUdTBPbWRocEpCcW4yRklScWV2Z1RuR3pfd2I2VHVySVpFdHRwZDJBd2h6S2RrUTNteUlFbmdHLXNYanZud0tjX0llZWRvY2dVLWJOaW02YmxaOFhDb21xVllmbEROenNkV2hhc2lQRjBmTC1QZGdnWFlReFNSdFF4S2VSTXdrSnl3UHZRWENlME5NRmpEWFpmNFEweVlSaDQ1Y05mallJaWRraVZWSVVrNWdoakZULXZZVm9oZ19RUlpTLTRWcjMtUWhtVVN6X2t5Y2RHZmxzOVFLSmpIYVF4ZG9jSHFSM0FnZ2txNElIbFNoSTdZ?oc=5",
      "source": "SmartNews",
      "at": "2026-12-13T14:07+09:00"
+    },
+    {
+     "title": "陸自の長射程ミサイル北海道配備に北朝鮮が反発「標的に指定」",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ndHhocEVzN3lQSnd3Z0tHVzVqWnZ5Tjc0Y2d2U1p2ZEo3N2VkdndmN1BXXzhzTWtWWk1falRiWlBpY1RlUDFZRWl3b3ozWWxhcE1VaEtqeHhQM1oxdmE0?oc=5",
+     "source": "NHKニュース",
+     "at": "2026-12-13T13:33+09:00"
     }
    ]
   },
@@ -342,6 +342,12 @@
  "outage": [],
  "japan": [
   {
+   "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VeV9SVHRGMnlzSW1Eb29ETGc3VXZKaDFDZVhod0dNaVlsUVNyYkNmOVZZcGR2ZzA1OGozS0pBOE9jM2RCamhvLTFsU1dHT2lHOVE?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-13T17:55+09:00"
+  },
+  {
    "title": "「戦術弾道ミサイル」発射実験の視察に同行する北朝鮮の金正植・朝鮮労働党軍需工業部副部長（右から2人目、肩書きは当時）＝2024年5月（朝鮮中央通信＝共同）",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM0tmeTk3aWtsWEw4Y1BtM3BlbnYtQWEyUUVjZExLZ3piSlplcDNOYW8zWGdVRVBjR2xILWdOSXRfbjZTZEt0czZORTJjOWs0NGJ5dzUyeVBUYmU2ZHJ1c1F1Z0xLQjhpUVlLN3BxYUpCTjZ4R0pDeGJWTzhXSEVENW9DZGpIS184SWh0WEhqTElPTk45cG1FU0sxUmZYYzVFaXc?oc=5",
    "source": "産経ニュース",
@@ -380,10 +386,16 @@
    "at": "2026-12-13T16:53+09:00"
   },
   {
-   "title": "画像 | NTTドコモは値上げに見合う通信品質を取り戻せるか､不正アクセスと障害続発で問われる経営姿勢",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Ic2VyOXQxVmdCcElDcExBdXQ5VkJzalZVdHkwZ1Fod2k2YnRHOERUTUtBOXk2bHB2UHJQelJNc3lhcTdPc0ZaMUdlc0d0QkhVWkhRbmRvZw?oc=5",
-   "source": "東洋経済オンライン",
-   "at": "2026-12-13T16:00+09:00"
+   "title": "頻発するサイバー攻撃による個人情報漏洩、必ずしも悪い話ばかりじゃないぞ",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTHhZMFh0XzdZVFU0Qnk4T1I4UU5uTTRiQm5YNlZfbFMzbVlrZmozYkFUcEJKVEVPNHhuLTEwMnFBdlVMZklJZXZoUWlLaVg2dks5VGZJQWp1VnA4ZXJyU3ZhV1locTJsVHVPdDdfQ0JCUFpYb0FJRk1RZ2o5UldpMXhFWTc1MXgtX25EYQ?oc=5",
+   "source": "日経クロステック",
+   "at": "2026-12-14T05:00+09:00"
+  },
+  {
+   "title": "上場企業へのサイバー攻撃続く、ＢＤＭＳも流出",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1PUVh5ZHJmdDRlNndBYmw0cHBmakNRNlZPOWxja2tYWGxEZmZDTTNiZ0hVZkFfU0V6dk1GV0tUWjIwcFF3ZWc?oc=5",
+   "source": "NNAアジア",
+   "at": "2026-12-14T00:00+09:00"
   },
   {
    "title": "ＬＧ３社のサイバー攻撃、官民調査団設置",
@@ -394,12 +406,6 @@
   {
    "title": "豪でサイバー被害止まず、取引先経由の攻撃も",
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA0QjR3Uk5nTTFBalM1WmpYMHplSEw0cE5jcmdBTEZaNmExZFNTd1pEb1lqVnhQWnZqbzJXVFE3ZnFDUGNkTVE?oc=5",
-   "source": "NNAアジア",
-   "at": "2026-12-14T00:00+09:00"
-  },
-  {
-   "title": "アクサ香港に不正アクセス、情報閲覧される",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1kVHJ2SGRJYU42M3F3QzhZZ3ZDZkxNWkJqTkZKNng5Z3BBY2REYWFlYTJDSHJoX3hWRmxEQndVUkhSREtDUWc?oc=5",
    "source": "NNAアジア",
    "at": "2026-12-14T00:00+09:00"
   },
@@ -479,13 +485,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "北朝鮮 日本のミサイル配備に警告",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xWlhiZmtoMGxadkdtV3F6ZFc1cGI1a25kSXM2WHRVT1pDQTdZVUkyTnloMUIzRjlpQ3ZBVG5nLVdYWk40Tno5S0JaOWNIT1Rs?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-13T19:33+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "北朝鮮「日本重要標的に」上富良野駐屯地に長射程ミサイル配備で警告 日本の「軍事大国化」批判",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSHBWVktMQVp3LUl4V0xMemI1ZVdLTXlwSDBEUGhGY2JXZE40SHdqcjQwRE1UVFlUN1VnV3l0ek13bXF4S2tIYTFldkl5YlNxT2t2QVU3SC1ubnQtaWQyVTVGckVmdnNjMnEwajRHMFQ0RHQ0M0M4Uk5LYnZ6dUxZME5fcHpfVHJTZVJ3OEtR?oc=5",
    "source": "日刊スポーツ",
@@ -563,6 +562,13 @@
    "topic": "北朝鮮"
   },
   {
+   "title": "陸自の長射程ミサイル北海道配備に北朝鮮が反発「標的に指定」",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ndHhocEVzN3lQSnd3Z0tHVzVqWnZ5Tjc0Y2d2U1p2ZEo3N2VkdndmN1BXXzhzTWtWWk1falRiWlBpY1RlUDFZRWl3b3ozWWxhcE1VaEtqeHhQM1oxdmE0?oc=5",
+   "source": "NHKニュース",
+   "at": "2026-12-13T13:33+09:00",
+   "topic": "北朝鮮"
+  },
+  {
    "title": "台湾の教育召集で選員に波紋！約10万人規模の招集拡大、全民防衛動員綱領に基づく",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PWGlwYWxVZlI4czNYOVhYdlJlcmZKMS1xckdfV2FKT29DVUw4Y25mUVB3MlU3QWp3eFRfQzFzNXdrdlBQS2xINjdoMnI3NzE2VTZFRGFxRFFrUUJfT2tVbnFaTG5hcjYxRUpQQUg2X1lMV0NiNzhkX1c1Yw?oc=5",
    "source": "VOCO News",
@@ -586,15 +592,15 @@
  ],
  "status": {
   "osaka": {
-   "level": "yellow",
+   "level": "green",
    "reasons": [
-    "「画像 | NTTドコモは値上げに見合う通信品質を取り戻せるか､不正アクセスと障害」"
+    "警報なし・大きな揺れや停電の報道なし"
    ]
   },
   "japan": {
    "level": "yellow",
    "reasons": [
-    "弾道ミサイルの報道（「戦術弾道ミサイル」発射実験の視察に同行する北朝鮮の金正植・）"
+    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本海に数発、２日連続）"
    ]
   },
   "world": {
@@ -620,10 +626,10 @@
      "at": "2026-12-13T08:15+09:00"
     },
     {
-     "title": "北朝鮮 日本のミサイル配備に警告",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xWlhiZmtoMGxadkdtV3F6ZFc1cGI1a25kSXM2WHRVT1pDQTdZVUkyTnloMUIzRjlpQ3ZBVG5nLVdYWk40Tno5S0JaOWNIT1Rs?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-13T19:33+09:00"
+     "title": "北朝鮮「日本重要標的に」上富良野駐屯地に長射程ミサイル配備で警告 日本の「軍事大国化」批判",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSHBWVktMQVp3LUl4V0xMemI1ZVdLTXlwSDBEUGhGY2JXZE40SHdqcjQwRE1UVFlUN1VnV3l0ek13bXF4S2tIYTFldkl5YlNxT2t2QVU3SC1ubnQtaWQyVTVGckVmdnNjMnEwajRHMFQ0RHQ0M0M4Uk5LYnZ6dUxZME5fcHpfVHJTZVJ3OEtR?oc=5",
+     "source": "日刊スポーツ",
+     "at": "2026-12-13T19:22+09:00"
     }
    ]
   }
