@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:00+09:00",
+ "updated": "2026-12-14T19:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-14T18:58:00+09:00",
+   "place": "熊本県熊本地方",
+   "mag": "2.8",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-14T17:56:00+09:00",
    "place": "八丈島東方沖",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-14T01:13:00+09:00",
-   "place": "秋田県内陸北部",
-   "mag": "3.2",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -96,8 +96,8 @@
    "items": [
     {
      "title": "イランが米軍施設攻撃＝「空爆への報復」―クウェート",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VSXJ1a2dDMGxYUlY5cW5qX1lJZllwR3d2Z0Q5Yk8xcEcyczU3SWljMk55al9DVHlYajdKU1NMN2V6eE9lQXRKeWo3b1ItQWRxc0ZCUQ?oc=5",
-     "source": "時事通信ニュース",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM3pwOWFyX2p3Z25Mc1dhR3VzZ0s0LU95YVhaVDZjMlpuMi05WTJjUW5qd3BkWUhhZ3RhNVUyUmUyVEpzUU5HU2x5amtpMVJXb3RCS3VlRlN5akE4d1V1WXJxS0p0S1pmZ05QRHBYcEVhUlZqVlRsbzd1OHowdVhWcGdkRmJ1a3Y5cHNrSlM5d2IzWkRqRVNBMEE4VFBDZzlTR1pfYXFTY2otMmFBbjhucnZqcDI2dXJBUlVOc0gxdUo2WjlmM1JlRXpSS2xfd9IBfkFVX3lxTFBqam41YXFnRXQ1cFAtYVlVdzdybzZDQlFYcTN0WXJlbFg4YnpMZTI0amZfSzJ1STU2NmNXdUZmVHp1cnhSMnA1Q2hFMGNFY3pNdWdWU09xZzhLUndPRVZtYjdLWVdROWJrSHlybTN2VVgwTEk5Vk1IS1hpWjN3UQ?oc=5",
+     "source": "ｄメニューニュース",
      "at": "2026-12-14T18:11+09:00"
     },
     {
@@ -167,9 +167,9 @@
      "at": "2026-12-14T14:15+09:00"
     },
     {
-     "title": "「中国、米ロに追いつく核弾頭2100発分の核物質を確保…秘密施設で精製か」",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRjhtTnlJc3VHTEE4Z3dBMnF0eGxTX1MtVEloeDlELUVvMklYRk1ldEg2Rk4teWNLclVka0VPVlBTdF9qUDk2VXJ6Y0cxaW04dmZoRXhrTF9ZeHVkZy1SZl9JTmZBdDIwdGx4Szd3VnFKUmhtM1lPVjFhTzNEdWNrQURlRE1lR2PSAYwBQVVfeXFMUDI0YVpheFlha3lJV2R3MEVFbmtzR011NGxIbG1jMERPZ1RfYVN1LTl3RW1hcEl6akZFaTNtV2VEd2VQOEpnanl6TEJ5anVqLWVBcldiWWU0X09neDdlWWpzdGlTT1RXVWtfcVNKeUVBMU9pRnhqbDlaaTRKZ01wX1pTSUIwb1NvY1RDeVA?oc=5",
-     "source": "ｄメニューニュース",
+     "title": "「中国、米ロに追いつく核弾頭2100発分の核物質を確保…秘密施設で精製か」 (中央日報日本語版)",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY1FwdVBaQmd0SXdLc2ZQMnVpOEVoSUdIUFhIdmFOU3Zxb0NCZ2pMLWZZOGNJWWVzR2k1dl9jd0E5bWM1cmRTSzZnT2tHc3F0R1VBNlVIWkdtY1czdnk1OV9DUXJsMnpXVFFSVEcxZldHdHBINFhVa0tRTjJrZFhKYkloX0QxRTAzX043ektn?oc=5",
+     "source": "Yahoo!ニュース",
      "at": "2026-12-14T13:47+09:00"
     }
    ]
@@ -198,21 +198,21 @@
     },
     {
      "title": "国防白書の北朝鮮「敵」表記 「維持すべき」＝韓国軍制服組トップ候補",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OVzRPQ0pmTW5DTWl1S2ItNkhmQmFta1VVYlh4Rjd5bXlIVlV0dFotR3VreGZxVzRJcHpTYVhjWkQtTVBTcDBLcGs1ZEgyakJTY181VjlKWjZ3TVJ2RW5Cajl3QkNhblRCcmdIVTNaVFdJZXBycHRYZkhDaEVwTFk?oc=5",
-     "source": "Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ScXE5cFgtSWhNNFFwNzhHZk1tTGVRZ1FJU3MtdzJlc09XMzNGczNpQTdxQ2dueVlGSEZOeEh3dWd3dUJPdmdNUWpWb3pwRTBXbE95Z0RLeWRPVl9UWlZfU05YWDdpYUI3VXFmOEg3REU?oc=5",
+     "source": "聯合ニュース",
      "at": "2026-12-14T15:01+09:00"
+    },
+    {
+     "title": "北朝鮮の地雷爆発で左足失ったイ・ジュウン予備役大尉、7年経て「戦傷軍警」認定",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZTBCNEtpZ1ZjMGlvelotQ0p6cm1CdTlqazZLUlh4YlpQbC1ZaW5kak1ubldNZmdqcmxVMTNQNHBtQkpOX3ZwZWZzeUs4VjIzRVp0WUI4MkpGTk1Zem5qdURRZC1CRkFiR1hjY0pJbGZqZFVfRzFYelRnSGVDYUZjcUw1anpEQ1V1WmRXMzJ3?oc=5",
+     "source": "조선일보",
+     "at": "2026-12-14T14:52+09:00"
     },
     {
      "title": "北朝鮮、日本の長距離攻撃兵器の配備拠点を標的に指定へ 北海道への25式高速滑空弾配備に反発",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RNmVkMnpiSEdMWjliYXJRLVp2cmxyOUxJMldWeDdWR0NKenlHeG5fMG5URjNVdHYtc3hIeFdiN09SYmhTTWFYYmdheE4yZ0QyY0Ztb2h2anM3NHlsZlF5czZSQWhkVVhDTm9STw?oc=5",
      "source": "NOVAIST",
      "at": "2026-12-14T13:29+09:00"
-    },
-    {
-     "title": "北朝鮮・金正恩総書記、訪中後初の公開活動は民生重視…国営メディアは2日連続のミサイル発射報じず",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12SFY0amRTNGFWVE04bll1T0pLMWkwdjJ0cmdBcUR6MExaZnVuNXA2SmptdW5Md0h4em9DOHA2MF95cmNKSVcxcmVwbnNSREdTR0hoNnhPZUJwaGtZaFBBWTg1a0pRaFZPYnVIdnRSVm5LZ9IBVEFVX3lxTE9fX2doZUcxWk5zQ0stb3JYbkY3dUZONnFsT3FseTNSelVZbG0zWjk0LUpDZE9fTHltN2lnSThSTTBrdHB1U2pON0VWdG8zNUdjdDB4Sg?oc=5",
-     "source": "AFPBB News",
-     "at": "2026-12-14T13:03+09:00"
     }
    ]
   },
@@ -221,10 +221,10 @@
    "label": "ロシア",
    "items": [
     {
-     "title": "ロシア軍の「世界最速級戦闘機」3機も撃破か “格納庫ごと”破壊された衛星画像が公開 ウクライナ軍が急襲（1/2 ページ）",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vZk5CVTBPOEpDSnlNVWxwVkQ2WUxuN28ydjRTemViZ0luWXRpdm1IbEIxbzE5SmkyUktHM3plUWRFTW9PY1JCaVJn?oc=5",
-     "source": "乗りものニュース",
-     "at": "2026-12-14T17:57+09:00"
+     "title": "タイ人をウクライナ前線投入か ロシア軍が高額求人、死亡例も",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqM3JoT1RFSUd5V0pXWU1kTzNES0JscHpaenY0cDFmZE9FZVd1SVlFRTFVZE81SWltOWVqMUt5cmIzUEszbjhSRHlzdG43ejJzcFBHcVBlRmgwWHp1LVQ2YUV6dw?oc=5",
+     "source": "時事ドットコム",
+     "at": "2026-12-14T17:36+09:00"
     },
     {
      "title": "ロシア軍、ウクライナ南部ドニプロペトロウシク州で電車を航空攻撃　死者１名、負傷者４名",
@@ -245,16 +245,16 @@
      "at": "2026-12-14T15:06+09:00"
     },
     {
-     "title": "タイ人をウクライナ前線投入か ロシア軍が高額求人、死亡例も",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE10aklDNEluanJiRzlqNDM3S3hmWWM0QmZMX1o3T255QVNYdkUwT1NjTjFxRWZFaXBGaHpv?oc=5",
-     "source": "Howl.Link",
-     "at": "2026-12-14T14:30+09:00"
+     "title": "G20に招待されたプーチン氏「世界最強の『サタン2』を実戦配備」…欧州は緊張（2）",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLWp0RDFUMnRWNUMySVVPQkhJRU1GbGlaU1VrTnpSdmJlZUlEQTVYQkxGcXVYa0c2R3R1dmlxVnc3Tjd0VVR6QVdWM3lmelZ4ZmZhcnBSN3A4WUN1UnFTU095Q3VrVHljTXQ2OVhacjRUT3A1ZVdoMVBnMjJqUXJqbFFCM09HbC1Sa1o5b9IBjAFBVV95cUxNLWp0RDFUMnRWNUMySVVPQkhJRU1GbGlaU1VrTnpSdmJlZUlEQTVYQkxGcXVYa0c2R3R1dmlxVnc3Tjd0VVR6QVdWM3lmelZ4ZmZhcnBSN3A4WUN1UnFTU095Q3VrVHljTXQ2OVhacjRUT3A1ZVdoMVBnMjJqUXJqbFFCM09HbC1Sa1o5bw?oc=5",
+     "source": "ｄメニューニュース",
+     "at": "2026-12-14T14:50+09:00"
     },
     {
-     "title": "NATO加盟国へのハイブリッド活動が活発化する可能性 英国がロシアの2027年の動向を分析",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iWVhlR3pjQnJmcHpUajlUYXhFcjR1UUpfMFZkMDIya0N2WkJWOFBMRW5GaERNRkNJbDh0N2dTSmJITDRwajFQQ2tyUlBaeTRfRkotZElrVDNPMWtnMlJjOG1KUkVBQQ?oc=5",
-     "source": "NOVAIST",
-     "at": "2026-12-14T14:12+09:00"
+     "title": "ロシアの最新型ドローンを撃ち落とす映像を公開 対空戦車「ゲパルト」開発から50年以上それでも第一線！ ウクライナで信頼される存在であり続ける",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNTJVSU5SYnQ1Zi1DbUE2UWNUVC1QOUxjN1dGRkdPeUNFTnpld3JhOEtfM0xESFo4cEN4OVdfR3R3SXl6WUQxMVFFdy1OTlN4NkRPUnhpN3V6bElWOGxqcjFhVWxOWEJrTXM4LWxQbmRKX3YzUElsUThsQkhqdWJNVVRWWDNDS1NLdFlvSG9n?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-14T11:42+09:00"
     }
    ]
   },
@@ -267,6 +267,12 @@
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43QWFwSURaRW5oSzBxZndnZGYxUWtPVVE0X0F1RnB0dlBXVDVZTDZ0QXBNQWlJN2lfUjhWZHZGZlNfVENBTlpzNER0Z0xFZUJKSGdBN004ZGYyRFYzdElXX183X1Vob3BqVVhseEo2eVhlMGdN?oc=5",
      "source": "BigGo ファイナンス",
      "at": "2026-12-14T18:55+09:00"
+    },
+    {
+     "title": "習氏、EU首脳に「脱中国」を牽制　マイアミで会談　独首相との会談でも中欧摩擦を提起",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORWlHSWFUd3c4S3FWTy1MYjdFbl9fRnNTaW4wdUhhTHB0SzhkQktHNUJQOThSMGtSWmdqWnVDS3NkNWhpZ1pHUFpEUks0SEdxVEZBOXF4dUJBYWlPdkxsaTkxZ19xZVpzMkZNcjduRGVLbDE4ZjBlQTdxTmFkVEJkOU9PcnFsbE1Sek1BZVdWR2JqaE00YVlLRm1fd0xqWU4zdnZpdld30gGmAUFVX3lxTE5FaUdJYVR3dzhLcVZPLUxiN0VuX19Gc1NpbjB1SGFMcHRLOGRCS0c1QlA5OFIwa1JaZ2padUNLc2Q1aGlnWkdQWkRSSzRIR3FURkE5cXh1QkFhaU92TGxpOTFnX3FlWnMyRk1yN25EZUtsMThmMGVBN3FOYWRUQmQ5T09ycWxsTVJ6TUFlV1ZHYmpoTTRhWUtGbV93TGpZTjN2dml2V3c?oc=5",
+     "source": "ｄメニューニュース",
+     "at": "2026-12-14T17:32+09:00"
     },
     {
      "title": "G20に招待されたプーチン氏「世界最強の『サタン2』を実戦配備」…欧州は緊張（2）（中央日報日本語版）",
@@ -287,16 +293,10 @@
      "at": "2026-12-14T13:50+09:00"
     },
     {
-     "title": "習近平主席、ドイツ首相と会談",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5RVpDRUFjZlVEdWxkcVBaLWVrdll0cUlBM3gzSGdRMVVlZXBIVmVNcmRPRkpYb2lPaHRjUzZtMGFCb3JnckVaSHA4cGR5SkhKbnBpcDdveVNJd2p3c3BsdG5aa2NfdHcyeFJ1dUVn?oc=5",
-     "source": "au Webポータル",
-     "at": "2026-12-14T12:05+09:00"
-    },
-    {
-     "title": "ロシア、2027年にNATO加盟国へのハイブリッド攻撃強化か 英軍トップ",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KdW0tSDNjM0t5cUk1ckt3SzZZcGUxeUhuU2RlLTVuYm4zSm5VeXpValFVNjUxWGlKMmdEb3RzdUpvZElwREp0Z0xIWFUybXI4TGfSAVRBVV95cUxPQnFxcEJya3ViY09hZEhuZHhUN1RsbWRzSFZJTll2NXFySXZiTDNZdHBnbDM4MFYwRlBvSE94Uy1OcE0wam1HQU9JN2dHR3lHU1BUY2I?oc=5",
+     "title": "EU首脳と会談の習氏 「中国は欧州が直面する問題の原因ではない」",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45bzNHUGhyUHZGRXFmWjNyQ1Z6RllMSnJEN3RMeThnbFBZelIzYWVxeTlyekd3YlBYTERSbTV1T2Fva1lGQVFSVGVmZnN3Zy1pMTVNTtIBVEFVX3lxTE45bzNHUGhyUHZGRXFmWjNyQ1Z6RllMSnJEN3RMeThnbFBZelIzYWVxeTlyekd3YlBYTERSbTV1T2Fva1lGQVFSVGVmZnN3Zy1pMTVNTg?oc=5",
      "source": "AFPBB News",
-     "at": "2026-12-14T11:22+09:00"
+     "at": "2026-12-14T12:37+09:00"
     }
    ]
   }
@@ -341,21 +341,21 @@
  ],
  "outage": [
   {
-   "title": "【速報】京都府・福井県で一時最大6万8000軒超で停電 舞鶴市では長時間にわたり停電も午後5時半すぎほぼ復旧 関西電力送配電",
+   "title": "【速報】京都府の北部 約4万9000軒で停電 関西電力送配電 | 関西のニュース | ニュース",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LUElWVU4zbzJfWWZWTjRDU0ZXR1ZRdHEzYjRqZUxaenp2Yjd0V0I4cDdkd3VHVzRPaGprcVJJWGM4eUxxRVRtekVheXIzbS1xSjBMUw?oc=5",
    "source": "ktv.jp",
-   "at": "2026-12-14T18:41+09:00"
+   "at": "2026-12-14T15:45+09:00"
   },
   {
-   "title": "【速報】京都府の北部 一時約4万9000軒で停電 復旧進むも午後4時半現在で舞鶴市の約3570軒が停電続く 関西電力送配電",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JT09CVWs0bnhLSmgwT0xmdU9NN0ZFRTdyZlVWWWRCZTJRcVVMZnBpbkN5dWJDQTFJWTlrS1VJWkhCUFd3T29iSXZtRmJSYjVNcU85bk10Y0pZbDVLUXdLX2J5WU1DbndCbnAtdU93bklIeXlldGNsbkV0MTZtX2s?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-14T15:46+09:00"
-  },
-  {
-   "title": "【速報】京都府の北部 約4万9000軒で停電 関西電力送配電",
+   "title": "【速報】京都府・福井県で一時最大6万8000軒超で停電 舞鶴市では長時間にわたり停電も午後5時半すぎほぼ復旧 関西電力送配電",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aUllCMGNVM0cyR3FBZW5rLUVmZ3NiMFo2YmkyNlQ0bXVOWE9LTHFvLWtBUm9zbFE4U0pQb00tRUpnY2UyZjlqX3J5YjBaZw?oc=5",
    "source": "FNNプライムオンライン",
+   "at": "2026-12-14T15:45+09:00"
+  },
+  {
+   "title": "京都と福井の約7万2000軒で大規模停電 関西電力",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zY0RpR2dVcl9LMjhGVHl2aWh0Nk5ySndmNGdlcW9nQ214dHNqQW5kZ1RZZVNicWZfS1l3R3hfMHlVUTk3V2ktdXZfeW5MVFFhaWhYU3Ffckg2NXRyclV3MWR6S1RtWWpwNEpsOGJSbzc?oc=5",
+   "source": "https://newsdigest.j",
    "at": "2026-12-14T15:45+09:00"
   },
   {
@@ -368,10 +368,16 @@
  "japan": [],
  "cyber": [
   {
-   "title": "ANAシステム不具合、宅配便や郵便に遅れ 国内物流にも波及",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zTjZrdjdWbGRDQlNVanFVSW56MXpCT0hwUVVEQkRiQlZ0cTdGbG1ZUGEzYlpRLTRWRnpmYlh4cUZBMGxXUVIzdkg0bjBVU1MxTjgyT3Zn?oc=5",
-   "source": "Aviation Wire",
-   "at": "2026-12-14T17:49+09:00"
+   "title": "西日本１２８信金でシステム障害 決済、ＡＴＭ利用できず",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfRlNIeGZpUW5JQjF6R0ZzNDJEUEIzNnN6RjZmcGxFWUNBR2dMRDdMZWtvMjJMWFB1ZFpJczZ1aGwwSGNISnBKdTJqUDhqMnVPRGVSNGpoZXFYWHRETE11R0pmU19iN0E?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-14T18:20+09:00"
+  },
+  {
+   "title": "ANAシステム不具合、宅配便や郵便に遅れ 国内物流にも波及（Aviation Wire）",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbS1vRW9sd2hpRjBiUDAweUUxYUsyamtXdTdMVEUyRnE5VGpJVUNFYUl3SjNvZ0MxdG1jYzNUdFgxdnhCZkQwaU1menpGekNJTHZrRmotMTV6THptcG5YMnpDRXl4ek1XTm5kT2lhWnVjczgwSW1IdngzYXFsR1otekVOR3FxbU0zaDgyQ3FR?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-14T18:11+09:00"
   },
   {
    "title": "Instagram、WhatsApp、Facebookが復旧、Metaは障害を認める",
@@ -384,6 +390,30 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObFZuNFh2aHF0VXpJeVVUQVBLZDg5akRub2VEamlUc1FPazBfdXM5bU5NTU41cmRaSXRZWGYtWENPWGpVY3VqalNTWmJ2aEZOcEVNMi1uQ1dNQi1haEJRdzAyU0lSQTgzT1o4a1pSVHRnR3k1QzBjTndqNk9MdEY5YUduVnZWZFNjVmZsa0c1MWU4cDA?oc=5",
    "source": "Jetstream",
    "at": "2026-12-14T16:53+09:00"
+  },
+  {
+   "title": "ANA_不正アクセスでサービス利用停止",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1NTFTYmNOMjVtaU5TLXpMdW85dmlaLTJsaVZtYk5xTmpaQUJra1RQMzBNbFVTSTI5Z1hZSTdvbmxOTlRDNHN1Y0MxMHR3RE91SHlpRHFfWW9fTFVEZ1Qyelgtd0FLTkU?oc=5",
+   "source": "札幌美容形成外科",
+   "at": "2026-12-14T19:11+09:00"
+  },
+  {
+   "title": "２０２６年の漢字は「嵐」 相次ぐ水害に値上げやサイバー攻撃 栃木県民の反応は－NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4MFZrbmlHaUhRWlBnQTBfZS1COFhtREhXcTlCOUdUakdWUlNKeHlWRm9hbkhlbVdWcWZPQ3FYM3plZ3B1cEtOWUl1eXVHUVR6dDN1N3R6VmJRYXdiQ1U0?oc=5",
+   "source": "https://www.tochigi-",
+   "at": "2026-12-14T19:00+09:00"
+  },
+  {
+   "title": "ボッシュがバイクの未来を切り開く！レーダーで支えるARAS、サイバー攻撃を防ぐセントラルゲートウェイ、最新EV用モーターなど先進技術を解説",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpU0N2OFY4TGFVNC1KMjNtU0gwTFgwZ1JzckszMV9qQkV5cEh3ZjhzS3pWSzRWd1BzNDA5UjA4OGNIQ3pwWXMtVF92MA?oc=5",
+   "source": "Webオートバイ",
+   "at": "2026-12-14T19:00+09:00"
+  },
+  {
+   "title": "ＧＭＯインターネット、「お名前ドットコム レンタルサーバー」「コノハ ウィング」停止…不正アクセスの可能性",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GNE5RSWdOMFAtRWRSSG5pSUVnZ3NlSDU5RFZDMGNmTnNGT0ljcHNPN3FqN2txYUFhTWpYYV96dnVvUlB0QmhkeXgyVUZ0bU8xcEdIRjBuOGE4WU5ZQzVvaUZ3cWs?oc=5",
+   "source": "読売新聞",
+   "at": "2026-12-14T18:57+09:00"
   },
   {
    "title": "英国、6月のエネルギー部門へのサイバー攻撃でロシア連邦保安庁（FSB）の部隊に制裁",
@@ -426,36 +456,6 @@
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWk53ekZRc1BJWUhKLWtiZ1FvUnAyQWFWU2dvemZWTUtLQUlQR0xrS01BZVNXSmJ2eloxSmYyTi1Dc1lhcG5uV1gyaEdmTTlUbmt2Y3NOS2dpblp5UmVoNUVELU9qTVJ0cWxfMWxBSWxiMlNBWUU5aXIyRzRJcUdEWWpxbGoyVURpUDgw?oc=5",
    "source": "合同会社ロケットボーイズ",
    "at": "2026-12-14T18:18+09:00"
-  },
-  {
-   "title": "日本テレビ、52人の個人情報漏洩 業務システムに不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92aTJQMER2VkRqMjJ3QTFCejhjcWpTQWlLR055d1B0anNnNnd1Z2RaVDUzVjJPUk9LdDdsQ3JQMjhvbkhYUnRSNGcyN21wYWgtZXFUY3RGZGpQSGpfT1BWNFpmSElYbndZS2N5Ug?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-14T18:09+09:00"
-  },
-  {
-   "title": "日本損害保険協会「募集人・資格情報システム」に不正アクセス、損保社員の氏名など最大２万９００件が漏えい",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjWWRLYkNFejFVN2l4VWN5OWVWQzlCSE9iNWYtQVNDd3VXczE5Z0pOWG1tT3VST3I4MjhDQVc3WlVxQUV0Q0p4SEEwUHpRaTliOXFFMUw5bEhSUlB0ZmNvdnhfMEM?oc=5",
-   "source": "読売新聞",
-   "at": "2026-12-14T18:08+09:00"
-  },
-  {
-   "title": "やまだ屋、個人情報が流出 外部システムに不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DSzlJVXhBdGVMT0lpdEhqLVJuNkQ5SDVkeVZoZlhIakpwOTF5SGJCVjNVaHEyZklkZ1R0YlpuUXNCMEFxdmFKZ18xdU1PRGVSMFF5NFl5M19fZw?oc=5",
-   "source": "中国新聞デジタル",
-   "at": "2026-12-14T18:07+09:00"
-  },
-  {
-   "title": "「勤次郎」の就業管理システム停止 不正アクセス受け：ニュース",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMU2ctaUg5WGZ1dkRXdUFvN0JkRm56Y2hRTmdGWU0weG8tR1NDX0NaUHAxMHhWdGJGX0t1SlRGcDVuY1VjNnJyRmtCZkphcUZFT1VwMTVKMHZDNV82SGFR?oc=5",
-   "source": "中日BIZナビ",
-   "at": "2026-12-14T18:06+09:00"
-  },
-  {
-   "title": "ヒューマンリソシアの転職サイト「Daijob.com」にサイバー攻撃、1,754名の職務経歴情報漏洩が確定 AI文章生成APIのアクセス制御に不備|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMEk0TEJDMEtEUGhoZF9VN0ZMYm1SazZPVDFEZ2N1V1lOYmdERG5STFowN3laVmViaG5wWVBza0s1aVo1elJ3NnJvTlpyTEgyUmdyVmxZbGRBYkxjUkFEdjRfUFhXa1ZmZnNmYVFRZXVsMWYtRVFvR1k2NnNBSjA5b1lzLUZ0TEItLWpQaE9fcTNMcHNtZDVGYVV4ZWNGVms?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-14T18:00+09:00"
   }
  ],
  "tokyo": [],
@@ -470,8 +470,8 @@
   },
   {
    "title": "イランが米軍施設攻撃＝「空爆への報復」―クウェート",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VSXJ1a2dDMGxYUlY5cW5qX1lJZllwR3d2Z0Q5Yk8xcEcyczU3SWljMk55al9DVHlYajdKU1NMN2V6eE9lQXRKeWo3b1ItQWRxc0ZCUQ?oc=5",
-   "source": "時事通信ニュース",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM3pwOWFyX2p3Z25Mc1dhR3VzZ0s0LU95YVhaVDZjMlpuMi05WTJjUW5qd3BkWUhhZ3RhNVUyUmUyVEpzUU5HU2x5amtpMVJXb3RCS3VlRlN5akE4d1V1WXJxS0p0S1pmZ05QRHBYcEVhUlZqVlRsbzd1OHowdVhWcGdkRmJ1a3Y5cHNrSlM5d2IzWkRqRVNBMEE4VFBDZzlTR1pfYXFTY2otMmFBbjhucnZqcDI2dXJBUlVOc0gxdUo2WjlmM1JlRXpSS2xfd9IBfkFVX3lxTFBqam41YXFnRXQ1cFAtYVlVdzdybzZDQlFYcTN0WXJlbFg4YnpMZTI0amZfSzJ1STU2NmNXdUZmVHp1cnhSMnA1Q2hFMGNFY3pNdWdWU09xZzhLUndPRVZtYjdLWVdROWJrSHlybTN2VVgwTEk5Vk1IS1hpWjN3UQ?oc=5",
+   "source": "ｄメニューニュース",
    "at": "2026-12-14T18:11+09:00",
    "topic": "イラン・アメリカ"
   },
@@ -490,18 +490,25 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "ロシア軍の「世界最速級戦闘機」3機も撃破か “格納庫ごと”破壊された衛星画像が公開 ウクライナ軍が急襲（1/2 ページ）",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vZk5CVTBPOEpDSnlNVWxwVkQ2WUxuN28ydjRTemViZ0luWXRpdm1IbEIxbzE5SmkyUktHM3plUWRFTW9PY1JCaVJn?oc=5",
-   "source": "乗りものニュース",
-   "at": "2026-12-14T17:57+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "北朝鮮、北海道・上富良野駐屯地へのミサイル配備で「重要な標的」に指定と表明",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWNkJ0eHIzbUowaldDemN6TkdjTi1NbmJlZl84alJZdTN6TlpKZWcyeVNSc1NVdjNmdTRrYUY3SGUxVlMzQWFlNm05OXpaT083d0tlZFBHZHVvQW5aRk4wRFZB?oc=5",
    "source": "読売新聞",
    "at": "2026-12-14T17:50+09:00",
    "topic": "北朝鮮"
+  },
+  {
+   "title": "タイ人をウクライナ前線投入か ロシア軍が高額求人、死亡例も",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqM3JoT1RFSUd5V0pXWU1kTzNES0JscHpaenY0cDFmZE9FZVd1SVlFRTFVZE81SWltOWVqMUt5cmIzUEszbjhSRHlzdG43ejJzcFBHcVBlRmgwWHp1LVQ2YUV6dw?oc=5",
+   "source": "時事ドットコム",
+   "at": "2026-12-14T17:36+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "習氏、EU首脳に「脱中国」を牽制　マイアミで会談　独首相との会談でも中欧摩擦を提起",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORWlHSWFUd3c4S3FWTy1MYjdFbl9fRnNTaW4wdUhhTHB0SzhkQktHNUJQOThSMGtSWmdqWnVDS3NkNWhpZ1pHUFpEUks0SEdxVEZBOXF4dUJBYWlPdkxsaTkxZ19xZVpzMkZNcjduRGVLbDE4ZjBlQTdxTmFkVEJkOU9PcnFsbE1Sek1BZVdWR2JqaE00YVlLRm1fd0xqWU4zdnZpdld30gGmAUFVX3lxTE5FaUdJYVR3dzhLcVZPLUxiN0VuX19Gc1NpbjB1SGFMcHRLOGRCS0c1QlA5OFIwa1JaZ2padUNLc2Q1aGlnWkdQWkRSSzRIR3FURkE5cXh1QkFhaU92TGxpOTFnX3FlWnMyRk1yN25EZUtsMThmMGVBN3FOYWRUQmQ5T09ycWxsTVJ6TUFlV1ZHYmpoTTRhWUtGbV93TGpZTjN2dml2V3c?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-14T17:32+09:00",
+   "topic": "欧州・NATO"
   },
   {
    "title": "海外業者、台湾人に衛星設備の設置呼びかけ 政府が警戒「中国軍に利用される恐れ」（中央社フォーカス台湾）",
@@ -568,8 +575,8 @@
   },
   {
    "title": "国防白書の北朝鮮「敵」表記 「維持すべき」＝韓国軍制服組トップ候補",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OVzRPQ0pmTW5DTWl1S2ItNkhmQmFta1VVYlh4Rjd5bXlIVlV0dFotR3VreGZxVzRJcHpTYVhjWkQtTVBTcDBLcGs1ZEgyakJTY181VjlKWjZ3TVJ2RW5Cajl3QkNhblRCcmdIVTNaVFdJZXBycHRYZkhDaEVwTFk?oc=5",
-   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ScXE5cFgtSWhNNFFwNzhHZk1tTGVRZ1FJU3MtdzJlc09XMzNGczNpQTdxQ2dueVlGSEZOeEh3dWd3dUJPdmdNUWpWb3pwRTBXbE95Z0RLeWRPVl9UWlZfU05YWDdpYUI3VXFmOEg3REU?oc=5",
+   "source": "聯合ニュース",
    "at": "2026-12-14T15:01+09:00",
    "topic": "北朝鮮"
   },
@@ -581,33 +588,26 @@
    "topic": "イラン・アメリカ"
   },
   {
+   "title": "北朝鮮の地雷爆発で左足失ったイ・ジュウン予備役大尉、7年経て「戦傷軍警」認定",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZTBCNEtpZ1ZjMGlvelotQ0p6cm1CdTlqazZLUlh4YlpQbC1ZaW5kak1ubldNZmdqcmxVMTNQNHBtQkpOX3ZwZWZzeUs4VjIzRVp0WUI4MkpGTk1Zem5qdURRZC1CRkFiR1hjY0pJbGZqZFVfRzFYelRnSGVDYUZjcUw1anpEQ1V1WmRXMzJ3?oc=5",
+   "source": "조선일보",
+   "at": "2026-12-14T14:52+09:00",
+   "topic": "北朝鮮"
+  },
+  {
    "title": "G20に招待されたプーチン氏「世界最強の『サタン2』を実戦配備」…欧州は緊張（2）（中央日報日本語版）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WbzRRM2FMaHMyMEdZRm5Wd0FTLWRCa0I0cWZWZTJpVGlwVDhEYnczM3NFQXFuVEgxQ19yWkFWRXZORl93cFJMazdVdWNzY25PbzNNTHBWekJCZ3JxcE1qRDNSSlVmOGlobkF0UW9XLVl4MEpVd2dMcTdyaENKajQ?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-14T14:51+09:00",
    "topic": "欧州・NATO"
-  },
-  {
-   "title": "タイ人をウクライナ前線投入か ロシア軍が高額求人、死亡例も",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE10aklDNEluanJiRzlqNDM3S3hmWWM0QmZMX1o3T255QVNYdkUwT1NjTjFxRWZFaXBGaHpv?oc=5",
-   "source": "Howl.Link",
-   "at": "2026-12-14T14:30+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "中国、アモイ新空港来年1月開港へ 台湾・金門島の対岸 | ロイター",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc2FIeW43U2RJeWVwLW1xbFBYX1RPMmVvT0lKLUdhcUFHRkFteXV6aGdYeXpjR29IaFUtblJDeEtRcHNVZWpJVTJzVVZxdUR5MVJFTk4zNWVrRFBoV3RhbXp3ZzE2NF8xRDRPWmRYOS01RlF1RTd5YWJkX055WmtLbWxHaDg?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-14T14:15+09:00",
-   "topic": "中国・台湾"
   }
  ],
  "status": {
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "停電の報道（【速報】京都府・福井県で一時最大6万8000軒超で停電 舞鶴）",
-    "「原因確認中。楽天モバイル、SIM再発行など一部手続きで障害発生【2026年12月」"
+    "停電の報道（【速報】京都府の北部 約4万9000軒で停電 関西電力送配電）",
+    "「西日本１２８信金でシステム障害 決済、ＡＴＭ利用できず」"
    ]
   },
   "japan": {
@@ -620,15 +620,15 @@
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「攻撃」「空爆」5件",
-    "北朝鮮：「攻撃」「ミサイル」3件",
+    "北朝鮮：「攻撃」「ミサイル」2件",
     "ロシア：「攻撃」「侵攻」2件",
-    "欧州・NATO：「攻撃」「ミサイル」3件"
+    "欧州・NATO：「攻撃」「ミサイル」2件"
    ],
    "items": [
     {
      "title": "イランが米軍施設攻撃＝「空爆への報復」―クウェート",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VSXJ1a2dDMGxYUlY5cW5qX1lJZllwR3d2Z0Q5Yk8xcEcyczU3SWljMk55al9DVHlYajdKU1NMN2V6eE9lQXRKeWo3b1ItQWRxc0ZCUQ?oc=5",
-     "source": "時事通信ニュース",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM3pwOWFyX2p3Z25Mc1dhR3VzZ0s0LU95YVhaVDZjMlpuMi05WTJjUW5qd3BkWUhhZ3RhNVUyUmUyVEpzUU5HU2x5amtpMVJXb3RCS3VlRlN5akE4d1V1WXJxS0p0S1pmZ05QRHBYcEVhUlZqVlRsbzd1OHowdVhWcGdkRmJ1a3Y5cHNrSlM5d2IzWkRqRVNBMEE4VFBDZzlTR1pfYXFTY2otMmFBbjhucnZqcDI2dXJBUlVOc0gxdUo2WjlmM1JlRXpSS2xfd9IBfkFVX3lxTFBqam41YXFnRXQ1cFAtYVlVdzdybzZDQlFYcTN0WXJlbFg4YnpMZTI0amZfSzJ1STU2NmNXdUZmVHp1cnhSMnA1Q2hFMGNFY3pNdWdWU09xZzhLUndPRVZtYjdLWVdROWJrSHlybTN2VVgwTEk5Vk1IS1hpWjN3UQ?oc=5",
+     "source": "ｄメニューニュース",
      "at": "2026-12-14T18:11+09:00"
     },
     {
