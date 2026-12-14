@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:00+09:00",
+ "updated": "2026-12-14T16:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-14T16:02:00+09:00",
+   "place": "奄美大島北西沖",
+   "mag": "4.2",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-14T15:38:00+09:00",
    "place": "熊本県熊本地方",
@@ -76,16 +86,6 @@
    "maxiRank": 1,
    "osaka": "",
    "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-13T16:46:00+09:00",
-   "place": "京都府南部",
-   "mag": "3.4",
-   "maxi": "2",
-   "maxiRank": 2,
-   "osaka": "1",
-   "osakaRank": 1,
    "title": "震源・震度情報"
   }
  ],
@@ -156,7 +156,7 @@
     },
     {
      "title": "「中国、米ロに追いつく核弾頭2100発分の核物質を確保…秘密施設で精製か」",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVlpwN2RKWXZwd0kwODNXZFdjQkZFb2wwTXIyUmVpbWRJR2JuVUFWVi11VGMzNUdTZm9qXzBYNTRTMHV3c2dqdFMxblZjLWtfQ0ZYbUI3bW5ZQ3ZRTXdnWWhzaTlIdmtkY1NEdVFIOFhmX05HcnJ2N29TbUJlQTVFeTBuVkdVQUNXR0dKMGdKTUdpRVBGTzdyUEp1aXdSMzR5S09CUGJNbGRRTlVPQktxUUIyQVMzRVUzTVF5UXRvMk1HcGhSQ0tSZDhPZDI5UXVWTjU5YjI4c2tRcnF60gGMAUFVX3lxTFAyNGFaYXhZYWt5SVdkdzBFRW5rc0dNdTRsSGxtYzBET2dUX2FTdS05d0VtYXBJempGRWkzbVdlRHdlUDhKZ2p5ekxCeWp1ai1lQXJXYlllNF9PZ3g3ZVlqc3RpU09UV1VrX3FTSnlFQTFPaUZ4amw5Wmk0SmdNcF9aU0lCMG9Tb2NUQ3lQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRjhtTnlJc3VHTEE4Z3dBMnF0eGxTX1MtVEloeDlELUVvMklYRk1ldEg2Rk4teWNLclVka0VPVlBTdF9qUDk2VXJ6Y0cxaW04dmZoRXhrTF9ZeHVkZy1SZl9JTmZBdDIwdGx4Szd3VnFKUmhtM1lPVjFhTzNEdWNrQURlRE1lR2PSAYwBQVVfeXFMUDI0YVpheFlha3lJV2R3MEVFbmtzR011NGxIbG1jMERPZ1RfYVN1LTl3RW1hcEl6akZFaTNtV2VEd2VQOEpnanl6TEJ5anVqLWVBcldiWWU0X09neDdlWWpzdGlTT1RXVWtfcVNKeUVBMU9pRnhqbDlaaTRKZ01wX1pTSUIwb1NvY1RDeVA?oc=5",
      "source": "ｄメニューニュース",
      "at": "2026-12-14T13:47+09:00"
     },
@@ -178,6 +178,12 @@
    "key": "nk",
    "label": "北朝鮮",
    "items": [
+    {
+     "title": "軍艦建造費まで住民に頼る北朝鮮…スマホ寄付アプリが登場",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSkxUV0lsTDRRbzhWM3lqN1EwenFteldyTnVZVDFKZjFQcG9zR0o5Mm82MVR2dlpDMWpDMTRvZzFnR1FieGJuLXFFV1hMVnlhM3ZOYWtHblBQRmxnWFNNOXlVZlpaSW5pTFd6VWtuekM4Q1ZmQUJ4S3FMcGlMQjYxYWhUQkhPVEtNZkV1V1g0eHU2X2tQRjlhSTMtVS1jQ0FFR0Jkdzg2dml1di1nVk1PSndfS2RRT1JyU0ZBOUlkeEFtVTI5MFJySnJ5MUZ2VW0ydlN2UHNiejRJNE5T0gGMAUFVX3lxTE1jZzh2eWE5RXVDZG1NX2JYbjdDd0R4bVgwd0pHWjNhN21nOXJuRFVNdDk4d2U1N0lRa1k3SHNZTDd0bUlXMmRQN3NHVmVBeno4QkV0cXdsSVJlcTlzdWF1MUZSVGNoQzRrZV9NeHA4TkU1YWhDY2xPUnFlUGJTN1JrczdUOHNfdDRlSFdX?oc=5",
+     "source": "ｄメニューニュース",
+     "at": "2026-12-14T16:02+09:00"
+    },
     {
      "title": "国防白書の北朝鮮「敵」表記 「維持すべき」＝韓国軍制服組トップ候補",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ScXE5cFgtSWhNNFFwNzhHZk1tTGVRZ1FJU3MtdzJlc09XMzNGczNpQTdxQ2dueVlGSEZOeEh3dWd3dUJPdmdNUWpWb3pwRTBXbE95Z0RLeWRPVl9UWlZfU05YWDdpYUI3VXFmOEg3REU?oc=5",
@@ -207,12 +213,6 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM1UtR3RJRk5aZUdLalN5QWdBQlQyS0xyVGxUYk5XT09xS2VLaDdNYUhRVUFsenc1dmd5aWFtWHJXNWpiQnpsbFhETXVMM3RmcHdUOVYtQTFwSlBySjF2VlFSaUd3aFNhMmJ5U1NHbFFRb183TEFkbXRuUVpYNzdhTjlBUTh4VUh1THN5YXhB?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-14T08:48+09:00"
-    },
-    {
-     "title": "日本、北海道にミサイル配備…北朝鮮「重要な標的にする」と威嚇 (中央日報日本語版)",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYnVKV01oMy02TjdtTmI1SHRVbmxwSVVtYU1FcWc0RFl3ZkZTYmVibWJKazJqY0VGVjh2OUtKWDlYRGhlM0s3eElXN3hZWHF6S1N2OGtsQ2E4d0xuTk1DZnUtczZPc21CTDlianBzX0NMLVpQU3hjY3VRbEVwUU1jb0swQmpVbnZQMEI5NGVn?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-14T07:07+09:00"
     }
    ]
   },
@@ -239,22 +239,22 @@
      "at": "2026-12-14T15:06+09:00"
     },
     {
+     "title": "G20に招待されたプーチン氏「世界最強の『サタン2』を実戦配備」…欧州は緊張（2）",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLWp0RDFUMnRWNUMySVVPQkhJRU1GbGlaU1VrTnpSdmJlZUlEQTVYQkxGcXVYa0c2R3R1dmlxVnc3Tjd0VVR6QVdWM3lmelZ4ZmZhcnBSN3A4WUN1UnFTU095Q3VrVHljTXQ2OVhacjRUT3A1ZVdoMVBnMjJqUXJqbFFCM09HbC1Sa1o5b9IBjAFBVV95cUxNLWp0RDFUMnRWNUMySVVPQkhJRU1GbGlaU1VrTnpSdmJlZUlEQTVYQkxGcXVYa0c2R3R1dmlxVnc3Tjd0VVR6QVdWM3lmelZ4ZmZhcnBSN3A4WUN1UnFTU095Q3VrVHljTXQ2OVhacjRUT3A1ZVdoMVBnMjJqUXJqbFFCM09HbC1Sa1o5bw?oc=5",
+     "source": "ｄメニューニュース",
+     "at": "2026-12-14T14:50+09:00"
+    },
+    {
      "title": "タイ人をウクライナ前線投入か ロシア軍が高額求人、死亡例も（時事通信）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BLWdvSXFNcnY5ZGFfUHRvYUVLcmVmSWJ0VHBDWkpCTDJqcUFsUzNJUGVjMmZJeUxkM2NHWFQ2d2MwQy1QWXB4Y1NQTFY4UVJBYVlNbmpXZHFaM0Q4TlRlc1B1NnZNVUNZNmcwVFUzTzE2SjZRNEJNSk84ZUdseDQ?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-14T14:31+09:00"
     },
     {
-     "title": "ロシア軍の「世界最速級戦闘機」3機も撃破か “格納庫ごと”破壊された衛星画像が公開 ウクライナ軍が急襲（1/2 ページ）",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vZk5CVTBPOEpDSnlNVWxwVkQ2WUxuN28ydjRTemViZ0luWXRpdm1IbEIxbzE5SmkyUktHM3plUWRFTW9PY1JCaVJn?oc=5",
-     "source": "乗りものニュース",
-     "at": "2026-12-14T12:37+09:00"
-    },
-    {
-     "title": "ロシア、核搭載可能なICBM「サルマト」を実戦配備－プーチン大統領",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91Ry1aWmszRm9rb0IxLTFUcmZBai1pVEF3b0tjWlk4YlM5UjlJQldTM092R2JUc281czdKMjcydDBtLVVBT2FXazZ6c2dGT1cySVllZ290WW0tY2hOcmdPZUlPZWRCZUZETXhZM3l6QVZZVXgteFg4?oc=5",
-     "source": "Bloomberg.com",
-     "at": "2026-12-14T11:03+09:00"
+     "title": "NATO加盟国へのハイブリッド活動が活発化する可能性 英国がロシアの2027年の動向を分析",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iWVhlR3pjQnJmcHpUajlUYXhFcjR1UUpfMFZkMDIya0N2WkJWOFBMRW5GaERNRkNJbDh0N2dTSmJITDRwajFQQ2tyUlBaeTRfRkotZElrVDNPMWtnMlJjOG1KUkVBQQ?oc=5",
+     "source": "NOVAIST",
+     "at": "2026-12-14T14:12+09:00"
     }
    ]
   },
@@ -341,25 +341,31 @@
  ],
  "outage": [
   {
-   "title": "【速報】京都府の北部 約4万9000軒で停電 関西電力送配電（関西テレビ）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JT09CVWs0bnhLSmgwT0xmdU9NN0ZFRTdyZlVWWWRCZTJRcVVMZnBpbkN5dWJDQTFJWTlrS1VJWkhCUFd3T29iSXZtRmJSYjVNcU85bk10Y0pZbDVLUXdLX2J5WU1DbndCbnAtdU93bklIeXlldGNsbkV0MTZtX2s?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-14T15:46+09:00"
+   "title": "【速報】京都府の北部 約4万9000軒で停電 関西電力送配電 | 関西のニュース | ニュース",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LUElWVU4zbzJfWWZWTjRDU0ZXR1ZRdHEzYjRqZUxaenp2Yjd0V0I4cDdkd3VHVzRPaGprcVJJWGM4eUxxRVRtekVheXIzbS1xSjBMUw?oc=5",
+   "source": "ktv.jp",
+   "at": "2026-12-14T15:45+09:00"
   }
  ],
  "japan": [],
  "cyber": [
   {
+   "title": "社内研修の｢賞味期限｣をいかに延ばすか…新事業創出につながりにくい現状を打破するカギは受講者の欲求を刺激すること",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GUmFyODV2bGMyRWQ3RWRvcm5vYUNSa1lnd2ZRUXJJR1hscTZnYXprTTZkOXZBYWdmMl9RY1l6UHh5STdaZ3NQdG9tdWVsUW5ocUd4clJlemhHamRlcHN3?oc=5",
+   "source": "東洋経済オンライン",
+   "at": "2026-12-14T16:00+09:00"
+  },
+  {
+   "title": "Meta社の複数サービスに障害 ～Instagram、Threads、Museなどが利用できない状態に／",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRdkQwTGI3Q0VfQUZQRHN2UEtnSXoxaFFhOXF3VlRHb1NKaC1Tc25NcHYzUlJtTFhGWUZiZ2hFTDVJNHl6VGJXc2J6QzFNZWdzMkdvQXEyZHJKY01DVGJUMmF3LVRDX2RGaUoxZFJsb3lEbEtDdkVsS0RvRnA?oc=5",
+   "source": "Excite エキサイト",
+   "at": "2026-12-14T15:57+09:00"
+  },
+  {
    "title": "Meta障害 2026年12月14日 Instagram・WhatsAppが使えない",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcFYzVkJRSTVrb2FOdUs5NlNWU0tfclBSa1c3QmxibjM4ZW5RdXFERlptTERoel9OeDRubXB6RjhUbUpuZ2hIbk1YYm92RjM5Y0RCTTVpMTc5SkZ1YmxrVFFOOFJ5UExOemNjT25ySHcwOGNhbldMb19CRGxocVlDaE5LOXJlQXhEcjZUYTVpQ1dlYzRhUFo1ZmdB?oc=5",
    "source": "Meteora Web",
    "at": "2026-12-14T15:45+09:00"
-  },
-  {
-   "title": "Meta社の複数サービスに障害 ～Instagram、Threads、Museなどが利用できない状態に／",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50X0kybWZia0swTTR2dWp1eExaUEtobXRxQ1NnZ1dMNkxrRkVwQjVvS3hIay00bXlIbTFoWHgwNUVjMkxEYVBvVzJDTjQ2S3V5WFRDNHA1bVNuV1E0NjlQd010UF9pelQw?oc=5",
-   "source": "窓の杜",
-   "at": "2026-12-14T15:37+09:00"
   },
   {
    "title": "Facebook、Instagram、WhatsAppで月曜日の朝に障害が発生し、世界の複数の地域のユーザーから報告された／ユーザーはアカウントにアクセスできない",
@@ -374,16 +380,28 @@
    "at": "2026-12-14T14:28+09:00"
   },
   {
-   "title": "お名前.com・ConoHa WINGが全サーバー停止、AzureとMetaでも障害｜2026年12月13〜14日の公式情報まとめ",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlVGk1SUxxMW9tVWRBeTh1YmtNN3EySldrRlNHUWcyS0VjRU55VUNCVGxXdXJuWEs2OGhTRFJoZHE4MGRTYXRVVExNeno0TllFM3FLcFNIc1ZDejZhd09iR0l1RTF2M2YyUllQZkNR?oc=5",
-   "source": "TECH NOISY",
-   "at": "2026-12-14T14:26+09:00"
+   "title": "そのAI導入、サイバー攻撃の入り口にしない。セキュ塾、AIセキュリティの基礎と最新事例を学ぶ2講座を開講",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpN2JyR2Y1OThTN3Y3N1p6QnZkcDFINDNGNXplWkxhSUJSa2N0eWlRQWNxMnUwaTZwQlVBaTB3ZnR4dmVGNHVhUlpmaXkzanVZVTJwV0Y0c18zWlNMamVFVnJ4VTZRM3RST2c?oc=5",
+   "source": "PR TIMES",
+   "at": "2026-12-14T16:12+09:00"
   },
   {
-   "title": "【ほの暮しの庭】アップデート・不具合情報まとめ",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yQlMzZVdsUk1zaFNIbGxySVRMVEpKMjk5VVRoaVdFR3VQS0J0ODZfVjhtOGt5dVp4Z3FMZ1ZkSHNzbzhNcldRbjZnMzh5b0V2MGc?oc=5",
-   "source": "AppMedia",
-   "at": "2026-12-14T14:22+09:00"
+   "title": "ハンコヤドットコムへのサイバー攻撃、楽天市場・Yahoo!ショッピング・Amazonの購入者情報も最大25万9,143件漏洩の恐れ",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWlNtWXVEYzRHeDg4VG4yWHhBVTFVdkZCLTVQb0tsTFRhbkIwaDYtT2tSOGdLZjJkUWlRaHJOT3NPMnRuQW9YYWVmQTByNDhnTW5sQ0R6LUZUR3JxdU1FSGxEd2ZqVFI3UkZuWGkyWHBGbVA1Z0lEVENTTVpBVUlndUpadno1b3JUOTlaX3dmRWpPblE2RVFOTEZtUWMxRVZ6OXNnUThYNA?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-14T16:02+09:00"
+  },
+  {
+   "title": "フェニックス・シーガイア・リゾートで19,034件の個人情報漏洩の恐れ 委託先「talkappi」へのサイバー攻撃でイベントや婚礼の申込情報も対象に|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNalJzODFETEtWQ2NuTjE4WTd0a08wd1ZDNkVjeXA2cHJJeWFrUkJVVVAwaVYyUkJ1amdFU2JpLVNCNzdZVEhBdjVvTVpkTGFtX0hqbmt2UnM5RDhqRzE2SFVRY1BBM01sa0YtdE1YcEdSbFBVQkZ5YlZUMXFIUFU5MTNEVUxBTmJodUxR?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-14T16:00+09:00"
+  },
+  {
+   "title": "まぐまぐの短縮URLサービスに不正アクセス、詐欺サイト誘導に悪用 個人情報の流出は未確認",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtTjRtUFRWUkFMSHF2TV83dHNva2lyX2dzR0RHZHdXclh1Qngzd2FHREpzY2I0a053RlFWdUtOYWNDV2NZVGJuZ015eHBXSEx2M3RBd29jNmU4WkE4dGxqRklxZTFLZmp4T2c?oc=5",
+   "source": "media-innovation.jp",
+   "at": "2026-12-14T16:00+09:00"
   },
   {
    "title": "ヨドバシカメラの顧客メールアドレス1043万件が流出、外部サービス連携システムに不正アクセス メールニュースは配信停止",
@@ -420,29 +438,18 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lbEpuOGpodkY3V0dsazRvNjh6djlGUU96N2tsREpFZEE1N0NXX3RNM0tyVkx6TWxMNUFqa0ZLREJRaVNZN1daem9DcEluV05qd3c?oc=5",
    "source": "CNET Japan",
    "at": "2026-12-14T15:43+09:00"
-  },
-  {
-   "title": "サントリーがサイバー攻撃を受け、酒や飲料などの出荷を一時停止しました",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BaDlBUkRTcmh3T0g1b0ZLd0NxbDBDSzRtak51SloySjlFbmlQa3Q1aHI0LWNnMXQyU3k0RlVuWGVLeVBGdE9MNWZxZXAtNlU2TmJSSlNMM0poZm80bXpIdU55cXJybEk?oc=5",
-   "source": "やさしい朝日新聞",
-   "at": "2026-12-14T15:43+09:00"
-  },
-  {
-   "title": "シンガポールの空港で不正アクセス、170万人分の個人情報が流出しました",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pV1poUzE1SzVNZDlpeTFZS29pdmdrTnFWZ0NJdWVoMTNiUnlyMEVPeWEzTTJRejVKMjN2elNxSGdqZ3poT1V6aS00VGtfWWhyR2syeGtRSHo2VzRvenEtY004NUdNNlU?oc=5",
-   "source": "やさしい朝日新聞",
-   "at": "2026-12-14T15:43+09:00"
-  },
-  {
-   "title": "ヨドバシカメラ、不正アクセスでメールアドレス1043万件漏えい（Impress Watch）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyamI1bzJwbnRwUFNYQno4cF84SE5nYVFEVnphZjIwVnZhVWUxTWhMR3VjM25FbHZMbTNLN0pQdmMwOWFnX2ZRNHdmcFgxenRYZ2pfNmZkaENIUjRPbWYxT1Byd2paaVJwN0w4X1NVX1doc3laUXFZSnlDYXpJVFE?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-14T15:42+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "軍艦建造費まで住民に頼る北朝鮮…スマホ寄付アプリが登場",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSkxUV0lsTDRRbzhWM3lqN1EwenFteldyTnVZVDFKZjFQcG9zR0o5Mm82MVR2dlpDMWpDMTRvZzFnR1FieGJuLXFFV1hMVnlhM3ZOYWtHblBQRmxnWFNNOXlVZlpaSW5pTFd6VWtuekM4Q1ZmQUJ4S3FMcGlMQjYxYWhUQkhPVEtNZkV1V1g0eHU2X2tQRjlhSTMtVS1jQ0FFR0Jkdzg2dml1di1nVk1PSndfS2RRT1JyU0ZBOUlkeEFtVTI5MFJySnJ5MUZ2VW0ydlN2UHNiejRJNE5T0gGMAUFVX3lxTE1jZzh2eWE5RXVDZG1NX2JYbjdDd0R4bVgwd0pHWjNhN21nOXJuRFVNdDk4d2U1N0lRa1k3SHNZTDd0bUlXMmRQN3NHVmVBeno4QkV0cXdsSVJlcTlzdWF1MUZSVGNoQzRrZV9NeHA4TkU1YWhDY2xPUnFlUGJTN1JrczdUOHNfdDRlSFdX?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-14T16:02+09:00",
+   "topic": "北朝鮮"
+  },
   {
    "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月14日の動き）",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mT3RiVkdLUWlfNUoyaEgwb3ViYjVWcFhOOGhQcDMtMUtuenhrRTFrQVR4LUFicy0zV1Y1TTFaZGIwc1F1RDYwU0Y3d2RtQjBQQ1B2aGo3MENHVTh5S0g4?oc=5",
@@ -514,6 +521,13 @@
    "topic": "欧州・NATO"
   },
   {
+   "title": "G20に招待されたプーチン氏「世界最強の『サタン2』を実戦配備」…欧州は緊張（2）",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLWp0RDFUMnRWNUMySVVPQkhJRU1GbGlaU1VrTnpSdmJlZUlEQTVYQkxGcXVYa0c2R3R1dmlxVnc3Tjd0VVR6QVdWM3lmelZ4ZmZhcnBSN3A4WUN1UnFTU095Q3VrVHljTXQ2OVhacjRUT3A1ZVdoMVBnMjJqUXJqbFFCM09HbC1Sa1o5b9IBjAFBVV95cUxNLWp0RDFUMnRWNUMySVVPQkhJRU1GbGlaU1VrTnpSdmJlZUlEQTVYQkxGcXVYa0c2R3R1dmlxVnc3Tjd0VVR6QVdWM3lmelZ4ZmZhcnBSN3A4WUN1UnFTU095Q3VrVHljTXQ2OVhacjRUT3A1ZVdoMVBnMjJqUXJqbFFCM09HbC1Sa1o5bw?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-14T14:50+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "タイ人をウクライナ前線投入か ロシア軍が高額求人、死亡例も（時事通信）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BLWdvSXFNcnY5ZGFfUHRvYUVLcmVmSWJ0VHBDWkpCTDJqcUFsUzNJUGVjMmZJeUxkM2NHWFQ2d2MwQy1QWXB4Y1NQTFY4UVJBYVlNbmpXZHFaM0Q4TlRlc1B1NnZNVUNZNmcwVFUzTzE2SjZRNEJNSk84ZUdseDQ?oc=5",
    "source": "Yahoo!ニュース",
@@ -532,7 +546,7 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iWVhlR3pjQnJmcHpUajlUYXhFcjR1UUpfMFZkMDIya0N2WkJWOFBMRW5GaERNRkNJbDh0N2dTSmJITDRwajFQQ2tyUlBaeTRfRkotZElrVDNPMWtnMlJjOG1KUkVBQQ?oc=5",
    "source": "NOVAIST",
    "at": "2026-12-14T14:12+09:00",
-   "topic": "欧州・NATO"
+   "topic": "ロシア"
   },
   {
    "title": "トランプ大統領 イランに対し攻勢に出る可能性示唆（2026年12月13日掲載）",
@@ -550,7 +564,7 @@
   },
   {
    "title": "「中国、米ロに追いつく核弾頭2100発分の核物質を確保…秘密施設で精製か」",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVlpwN2RKWXZwd0kwODNXZFdjQkZFb2wwTXIyUmVpbWRJR2JuVUFWVi11VGMzNUdTZm9qXzBYNTRTMHV3c2dqdFMxblZjLWtfQ0ZYbUI3bW5ZQ3ZRTXdnWWhzaTlIdmtkY1NEdVFIOFhmX05HcnJ2N29TbUJlQTVFeTBuVkdVQUNXR0dKMGdKTUdpRVBGTzdyUEp1aXdSMzR5S09CUGJNbGRRTlVPQktxUUIyQVMzRVUzTVF5UXRvMk1HcGhSQ0tSZDhPZDI5UXVWTjU5YjI4c2tRcnF60gGMAUFVX3lxTFAyNGFaYXhZYWt5SVdkdzBFRW5rc0dNdTRsSGxtYzBET2dUX2FTdS05d0VtYXBJempGRWkzbVdlRHdlUDhKZ2p5ekxCeWp1ai1lQXJXYlllNF9PZ3g3ZVlqc3RpU09UV1VrX3FTSnlFQTFPaUZ4amw5Wmk0SmdNcF9aU0lCMG9Tb2NUQ3lQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRjhtTnlJc3VHTEE4Z3dBMnF0eGxTX1MtVEloeDlELUVvMklYRk1ldEg2Rk4teWNLclVka0VPVlBTdF9qUDk2VXJ6Y0cxaW04dmZoRXhrTF9ZeHVkZy1SZl9JTmZBdDIwdGx4Szd3VnFKUmhtM1lPVjFhTzNEdWNrQURlRE1lR2PSAYwBQVVfeXFMUDI0YVpheFlha3lJV2R3MEVFbmtzR011NGxIbG1jMERPZ1RfYVN1LTl3RW1hcEl6akZFaTNtV2VEd2VQOEpnanl6TEJ5anVqLWVBcldiWWU0X09neDdlWWpzdGlTT1RXVWtfcVNKeUVBMU9pRnhqbDlaaTRKZ01wX1pTSUIwb1NvY1RDeVA?oc=5",
    "source": "ｄメニューニュース",
    "at": "2026-12-14T13:47+09:00",
    "topic": "中国・台湾"
@@ -568,20 +582,6 @@
    "source": "Howl.Link",
    "at": "2026-12-14T13:03+09:00",
    "topic": "中国・台湾"
-  },
-  {
-   "title": "北朝鮮・金正恩総書記、訪中後初の公開活動は民生重視…国営メディアは2日連続のミサイル発射報じず",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12SFY0amRTNGFWVE04bll1T0pLMWkwdjJ0cmdBcUR6MExaZnVuNXA2SmptdW5Md0h4em9DOHA2MF95cmNKSVcxcmVwbnNSREdTR0hoNnhPZUJwaGtZaFBBWTg1a0pRaFZPYnVIdnRSVm5LZ9IBVEFVX3lxTE9fX2doZUcxWk5zQ0stb3JYbkY3dUZONnFsT3FseTNSelVZbG0zWjk0LUpDZE9fTHltN2lnSThSTTBrdHB1U2pON0VWdG8zNUdjdDB4Sg?oc=5",
-   "source": "AFPBB News",
-   "at": "2026-12-14T13:03+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "米国はイランに対するさらなる攻撃の可能性を排除していない",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLTl1T2hwOXFvOUdodEhxN3hZSGZaa3V2ZDFhT1UzWXRhMGVIVkNLODc2Z2M0UHNGLTdxbVp4eWVxdmRZMFVoNVhTWlhleW9nR2tONF9IRS1VUU1wcTlVQ3VNc3k3dFFHbXNhTTZRNWZVSUFGRHh6cVFZWGM4OUdKeDdQRzJEYm5CVkk1MnJPa2RQUmdpbFJvUFdNbkFrbjBhWnhaZFktbWdSdFdl?oc=5",
-   "source": "Laodong.vn",
-   "at": "2026-12-14T12:53+09:00",
-   "topic": "イラン・アメリカ"
   }
  ],
  "status": {
@@ -602,7 +602,7 @@
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「攻撃」「封鎖」4件",
-    "北朝鮮：「ミサイル」2件",
+    "北朝鮮：「ミサイル」1件",
     "ロシア：「侵攻」1件",
     "欧州・NATO：「攻撃」「ミサイル」2件"
    ],
