@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:30+09:00",
+ "updated": "2026-12-14T22:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -315,12 +315,6 @@
    "at": "2026-12-14T09:00+09:00"
   },
   {
-   "title": "南海トラフ、特段変化なし 気象庁の評価検討会",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMm9Kejl6NV83YldwTVlHWnM1eld4czNYWjdsQy1ScVhKbldrTGRCbEVJRmdLVk9DV2hoUDluVmNvMUhHZHJrZEhPNkVmeElyMS1TMHlUSFlhc0k?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-13T11:00+09:00"
-  },
-  {
    "title": "南海トラフ地震に備えてテレビ西日本が災害番組の訓練 福岡の民放４局とＮＨＫが「九州・四国モデル」で連携",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1McWdEdk8yX2lFUlVFdzNYQ1ZhYkJLRGw4ZUV4MHJvdVIwVmpIdmZPTXNJWUNMOHNZbWlEUTRsNVRLWTJwR285Nk9qbzJSMGs3dElxM3BXenNSRTAtblFlX0dBVkgweEJJM2sxMXFR?oc=5",
    "source": "Excite エキサイト",
@@ -337,6 +331,12 @@
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fZFkzb2ZCTjR2WnZSUWNNcWN6R01HUEgzaUk1SlRIeC1DWEZNYk12Yk55TFFFbnJQVjB2QzJqS1BKUUUtSG1jRGw4Zw?oc=5",
    "source": "TVer",
    "at": "2026-12-11T21:02+09:00"
+  },
+  {
+   "title": "ひらかたパークが南海トラフ巨大地震を想定した大規模防災訓練を実施",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xRGwyYkEtLTgya0lrV2U3WW1mN0ZPVWxhSTNrQi01T21YdUxtYTlUTnB0eHRsQ3QzdVhDU0pPdGhzOGQ0bHQ2U01fSVNWZ1M5NWlrUjJBWVVVZw?oc=5",
+   "source": "wowKorea",
+   "at": "2026-12-11T14:00+09:00"
   }
  ],
  "outage": [
@@ -380,6 +380,12 @@
  "japan": [],
  "cyber": [
   {
+   "title": "大規模な決済障害：インドの銀行インフラがランサムウェア攻撃を受ける",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU2Z0cDMtdnZYVGtXTEJtendqS1RNODZKZDhKdHJRbHhxdmdyQVNCVGZydEYyY3ZxMzVZSFRiMUxCMVM2NjY0cHN0Z0I4dklLUWh3dGxjNnh2QnRIREpXZU5XWWtLWmJha0U0d3hXUGFhR1B0SEJWS1lvM25valFMelBlZjdmb0owQ0V5aGJnQTFGU2RVVjBLMGNNZXJCb2VTZ1MwWEk0VnpUZw?oc=5",
+   "source": "CloudSEK",
+   "at": "2026-12-14T20:58+09:00"
+  },
+  {
    "title": "テレビ欄ほぼ通常通り提供 8日にシステム障害、配信元の日刊スポーツ新聞東京本社が発表",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5ZkNqS1g4QThyZDdEakdDaTZrM3MwNWFXTnBmRWpGMXdFTjdjcUtKNGUzX045Q1E4SnVSemxaTVdNd1dpdHR4MC1mRnhWeDh6QUhuRXEwWVc2VWJQVzF5WjhMSWVTSXoxZ2xFX3drbUw1RXRFTnc?oc=5",
    "source": "サンスポ",
@@ -408,6 +414,18 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nd1FOaEFJS3k2T3VtWndCUi1uZDlLS2ptbW1vcUdLdVhPNnQ4dnlVWDdDWEhwQnpsajZRbVRkSjRmaTYzck9NWnBGbXNkUV9mYkZnOURQUkZreUhQV0VQTFo3OW5aaUlNNXpBQTBjY3h0dFhTOEZPSUpiWkRPQmM?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-14T20:00+09:00"
+  },
+  {
+   "title": "ＡＮＡカーゴ、不正アクセス検知で国内貨物システム停止…航空便使う宅配便や郵便の一部で配達に遅れ",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51bWRLcHlnZVFxNXdRQkEzcGZoSXo1WWtGQTQwR2ZYb0NwTzUtZW9uOFpXNTRRSHJwSmxiQVVabExzOXZMR3ZFTGhybktjN1Y3WEQ1VHkwRzEwVm5jNVBqSVlqNGQ?oc=5",
+   "source": "読売新聞",
+   "at": "2026-12-14T22:42+09:00"
+  },
+  {
+   "title": "AJベル、顧客データへの不正アクセスで株価下落",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83Q1FvS2ZXWWxueTRsTDhJekQyYW11SWVzNEZrQXUzVlBGRlBOUHpZV2dmMWNLOWpPTFhGbmtxc1JhYk45ZzhaZzY5OExQTEVkbFlnVFNSRzZTS1E0Z2tFWEdTNGp1VnlnTHREckZyV1FhU1ZR?oc=5",
+   "source": "BigGo ファイナンス",
+   "at": "2026-12-14T22:35+09:00"
   },
   {
    "title": "ラコステに不正アクセスで情報流出 クレジットカード下4桁も",
@@ -450,24 +468,6 @@
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wdTEzOXA4dXdDMlVMcnpZZ2JHNTVIdDlkTzQzZHZkWkJSS3YwN1NpeEZGZkJtY0NvcmxVREw0UDRCUmxNc0Q0TklCdXB5MmdHYk9lblJFdTU0bmNkNVE?oc=5",
    "source": "下野新聞社",
    "at": "2026-12-14T21:53+09:00"
-  },
-  {
-   "title": "英、サイバー攻撃でロシア制裁",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13WTMwRS1QVTdMeWMwUFFETjFFSXBvNkY2UkIwZ3NhelNSUFV6dGttc0lMYldVdU1GVWZUX3p2dWhMUmhMM3VmZWQ3c0c1VlkxaGk5ZDNscndMQ3c?oc=5",
-   "source": "下野新聞社",
-   "at": "2026-12-14T21:42+09:00"
-  },
-  {
-   "title": "ラコステに不正アクセス、約2万6000人分の顧客情報が流出",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EZkJXRmxxUGxGQ0JPRmJFWnU0MS1wc3k4dk1DVUxHTDRZNkVXUWxZbHFpR0hYOUt2bHlobzlDLVJSLWF1MmRyOHppWk9NTUpMYkhBQUdTOGlpbkVlY09rNG5LbG5QLWZWajFqeg?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-14T21:41+09:00"
-  },
-  {
-   "title": "ラコステ2万人分情報流出 不正アクセスで",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wWFd2RzFFeUtDTzZ1bU8yTExpaWN2VWhMemRXRDAyNE54REQ2S2tGTTZKOFppcHpHYzFCS2hyWVhlc3RBWEZSRnhiVUZWdw?oc=5",
-   "source": "NEWSjp",
-   "at": "2026-12-14T21:40+09:00"
   }
  ],
  "tokyo": [],
