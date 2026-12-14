@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:34+09:00",
+ "updated": "2026-12-14T14:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-14T14:36:00+09:00",
+   "place": "熊本県熊本地方",
+   "mag": "2.5",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-14T10:22:00+09:00",
    "place": "日向灘",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-13T07:09:00+09:00",
-   "place": "岩手県内陸北部",
-   "mag": "3.2",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -95,10 +95,10 @@
    "label": "イラン・アメリカ",
    "items": [
     {
-     "title": "トランプ大統領 イランに対し攻勢に出る可能性示唆",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBualczMzF0T0Rua3ZiWDBsTkpMOXlxUWxCbklVSEswbFNOWS1BQ1NKQnYzT2xJa1hhS1N0d29pb0xORVZPek5IblV1QzlrdWdsTXBrLXIyemFrenB4VkFHTE0zY2hydEMtQmgtTmhR?oc=5",
-     "source": "au Webポータル",
-     "at": "2026-12-14T14:12+09:00"
+     "title": "トランプ大統領 イランに対し攻勢に出る可能性示唆（日テレNEWS NNN）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15UzkzWmUzTG5Ub0p0bzJKZ0JMMHNGbl9yZnMxRnhWZGwxd0lpRUoyM05YM3p0U29EaktCQko4bVVtRGsxQjdDZkhZenNaWGxzUk83NVN4Ny15SGxrMWhCZW9WR0tMbU40dDkxWVJNUEV2Sk9aRlg4aE10LUFncE0?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-14T14:11+09:00"
     },
     {
      "title": "イラン革命防衛隊、クウェートの米ドローン通信施設攻撃と表明",
@@ -221,6 +221,12 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "タイ人をウクライナ前線投入か ロシア軍が高額求人、死亡例も（時事通信）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BLWdvSXFNcnY5ZGFfUHRvYUVLcmVmSWJ0VHBDWkpCTDJqcUFsUzNJUGVjMmZJeUxkM2NHWFQ2d2MwQy1QWXB4Y1NQTFY4UVJBYVlNbmpXZHFaM0Q4TlRlc1B1NnZNVUNZNmcwVFUzTzE2SjZRNEJNSk84ZUdseDQ?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-14T14:31+09:00"
+    },
+    {
      "title": "NATO加盟国へのハイブリッド活動が活発化する可能性 英国がロシアの2027年の動向を分析",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iWVhlR3pjQnJmcHpUajlUYXhFcjR1UUpfMFZkMDIya0N2WkJWOFBMRW5GaERNRkNJbDh0N2dTSmJITDRwajFQQ2tyUlBaeTRfRkotZElrVDNPMWtnMlJjOG1KUkVBQQ?oc=5",
      "source": "NOVAIST",
@@ -249,12 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONnpPQ0llYmdMU1ZNWWl2UHFoTm1CTzQxeWwtUUl0dG1JcDZ6dVhNdGtDWEk3R3dMQVRCRDdjSkR1emVpdGxabUd1bURoMzlHcFVjcFlVWVRtSzZFejRCZ3VTRVBnbGNPQ1c2X1JKY3RsUDBhSFhHZlByX2xmZVd2LVVaYVMydw?oc=5",
      "source": "Reuters",
      "at": "2026-12-14T10:41+09:00"
-    },
-    {
-     "title": "英首相、Ｇ２０でプーチン氏非難へ 退席せず停戦要求",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOFltdEpxMmpRYWpGeXhzODlKa3F1ZzJ4TldBTGJnRlVPTS15eGtSbUM0SFRNYkc0UHhTYVUwS19oLVR1UUFmallvVldrN1lWc0stWTU1cU1ENUZDRlBjQ00tMGFoMHhOXy11NVgtNUNPSHEwdkhjT3ZWQVE0T1BtdkkyVF81QQ?oc=5",
-     "source": "Reuters",
-     "at": "2026-12-14T10:25+09:00"
     }
    ]
   },
@@ -281,6 +281,12 @@
      "at": "2026-12-14T12:37+09:00"
     },
     {
+     "title": "習近平主席、ドイツ首相と会談",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5RVpDRUFjZlVEdWxkcVBaLWVrdll0cUlBM3gzSGdRMVVlZXBIVmVNcmRPRkpYb2lPaHRjUzZtMGFCb3JnckVaSHA4cGR5SkhKbnBpcDdveVNJd2p3c3BsdG5aa2NfdHcyeFJ1dUVn?oc=5",
+     "source": "au Webポータル",
+     "at": "2026-12-14T12:05+09:00"
+    },
+    {
      "title": "ロシア、2027年にNATO加盟国へのハイブリッド攻撃強化か 英軍トップ",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KdW0tSDNjM0t5cUk1ckt3SzZZcGUxeUhuU2RlLTVuYm4zSm5VeXpValFVNjUxWGlKMmdEb3RzdUpvZElwREp0Z0xIWFUybXI4TGfSAVRBVV95cUxPQnFxcEJya3ViY09hZEhuZHhUN1RsbWRzSFZJTll2NXFySXZiTDNZdHBnbDM4MFYwRlBvSE94Uy1OcE0wam1HQU9JN2dHR3lHU1BUY2I?oc=5",
      "source": "AFPBB News",
@@ -291,12 +297,6 @@
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0NTdLX1JOTWtRSXdfbG5WUW9fMEkwVFVQeFpzVkRnUGJualpxcHlidXFNd2daWE5zbGFPS2JJYmJVdjQ2LUVONjlTQXdfNVBEX0kzTTRhZXVRZDBBLTlQV2t0WXJ2bTlCTTR0c3NOMVdHR0x0?oc=5",
      "source": "BigGo ファイナンス",
      "at": "2026-12-14T10:06+09:00"
-    },
-    {
-     "title": "ニクショル・ダン氏、航空脅威を探知するレーダーについてドイツとの協議を確認",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNXZCOXpNaTZ3OUpzLVVWTVhEYkpOSDlWM09xMUZKVVlpUzA2cXpXYkVjeS1TTFdrSXhYYThXZEwyRmlnZVFfR1VzbHBZWENOWWVVSFQ1TEFwVk9ZaTh0RVF1SXNtVGZKVVM3LWpiU29EaHFsdGtVWTJCeGM0NVFrazg3RkxzRVJBbHVMYzBkSzlwTHJXY1l5X0NFYnp4S1BEOGllbHRCb19BOGVBbXRB?oc=5",
-     "source": "Informat.ro",
-     "at": "2026-12-14T03:47+09:00"
     }
    ]
   }
@@ -385,6 +385,12 @@
    "at": "2026-12-14T12:49+09:00"
   },
   {
+   "title": "電子マネー「SU-PAY」の顧客管理システムに不正アクセス メールアドレス約9700件が流出",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRTDEtdnNsUUxTWTdkbnQ4ejVrd1piVWwtME1raXNfMENJN3FnY2R3WU8ta21QNUdXZjdfTjJaZnd2d1c0bzVVOTZ0UUZTV00wMGN3NURqU1VtUzJYX1RNNVFGLV9UUWc?oc=5",
+   "source": "NOVAIST",
+   "at": "2026-12-14T14:33+09:00"
+  },
+  {
    "title": "ANA、不正アクセスの試みを確認し会員向けサービス停止 特典航空券やマイル積算にも影響",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYLVBBNEFfX0VabEdqSXZVbjA5ZWU3eVVvQjI4NWRwRV9IRkZIZGJzTk5aSVctb18yd2dDdHVWNlkzbFl1aUo3Z3ZLNHUzY0dsbnhPd3F0SXNyRm9iem1fd0YxMzQ5TnZO?oc=5",
    "source": "NOVAIST",
@@ -415,27 +421,28 @@
    "at": "2026-12-14T14:20+09:00"
   },
   {
-   "title": "ゴールドウイン、通販への不正アクセスで顧客情報漏えいの可能性 退会者も対象、サービス停止続く",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84bUQ5UjhtY1BYNWJPaW5DZXpfem5XTnZVYzA4c05sMy1CNnJpc3dhNEZLbkhndDlkNmRRaFdMMEdxNzdIMHc2QjVXOERlbHVnU2dta2JkazhnZk1OaEdCQXhlZlEycVRP?oc=5",
-   "source": "NOVAIST",
-   "at": "2026-12-14T14:18+09:00"
+   "title": "スマートプラス、AIによるサイバー攻撃の脅威の変化を踏まえ、AIモデル「Claude Mythos」を活用した脆弱性診断を実施",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UdFZDZVpTTllKanQ0Ymk1ekpmYXE4SGFuRGljbmszam5VQmtZbzQ0QmlrSXJ4amh1TkNfbElMRkZiT3hVZG5KVWgtT3hUT3hhX09kZnIzMDFkNGJLRzhnc0pUQ1Y1aU9sdXdV?oc=5",
+   "source": "時事ドットコム",
+   "at": "2026-12-14T14:16+09:00"
   },
   {
    "title": "サイバー攻撃対策に『テトリス』が有効？実験ではAIがゲームに気を取られ目的を見失うケースも",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1NYVN3OHZWelVhRWo2R2tPQ1lWcEtoNGFDYnFTWlgyeE1pYnVUVkNvNkJ3Q1FuRmdBSWpj?oc=5",
    "source": "Howl.Link",
    "at": "2026-12-14T14:15+09:00"
-  },
-  {
-   "title": "今年の漢字は「嵐」…グループの活動終了や台風・豪雨、物価高やサイバー攻撃など（読売新聞オンライン）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CRzBfWDZrYTVfU3p1SWdTZ3ZJUm5hODQ3NGJydm8zY01oQWx5V0dDRFY4bjI4a3NacGFOZU9VajNZOE5zekFWa01BeWt6M3FwMVczd05tRFZCNDBFNlNxaFRRdlJmS2JQZGx1SzRLdE9ucG1WSDduT1NKOHAwa2c?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-14T14:11+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "タイ人をウクライナ前線投入か ロシア軍が高額求人、死亡例も（時事通信）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BLWdvSXFNcnY5ZGFfUHRvYUVLcmVmSWJ0VHBDWkpCTDJqcUFsUzNJUGVjMmZJeUxkM2NHWFQ2d2MwQy1QWXB4Y1NQTFY4UVJBYVlNbmpXZHFaM0Q4TlRlc1B1NnZNVUNZNmcwVFUzTzE2SjZRNEJNSk84ZUdseDQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-14T14:31+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "中国、アモイ新空港来年1月開港へ 台湾・金門島の対岸",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc2FIeW43U2RJeWVwLW1xbFBYX1RPMmVvT0lKLUdhcUFHRkFteXV6aGdYeXpjR29IaFUtblJDeEtRcHNVZWpJVTJzVVZxdUR5MVJFTk4zNWVrRFBoV3RhbXp3ZzE2NF8xRDRPWmRYOS01RlF1RTd5YWJkX055WmtLbWxHaDg?oc=5",
@@ -444,18 +451,18 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "トランプ大統領 イランに対し攻勢に出る可能性示唆",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBualczMzF0T0Rua3ZiWDBsTkpMOXlxUWxCbklVSEswbFNOWS1BQ1NKQnYzT2xJa1hhS1N0d29pb0xORVZPek5IblV1QzlrdWdsTXBrLXIyemFrenB4VkFHTE0zY2hydEMtQmgtTmhR?oc=5",
-   "source": "au Webポータル",
-   "at": "2026-12-14T14:12+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
    "title": "NATO加盟国へのハイブリッド活動が活発化する可能性 英国がロシアの2027年の動向を分析",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iWVhlR3pjQnJmcHpUajlUYXhFcjR1UUpfMFZkMDIya0N2WkJWOFBMRW5GaERNRkNJbDh0N2dTSmJITDRwajFQQ2tyUlBaeTRfRkotZElrVDNPMWtnMlJjOG1KUkVBQQ?oc=5",
    "source": "NOVAIST",
    "at": "2026-12-14T14:12+09:00",
    "topic": "ロシア"
+  },
+  {
+   "title": "トランプ大統領 イランに対し攻勢に出る可能性示唆（日テレNEWS NNN）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15UzkzWmUzTG5Ub0p0bzJKZ0JMMHNGbl9yZnMxRnhWZGwxd0lpRUoyM05YM3p0U29EaktCQko4bVVtRGsxQjdDZkhZenNaWGxzUk83NVN4Ny15SGxrMWhCZW9WR0tMbU40dDkxWVJNUEV2Sk9aRlg4aE10LUFncE0?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-14T14:11+09:00",
+   "topic": "イラン・アメリカ"
   },
   {
    "title": "【社説】NATO、プーチン氏のミサイル迎撃に動くか",
@@ -521,6 +528,13 @@
    "topic": "イラン・アメリカ"
   },
   {
+   "title": "習近平主席、ドイツ首相と会談",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5RVpDRUFjZlVEdWxkcVBaLWVrdll0cUlBM3gzSGdRMVVlZXBIVmVNcmRPRkpYb2lPaHRjUzZtMGFCb3JnckVaSHA4cGR5SkhKbnBpcDdveVNJd2p3c3BsdG5aa2NfdHcyeFJ1dUVn?oc=5",
+   "source": "au Webポータル",
+   "at": "2026-12-14T12:05+09:00",
+   "topic": "欧州・NATO"
+  },
+  {
    "title": "イスラエル・アイゼンコット新首相 来週トランプ氏と初会談か 和平計画の進展やイランへの対応などが焦点に",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PWkdWUmZCS2RWT2FjcWt4N0cwWUNrdnkzUlprSDlyU0ZlRllUZ0FqZGZRNU9YNjlEcDZOV0lIRnBKUnhneThRcGk0QWJsWUk4ZmxNelMwQTQwM21MeDB5R2R4SWh6YzdZWTJ3b2htU2s4c0dz?oc=5",
    "source": "TBS NEWS DIG",
@@ -561,20 +575,6 @@
    "source": "Reuters",
    "at": "2026-12-14T10:41+09:00",
    "topic": "ロシア"
-  },
-  {
-   "title": "英首相、Ｇ２０でプーチン氏非難へ 退席せず停戦要求",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOFltdEpxMmpRYWpGeXhzODlKa3F1ZzJ4TldBTGJnRlVPTS15eGtSbUM0SFRNYkc0UHhTYVUwS19oLVR1UUFmallvVldrN1lWc0stWTU1cU1ENUZDRlBjQ00tMGFoMHhOXy11NVgtNUNPSHEwdkhjT3ZWQVE0T1BtdkkyVF81QQ?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-14T10:25+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "ドイツ軍需産業、受注急増も人手不足 自動車業界の人員削減が「人材の貯水池」に",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0NTdLX1JOTWtRSXdfbG5WUW9fMEkwVFVQeFpzVkRnUGJualpxcHlidXFNd2daWE5zbGFPS2JJYmJVdjQ2LUVONjlTQXdfNVBEX0kzTTRhZXVRZDBBLTlQV2t0WXJ2bTlCTTR0c3NOMVdHR0x0?oc=5",
-   "source": "BigGo ファイナンス",
-   "at": "2026-12-14T10:06+09:00",
-   "topic": "欧州・NATO"
   }
  ],
  "status": {
