@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:00+09:00",
+ "updated": "2026-12-14T18:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-14T17:56:00+09:00",
+   "place": "八丈島東方沖",
+   "mag": "4.8",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-14T16:02:00+09:00",
    "place": "奄美大島北西沖",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-13T17:14:00+09:00",
-   "place": "紀伊水道",
-   "mag": "2.7",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -95,6 +95,12 @@
    "label": "イラン・アメリカ",
    "items": [
     {
+     "title": "イランがクウェートの米軍基地への攻撃を宣言",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1o2cTJjWWRaR2x3aTVDME9USXBSaEFlWnd3TmExMmc1Z2VlbmxzTEdNb2llRjhqWVV2NW9xWFRsQ2lmTkpKVnRtaU81akhObmNlRUpXS0xyTnBQYlgwMGszcjVlLXdiRk4yb3VTck9lR0RkMjhQOWFjbHJFcXd2bjRnTEhtZ2VqZmdwTTZ5Vy11M2NMRUNIanNB?oc=5",
+     "source": "Laodong.vn",
+     "at": "2026-12-14T18:07+09:00"
+    },
+    {
      "title": "米国で対イラン戦争に対する反対が拡大/上院議員らが海上封鎖の解除と国防総省の攻撃予算の停止を要求",
      "link": "https://news.google.com/rss/articles/CBMiiwVBVV95cUxPRy1UMGdFTWdsY2toZ3hkRTA5MTVtdlFWZFhhT1Z6LXBKdHFLZk5JZkV6ZjNpWWZ0UXhiR2tzQWNCSW96WUlPQ250NDB4QjZRLTZMNUZvdjVINGRDWGZUOXdEaUhWRmpJZ0o5Vm1GTVE2UDRpcGdQbFBKc1QyTDhaRlZpRkpMZE5wVFhVZmtOSzEzVThMcVRUc2F3Tks4eExwVTVldEhCWVVjeURXbV9PclpGMjBUaFVPMExHLU5RMVpYeEU3WkdBUGhZam9yTlVkaWliaFFWcmVqVmdCcjFIZl9YVEpsS2RjNzFIbl9mX2gtLWl4QnR5RUluWjl2cHRzRmtnaDUxUzZHRlNUN05VQWk4LThud0ZBLTZ4Z1Jzb2ZIeTZhTTMxWXZwZlRwSmF6d0V3SnhlN2s4ZHZyNXN2MGMyMlVyd2tFd3N1cjg1SjBJSkZOMERoZjdQRXp0VWFod3FiWG1WTDByUjk1QWFrYzVmY2FsTkxUd2cxT0pqeXBESmtfeExYcUNmWjhXcWdJSnpWeW92elJGUTN2RjJIM2RpTlpKeWY1T01aU2hLbmowNWhNUDREMDdGTGVBdzlVWW1mVDRjTUl2WnhKelN5dE1ycGdiX0pKU0FiQU1HZmdGZHVuVDdlaUJWdkJXYUpFcHc5OWhCWGY0ZmRURmEtYWo3UWVRWTRWLWVpalJicTQ4UE1lTVpuYk5RWkxpQVMteThnLS0zSkNKUUhaZldoLVFrYzJhSDFpcURMXzVkaUl3MTdpSEhSaElRb19DaHZMSUNVRkh3a2ZSQmR0WUY2MV8ycHlEc09XYjRQb2RFc2dzRWVfMTMyeVlWM19Yd1FFWlZ5enJpYzBaQWc?oc=5",
      "source": "Pars Today",
@@ -102,9 +108,9 @@
     },
     {
      "title": "トランプ大統領 野党・民主党によるイラン攻撃の資金制限に拒否権行使を示唆 国防権限法案の修正案めぐり",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OUXVsbGRfcXpURm5HS0tDdkZhSFdXWkl5UGk0My1CWmNZNnQ3V3Q2YXNSQURwWktVX0lpVGpjel9JY2Z5X255Mk5VMDkxMjlGaExFMFh0VEotMFRiWVVHV2VLdmJEcDRmVEdnNkdlalRrdFE?oc=5",
-     "source": "Excite エキサイト",
-     "at": "2026-12-14T15:00+09:00"
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13cmRmUHZBdU5xV1JiOWF5cll1TGJvQ19iQ3JKeU9YTnNIQ1RXUEVDVFhXVFV3bFpuUWdnYVZ4NF9LZnFaR3NwSWN2VlROWGZkVkd5bUdRN1ExeTZoOWZ4VWFNQnFSTWU2VWd0d2gxZVAya2pKeFVFdF9wUFVFRUk?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-14T14:57+09:00"
     },
     {
      "title": "トランプ大統領 イランに対し攻勢に出る可能性示唆（2026年12月13日掲載）",
@@ -123,12 +129,6 @@
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLTl1T2hwOXFvOUdodEhxN3hZSGZaa3V2ZDFhT1UzWXRhMGVIVkNLODc2Z2M0UHNGLTdxbVp4eWVxdmRZMFVoNVhTWlhleW9nR2tONF9IRS1VUU1wcTlVQ3VNc3k3dFFHbXNhTTZRNWZVSUFGRHh6cVFZWGM4OUdKeDdQRzJEYm5CVkk1MnJPa2RQUmdpbFJvUFdNbkFrbjBhWnhaZFktbWdSdFdl?oc=5",
      "source": "Laodong.vn",
      "at": "2026-12-14T12:53+09:00"
-    },
-    {
-     "title": "トランプ氏、国防権限法案に拒否権も 対イラン軍事行動制限なら",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS1ZYbHE5Ulk3RjhhVVJFZnVkaFhvU1JNN2dqZWhDU2Zia0xsbXo1XzZ5NjFtdVo0Tm9Ib2NaMEtDOTkwX3ZNeEt3V0FBZmhvMXBiczFHRVlWZXNLMUdyY3NZc1R3N3QxdjBWNWVOYWFXb3pCa2RJNGZsTlo4QzZkSFR3VURMWVk?oc=5",
-     "source": "Reuters",
-     "at": "2026-12-14T12:23+09:00"
     }
    ]
   },
@@ -179,9 +179,15 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "【コラム】中国に接近する北朝鮮、米国と駆け引き続け核保有と南北分断を既成事実化（1）",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaV9TNnV2dUE2TUhaNDExUmRaYjVCd2YzZXBZWURsM0ZLQ25jTkFqckl5UmZnNmhhTWFoUG1iVnRKTjBvSGxKRXdHOEYtWjY3RXR4NmhqbG5fZjMwTUhYXzlpXzU0OE1WNmVfNXBRUWx1cVRYTnVGYkU3VVEzUjRidTgwYnhGZ3N1RlB5alN0cjZ4RXNtM0VEcjBZSUZ4X1hsV0ZBTmJUdWFod3BDY2Z1WVNaQkM2eU9Nd19lZ1hpY3QwelFkc2xrcHdqeFdvcDh4TXVjNWhLbVZXUjRL0gGMAUFVX3lxTE9WQ2lQbnJUYVJMVnNJX0JxQ0hka1B3QmtLTFdkZ0taUnFCaGExNk8tQmJYb093SUViX1ZSTEh6X3JHa0ZvVkYxdEUyVXdBY1llTVRFMlNrbEI3dFZJWU1LYVJyMFRlc1Q5UjZlaWVpS1d6RU5FQ01FaXJ0SlQxS0NOSmZnbDV4MXhwWlNR?oc=5",
+     "source": "ｄメニューニュース",
+     "at": "2026-12-14T17:57+09:00"
+    },
+    {
      "title": "北朝鮮、北海道・上富良野駐屯地へのミサイル配備で「重要な標的」に指定と表明",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tTzVWNEtVTC1yYWNFRmZHVjJxU0RLT0ZENTFtbi1NMm1MdjRHc1pRNUxscG5oemRXY2Z3MWZKWklIdDRGVE5kMTMteHFsYTNETUxDR0hxQ2tvck5XeU5kUXVZSGlwalVzOHpnd2JR?oc=5",
-     "source": "au Webポータル",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWNkJ0eHIzbUowaldDemN6TkdjTi1NbmJlZl84alJZdTN6TlpKZWcyeVNSc1NVdjNmdTRrYUY3SGUxVlMzQWFlNm05OXpaT083d0tlZFBHZHVvQW5aRk4wRFZB?oc=5",
+     "source": "読売新聞",
      "at": "2026-12-14T17:50+09:00"
     },
     {
@@ -192,8 +198,8 @@
     },
     {
      "title": "国防白書の北朝鮮「敵」表記 「維持すべき」＝韓国軍制服組トップ候補",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OVzRPQ0pmTW5DTWl1S2ItNkhmQmFta1VVYlh4Rjd5bXlIVlV0dFotR3VreGZxVzRJcHpTYVhjWkQtTVBTcDBLcGs1ZEgyakJTY181VjlKWjZ3TVJ2RW5Cajl3QkNhblRCcmdIVTNaVFdJZXBycHRYZkhDaEVwTFk?oc=5",
-     "source": "Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ScXE5cFgtSWhNNFFwNzhHZk1tTGVRZ1FJU3MtdzJlc09XMzNGczNpQTdxQ2dueVlGSEZOeEh3dWd3dUJPdmdNUWpWb3pwRTBXbE95Z0RLeWRPVl9UWlZfU05YWDdpYUI3VXFmOEg3REU?oc=5",
+     "source": "聯合ニュース",
      "at": "2026-12-14T15:01+09:00"
     },
     {
@@ -207,12 +213,6 @@
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RNmVkMnpiSEdMWjliYXJRLVp2cmxyOUxJMldWeDdWR0NKenlHeG5fMG5URjNVdHYtc3hIeFdiN09SYmhTTWFYYmdheE4yZ0QyY0Ztb2h2anM3NHlsZlF5czZSQWhkVVhDTm9STw?oc=5",
      "source": "NOVAIST",
      "at": "2026-12-14T13:29+09:00"
-    },
-    {
-     "title": "北朝鮮・金正恩総書記、訪中後初の公開活動は民生重視…国営メディアは2日連続のミサイル発射報じず",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12SFY0amRTNGFWVE04bll1T0pLMWkwdjJ0cmdBcUR6MExaZnVuNXA2SmptdW5Md0h4em9DOHA2MF95cmNKSVcxcmVwbnNSREdTR0hoNnhPZUJwaGtZaFBBWTg1a0pRaFZPYnVIdnRSVm5LZ9IBVEFVX3lxTE9fX2doZUcxWk5zQ0stb3JYbkY3dUZONnFsT3FseTNSelVZbG0zWjk0LUpDZE9fTHltN2lnSThSTTBrdHB1U2pON0VWdG8zNUdjdDB4Sg?oc=5",
-     "source": "AFPBB News",
-     "at": "2026-12-14T13:03+09:00"
     }
    ]
   },
@@ -263,6 +263,12 @@
    "label": "欧州・NATO",
    "items": [
     {
+     "title": "習氏、EU首脳に「脱中国」を牽制　マイアミで会談　独首相との会談でも中欧摩擦を提起",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORWlHSWFUd3c4S3FWTy1MYjdFbl9fRnNTaW4wdUhhTHB0SzhkQktHNUJQOThSMGtSWmdqWnVDS3NkNWhpZ1pHUFpEUks0SEdxVEZBOXF4dUJBYWlPdkxsaTkxZ19xZVpzMkZNcjduRGVLbDE4ZjBlQTdxTmFkVEJkOU9PcnFsbE1Sek1BZVdWR2JqaE00YVlLRm1fd0xqWU4zdnZpdld30gGmAUFVX3lxTE5FaUdJYVR3dzhLcVZPLUxiN0VuX19Gc1NpbjB1SGFMcHRLOGRCS0c1QlA5OFIwa1JaZ2padUNLc2Q1aGlnWkdQWkRSSzRIR3FURkE5cXh1QkFhaU92TGxpOTFnX3FlWnMyRk1yN25EZUtsMThmMGVBN3FOYWRUQmQ5T09ycWxsTVJ6TUFlV1ZHYmpoTTRhWUtGbV93TGpZTjN2dml2V3c?oc=5",
+     "source": "ｄメニューニュース",
+     "at": "2026-12-14T17:32+09:00"
+    },
+    {
      "title": "G20に招待されたプーチン氏「世界最強の『サタン2』を実戦配備」…欧州は緊張（2）（中央日報日本語版）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WbzRRM2FMaHMyMEdZRm5Wd0FTLWRCa0I0cWZWZTJpVGlwVDhEYnczM3NFQXFuVEgxQ19yWkFWRXZORl93cFJMazdVdWNzY25PbzNNTHBWekJCZ3JxcE1qRDNSSlVmOGlobkF0UW9XLVl4MEpVd2dMcTdyaENKajQ?oc=5",
      "source": "Yahoo!ニュース",
@@ -291,12 +297,6 @@
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5RVpDRUFjZlVEdWxkcVBaLWVrdll0cUlBM3gzSGdRMVVlZXBIVmVNcmRPRkpYb2lPaHRjUzZtMGFCb3JnckVaSHA4cGR5SkhKbnBpcDdveVNJd2p3c3BsdG5aa2NfdHcyeFJ1dUVn?oc=5",
      "source": "au Webポータル",
      "at": "2026-12-14T12:05+09:00"
-    },
-    {
-     "title": "ロシア、2027年にNATO加盟国へのハイブリッド攻撃強化か 英軍トップ",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KdW0tSDNjM0t5cUk1ckt3SzZZcGUxeUhuU2RlLTVuYm4zSm5VeXpValFVNjUxWGlKMmdEb3RzdUpvZElwREp0Z0xIWFUybXI4TGfSAVRBVV95cUxPQnFxcEJya3ViY09hZEhuZHhUN1RsbWRzSFZJTll2NXFySXZiTDNZdHBnbDM4MFYwRlBvSE94Uy1OcE0wam1HQU9JN2dHR3lHU1BUY2I?oc=5",
-     "source": "AFPBB News",
-     "at": "2026-12-14T11:22+09:00"
     }
    ]
   }
@@ -351,6 +351,12 @@
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LUElWVU4zbzJfWWZWTjRDU0ZXR1ZRdHEzYjRqZUxaenp2Yjd0V0I4cDdkd3VHVzRPaGprcVJJWGM4eUxxRVRtekVheXIzbS1xSjBMUw?oc=5",
    "source": "ktv.jp",
    "at": "2026-12-14T15:45+09:00"
+  },
+  {
+   "title": "大阪府の停電情報",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iRTZJREIxVWNNU3V0N3ZKcTQ1RWZ4OUVkeHBYdFkySmEwc0UzOHhWSjZ5SXNCNzd3ejBJWGpOTVVJM3duYngwQ011Vi14R0ZZaGFLTHBFSFBFLUVCbkN4QlhweTE?oc=5",
+   "source": "ウェザーニュース",
+   "at": "2026-12-14T00:05+09:00"
   }
  ],
  "japan": [],
@@ -392,16 +398,28 @@
    "at": "2026-12-14T16:00+09:00"
   },
   {
-   "title": "Meta社の複数サービスに障害 ～Instagram、Threads、Museなどが利用できない状態に／",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRdkQwTGI3Q0VfQUZQRHN2UEtnSXoxaFFhOXF3VlRHb1NKaC1Tc25NcHYzUlJtTFhGWUZiZ2hFTDVJNHl6VGJXc2J6QzFNZWdzMkdvQXEyZHJKY01DVGJUMmF3LVRDX2RGaUoxZFJsb3lEbEtDdkVsS0RvRnA?oc=5",
-   "source": "Excite エキサイト",
-   "at": "2026-12-14T15:57+09:00"
+   "title": "日本テレビ、52人の個人情報漏洩 業務システムに不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92aTJQMER2VkRqMjJ3QTFCejhjcWpTQWlLR055d1B0anNnNnd1Z2RaVDUzVjJPUk9LdDdsQ3JQMjhvbkhYUnRSNGcyN21wYWgtZXFUY3RGZGpQSGpfT1BWNFpmSElYbndZS2N5Ug?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-14T18:09+09:00"
   },
   {
-   "title": "Meta障害 2026年12月14日 Instagram・WhatsAppが使えない",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcFYzVkJRSTVrb2FOdUs5NlNWU0tfclBSa1c3QmxibjM4ZW5RdXFERlptTERoel9OeDRubXB6RjhUbUpuZ2hIbk1YYm92RjM5Y0RCTTVpMTc5SkZ1YmxrVFFOOFJ5UExOemNjT25ySHcwOGNhbldMb19CRGxocVlDaE5LOXJlQXhEcjZUYTVpQ1dlYzRhUFo1ZmdB?oc=5",
-   "source": "Meteora Web",
-   "at": "2026-12-14T15:45+09:00"
+   "title": "やまだ屋、個人情報が流出 外部システムに不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DSzlJVXhBdGVMT0lpdEhqLVJuNkQ5SDVkeVZoZlhIakpwOTF5SGJCVjNVaHEyZklkZ1R0YlpuUXNCMEFxdmFKZ18xdU1PRGVSMFF5NFl5M19fZw?oc=5",
+   "source": "中国新聞デジタル",
+   "at": "2026-12-14T18:07+09:00"
+  },
+  {
+   "title": "「勤次郎」の就業管理システム停止 不正アクセス受け：ニュース",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMU2ctaUg5WGZ1dkRXdUFvN0JkRm56Y2hRTmdGWU0weG8tR1NDX0NaUHAxMHhWdGJGX0t1SlRGcDVuY1VjNnJyRmtCZkphcUZFT1VwMTVKMHZDNV82SGFR?oc=5",
+   "source": "中日BIZナビ",
+   "at": "2026-12-14T18:06+09:00"
+  },
+  {
+   "title": "ヒューマンリソシアの転職サイト「Daijob.com」にサイバー攻撃、1,754名の職務経歴情報漏洩が確定 AI文章生成APIのアクセス制御に不備|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMEk0TEJDMEtEUGhoZF9VN0ZMYm1SazZPVDFEZ2N1V1lOYmdERG5STFowN3laVmViaG5wWVBza0s1aVo1elJ3NnJvTlpyTEgyUmdyVmxZbGRBYkxjUkFEdjRfUFhXa1ZmZnNmYVFRZXVsMWYtRVFvR1k2NnNBSjA5b1lzLUZ0TEItLWpQaE9fcTNMcHNtZDVGYVV4ZWNGVms?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-14T18:00+09:00"
   },
   {
    "title": "東海地方のケーブルテレビ・通信事業者CCNetにサイバー攻撃、契約者向けアプリを一時停止 個人情報漏洩の有無は未公表",
@@ -416,45 +434,54 @@
    "at": "2026-12-14T17:57+09:00"
   },
   {
+   "title": "全日空で貨物の受け付け一時停止 不正アクセスの動き検知 日本郵便など配送遅れ ANAマイレージクラブも利用一時停止",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzdXZVNHQ4c1NjMGlSUVZTUjh1ejE2U3I2VFMzVG1oTUhWdm5mUkJJM044VDhmMnlOU25KaFdWcFVHTDR3WUNJdnpxbXFWZw?oc=5",
+   "source": "FNNプライムオンライン",
+   "at": "2026-12-14T17:55+09:00"
+  },
+  {
    "title": "ジャストシステムの通販サイト「Just MyShop」にサイバー攻撃、最大148万5,216件の個人情報が閲覧可能な状態に 実際の閲覧は未確認|セキュリティニュースのセキュリティ対策Lab",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSFJzdDBocmQ3Rk9sakxsanRuOHo1YnNnU096YlRkSG1VOVRia0lOeS1TNkxNOWxmX3RCVG9HeElxekl1ZjROWjV2a0loUjVKT0FjR1Jzc0NDcUNpeTBTNktTbHdDTmdzWFBDYmhHV21YYzBkVWRMbVF5TVVTTVVOY0g0UDU3RGkzSWg0QUpScGNTQnVGT3NQd3NnSHM1NlFEeGpwMUFnNnRCcUdJc2c?oc=5",
    "source": "合同会社ロケットボーイズ",
    "at": "2026-12-14T17:53+09:00"
   },
   {
-   "title": "ラコステの公式オンラインストアにサイバー攻撃、26,701名の個人情報漏洩を確認 19,612名のカード関連情報、8件のセキュリティコードも流出|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRGpydlAzMmVhdmhvcHVfWFdkZkRjSlgzS3pnTjUyc3R0ZW1mbUpwc2R3czhNeVJqcDQ3TnlCdFl4QjdMQXVqWmZWX1M3N2lMSFY3eks3ZktLODNQMS1QYmM0ZTJaVlpydTl0VXBKUFRaZ2hZbFYzbWJZX2U4STR6TC1jVENMMGdHT2dHRGJRSmh1SHYyV2paSDRNeDVxOXI1U2pTUg?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-14T17:39+09:00"
-  },
-  {
    "title": "韓国Hanmi PharmaceuticalとDaewoong Groupで相次ぐハッキング…Kバイオの個人情報セキュリティに「警告音」",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hRWxBU3VCaEhEcmhzOU93TEU0d3Bmb3lCR2JGanhvdERfNVlLYV9vMGRRUWliS3FRWmFSeHA4Zm5YSEp4dmJsb09senZjVHBscV9lakdPLU9iX1BSUE51UXNIcUxockZia25obkUtZ0FBUjRW?oc=5",
    "source": "BigGo ファイナンス",
    "at": "2026-12-14T17:35+09:00"
-  },
-  {
-   "title": "オリエンタルランド、個人情報漏洩の可能性 委託先に不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3ZmlHZ2tUMjE5bmFFcDQtV1JZbEFvaGpKUjZjYUlUaTN1bnR1SlVISXBfZkZxbHdOVkZLVURVQ3Jnd29ZNlFlbFNhSElhd1c1MHZrNUFubTQ4ZE1KNjBMeERJLTR3S2ZGU2FXdw?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-14T17:32+09:00"
-  },
-  {
-   "title": "「モンベル」ポータルサイトへの不正アクセスによる個人情報漏えいについて",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa3pranpkVkZqV2phUFBDTjR2dGZMam8yMlV4cXBJcXlNLXFDZFpZZlpQUzNHMHVRSzhMUG9kZFhiU1lHTFdNXzNFdFhWQTQ4ZzZYN1g1UFg4NHp5TVMya3dPcGhFX2NBX3piVW15LUJTQUxUay1LVlBKeEVMNUpBMVFYTDRpcDJ2ZEFxUG1zemM?oc=5",
-   "source": "加美町",
-   "at": "2026-12-14T17:27+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
   {
+   "title": "イランがクウェートの米軍基地への攻撃を宣言",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1o2cTJjWWRaR2x3aTVDME9USXBSaEFlWnd3TmExMmc1Z2VlbmxzTEdNb2llRjhqWVV2NW9xWFRsQ2lmTkpKVnRtaU81akhObmNlRUpXS0xyTnBQYlgwMGszcjVlLXdiRk4yb3VTck9lR0RkMjhQOWFjbHJFcXd2bjRnTEhtZ2VqZmdwTTZ5Vy11M2NMRUNIanNB?oc=5",
+   "source": "Laodong.vn",
+   "at": "2026-12-14T18:07+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "【コラム】中国に接近する北朝鮮、米国と駆け引き続け核保有と南北分断を既成事実化（1）",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaV9TNnV2dUE2TUhaNDExUmRaYjVCd2YzZXBZWURsM0ZLQ25jTkFqckl5UmZnNmhhTWFoUG1iVnRKTjBvSGxKRXdHOEYtWjY3RXR4NmhqbG5fZjMwTUhYXzlpXzU0OE1WNmVfNXBRUWx1cVRYTnVGYkU3VVEzUjRidTgwYnhGZ3N1RlB5alN0cjZ4RXNtM0VEcjBZSUZ4X1hsV0ZBTmJUdWFod3BDY2Z1WVNaQkM2eU9Nd19lZ1hpY3QwelFkc2xrcHdqeFdvcDh4TXVjNWhLbVZXUjRL0gGMAUFVX3lxTE9WQ2lQbnJUYVJMVnNJX0JxQ0hka1B3QmtLTFdkZ0taUnFCaGExNk8tQmJYb093SUViX1ZSTEh6X3JHa0ZvVkYxdEUyVXdBY1llTVRFMlNrbEI3dFZJWU1LYVJyMFRlc1Q5UjZlaWVpS1d6RU5FQ01FaXJ0SlQxS0NOSmZnbDV4MXhwWlNR?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-14T17:57+09:00",
+   "topic": "北朝鮮"
+  },
+  {
    "title": "北朝鮮、北海道・上富良野駐屯地へのミサイル配備で「重要な標的」に指定と表明",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tTzVWNEtVTC1yYWNFRmZHVjJxU0RLT0ZENTFtbi1NMm1MdjRHc1pRNUxscG5oemRXY2Z3MWZKWklIdDRGVE5kMTMteHFsYTNETUxDR0hxQ2tvck5XeU5kUXVZSGlwalVzOHpnd2JR?oc=5",
-   "source": "au Webポータル",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWNkJ0eHIzbUowaldDemN6TkdjTi1NbmJlZl84alJZdTN6TlpKZWcyeVNSc1NVdjNmdTRrYUY3SGUxVlMzQWFlNm05OXpaT083d0tlZFBHZHVvQW5aRk4wRFZB?oc=5",
+   "source": "読売新聞",
    "at": "2026-12-14T17:50+09:00",
    "topic": "北朝鮮"
+  },
+  {
+   "title": "習氏、EU首脳に「脱中国」を牽制　マイアミで会談　独首相との会談でも中欧摩擦を提起",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORWlHSWFUd3c4S3FWTy1MYjdFbl9fRnNTaW4wdUhhTHB0SzhkQktHNUJQOThSMGtSWmdqWnVDS3NkNWhpZ1pHUFpEUks0SEdxVEZBOXF4dUJBYWlPdkxsaTkxZ19xZVpzMkZNcjduRGVLbDE4ZjBlQTdxTmFkVEJkOU9PcnFsbE1Sek1BZVdWR2JqaE00YVlLRm1fd0xqWU4zdnZpdld30gGmAUFVX3lxTE5FaUdJYVR3dzhLcVZPLUxiN0VuX19Gc1NpbjB1SGFMcHRLOGRCS0c1QlA5OFIwa1JaZ2padUNLc2Q1aGlnWkdQWkRSSzRIR3FURkE5cXh1QkFhaU92TGxpOTFnX3FlWnMyRk1yN25EZUtsMThmMGVBN3FOYWRUQmQ5T09ycWxsTVJ6TUFlV1ZHYmpoTTRhWUtGbV93TGpZTjN2dml2V3c?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-14T17:32+09:00",
+   "topic": "欧州・NATO"
   },
   {
    "title": "台湾で「自宅の屋上に機器を設置すれば年500ドル」の広告拡散 すでに47カ所、 中国軍による悪用を当局が警戒",
@@ -514,16 +541,16 @@
   },
   {
    "title": "国防白書の北朝鮮「敵」表記 「維持すべき」＝韓国軍制服組トップ候補",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OVzRPQ0pmTW5DTWl1S2ItNkhmQmFta1VVYlh4Rjd5bXlIVlV0dFotR3VreGZxVzRJcHpTYVhjWkQtTVBTcDBLcGs1ZEgyakJTY181VjlKWjZ3TVJ2RW5Cajl3QkNhblRCcmdIVTNaVFdJZXBycHRYZkhDaEVwTFk?oc=5",
-   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ScXE5cFgtSWhNNFFwNzhHZk1tTGVRZ1FJU3MtdzJlc09XMzNGczNpQTdxQ2dueVlGSEZOeEh3dWd3dUJPdmdNUWpWb3pwRTBXbE95Z0RLeWRPVl9UWlZfU05YWDdpYUI3VXFmOEg3REU?oc=5",
+   "source": "聯合ニュース",
    "at": "2026-12-14T15:01+09:00",
    "topic": "北朝鮮"
   },
   {
    "title": "トランプ大統領 野党・民主党によるイラン攻撃の資金制限に拒否権行使を示唆 国防権限法案の修正案めぐり",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OUXVsbGRfcXpURm5HS0tDdkZhSFdXWkl5UGk0My1CWmNZNnQ3V3Q2YXNSQURwWktVX0lpVGpjel9JY2Z5X255Mk5VMDkxMjlGaExFMFh0VEotMFRiWVVHV2VLdmJEcDRmVEdnNkdlalRrdFE?oc=5",
-   "source": "Excite エキサイト",
-   "at": "2026-12-14T15:00+09:00",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13cmRmUHZBdU5xV1JiOWF5cll1TGJvQ19iQ3JKeU9YTnNIQ1RXUEVDVFhXVFV3bFpuUWdnYVZ4NF9LZnFaR3NwSWN2VlROWGZkVkd5bUdRN1ExeTZoOWZ4VWFNQnFSTWU2VWd0d2gxZVAya2pKeFVFdF9wUFVFRUk?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-14T14:57+09:00",
    "topic": "イラン・アメリカ"
   },
   {
@@ -567,27 +594,6 @@
    "source": "NOVAIST",
    "at": "2026-12-14T14:12+09:00",
    "topic": "欧州・NATO"
-  },
-  {
-   "title": "トランプ大統領 イランに対し攻勢に出る可能性示唆（2026年12月13日掲載）",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUzVqOHZvY3hFUmtLczlhdWtIOWtnT0lqMURpLWhfb3BqVDBZZ3NYaVpmYTdfSEhlMFBROXVvaE1YWFp6MmRNakgtNHFMN1lfOFZ5VUxOaHpnZHVocTZFbjN5VVJXR1FkeUlYRUhtWEh6NWJibF92ZjJuZTBNR3R5NmFYSjY?oc=5",
-   "source": "日テレNEWS NNN",
-   "at": "2026-12-14T14:11+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "【社説】NATO、プーチン氏のミサイル迎撃に動くか",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45akZXaHQyUHl5T2pNS202QXJhRUQ3RWJkbEJFYV9nVHEzMTVBTjJuYXJTQi1jc3pvOWRwOGVVT25Id2NiLTRkVGZ1T0EtR1RLQnFQTjFJcXpRVkdEYjQ5X194T1JzWGpqemhrd3JHMUpJZHZqa2E0ZnVoYWw?oc=5",
-   "source": "WSJ",
-   "at": "2026-12-14T13:50+09:00",
-   "topic": "欧州・NATO"
-  },
-  {
-   "title": "「中国、米ロに追いつく核弾頭2100発分の核物質を確保…秘密施設で精製か」",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRjhtTnlJc3VHTEE4Z3dBMnF0eGxTX1MtVEloeDlELUVvMklYRk1ldEg2Rk4teWNLclVka0VPVlBTdF9qUDk2VXJ6Y0cxaW04dmZoRXhrTF9ZeHVkZy1SZl9JTmZBdDIwdGx4Szd3VnFKUmhtM1lPVjFhTzNEdWNrQURlRE1lR2PSAYwBQVVfeXFMUDI0YVpheFlha3lJV2R3MEVFbmtzR011NGxIbG1jMERPZ1RfYVN1LTl3RW1hcEl6akZFaTNtV2VEd2VQOEpnanl6TEJ5anVqLWVBcldiWWU0X09neDdlWWpzdGlTT1RXVWtfcVNKeUVBMU9pRnhqbDlaaTRKZ01wX1pTSUIwb1NvY1RDeVA?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-14T13:47+09:00",
-   "topic": "中国・台湾"
   }
  ],
  "status": {
@@ -607,22 +613,22 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「封鎖」4件",
-    "北朝鮮：「攻撃」「ミサイル」3件",
+    "イラン・アメリカ：「攻撃」「封鎖」5件",
+    "北朝鮮：「攻撃」「ミサイル」2件",
     "ロシア：「攻撃」「侵攻」2件",
-    "欧州・NATO：「攻撃」「ミサイル」2件"
+    "欧州・NATO：「ミサイル」1件"
    ],
    "items": [
     {
-     "title": "米国で対イラン戦争に対する反対が拡大/上院議員らが海上封鎖の解除と国防総省の攻撃予算の停止を要求",
-     "link": "https://news.google.com/rss/articles/CBMiiwVBVV95cUxPRy1UMGdFTWdsY2toZ3hkRTA5MTVtdlFWZFhhT1Z6LXBKdHFLZk5JZkV6ZjNpWWZ0UXhiR2tzQWNCSW96WUlPQ250NDB4QjZRLTZMNUZvdjVINGRDWGZUOXdEaUhWRmpJZ0o5Vm1GTVE2UDRpcGdQbFBKc1QyTDhaRlZpRkpMZE5wVFhVZmtOSzEzVThMcVRUc2F3Tks4eExwVTVldEhCWVVjeURXbV9PclpGMjBUaFVPMExHLU5RMVpYeEU3WkdBUGhZam9yTlVkaWliaFFWcmVqVmdCcjFIZl9YVEpsS2RjNzFIbl9mX2gtLWl4QnR5RUluWjl2cHRzRmtnaDUxUzZHRlNUN05VQWk4LThud0ZBLTZ4Z1Jzb2ZIeTZhTTMxWXZwZlRwSmF6d0V3SnhlN2s4ZHZyNXN2MGMyMlVyd2tFd3N1cjg1SjBJSkZOMERoZjdQRXp0VWFod3FiWG1WTDByUjk1QWFrYzVmY2FsTkxUd2cxT0pqeXBESmtfeExYcUNmWjhXcWdJSnpWeW92elJGUTN2RjJIM2RpTlpKeWY1T01aU2hLbmowNWhNUDREMDdGTGVBdzlVWW1mVDRjTUl2WnhKelN5dE1ycGdiX0pKU0FiQU1HZmdGZHVuVDdlaUJWdkJXYUpFcHc5OWhCWGY0ZmRURmEtYWo3UWVRWTRWLWVpalJicTQ4UE1lTVpuYk5RWkxpQVMteThnLS0zSkNKUUhaZldoLVFrYzJhSDFpcURMXzVkaUl3MTdpSEhSaElRb19DaHZMSUNVRkh3a2ZSQmR0WUY2MV8ycHlEc09XYjRQb2RFc2dzRWVfMTMyeVlWM19Yd1FFWlZ5enJpYzBaQWc?oc=5",
-     "source": "Pars Today",
-     "at": "2026-12-14T15:15+09:00"
+     "title": "イランがクウェートの米軍基地への攻撃を宣言",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1o2cTJjWWRaR2x3aTVDME9USXBSaEFlWnd3TmExMmc1Z2VlbmxzTEdNb2llRjhqWVV2NW9xWFRsQ2lmTkpKVnRtaU81akhObmNlRUpXS0xyTnBQYlgwMGszcjVlLXdiRk4yb3VTck9lR0RkMjhQOWFjbHJFcXd2bjRnTEhtZ2VqZmdwTTZ5Vy11M2NMRUNIanNB?oc=5",
+     "source": "Laodong.vn",
+     "at": "2026-12-14T18:07+09:00"
     },
     {
      "title": "北朝鮮、北海道・上富良野駐屯地へのミサイル配備で「重要な標的」に指定と表明",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tTzVWNEtVTC1yYWNFRmZHVjJxU0RLT0ZENTFtbi1NMm1MdjRHc1pRNUxscG5oemRXY2Z3MWZKWklIdDRGVE5kMTMteHFsYTNETUxDR0hxQ2tvck5XeU5kUXVZSGlwalVzOHpnd2JR?oc=5",
-     "source": "au Webポータル",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWNkJ0eHIzbUowaldDemN6TkdjTi1NbmJlZl84alJZdTN6TlpKZWcyeVNSc1NVdjNmdTRrYUY3SGUxVlMzQWFlNm05OXpaT083d0tlZFBHZHVvQW5aRk4wRFZB?oc=5",
+     "source": "読売新聞",
      "at": "2026-12-14T17:50+09:00"
     },
     {
