@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:30+09:00",
+ "updated": "2026-12-15T02:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -380,6 +380,12 @@
  "japan": [],
  "cyber": [
   {
+   "title": "全国の空港でシステム障害 宮崎空港でも一部欠航や遅れが 10日は通常運航の予定 | TBS NEWS DIG",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KLTB4S3RKbkVxNWFoLWpPeDZjUHJDa2l5WHpkMVlEUXItOVRORV90MGwydkg5bFNVMTJiblp6aUpaNmpRNHZsN1VLOFBlMExrT2RvMF84eTJHMDBE?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-15T00:45+09:00"
+  },
+  {
    "title": "Azure Storageで複数リージョンに障害、Microsoftが復旧を発表",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN3pXTHhQRVl2SHlkQ0RQZXJIai03cmZmMVhHVk9oZDNRUUFvam9wcWdNUE1yUG5qd0NXOXdPbmhJLTU2dmZTN2kybkNOWkxReFp1ZzlGSWZjQWg3aGJ5X0RxTklpTGtyd2lNakFRQVRxd2dValFTdC1DWEotZXpEQkhUSEI?oc=5",
    "source": "remio",
@@ -434,10 +440,10 @@
    "at": "2026-12-14T23:58+09:00"
   },
   {
-   "title": "ランサムウェアグループにサーバー提供 インフラ事業者の運営者の身柄拘束や口座凍結など ユーロポールや警察庁など国際共同捜査（TBS NEWS DIG Powered by JNN）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xdHZpbGdRbU1JRk1tamxGWFNEaHgxREJ6VlF3TE9UUWJIalp6YmVmVWdqeW95bUx4aDZSNjFDVjJ5Tm1HLTFWaEFwTG1fY1JfVXpub2ZweEs4Vk1iV3RuRFZlOWFPcWY4cmwzeE9XMG9vcS05WUdNYTFtdEJpUk0?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-14T23:55+09:00"
+   "title": "ランサムウェアグループにサーバー提供 インフラ事業者の運営者の身柄拘束や口座凍結など ユーロポールや警察庁など国際共同捜査",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nd2ozTnlQZXZ0QURkVEVXd1doZklWM2UybFkyRXNBek9sSnJkdGxOaS1kSzNwOXdka1hsV2ctcXAwOTZjTU4zSXV4bmNPSmtON3pWWW5aOA?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-14T23:56+09:00"
   },
   {
    "title": "国際サイバー攻撃集団「AKIRA」壊滅へ 日欧警察タッグ、作戦名は「ディストピア」",
@@ -462,12 +468,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51bWRLcHlnZVFxNXdRQkEzcGZoSXo1WWtGQTQwR2ZYb0NwTzUtZW9uOFpXNTRRSHJwSmxiQVVabExzOXZMR3ZFTGhybktjN1Y3WEQ1VHkwRzEwVm5jNVBqSVlqNGQ?oc=5",
    "source": "読売新聞",
    "at": "2026-12-14T22:42+09:00"
-  },
-  {
-   "title": "AJベル、顧客データへの不正アクセスで株価下落",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83Q1FvS2ZXWWxueTRsTDhJekQyYW11SWVzNEZrQXUzVlBGRlBOUHpZV2dmMWNLOWpPTFhGbmtxc1JhYk45ZzhaZzY5OExQTEVkbFlnVFNSRzZTS1E0Z2tFWEdTNGp1VnlnTHREckZyV1FhU1ZR?oc=5",
-   "source": "BigGo ファイナンス",
-   "at": "2026-12-14T22:35+09:00"
   }
  ],
  "tokyo": [],
@@ -618,7 +618,8 @@
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "停電の報道（【速報】京都府・福井県で一時最大6万8000軒超で停電 舞鶴）"
+    "停電の報道（【速報】京都府・福井県で一時最大6万8000軒超で停電 舞鶴）",
+    "「全国の空港でシステム障害 宮崎空港でも一部欠航や遅れが 10日は通常運航の予定 」"
    ]
   },
   "japan": {
