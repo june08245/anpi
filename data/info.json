@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:30+09:00",
+ "updated": "2026-12-16T03:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-16T03:26:00+09:00",
+   "place": "新島・神津島近海",
+   "mag": "2.5",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-15T18:40:00+09:00",
    "place": "茨城県南部",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-14T14:36:00+09:00",
-   "place": "熊本県熊本地方",
-   "mag": "2.5",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -149,12 +149,6 @@
      "at": "2026-12-15T21:20+09:00"
     },
     {
-     "title": "ホンダ　防衛装備品の納入を辞退　日本企業の経営判断に影を落とす中国の輸出規制",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVUFdSU0JUbEpxay1lSXBacVJjcFdNWk00VGV5Q21oYU1QMFRuOHpTTHZJc0JxZC0xaFozZXVHNGZKSGVxUjVkSVdPTE16V3A2Nkx0blo3amHSAV5BVV95cUxNc1ZFMVl6R1RGLWx2RGEtQkNiQlR4US1hU3ZrNmhqU2poQkx4azRWdGRvMUJxZ1RoZUhHaEswY3Vmb1Qxc1diaUg0SFBoUGRtcTVtQUFGMy00RWV1a2pR?oc=5",
-     "source": "大紀元 エポックタイムズ",
-     "at": "2026-12-15T18:49+09:00"
-    },
-    {
      "title": "台湾有事への備えは軍事力だけではない 元米海軍トップが語るウクライナの4つの教訓 | 劉煥彦（リュウ・カンゲン） | ニュース",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sNFZLRWNkRkQwVkJrS25CTnRNVTdnblhndUczVWJDY0wyd3pCTk42a1dYZ195SnpSUFpTOWVVem1UOEowVHVtOUdTcGFuV2hC?oc=5",
      "source": "風傳媒",
@@ -171,6 +165,12 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85QTJ2MENCVkpjZmlrUEpPN2hGSmFHelhCSmhhb2VyQk9IQmpsQ1VkWnM0cVRZcFJIeGFLeU1tNG1sVnlINXhxUzhiX3pBTjVZZmw0TVo3ekRvSkxPSUtR?oc=5",
      "source": "千葉テレビ放送株式会社",
      "at": "2026-12-15T16:00+09:00"
+    },
+    {
+     "title": "台湾有事で米国民は軍事介入を支持するのか 半導体より重視された要因、日本の対応も鍵に | 編集部 | ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBodkJfbG96MHVtUURSTzJaMFNXWTdpOHdlUzhKX0dsb3hyM1hkMDFNOVpoOHVzY1Zwc1JiWkFBMjB6UU1VRDNsSHJkbkxUQTNs?oc=5",
+     "source": "風傳媒",
+     "at": "2026-12-15T14:21+09:00"
     }
    ]
   },
@@ -387,12 +387,6 @@
  ],
  "cyber": [
   {
-   "title": "【ほの暮しの庭】アップデート・不具合情報まとめ",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yQlMzZVdsUk1zaFNIbGxySVRMVEpKMjk5VVRoaVdFR3VQS0J0ODZfVjhtOGt5dVp4Z3FMZ1ZkSHNzbzhNcldRbjZnMzh5b0V2MGc?oc=5",
-   "source": "AppMedia",
-   "at": "2026-12-16T01:51+09:00"
-  },
-  {
    "title": "ＬＣＣインディゴがシステム障害、既に復旧",
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9lVnpsek43QVpmT2NiejkyeUQ0eHdIb0IzZGlkYUVFTTFXNTdxM3F2UXRWdF95V3dCbkRmTVByS1cxeUw5TXc?oc=5",
    "source": "NNAアジア",
@@ -469,6 +463,12 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kZVg0M0lJN1g0Y0Y1cElKUHk3OWVEc3hCd09tNGFKUHA1eDFYUTB2TlFrZFdLRWNkU1pCYlZYaU1ycUZtUDZseTFDQjJtOVdqdGlJNVQtbXNDQ0x3M09yOVQ2b2Rkb1lZT1M2UEZlYnRsNng4RXc?oc=5",
    "source": "ScanNetSecurity",
    "at": "2026-12-15T22:44+09:00"
+  },
+  {
+   "title": "【写真・画像】109シネマズ、不正アクセスの影響で8・9日を全劇場休館 約170万件の個人情報漏えいの可能性 10日以降のチケット販売も見合わせ | | オリコンニュース",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnNXo5NVRPUk9QYjUtZlRWUXJRei1GN1BMTHpKaThPZFowN1pqX3RmY3lnY2pXMHBJc0hiOUdfa2FiRGpocEFmeTZvUnVtQ04tb20zRkRhZzJPMmdVQmc?oc=5",
+   "source": "佐賀新聞",
+   "at": "2026-12-15T22:25+09:00"
   },
   {
    "title": "タイムズカーを運営「パーク24」の西川社長が引責辞任へ 不正アクセス受け約660万件の個人情報が流出 後任に實貴孝夫氏",
