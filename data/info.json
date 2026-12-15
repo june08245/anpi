@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:00+09:00",
+ "updated": "2026-12-15T09:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -179,6 +179,24 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "李大統領「北朝鮮の核・ミサイル開発の進展阻止、交渉する価値ある」",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xcEI3TTNHWWp3dkd3eHpfVHQwM25fc2gxaEhVUElURm1iM1Izd0dOeUZ2V2NUZjBxQkJ0UzNQQWtjNHNxUmVvMGphUVIwUzZMcXphWC1UUjRuY2Jjcndnc1lua1RuZw?oc=5",
+     "source": "동아일보",
+     "at": "2026-12-15T09:05+09:00"
+    },
+    {
+     "title": "金正恩氏が核兵器基地を訪問、核分野の年次目標示す 朝鮮中央通信（朝日新聞）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YVExlSnhSV0JzSkc5Znlxd2hkajRDeWwtRzFMUG51RHo2bVlOTGZSUk55MzBNQkxZSVk5cHZoQ1M5ZmxPZ29VRU90UXQ4U2UzVkM1eFZZQ3FwNG1KNG9hU1FZTEVVQWVjeHRuX1FDOU05UV9LNmNPZUxpM01nNHM?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-15T09:03+09:00"
+    },
+    {
+     "title": "北朝鮮、韓米NCG会議に言及…「核活動に加速力付加の必要性浮き彫り」（中央日報日本語版）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tR3FoMGhqVVFBbUh3MXZPckVYZHp2U29HbFNzR3laTkxMdEc1Y0ZyazB2M0JJZnloQXVUMlVCelJ6NEtjZ0JPTFJDSy15eW5Yb3RpLVRqendqSGhzTDJoWVB1QUt0MHNGTm5DT1lKMHNSdVBPeThncGd6OTRHMG8?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-15T08:59+09:00"
+    },
+    {
      "title": "IAEA「北朝鮮核100発」推定、北朝鮮「情報不足で誤評価」",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOREp3UU90RE4zRTM4Vk91VUxBVHpaY3cyYUVWNEo0WDBtMVoyLXBRQ0JfN1NSUHFVa0ZveEJVYmZVVjVGMjZMdjlyaE10STlreW9vYWJqYTFYNnU1VWhOYWZlYTNMQ3NjVDd6SmhyaGZkRlV6cmVncHFaLXlzSFRVWWhsT2dEbnl0NWRsTURB?oc=5",
      "source": "조선일보",
@@ -195,24 +213,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5Q1gxdHBwb3gwaHVhMnZNbUZWSVRRWkNjRm1LS210SlZuLWxlbmNzb2tYOTV6eWUtRExHUVdmTFJxN1hHUGxnandrSEpBcDVKWmQ3N1J1STA0QlRSQ1ViMENMWEt0Mmkzd3ptWksyRVdwQUgycUlRcHh4dXp4Ujg?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-15T07:42+09:00"
-    },
-    {
-     "title": "北朝鮮の金総書記が核兵器基地視察、党幹部は一段の増強示唆（ロイター）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NZkNKdTFrajNlTUZBdDNMT2ZMVk42WjFTTDJIYXlxVHhmbkFNekJHQmlON1oxbUt0MEtIOFpIYXY2aHEzcDc4Sm1RR1Rqb0pnYWMwRXFRTVJwbUUzNjlfc0dudnl5Nkk3Vm0ydmphOWt5Rk5kVmdLdGxNXzFQeE0?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-15T07:27+09:00"
-    },
-    {
-     "title": "日本に反発、核方針を見直し　北朝鮮、重要会議で協議",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPenlBcEhudDZqR21FNlpleFB6YjhITDJQQXp1X1NBQkdxNU9JSnNzdDFOVzZOeG5ZYW9lLWhYSmJjQUpvZTEtb3M5ODkycjY1S240RDI3VTl2cWJ4Q2JzTEZKS3A2M004Rlp0VElreTZVb2VOTGlmZU93LWc3RWhVNDNaU0pKNmgzTnfSAY8BQVVfeXFMT1ZvcUZReUU4ank5Z2poa01NaUNXOUxtT0oyVkJPNDNsdlR2TldHSExTaTN3b2xwMmhJbTBOSm5rWFZIT3JDSngwdThQUEhvNG1UWnRfU09Ba0V6MFdtcGdMUlh0c2Vab3FmQTgyQVJWVkgydHRRWkNuazhJYlV2SVprNk1RcEJHVDVwNURPNTQ?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-15T06:56+09:00"
-    },
-    {
-     "title": "北朝鮮、日本のミサイル配備で核方針見直し",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc0FGLVQzQzRkemxWamlJN3JvZHFucDl1OVh5eVdDZTZ4SFAtV29qenFIS19kY2N2UThPVnlXMXl1OTJiMjZ3T1E0YU9EeUh1SEg1X1oyZmFmd3BEUWh5bThVSnF4ZWpHMFFBQkZNYnZtYnk4RE5JaFdNc1RqTF9OaHktbi1ZR1VrQXfSAY8BQVVfeXFMTkhBQmtSVkhpbk5qZERfUHJlME9XZmduZWZ1ZzFFU0M1a0RmV3YzcnR2V3NyYlpoYlFERkdKTjdqR2tYUDBtcnk5LWVad3hxazlpMmFrNFNSdjlyNGgwT0VBb2tTMHZ5V1ctZVRnMF83alBsUEdmbnBvZkFrSlEzSjlQanRDWDdwZTA3a3ZLbVU?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-15T06:50+09:00"
     }
    ]
   },
@@ -220,6 +220,18 @@
    "key": "russia",
    "label": "ロシア",
    "items": [
+    {
+     "title": "ロシアが対ウクライナ圧力強化 27年の予測、英軍制服組トップ (2026年12月15日掲載)",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DX3VvRlZjNHZJaHRUMDJOYnhxWTJ3elk3ZjZRZl9vZE1XbmVWalFMcklETVpwb05ZMmhOSlU2cm01YVBrQVlpTzJqSjNpSXVfdkFmZnI4QWwtc0FmSWc?oc=5",
+     "source": "ライブドアニュース",
+     "at": "2026-12-15T09:05+09:00"
+    },
+    {
+     "title": "ゼレンスキー大統領 G20首脳に謝意 各国がプーチン大統領に“反論”",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wbnotbXlZdThJTGU5MEdmTWNiUWRFdDNNNFdxTHpvMUZIbUtsMnZBbUlfUjNSZy1BdEVJb1o2ZjZQMmpvYm5wNGNmWlRnTnpsLVFlWlM5cUNpX0IzbUdHZXhOY3VtVnJSTV9kcEI3aXREOE1pTWwyZzdR?oc=5",
+     "source": "テレ朝NEWS",
+     "at": "2026-12-15T08:53+09:00"
+    },
     {
      "title": "ロシアのプーチン大統領（AP＝共同） - ウクライナ政権正統性の確認要求 プーチン大統領、G20で - 写真・画像(2/2)",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81eDB4YWd3alhwamJyV1ZmemxFNnhkU1Z0aVdxMzNoZzBRcG1KXzJsX1JWQ3BBQzZEbTVNZ2ZhUVNiUk5aRERwWVBRZzdTUUlISndLVWxYRQ?oc=5",
@@ -243,18 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaNzE4bVp6WVZobXdYbDZYcVVRMGE4TzBuMnpnWWNGeDFzb1NRV0ZUOHFiY2hFM2JMTjZpMHRxcUNOTDZwa2ZVT2cxLWw2NTVSMGJJNndtQjFvTmIwdXdjdWVTUm5NNmNndi10LTlOaVExcWxrZkt1cjhzckU2ajQ?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-15T08:08+09:00"
-    },
-    {
-     "title": "ロシア、12月24─25日にクリスマス停戦 年末年始に加え",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbnd3YlZDZFRxVFFRTWlEd29PaTdUNTlVRjlDOGR2OGwzVlEtVE5FUWpfeHN2Mk03b3JJdHVwS0pVdzMxdnhHblRJVmNwUzk0THp2ZGRVOTlwUmlaWERUZnM3LWlZMUZoWVNwV0ZOdDBZeXdlNHdJZEpFTnpsS1Vic1VjM2V6UQ?oc=5",
-     "source": "Reuters",
-     "at": "2026-12-15T08:07+09:00"
-    },
-    {
-     "title": "ロシア 年末年始など停戦発表もウクライナ違反時には対抗措置",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzWS1uWF9DQ1d0cTQ1WU5wTEE3R2ZVNDRmZXN5X1R4YzJOQkJydHVkZ0VPV1RZajlzQ0hPZjA0TzFBZVRGNmhhSE9JbExWVWtJdlZPLURqX1BKZUd3UmNR?oc=5",
-     "source": "NHKニュース",
-     "at": "2026-12-15T08:04+09:00"
     }
    ]
   },
@@ -386,6 +386,24 @@
    "at": "2026-12-15T07:35+09:00"
   },
   {
+   "title": "画像 | ドコモ《1カ月足らずで\"トラブル連発\"》の大失態…社長が設備投資増額を意気込んだ矢先の｢14時間続いた通信障害｣",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DSUo1RzFDX1AyTVo3RUdMbVBMTlkzeXlfVzk5V3hjMWZPaFRTUzNyOGVfNkdwZF9DUlJpUGlTVy1VeF9lazlia3FYcFBTNjY4dGZsRGI2RU11M0FXUkE?oc=5",
+   "source": "東洋経済オンライン",
+   "at": "2026-12-15T06:15+09:00"
+  },
+  {
+   "title": "昭和女子大学でランサムウェア被害か、個人情報漏洩の恐れ DNSや認証システムに影響",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdkduWTRYZ1pvSi1xTU1qVVF5MmlNWTl4cGR4ZmZvUTAzdTktai1lQ0xQYkJuSGtNZUU2aG5HVTA1RWVtQTVSREpYc3hQajljODNUWWNLV0JsVnUxTDVLb19iS1lWT3R4eUtOcTlSZEtwdUF2eEFfakgwWjZJaUNjS1ZrcEsxMXhQYlZBR0xUZmVCMFRHR1ZKMjdWZXVJYTQ?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-15T09:13+09:00"
+  },
+  {
+   "title": "「ハッキングの混乱が深まるほど、結局は根本に立ち返る」…新韓投資証券、金の投資比率引き上げを推奨する見方を維持【本日発表のレポート】",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yNk4wb0dBQ2lLY21wRmpxbkJEM3EyYlotTDJkVjAwWUtmbndpdTREZ2pOZ0ZKMjhSNG1pTHItZDNUUVJudThaaGZDZi1na1E?oc=5",
+   "source": "매일경제",
+   "at": "2026-12-15T09:00+09:00"
+  },
+  {
    "title": "集金代行データ漏えいか 不正アクセス デンサン（宮崎日日新聞）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zb2JSUDk5NnNYdUZROWdUUmNqbWtZdTBZNFI1Nzd1QmY0V0tKalhzcDBtM3hvSzhKOVJEWmdtOFhLZmozTldFUmNab1BoM2RSQ0ZNNVFZWXlQN2NLaUxZVGczYkRIOTc4WWNaMmZPbm9nNE9aUG52QTZVdFBPNUU?oc=5",
    "source": "Yahoo!ニュース",
@@ -450,29 +468,46 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOeFgxWWtrRVljUEZxUkdFWi1FdFpYOGlNN2ZOS21ITzg4bVdmcjdIUXg0NlJ5TnJScEhPSV9oN3NnVWlDd0pWWjgyajVnei1URjdqWGh3UVVfX2x2UWJfNWExelJIZG40?oc=5",
    "source": "ScanNetSecurity",
    "at": "2026-12-15T08:05+09:00"
-  },
-  {
-   "title": "NASAやエネルギー省など約80の米政府機関にサイバー攻撃、「AI悪用」で侵入か",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Ddm0ydTIyWWtNTjhqcFhuSHpRMFdqRXJhVWZvdHBNN19aVVU2LU9JUUhqbmgzaElYVHBHUGpxTXRsay1ndnFWR1paeWU2b01KMDhpMUZOOTFVQQ?oc=5",
-   "source": "Forbes JAPAN",
-   "at": "2026-12-15T08:00+09:00"
-  },
-  {
-   "title": "ANA、不正アクセス疑いで停止の予約サービス再開 会員ページ復旧も一部制限続く",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wNHJuYno0cU9GeUZIZi02LWZ4VVJhQVJ5LW9NRVgwbzZVUzREU01rRUdmTHpsa3ZuSjM1MnBSeTAxODRKWjU2b0NiNHF4Tnp6QVBDbjkzc3d3WGNhLVlZY1JRZWE3Ml94a2ZxMG5ib3BweVdX?oc=5",
-   "source": "BigGo ファイナンス",
-   "at": "2026-12-15T07:55+09:00"
-  },
-  {
-   "title": "F5のAIセキュリティ製品「AI Guardrails and Red Team」の脆弱性（CVE-2026-144435）が実悪用、内部ネットワークに不正アクセスされる恐れ|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU3hiRk5uSE1XeHk1Q1otdVljVGw4T2drTV84Mm9oQVFrd1ptQ1VxWHZqU013Y2ZlYzZWczl5RVNIdXdreHdpanB1MEtYblpjdnZzYVFmVGtyNDlwZ0F0Tm51TWFIUzBaMmVERjZmYV95VkVhYmxKQzhnMVZhV0ZyQm9saXo1TTAtT0xCVEFnRl9GQkxCSy0wWVh2bWJWdzlkZnlQTDB3QnZ0VEdmSGVKaWRnSXJZd0YtVHpJ?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-15T07:45+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "李大統領「北朝鮮の核・ミサイル開発の進展阻止、交渉する価値ある」",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xcEI3TTNHWWp3dkd3eHpfVHQwM25fc2gxaEhVUElURm1iM1Izd0dOeUZ2V2NUZjBxQkJ0UzNQQWtjNHNxUmVvMGphUVIwUzZMcXphWC1UUjRuY2Jjcndnc1lua1RuZw?oc=5",
+   "source": "동아일보",
+   "at": "2026-12-15T09:05+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "ロシアが対ウクライナ圧力強化 27年の予測、英軍制服組トップ (2026年12月15日掲載)",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DX3VvRlZjNHZJaHRUMDJOYnhxWTJ3elk3ZjZRZl9vZE1XbmVWalFMcklETVpwb05ZMmhOSlU2cm01YVBrQVlpTzJqSjNpSXVfdkFmZnI4QWwtc0FmSWc?oc=5",
+   "source": "ライブドアニュース",
+   "at": "2026-12-15T09:05+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "金正恩氏が核兵器基地を訪問、核分野の年次目標示す 朝鮮中央通信（朝日新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YVExlSnhSV0JzSkc5Znlxd2hkajRDeWwtRzFMUG51RHo2bVlOTGZSUk55MzBNQkxZSVk5cHZoQ1M5ZmxPZ29VRU90UXQ4U2UzVkM1eFZZQ3FwNG1KNG9hU1FZTEVVQWVjeHRuX1FDOU05UV9LNmNPZUxpM01nNHM?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-15T09:03+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "北朝鮮、韓米NCG会議に言及…「核活動に加速力付加の必要性浮き彫り」（中央日報日本語版）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tR3FoMGhqVVFBbUh3MXZPckVYZHp2U29HbFNzR3laTkxMdEc1Y0ZyazB2M0JJZnloQXVUMlVCelJ6NEtjZ0JPTFJDSy15eW5Yb3RpLVRqendqSGhzTDJoWVB1QUt0MHNGTm5DT1lKMHNSdVBPeThncGd6OTRHMG8?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-15T08:59+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "ゼレンスキー大統領 G20首脳に謝意 各国がプーチン大統領に“反論”",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wbnotbXlZdThJTGU5MEdmTWNiUWRFdDNNNFdxTHpvMUZIbUtsMnZBbUlfUjNSZy1BdEVJb1o2ZjZQMmpvYm5wNGNmWlRnTnpsLVFlWlM5cUNpX0IzbUdHZXhOY3VtVnJSTV9kcEI3aXREOE1pTWwyZzdR?oc=5",
+   "source": "テレ朝NEWS",
+   "at": "2026-12-15T08:53+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "ロシアのプーチン大統領（AP＝共同） - ウクライナ政権正統性の確認要求 プーチン大統領、G20で - 写真・画像(2/2)",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81eDB4YWd3alhwamJyV1ZmemxFNnhkU1Z0aVdxMzNoZzBRcG1KXzJsX1JWQ3BBQzZEbTVNZ2ZhUVNiUk5aRERwWVBRZzdTUUlISndLVWxYRQ?oc=5",
@@ -509,20 +544,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "ロシア、12月24─25日にクリスマス停戦 年末年始に加え",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbnd3YlZDZFRxVFFRTWlEd29PaTdUNTlVRjlDOGR2OGwzVlEtVE5FUWpfeHN2Mk03b3JJdHVwS0pVdzMxdnhHblRJVmNwUzk0THp2ZGRVOTlwUmlaWERUZnM3LWlZMUZoWVNwV0ZOdDBZeXdlNHdJZEpFTnpsS1Vic1VjM2V6UQ?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-15T08:07+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "ロシア 年末年始など停戦発表もウクライナ違反時には対抗措置",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzWS1uWF9DQ1d0cTQ1WU5wTEE3R2ZVNDRmZXN5X1R4YzJOQkJydHVkZ0VPV1RZajlzQ0hPZjA0TzFBZVRGNmhhSE9JbExWVWtJdlZPLURqX1BKZUd3UmNR?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-15T08:04+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "北朝鮮、核増強計画見直しへ 日本を「標的」に名指し",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzU09JVEc0dVhuXy0tQ0F1dlp6YmxIOTk5ODVnUnJuenZFM3lZamI3US1Gc0RSTmxVbmt5Qmo4VjNUV1dwX2hJd1cxR05EZGdMbVo0WHFUWkt1VXpLV3Zscy1qZnlXZFdpRjlxSHR0dGZ1T0V3eGkweXF1UTVWSWM?oc=5",
    "source": "Reuters",
@@ -534,13 +555,6 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5Q1gxdHBwb3gwaHVhMnZNbUZWSVRRWkNjRm1LS210SlZuLWxlbmNzb2tYOTV6eWUtRExHUVdmTFJxN1hHUGxnandrSEpBcDVKWmQ3N1J1STA0QlRSQ1ViMENMWEt0Mmkzd3ptWksyRVdwQUgycUlRcHh4dXp4Ujg?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-15T07:42+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "北朝鮮の金総書記が核兵器基地視察、党幹部は一段の増強示唆（ロイター）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NZkNKdTFrajNlTUZBdDNMT2ZMVk42WjFTTDJIYXlxVHhmbkFNekJHQmlON1oxbUt0MEtIOFpIYXY2aHEzcDc4Sm1RR1Rqb0pnYWMwRXFRTVJwbUUzNjlfc0dudnl5Nkk3Vm0ydmphOWt5Rk5kVmdLdGxNXzFQeE0?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-15T07:27+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -563,20 +577,6 @@
    "source": "Pars Today",
    "at": "2026-12-15T07:05+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "日本に反発、核方針を見直し　北朝鮮、重要会議で協議",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPenlBcEhudDZqR21FNlpleFB6YjhITDJQQXp1X1NBQkdxNU9JSnNzdDFOVzZOeG5ZYW9lLWhYSmJjQUpvZTEtb3M5ODkycjY1S240RDI3VTl2cWJ4Q2JzTEZKS3A2M004Rlp0VElreTZVb2VOTGlmZU93LWc3RWhVNDNaU0pKNmgzTnfSAY8BQVVfeXFMT1ZvcUZReUU4ank5Z2poa01NaUNXOUxtT0oyVkJPNDNsdlR2TldHSExTaTN3b2xwMmhJbTBOSm5rWFZIT3JDSngwdThQUEhvNG1UWnRfU09Ba0V6MFdtcGdMUlh0c2Vab3FmQTgyQVJWVkgydHRRWkNuazhJYlV2SVprNk1RcEJHVDVwNURPNTQ?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-15T06:56+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "北朝鮮、日本のミサイル配備で核方針見直し",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc0FGLVQzQzRkemxWamlJN3JvZHFucDl1OVh5eVdDZTZ4SFAtV29qenFIS19kY2N2UThPVnlXMXl1OTJiMjZ3T1E0YU9EeUh1SEg1X1oyZmFmd3BEUWh5bThVSnF4ZWpHMFFBQkZNYnZtYnk4RE5JaFdNc1RqTF9OaHktbi1ZR1VrQXfSAY8BQVVfeXFMTkhBQmtSVkhpbk5qZERfUHJlME9XZmduZWZ1ZzFFU0M1a0RmV3YzcnR2V3NyYlpoYlFERkdKTjdqR2tYUDBtcnk5LWVad3hxazlpMmFrNFNSdjlyNGgwT0VBb2tTMHZ5V1ctZVRnMF83alBsUEdmbnBvZkFrSlEzSjlQanRDWDdwZTA3a3ZLbVU?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-15T06:50+09:00",
-   "topic": "北朝鮮"
   },
   {
    "title": "【本日の材料と銘柄】イランが米軍施設攻撃(フィスコ)",
@@ -644,10 +644,10 @@
      "at": "2026-12-15T07:14+09:00"
     },
     {
-     "title": "北朝鮮、日本のミサイル配備で核方針見直し",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc0FGLVQzQzRkemxWamlJN3JvZHFucDl1OVh5eVdDZTZ4SFAtV29qenFIS19kY2N2UThPVnlXMXl1OTJiMjZ3T1E0YU9EeUh1SEg1X1oyZmFmd3BEUWh5bThVSnF4ZWpHMFFBQkZNYnZtYnk4RE5JaFdNc1RqTF9OaHktbi1ZR1VrQXfSAY8BQVVfeXFMTkhBQmtSVkhpbk5qZERfUHJlME9XZmduZWZ1ZzFFU0M1a0RmV3YzcnR2V3NyYlpoYlFERkdKTjdqR2tYUDBtcnk5LWVad3hxazlpMmFrNFNSdjlyNGgwT0VBb2tTMHZ5V1ctZVRnMF83alBsUEdmbnBvZkFrSlEzSjlQanRDWDdwZTA3a3ZLbVU?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-15T06:50+09:00"
+     "title": "李大統領「北朝鮮の核・ミサイル開発の進展阻止、交渉する価値ある」",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xcEI3TTNHWWp3dkd3eHpfVHQwM25fc2gxaEhVUElURm1iM1Izd0dOeUZ2V2NUZjBxQkJ0UzNQQWtjNHNxUmVvMGphUVIwUzZMcXphWC1UUjRuY2Jjcndnc1lua1RuZw?oc=5",
+     "source": "동아일보",
+     "at": "2026-12-15T09:05+09:00"
     },
     {
      "title": "「トランプ擁護」のプーチン大統領「侵攻ではない」…欧州は「殺戮を直ちにやめるべき」と反論（中央日報日本語版）",
