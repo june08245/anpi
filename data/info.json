@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:15+09:00",
+ "updated": "2026-12-15T11:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,26 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-15T11:20:00+09:00",
+   "place": "沖縄本島近海",
+   "mag": "4.5",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
+  {
+   "at": "2026-12-15T11:15:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "mag": "2.9",
+   "maxi": "2",
+   "maxiRank": 2,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-14T18:58:00+09:00",
    "place": "熊本県熊本地方",
@@ -67,26 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-14T06:44:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "mag": "2.6",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-14T01:53:00+09:00",
-   "place": "岩手県沖",
-   "mag": "4.4",
-   "maxi": "3",
-   "maxiRank": 3,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -125,10 +125,10 @@
      "at": "2026-12-15T06:41+09:00"
     },
     {
-     "title": "米軍、英国などの基地で警備強化―イランの秘密工作拡大を警戒、WSJ報道",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKa2VPMUVfcHNNYldLZ0x1QXJrZnRmS1RpMjNJYzk3dlpkZEJvWjI4UW9QOG1VWEo5Nl9zY0lSUVFMQjhEZmVCTlFEMDItWGhpODdoQU9mVHVWV3BLRjVhNkVnd9IBaEFVX3lxTE9Idm51NlJjakVBT1pBTWJiRm1VU3h4eEl3bXdkcnFQVy1iM191RUlNalB6MXJrRGEydnVNNWEzWkpfZ3JNeVVxMXR4bWc3enJlMEhNNl85d3hZaEJsZEZibWFsendkeHkz?oc=5",
-     "source": "財経新聞",
-     "at": "2026-12-15T00:57+09:00"
+     "title": "革命防衛隊がクウェートの米軍ドローン拠点を攻撃、ホルムズ海峡付近でタンカー炎上、イラン・リビア協議 - ニュースと統計",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV2VXR0R6VkxKd3E1LUNxYS1FU014ZHYwZzI5aDNwMl9xUWxzZ080ME5UWEN0YjNaMTlYejJRNlVMblVYTHI5MnJod2lEcDlnSGd6Sk1EaHYwdUhvamRxQjZiUElFR3VscmY3dUkxN3hRVDdXbmQ2Rl9XMzB1cFVEWTF4TVh1TnAxei1IQmUwSmpKRGZpcUJwc0xqQW5feDNyNlBubVN5aTRlN3p2?oc=5",
+     "source": "IndexBox",
+     "at": "2026-12-15T04:40+09:00"
     }
    ]
   },
@@ -179,6 +179,12 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "北朝鮮、核方針見直す考え",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aQUxOVDhZemduMG9JcVdqWmtLcGlZcFFkdzV3RWdrMnlaLW0wWXh4cUh6UVhQcG1UTDhGVHZlQkJsb0VKSFhCRm1SMURDbVNEMEJnUHpvQ1NlRkVQSElJMXZld05fOHF5aWhlU2djZjBXYXM?oc=5",
+     "source": "デイリースポーツ",
+     "at": "2026-12-15T11:12+09:00"
+    },
+    {
      "title": "北朝鮮、核増強へ追加措置 日米韓「重大な脅威」と名指しで威嚇",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jTkNRenJaNGJrYkFPTFU4ZHJYT2NkejJ2QV8taWF3SnBnU0pTZFVqN01vM0dDSDMtS1ZWX1pwLWstQmRMNlVOU080M0VDM0w2bWN4clV1V0gyemgzM29kZkl1TkIyemdENDBHcw?oc=5",
      "source": "日本経済新聞",
@@ -197,22 +203,16 @@
      "at": "2026-12-15T10:37+09:00"
     },
     {
-     "title": "北朝鮮、核方針見直す考え 日本に反発、年内に標的指定か | | 全国のニュース",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xWmktRG9IMjZmLS1taVN1SW45Vl9tMUR6NDh3WHFQckx4bV9XUW5yX2VnZXRIRGpTd21ZSGxEYVNlYnhKMk44UERyQXRhNFJ4c2FzbmxR?oc=5",
-     "source": "佐賀新聞",
-     "at": "2026-12-15T10:15+09:00"
+     "title": "北朝鮮、核方針見直す考え 日本に反発、年内に標的指定か",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YbjlFaGVhc09JQk1yQ29FSVJnYzN5T0JKd05GMkdxakU5dFg3QkhQRW9Sb3lScVB2d1plV2I1TnlxdElaVlQzcS1FTQ?oc=5",
+     "source": "47NEWS",
+     "at": "2026-12-15T10:06+09:00"
     },
     {
      "title": "北朝鮮 韓米の「非核化」目標に改めて反発＝ミサイル配備の日本威嚇も",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvS2NzWmROM2JONThMNXROWWZCeGllUlRyd1YzZGtVVXc5amExYUx1NTJpckl6Z21aaDQ5SnNoS0pnblVZWktRZzNkdmZWM2ZHZVR3cVRrS1k3Zw?oc=5",
      "source": "聯合ニュース",
      "at": "2026-12-15T09:52+09:00"
-    },
-    {
-     "title": "北朝鮮、核態勢見直しへ 日米韓の軍事的脅威の高まりを主張",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaRHVNSGlVckJXSTJDZ2c0QkQzbFR4SmtYLW5oalNUZk1PMzRqZlJKRlp1bWRGMjdNclZoengzYmgta3pIeFl4Zld4V0hCdGpMR1FmRtIBVEFVX3lxTFBaRHVNSGlVckJXSTJDZ2c0QkQzbFR4SmtYLW5oalNUZk1PMzRqZlJKRlp1bWRGMjdNclZoengzYmgta3pIeFl4Zld4V0hCdGpMR1FmRg?oc=5",
-     "source": "AFPBB News",
-     "at": "2026-12-15T09:47+09:00"
     }
    ]
   },
@@ -222,8 +222,8 @@
    "items": [
     {
      "title": "Ｇ２０サミット開幕、プーチン氏のウクライナ侵略正当化に非難の声相次ぐ…ゼレンスキー氏「ロシアが戦争の唯一の原因」",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYVd3d0VlbVdRSEVtTHFQVkxnNm1TcWlFRFM5SDh6Tkoxamx0cHYtMmRVRzY0VFNtZ0Fvb01wMHJERWRzcG1oWDlPMS1yTDdSNjNXWjI3amRQTXJxY3FlN1ZPV1dDTGY4dVE4UWFKU3doMmFxWklrdWk1Zy1panBXV2FONlBZWVhI0gGOAUFVX3lxTE8tRHhWQi1hbXZYYUU2emRFRmF4U0RaejNsUVZWblhaWHhQT1pISllHZHVwUlNldTZNQ0Y3SzZnLUFiVDlOSUk2dmtncC1KMXFWTkNGN2xDZzVBNWs4TDNBWmxOZmRtbE9PVEpVTEJxVzJZdkc0VV9oUktPSXhSSTlfT0poWHl1UERBYUIwUHc?oc=5",
-     "source": "ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWNjlBUERiUHdQMmlXNzJCeDN2WHl2eklwX0VTbXZFcUoyTlhEcW9udWRBemVHMGlqOGFSa1pyUGtNalhZcHg1ZF8xb1dSZ1NURWdLUFoxRElxSFBBVEpTd2pn?oc=5",
+     "source": "読売新聞",
      "at": "2026-12-15T10:52+09:00"
     },
     {
@@ -231,12 +231,6 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yZVRKNTE3NmVlZkhEY3VxRlNUMjRBWG9La3ZIeGZSRHFNamx4eWJxNG1IaHhlYl9jNkc2dDh2bVFDNko0bG1GN2RMaVhxSXV0bHhiVXVUc2REZw?oc=5",
      "source": "ニューズウィーク日本版",
      "at": "2026-12-15T10:49+09:00"
-    },
-    {
-     "title": "ロシアによるミサイルやドローン（無人機）の攻撃を受けた建物のそばを犬を抱えて歩く住民＝9月8日、ウクライナ首都キーウ",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03NmxhbWVySmZEaTkzN19xLWI2cGtfMk9fZE9UQVlIbjlCcHplR1o0Y1F1RDNJNnh4VWJvemJiTEZEaUNMcVhZVUs3by1kYWlsNUdBQg?oc=5",
-     "source": "CNN.co.jp",
-     "at": "2026-12-15T10:05+09:00"
     },
     {
      "title": "ロシア、対ウクライナ圧力強化の「可能性高い」 NATOへのハイブリッド攻撃拡大も 英情報機関",
@@ -255,6 +249,12 @@
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05Wks5dFpFbnFlY1RuV2lES3FNNUdoYU0wQ3JiZGcyWlZwZnFWdlYtSGZWOW81akVUcGZ1eHQ5S19jNDc3OGdRalNUTnRFMFhQZDNncnpOeUZETG1IRENJd1p5cm9FQlZ2WEc0RWNXeTBpMEFh?oc=5",
      "source": "TBS NEWS DIG",
      "at": "2026-12-15T09:56+09:00"
+    },
+    {
+     "title": "プーチン氏、G20でウクライナ侵攻正当化－欧州首脳らから反論相次ぐ",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LS3luRkJnNmlPaTM1bllKbWNpcTFKVGhPd2VscGJQX3BIY1JWZXZFYjl2ODFmd0NvbXp6NEJtbzZRNzZzaERjQWxOcm9ZS2xaUUhSYVBSanZUVDZPbGxwZ09NcHVIUUk?oc=5",
+     "source": "TBS NEWS DIG",
+     "at": "2026-12-15T09:48+09:00"
     }
    ]
   },
@@ -347,16 +347,16 @@
    "at": "2026-12-14T16:03+09:00"
   },
   {
-   "title": "【速報】京都府・福井県で一時最大6万8000軒超で停電 舞鶴市では長時間にわたり停電も午後5時半すぎほぼ復旧 関西電力送配電",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LUElWVU4zbzJfWWZWTjRDU0ZXR1ZRdHEzYjRqZUxaenp2Yjd0V0I4cDdkd3VHVzRPaGprcVJJWGM4eUxxRVRtekVheXIzbS1xSjBMUw?oc=5",
-   "source": "ktv.jp",
-   "at": "2026-12-14T15:50+09:00"
-  },
-  {
    "title": "〔関西電力送配電〕京都府舞鶴市での停電は復旧(14日18時00分現在)",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcXVGN19pZHB5clJaTHRmUlVEUXh6bHo5dmkxLVJLUmZobThlOFpMV3V5MlR0RTcxS1hVanA2WnRhaGpqZlVwdld5SVlneW1WZnN6Yi15VjFFbnJ3RTVjemtYRDlKU05aQ25xNmpnWUxiNExlLUtISDdtaHlVNzhnMVZMNlhaTDc20gGOAUFVX3lxTE9CUktVaWJuRWdhaFZlb2J3TDY3dGRscV94TFV0WWNkeERaczZwUDc4RGF3Z09RX1dtenlqZG1DRDFHckNKVlJPUEJTQndfMmlraFo3U1NDdU5qVXV2U2pBVURfYU1zQ0lQR0RKdmtiR1VHNUlhOUNpcGdRX1FsQm1KMGVmOFJ2QVI2QzRmQmc?oc=5",
    "source": "ｄメニューニュース",
    "at": "2026-12-14T15:50+09:00"
+  },
+  {
+   "title": "【速報】京都府・福井県で一時最大6万8000軒超で停電 舞鶴市では長時間にわたり停電も午後5時半すぎほぼ復旧 関西電力送配電（関西テレビ）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JT09CVWs0bnhLSmgwT0xmdU9NN0ZFRTdyZlVWWWRCZTJRcVVMZnBpbkN5dWJDQTFJWTlrS1VJWkhCUFd3T29iSXZtRmJSYjVNcU85bk10Y0pZbDVLUXdLX2J5WU1DbndCbnAtdU93bklIeXlldGNsbkV0MTZtX2s?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-14T15:46+09:00"
   },
   {
    "title": "京都と福井の約7万2000軒で大規模停電 関西電力",
@@ -423,6 +423,30 @@
    "at": "2026-12-15T09:52+09:00"
   },
   {
+   "title": "カクヤス通販サイトに不正アクセス、129万アカウント超の個人情報漏えい 16日までに対象者へ通知",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tVk43TjhSM3ZyTGMyejBCZ3huX1lxcXdVcmN6bklPVlVsRXpQSWcyLVoxT0VOY3h3WWpfeTVvM0JoX25xSElfUF9Ebm1JMlpjbmRyZEdCaFNGOF9pV1E?oc=5",
+   "source": "NOVAIST",
+   "at": "2026-12-15T11:20+09:00"
+  },
+  {
+   "title": "知多メディアスネットワークにサイバー攻撃、「メディアスアプリ」で4件の個人情報漏洩と100ポイントの不正交換を確認 CCNetでも同日にアプリ停止|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdkdjb2Z5eVFTcmdBV0dnMkZiQzFzV1p0TzdBa2tjZUtvV21RUXdYMWthVVJrSGtBUXVQSWFnTHVlYVc4ajdEQzU4QnNjbFgtOXFhWElfbEg1QUVWREVKd0ZXZFZNV3N4N2lZaUtSSWpycE5wcE1DdUVmSjJsUlhwLXJtZjRHTFRleVY4cUdCSlQzbWFtdnR0bkdn?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-15T11:18+09:00"
+  },
+  {
+   "title": "英国のエネルギーインフラにサイバー攻撃、英首相「ほぼ間違いなくFSBが実行」 ロシア連邦保安庁第16センターに制裁",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTWRfOHhwZjUwcy13NDBiQmlWd2o4YUpETGp2QWtHc0hkNEpMT1U0cDFyUWMwSl93SGlENVAzUDg5RDBCVVNCM2NKLUFYeXpNXzhyVVFXT3cxY3JpUkpnVmRyTTFONWhfakNJSVJMeE8ybXN4d1dQQjZKUjQ3VW9Ld2l0SHZDNS1zbEp1cFFEeTlxWUFOellxb1ZkNkY?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-15T11:16+09:00"
+  },
+  {
+   "title": "ジャストシステムの直営通販サイトに不正アクセス 最大148万5216件の会員情報が閲覧可能に",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NenYxcmhBR2tpak0wanJ5UTFsTHEyaFVhVVVMZzNCWUVycW9NLU9aQndITUhyTHZLYWlVdU5iN0ExbHNpaEVkRVdhQVhjQjV3YzA2ZjdBYnlBd2sxRlpqXzRB?oc=5",
+   "source": "NOVAIST",
+   "at": "2026-12-15T11:14+09:00"
+  },
+  {
    "title": "スカイチケットで不正アクセスが相次ぐ、バス予約者ら約3万5,760人の個人情報が流出 10月公表分とは別事案",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObXdGUzdwQmw3UFVQOXdqaXVTMmRId2wteWV0UjlsZlNqRGQtM0JXNWtTSXplRGVaSC1sVEhwSVpvX2VsRVQ3VVFrLWZ6OVIwNUxabXR4YWxWWEZXb2w3c2FaeXhjM0ozRTZNSnhpR3RRVkwtTVplcTJxXzBSMjFQMzdCbDN4NUcyTVFHMDA4Vkd6UQ?oc=5",
    "source": "合同会社ロケットボーイズ",
@@ -435,16 +459,10 @@
    "at": "2026-12-15T11:10+09:00"
   },
   {
-   "title": "テレビ東京（テレ東）・BSテレビ東京、ヤマダデンキへのサイバー攻撃で通販番組の利用者3,447人分の個人情報漏洩の恐れ リフォーム見積データや写真も対象|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUVJ5WkxkZnVDT1Y1cGZZZm9POVNmMzByYkFWcWx4QlhPcWFPYk9LbGY3bEhDc1ZicVNXSkVTaVdGYWlTaFVDQ2hOZ09Zb3NvNVlsREI5QkVKc3R2TVZQUnFIWHROdmZuXzY0SnMzR3lPOHczOTJEMnJ5YUxxakI3YmVzMlU0MG11NVZOWmdUODhzLXFlMHZacnlzMFIwRnRZcUZvSERyTXkwdw?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-15T11:05+09:00"
-  },
-  {
-   "title": "ソニー・ライフケア傘下のプラウドライフで個人情報漏洩、介護施設8施設に影響 委託先「Care-wing」へのサイバー攻撃で利用者の住所・居室情報も流出|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbk91S0RHQlBCazdGSU40TEZqeHVtdnRIeTBVSHJLYUx3Y2tZeGhuX19FTThZYW9UaDVOcnNYMkctZk9rREVJbWRCLVVNZjBPbjdtTktfc29SZmdRWV9taFU2eFRLQ19iM1ZJYlBxLXNUbkZXSmN2UUdJVWtyNHZLQTNPRmNUMW9HS3M4NkxaRE5yNVA0bTc1QUdBM3BqY3VH?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-15T11:00+09:00"
+   "title": "ＡＮＡ、会員向けサービスを再開 不正アクセス対策で一時停止",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93ZEQ0WVpDV0JCd0h0U0pKbzN2T0RpWHViT0ZBQUlmMjEzSWdqNHdqYTJ0VWNmS3RuTlNuZlh5ZzQ5M1ZhWE5peWg4V0VSUWd6YXJEaGthd2JHUkU1UHZ3U3V5QQ?oc=5",
+   "source": "時事ドットコム",
+   "at": "2026-12-15T11:01+09:00"
   },
   {
    "title": "NASAなど約80の米政府機関がAIサイバー攻撃の標的に マイクロソフトの脆弱性を悪用",
@@ -463,29 +481,18 @@
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ONk5OTmxNbndudkNOS3pGTlY1SlRMVENCbDJ0VlRwT1piTXpXMnZtZ2drN0lTbGE4Szc3OWNyckJ2UEdZdkJVeGVqQVJ6eTBXNFRwN2tvb0VhNG1yUDNjTFVvd1U5ckhLNDR2Yk9paw?oc=5",
    "source": "メディカルサポネット",
    "at": "2026-12-15T10:26+09:00"
-  },
-  {
-   "title": "全日空、予約サービス再開 不正アクセス予防で停止 | 全国のニュース",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5odWs5a1FlMGs1X3dTV2hWMUxBM1VNcVJmdzBVX0RTQzIxR21RTW10c2NOUjA1YlBzdTNBQnZtVFYtWTQ5UTZvMDI0RnVwaWVJYWNWNnpqZEI5R1ZtRnc?oc=5",
-   "source": "福井新聞社",
-   "at": "2026-12-15T10:11+09:00"
-  },
-  {
-   "title": "ジャストシステムの直営EC「Just MyShop」に不正アクセス、会員情報 最大148万件が閲覧可能な状態に",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92Tm95MFlMTjlBbi1UU1M3a3U5eTZCTHNRZV84UDlzMFVpTVZYY2JVb1BmNERSLXhWMFpyNlJuS2FUYmpLcXFfVXAwTHFqb0hkTjN5WWRlSzF2aFNjTWNRQ0VTZjBPOGFTem9PMlR3?oc=5",
-   "source": "au Webポータル",
-   "at": "2026-12-15T10:11+09:00"
-  },
-  {
-   "title": "トライアルＨＤの顧客管理システムに不正アクセス…電子マネーサービス会員１万人分の個人情報が漏えい（読売新聞オンライン）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DRkNSRTNua21kVmY2Wmt6REFLRmozOU1KMm04Y0V5Z1VpVmJ2XzNMZTdwczNvR2VLSUZMZXloZG5yQ3VDanh5TklITjM2eFJMZE9wa2FoNUl2blhUblBKeVVTU1BHd0xtS2lvSmFDMFg2cEJyOEJkallEZ3k1SkU?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-15T10:03+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "北朝鮮、核方針見直す考え",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aQUxOVDhZemduMG9JcVdqWmtLcGlZcFFkdzV3RWdrMnlaLW0wWXh4cUh6UVhQcG1UTDhGVHZlQkJsb0VKSFhCRm1SMURDbVNEMEJnUHpvQ1NlRkVQSElJMXZld05fOHF5aWhlU2djZjBXYXM?oc=5",
+   "source": "デイリースポーツ",
+   "at": "2026-12-15T11:12+09:00",
+   "topic": "北朝鮮"
+  },
   {
    "title": "北朝鮮、核増強へ追加措置 日米韓「重大な脅威」と名指しで威嚇",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jTkNRenJaNGJrYkFPTFU4ZHJYT2NkejJ2QV8taWF3SnBnU0pTZFVqN01vM0dDSDMtS1ZWX1pwLWstQmRMNlVOU080M0VDM0w2bWN4clV1V0gyemgzM29kZkl1TkIyemdENDBHcw?oc=5",
@@ -495,8 +502,8 @@
   },
   {
    "title": "Ｇ２０サミット開幕、プーチン氏のウクライナ侵略正当化に非難の声相次ぐ…ゼレンスキー氏「ロシアが戦争の唯一の原因」",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYVd3d0VlbVdRSEVtTHFQVkxnNm1TcWlFRFM5SDh6Tkoxamx0cHYtMmRVRzY0VFNtZ0Fvb01wMHJERWRzcG1oWDlPMS1yTDdSNjNXWjI3amRQTXJxY3FlN1ZPV1dDTGY4dVE4UWFKU3doMmFxWklrdWk1Zy1panBXV2FONlBZWVhI0gGOAUFVX3lxTE8tRHhWQi1hbXZYYUU2emRFRmF4U0RaejNsUVZWblhaWHhQT1pISllHZHVwUlNldTZNQ0Y3SzZnLUFiVDlOSUk2dmtncC1KMXFWTkNGN2xDZzVBNWs4TDNBWmxOZmRtbE9PVEpVTEJxVzJZdkc0VV9oUktPSXhSSTlfT0poWHl1UERBYUIwUHc?oc=5",
-   "source": "ｄメニューニュース",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWNjlBUERiUHdQMmlXNzJCeDN2WHl2eklwX0VTbXZFcUoyTlhEcW9udWRBemVHMGlqOGFSa1pyUGtNalhZcHg1ZF8xb1dSZ1NURWdLUFoxRElxSFBBVEpTd2pn?oc=5",
+   "source": "読売新聞",
    "at": "2026-12-15T10:52+09:00",
    "topic": "ロシア"
   },
@@ -522,13 +529,6 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "北朝鮮、核方針見直す考え 日本に反発、年内に標的指定か | | 全国のニュース",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xWmktRG9IMjZmLS1taVN1SW45Vl9tMUR6NDh3WHFQckx4bV9XUW5yX2VnZXRIRGpTd21ZSGxEYVNlYnhKMk44UERyQXRhNFJ4c2FzbmxR?oc=5",
-   "source": "佐賀新聞",
-   "at": "2026-12-15T10:15+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "ロシア、対ウクライナ圧力強化の「可能性高い」 NATOへのハイブリッド攻撃拡大も 英情報機関",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EeEN4NWRSUHNsSFN1YWNaTEZUYU5SbVZzZ1pzbWhuUTdTeE51cERHZGVPUldIbkZuaUo3WDNRVnI0UjREdF9HZFBmTmZQbTdVbmJPaWdRWmNFcHFLVXJQemkyejMteEZ6WHlHSnpB?oc=5",
    "source": "Excite エキサイト",
@@ -536,11 +536,11 @@
    "topic": "欧州・NATO"
   },
   {
-   "title": "ロシアによるミサイルやドローン（無人機）の攻撃を受けた建物のそばを犬を抱えて歩く住民＝9月8日、ウクライナ首都キーウ",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03NmxhbWVySmZEaTkzN19xLWI2cGtfMk9fZE9UQVlIbjlCcHplR1o0Y1F1RDNJNnh4VWJvemJiTEZEaUNMcVhZVUs3by1kYWlsNUdBQg?oc=5",
-   "source": "CNN.co.jp",
-   "at": "2026-12-15T10:05+09:00",
-   "topic": "ロシア"
+   "title": "北朝鮮、核方針見直す考え 日本に反発、年内に標的指定か",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YbjlFaGVhc09JQk1yQ29FSVJnYzN5T0JKd05GMkdxakU5dFg3QkhQRW9Sb3lScVB2d1plV2I1TnlxdElaVlQzcS1FTQ?oc=5",
+   "source": "47NEWS",
+   "at": "2026-12-15T10:06+09:00",
+   "topic": "北朝鮮"
   },
   {
    "title": "ロシア、対ウクライナ圧力強化の「可能性高い」 NATOへのハイブリッド攻撃拡大も 英情報機関",
@@ -571,11 +571,11 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "北朝鮮、核態勢見直しへ 日米韓の軍事的脅威の高まりを主張",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaRHVNSGlVckJXSTJDZ2c0QkQzbFR4SmtYLW5oalNUZk1PMzRqZlJKRlp1bWRGMjdNclZoengzYmgta3pIeFl4Zld4V0hCdGpMR1FmRtIBVEFVX3lxTFBaRHVNSGlVckJXSTJDZ2c0QkQzbFR4SmtYLW5oalNUZk1PMzRqZlJKRlp1bWRGMjdNclZoengzYmgta3pIeFl4Zld4V0hCdGpMR1FmRg?oc=5",
-   "source": "AFPBB News",
-   "at": "2026-12-15T09:47+09:00",
-   "topic": "北朝鮮"
+   "title": "プーチン氏、G20でウクライナ侵攻正当化－欧州首脳らから反論相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LS3luRkJnNmlPaTM1bllKbWNpcTFKVGhPd2VscGJQX3BIY1JWZXZFYjl2ODFmd0NvbXp6NEJtbzZRNzZzaERjQWxOcm9ZS2xaUUhSYVBSanZUVDZPbGxwZ09NcHVIUUk?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-15T09:48+09:00",
+   "topic": "ロシア"
   },
   {
    "title": "イラン革命防衛隊に制裁＝冷蔵設備にサイバー攻撃―ＥＵ",
@@ -620,10 +620,10 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "米軍、英国などの基地で警備強化―イランの秘密工作拡大を警戒、WSJ報道",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKa2VPMUVfcHNNYldLZ0x1QXJrZnRmS1RpMjNJYzk3dlpkZEJvWjI4UW9QOG1VWEo5Nl9zY0lSUVFMQjhEZmVCTlFEMDItWGhpODdoQU9mVHVWV3BLRjVhNkVnd9IBaEFVX3lxTE9Idm51NlJjakVBT1pBTWJiRm1VU3h4eEl3bXdkcnFQVy1iM191RUlNalB6MXJrRGEydnVNNWEzWkpfZ3JNeVVxMXR4bWc3enJlMEhNNl85d3hZaEJsZEZibWFsendkeHkz?oc=5",
-   "source": "財経新聞",
-   "at": "2026-12-15T00:57+09:00",
+   "title": "革命防衛隊がクウェートの米軍ドローン拠点を攻撃、ホルムズ海峡付近でタンカー炎上、イラン・リビア協議 - ニュースと統計",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV2VXR0R6VkxKd3E1LUNxYS1FU014ZHYwZzI5aDNwMl9xUWxzZ080ME5UWEN0YjNaMTlYejJRNlVMblVYTHI5MnJod2lEcDlnSGd6Sk1EaHYwdUhvamRxQjZiUElFR3VscmY3dUkxN3hRVDdXbmQ2Rl9XMzB1cFVEWTF4TVh1TnAxei1IQmUwSmpKRGZpcUJwc0xqQW5feDNyNlBubVN5aTRlN3p2?oc=5",
+   "source": "IndexBox",
+   "at": "2026-12-15T04:40+09:00",
    "topic": "イラン・アメリカ"
   }
  ],
@@ -631,7 +631,7 @@
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "停電の報道（【速報】京都府・福井県で一時最大6万8000軒超で停電 舞鶴）"
+    "停電の報道（〔関西電力送配電〕京都府舞鶴市での停電は復旧(14日18時0）"
    ]
   },
   "japan": {
@@ -643,9 +643,9 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「封鎖」5件",
+    "イラン・アメリカ：「攻撃」「封鎖」6件",
     "北朝鮮：「ミサイル」2件",
-    "ロシア：「攻撃」「ミサイル」4件",
+    "ロシア：「攻撃」「侵攻」4件",
     "欧州・NATO：「攻撃」「破壊工作」5件"
    ],
    "items": [
@@ -662,10 +662,10 @@
      "at": "2026-12-15T10:51+09:00"
     },
     {
-     "title": "ロシアによるミサイルやドローン（無人機）の攻撃を受けた建物のそばを犬を抱えて歩く住民＝9月8日、ウクライナ首都キーウ",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03NmxhbWVySmZEaTkzN19xLWI2cGtfMk9fZE9UQVlIbjlCcHplR1o0Y1F1RDNJNnh4VWJvemJiTEZEaUNMcVhZVUs3by1kYWlsNUdBQg?oc=5",
+     "title": "ロシア、対ウクライナ圧力強化の「可能性高い」 NATOへのハイブリッド攻撃拡大も 英情報機関",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwOVVvNmtiYXctaEZNVTJsejVjSmZ2aUV4WDI1MmZLRUhQdFk1N0ItWV9RbF9IWmhPRzFacmUtNDJWeTU0VUZtU0VmT1lZOG5wOW9Z?oc=5",
      "source": "CNN.co.jp",
-     "at": "2026-12-15T10:05+09:00"
+     "at": "2026-12-15T10:00+09:00"
     }
    ]
   }
