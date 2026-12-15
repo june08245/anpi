@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-15T13:45+09:00",
- "errors": [],
+ "updated": "2026-12-15T14:00+09:00",
+ "errors": [
+  "osaka"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -204,9 +206,9 @@
     },
     {
      "title": "北朝鮮高官が日本を威嚇 北海道での長射程ミサイル配備「自ら重要標的として我々に申告した」核戦力強化へ方針を見直す考え",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jSDJOUmdBY3pJRFhkRWI2djVYVEpGcTRIZWVrWm5QRWpITnVpd1BjVklYdDRaUmpNUktZZzVEODhlMVpWQlowN3UwUEhxSVhyZkZ4UmI1QQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "at": "2026-12-15T11:43+09:00"
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MTzJiNnlKdl9vZnptWVVzV3kxVTNVbDBCbWo1MHRKaU9zSWF1X2c4Vmp6azkxREs0dmRLUDFSNkRnUVpnWTJ5TVktMngtdUhISlNxU3E5T2VFVHAtWXFtME5MTVpHZWV3OHZ2TEhobUJ1b1BwQXZabjNjd2JsVzA?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-15T11:42+09:00"
     },
     {
      "title": "北朝鮮、次回の党中央委員会総会で核増強に向けた新たな措置の実施を誓約",
@@ -347,16 +349,16 @@
    "at": "2026-12-14T16:03+09:00"
   },
   {
+   "title": "【速報】京都府・福井県で一時最大6万8000軒超で停電 舞鶴市では長時間にわたり停電も午後5時半すぎほぼ復旧 関西電力送配電",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LUElWVU4zbzJfWWZWTjRDU0ZXR1ZRdHEzYjRqZUxaenp2Yjd0V0I4cDdkd3VHVzRPaGprcVJJWGM4eUxxRVRtekVheXIzbS1xSjBMUw?oc=5",
+   "source": "ktv.jp",
+   "at": "2026-12-14T15:50+09:00"
+  },
+  {
    "title": "〔関西電力送配電〕京都府舞鶴市での停電は復旧(14日18時00分現在)",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcXVGN19pZHB5clJaTHRmUlVEUXh6bHo5dmkxLVJLUmZobThlOFpMV3V5MlR0RTcxS1hVanA2WnRhaGpqZlVwdld5SVlneW1WZnN6Yi15VjFFbnJ3RTVjemtYRDlKU05aQ25xNmpnWUxiNExlLUtISDdtaHlVNzhnMVZMNlhaTDc20gGOAUFVX3lxTE9CUktVaWJuRWdhaFZlb2J3TDY3dGRscV94TFV0WWNkeERaczZwUDc4RGF3Z09RX1dtenlqZG1DRDFHckNKVlJPUEJTQndfMmlraFo3U1NDdU5qVXV2U2pBVURfYU1zQ0lQR0RKdmtiR1VHNUlhOUNpcGdRX1FsQm1KMGVmOFJ2QVI2QzRmQmc?oc=5",
    "source": "ｄメニューニュース",
    "at": "2026-12-14T15:50+09:00"
-  },
-  {
-   "title": "【速報】京都府・福井県で一時最大6万8000軒超で停電 舞鶴市では長時間にわたり停電も午後5時半すぎほぼ復旧 関西電力送配電（関西テレビ）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JT09CVWs0bnhLSmgwT0xmdU9NN0ZFRTdyZlVWWWRCZTJRcVVMZnBpbkN5dWJDQTFJWTlrS1VJWkhCUFd3T29iSXZtRmJSYjVNcU85bk10Y0pZbDVLUXdLX2J5WU1DbndCbnAtdU93bklIeXlldGNsbkV0MTZtX2s?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-14T15:46+09:00"
   },
   {
    "title": "京都と福井の約7万2000軒で大規模停電 関西電力",
@@ -393,9 +395,15 @@
  ],
  "cyber": [
   {
-   "title": "システム障害 企業の半数超が影響 対応は電話やFAXで「アナログ回帰」",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51WlpJR0J5Z0VHU3U4M01Id0l4QWhtS3Z1QWQxVi1oaVgxbzgtdVNqZm54NnJ1d2lEOHJVLWFYT1dCRk1LSkNEZk5DR3FlZXR5M2dNT3NOb0lTUDlidnA0S0U4cXRiQ0YyaGVRYk0xWDExdw?oc=5",
-   "source": "テレ朝NEWS",
+   "title": "韓国の無料AI、公開初日から不満　接続障害や情報管理に懸念",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fQy1LbFU4a2V6TU9zWWZyNnpPXzBUNjhBU21QTkl3MDJ2VkdfNEVQM3ZHdjlKU08yV3luc2tNVWotRmJxTW1LeWxidlBXVXd0MkhqZlZQUVozM0lidlUzYno5VmxBcXJsTVFPVlM0YjNVVDNpSENsT2h30gGOAUFVX3lxTE9fc3AxS2ZnOWdnUjFEWEwwVzhOeHRkd3RuV3d4bFZhZUk4b1ZmY3gtdndkLVJYcW02OUJDTVduN1lYYVpkaVpFcFRGdEQ1d2tIY0hHNGZJMHpkaHZGM3lZbEJySm5wRF85SmRnQWctNlNTRjBkQ2dJXzhndkdjUFNiWFdWRnZMTTR0bG5XWWc?oc=5",
+   "source": "Chosunbiz",
+   "at": "2026-12-15T13:52+09:00"
+  },
+  {
+   "title": "システム障害 企業の半数超が影響 対応は電話やFAXで「アナログ回帰」 – Quebee キュエビー",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPal9UeEtXU3RaYzc4a0VJMGFraTd0Q1JRWU80X2ktLVoxN0ZlZWdYbnlKZHcteDJIaTNVYnlBVVVKVmhlVVBsMDEteVQ0TzZGQ09MZmYxU1I?oc=5",
+   "source": "QAB 琉球朝日放送",
    "at": "2026-12-15T13:33+09:00"
   },
   {
@@ -403,12 +411,6 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aSEpZWmtWc1lTckh0NnZNVll2c0dJMmpKaHRFY1lMZG12QnRQcXdIV0FzWWhXWHNUTDRHdk41UzVHblZEMlZUOUxsM0ZvbkdyRGF1STFMbkpZc01ERWhsOXlkZWhMZUZGdXJmck9n?oc=5",
    "source": "Excite エキサイト",
    "at": "2026-12-15T12:31+09:00"
-  },
-  {
-   "title": "【インド】ＬＣＣインディゴがシステム障害、既に復旧（NNA）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aVXdGNTk4OGxFRG90ZzFDci15ckFUUjdvTE5jcmxueUlOMFJLaE1BRUlVN2xrWVd6M2s2Q0EyNndWLTdpYVJ5TTd6TnB5aXQ3YVRSeTJLMXRJSzlwWjRYZUJMdjI2SS1hMXNSZHItOWFMcXVlTEYzUTlVSkI0UDQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-15T11:30+09:00"
   },
   {
    "title": "【イナイレクロス】バグ・不具合報告掲示板【イナズマイレブンクロス】",
@@ -459,6 +461,12 @@
    "at": "2026-12-15T12:30+09:00"
   },
   {
+   "title": "イギリス ロシア機関のサイバー攻撃関与「ほぼ確実」で制裁 【アベマ厳選】注目の最新&独自ニュースをチェック! | 厳選",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UVGJSRkRwZjlpdmV3Z29KX1FYZTlSeFQwYTF3MzhNMGZMLTdTQ1RvY05zMmtGSlB1ZllDalFSS0hRTHNaMFZwOUxrYWk0UGpKM3JBMGNTWE13TDg?oc=5",
+   "source": "ABEMA",
+   "at": "2026-12-15T12:29+09:00"
+  },
+  {
    "title": "ロシアがサイバー攻撃 ６月の対エネルギー標的「ほぼ確実」―英",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02YTJrSTVPTjZHaHJOUjFnX1gtbVd3OTc2cWFzSzFyamZOdjRZY1pQbzl3RkplNERHOHZsMlNOekFZSTJ0dmZrSlhXcC15dEZrYnJXcjdmSUVvM3dKcjVmNGtVYw?oc=5",
    "source": "時事ドットコム",
@@ -475,12 +483,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWNV9PeVFaTFBnNGZKVjMzVHlZOHpyc3NGRVpIQ21qQTQ3OFhTMW1CN3FSa3hGUm9WN21vZkVCeWx2N0hMTjlVTW9LU3lvSWJP?oc=5",
    "source": "www.nnn.co.jp",
    "at": "2026-12-15T12:25+09:00"
-  },
-  {
-   "title": "お名前.com、15日からサービス再開へ 不正アクセス受け停止も個人情報漏えいは確認されず（スポニチアネックス）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3UW1BQkxYaktDaE9fRnF5WFBPRGplb0JmaEVSWWRhT0QxVmUzOHJWdi1pUlZDYzBZUExTb2NudWZQUEw3OGFwQktwVkMxTV9Ea3BsTWNSbzJSZ0RKM0dYU1diRlNybDhHejgxRVQ0bTVuMDRXUzZoa2hETloyU2s?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-15T12:23+09:00"
   }
  ],
  "tokyo": [],
@@ -572,9 +574,9 @@
   },
   {
    "title": "北朝鮮高官が日本を威嚇 北海道での長射程ミサイル配備「自ら重要標的として我々に申告した」核戦力強化へ方針を見直す考え",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jSDJOUmdBY3pJRFhkRWI2djVYVEpGcTRIZWVrWm5QRWpITnVpd1BjVklYdDRaUmpNUktZZzVEODhlMVpWQlowN3UwUEhxSVhyZkZ4UmI1QQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-15T11:43+09:00",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MTzJiNnlKdl9vZnptWVVzV3kxVTNVbDBCbWo1MHRKaU9zSWF1X2c4Vmp6azkxREs0dmRLUDFSNkRnUVpnWTJ5TVktMngtdUhISlNxU3E5T2VFVHAtWXFtME5MTVpHZWV3OHZ2TEhobUJ1b1BwQXZabjNjd2JsVzA?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-15T11:42+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -631,7 +633,7 @@
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "停電の報道（〔関西電力送配電〕京都府舞鶴市での停電は復旧(14日18時0）"
+    "停電の報道（【速報】京都府・福井県で一時最大6万8000軒超で停電 舞鶴）"
    ]
   },
   "japan": {
@@ -657,9 +659,9 @@
     },
     {
      "title": "北朝鮮高官が日本を威嚇 北海道での長射程ミサイル配備「自ら重要標的として我々に申告した」核戦力強化へ方針を見直す考え",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jSDJOUmdBY3pJRFhkRWI2djVYVEpGcTRIZWVrWm5QRWpITnVpd1BjVklYdDRaUmpNUktZZzVEODhlMVpWQlowN3UwUEhxSVhyZkZ4UmI1QQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "at": "2026-12-15T11:43+09:00"
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MTzJiNnlKdl9vZnptWVVzV3kxVTNVbDBCbWo1MHRKaU9zSWF1X2c4Vmp6azkxREs0dmRLUDFSNkRnUVpnWTJ5TVktMngtdUhISlNxU3E5T2VFVHAtWXFtME5MTVpHZWV3OHZ2TEhobUJ1b1BwQXZabjNjd2JsVzA?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-15T11:42+09:00"
     },
     {
      "title": "プーチン氏、ウクライナでの戦争は侵攻ではないとG20サミットで主張　バーナム氏は「殺りくをやめる」よう要求",
