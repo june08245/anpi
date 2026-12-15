@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-15T20:15+09:00",
- "errors": [],
+ "updated": "2026-12-15T20:30+09:00",
+ "errors": [
+  "nankai"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -113,12 +115,6 @@
      "at": "2026-12-15T13:01+09:00"
     },
     {
-     "title": "〈ついに首相の座を降りた〉イスラエルのネタニヤフ氏がいまだ新政権に影を落とす…イラン再攻撃遠のくも油断ならず",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa0hfWER5RVBOWVlEOVFab3NOMl9GaFJCRXRUVU1yNUQyMW9uZjNjNDJyMzlpbjF2NXUwVVgxM1RTQS02WnpGVGVha0NRekU5QXVKWldsR0RPS3U3OFR1Rnc3OU8zWGFXYlJmdkRaZW53d3d3VGdwQ1hCb0Jxcmp5amQ4dFZGMWQw?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-15T11:30+09:00"
-    },
-    {
      "title": "バチカン国務長官、イラン大統領と異例の電話会談 教皇の懸念伝達",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeUFMaXAxZ2xDdndPRnJleFZVYy1VeHpNWmdPSGFvTjBobUI0eHk5WnNoSmRHbkh6ZG1PbE9GY2tPZm5RRi04SGhRckNLLTBybUNwZW9zZExqWWx5WndkOXRNMENnbndsUFp6Yzc2Yno1bW40ekcwaGVUT1dHVmkxLVpweW04dTA?oc=5",
      "source": "Reuters",
@@ -129,6 +125,12 @@
      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGWXB3TG9zZEx1em1tU0RIbGQ1N3VVWWZVaGEyY2dobEhpQUVxQXpSdTU5OE54Z1pnRHN0ZEd2c0JtZlFDWUxfSUU5X1VVME94M3FoVUpvYnhLdFFIc2UtSnZTRUhvaHppNVRYeUZ0N0ZLdWhxSTV4VtIBfkFVX3lxTE11cXV0YXh2YUc5cVNEVkFld1BVSzFSZ2ZUbW40Q3VteENSemZJS0dXUjQ1X1ljNFh6TWdnVDRXMlVSd05MTDdkZjhTUi0tUHNqMTN3emJabGZtRUJsUXN0eW1HaC1OLUw2U1plNDZoaU5LeXZCdE9XX1JRV3pWZw?oc=5",
      "source": "ｄメニューニュース",
      "at": "2026-12-15T08:19+09:00"
+    },
+    {
+     "title": "イランがクウェート基地内の米軍関連施設攻撃 11月下旬以来か",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00eXR5UTVUbFREOEdVbVhSVHBFdDRnS0FxRldPa1lLQWllcmhnVmpBNkFrN3owSmZBYlNFUm10UWhNRi1Gdjd5N1ljQ0s5dFFjMVlOQS15STBvbExVUWVCSTE3eWdmdmpm?oc=5",
+     "source": "毎日新聞",
+     "at": "2026-12-15T07:08+09:00"
     }
    ]
   },
@@ -221,10 +223,22 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "欧州首脳、ウクライナの反論「代行」 プーチン氏は会議離脱か",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzSVlkdkdVOTBVT2tXZTRuZ0dvQ25HdDkyTjNjdlhmSjY1LU5zYUpMQmZYaDlfc2ZyUzNyckhBZXEtTm5hTFR0MGs4YVFCMkw3dEx3SDI1Q1RXX2ZWdWgyZk5fTjlwZlo1?oc=5",
+     "source": "毎日新聞",
+     "at": "2026-12-15T19:50+09:00"
+    },
+    {
      "title": "ロシアとウクライナ、侵攻以来最大の捕虜交換へ ベラルーシで2日間",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNnpyZjB2Zld3LVAycGU0MXpva0FOOWlrR0ZBQzd3SFJ1MFZFZUtJM05HNUNDNzVNTDNsWXFtNmJfMGdPXzZtU2VBeklYRlFkY0lodk44aW4xN3gzclJnaFdjNmY0UnNhQTlFVHIyU2lUZHV3QWE1VjZUcV8yX2lsdEhsaXpQdw?oc=5",
      "source": "Reuters",
      "at": "2026-12-15T19:17+09:00"
+    },
+    {
+     "title": "ロシア軍、ウクライナ南部ザポリッジャを航空攻撃　９名負傷",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUVNoa2FyT1M5b0l1X0wwQmtOdmtoT0JjRXZET1BoclNNVHMtTjFvOUpaQU05YWx5djZoX1J0SG9uQldyMXJLRXFvVlhpbS1wRDFuQ1BjRDFHbG1DOXU4NHlfMUdzWnk2WHk0anhnLXJtb2JfanhEa0V2UzZsaUM2SDliT0VUQ1Vkbkd5Vmk3bklqb25VQVFOOGxaXzliak5DYzQzYXJkdW5NN0NkODJHTmNWVTM3SnPSAbwBQVVfeXFMTU12SGJwVEhKNUMtNEROUmJfWlFHbXlreVY4dklNMkszV2g1bENCb0JTa1haTlg0TTRfc2toZDBQMTNPbnA0c3NTdUYyX1Y1WjFsY1RRbWNmV1ZqelhKeGRJdXhERG9qMTJlTUdXRUJEejNabE9XLWNfLVdlcjVGb0NTQVJsQ3RWalNpMkVWSUdRYjV5dUhMRU5IRm5ZX3hDUVExS2ZFdlFuWFdqc1NnODhuekx1X1ZEQ1dtTWU?oc=5",
+     "source": "ウクルインフォルム通信",
+     "at": "2026-12-15T18:57+09:00"
     },
     {
      "title": "G20 “戦争やめろ”ロシアに非難相次ぐ",
@@ -243,18 +257,6 @@
      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5LU29IRldlUXVuUEQ1ZnVWTnV2eXo1NHh2TGllSmM4XzZlWDlrNHlKZkRRaDQwUUxheGctQ0s2WlpHbWMxVUE?oc=5",
      "source": "Togetter",
      "at": "2026-12-15T17:42+09:00"
-    },
-    {
-     "title": "トランプ氏、G20サミットでのプーチン氏批判に反論　戦争終結には「2人必要」だと",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFbG1oc1JoX0pOTms2MzZWZnh0bkFnREhzTXY1WldJLU5EdGFaS2JzN1FLYTZMRFF5Y3gweUFYR3lyMGJBUkRxdUFOVFVGQTJGajBDaHY2eWo4aDVXQy1fUtIBZkFVX3lxTE1nYk5pYnViMW4tWDFKWEtfSG5kYmVzVk4wM2JUVTIwcVZ3V0U2YVVQUE4zaGV3b0dRcUc5UnF5cVlkbDNLMGxaWW9wOXNsNS1JakVsR0JlLW1ka1hzSGdlZFhqTi1QUQ?oc=5",
-     "source": "BBC",
-     "at": "2026-12-15T17:33+09:00"
-    },
-    {
-     "title": "プーチン氏、Ｇ２０首脳会議でウクライナに選挙と憲法裁判所に関する要求を提示",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPck5LQ1BmUXBGT0FRcWlTZHZBNVI4M0JwNUdaQ1hfX05Rd180YWd0VEQ0VUQtcGJKQjdMVXB2dGJEWHhoZ2JTakFkTk9xSjdORnU1UXlLanBaendFN1JpUHFaMTRnbHh1OXlXQlIxY2Y5U3U0RTN1TFhlbTlnY3A1TXhIWGVsNjd2QTFJTXJ2ME81Rklkc3NZbEdlLVhLUlQ4MTNjenFBQzRVd2VxcjhlVGZjVkN3R0NmZ1JTN1FmZFdLQlBLaVlyZHYyQURKRFhWUWNyanhXMjVsMlg5QWhwc2xha9IB6AFBVV95cUxPdlZsNURkdVNheHNSczRwcTlzcmVWRWkxN3ZBM2V6SmVXX2Jpc2M2dWhPcU9iUGFzMGtWMTJidWhBNDJ1cnp2YnF5UzZEUlU1c3BGa09hWlliVndOSjVZOHpHQ0x4d2pJaXo1blhmblkxUTU5WVpWd2tsZ1ptX01aU0gtLWV2WXJQZGVFMkJvTWd1VHdsbGNPMTJyY2ExMlJzaVNOVENKOEM3cnRISlVkbmFiZzhlV1RSRWVTQVNpSlJLRS1UOFQ4VE1VX3d2SFpuRzFWdjV6cVgyQjZDN29YSFpjUzVCUnFh?oc=5",
-     "source": "ウクルインフォルム通信",
-     "at": "2026-12-15T17:19+09:00"
     }
    ]
   },
@@ -405,6 +407,18 @@
    "at": "2026-12-15T18:12+09:00"
   },
   {
+   "title": "ゴルフ・ドゥのオンラインショップにサイバー攻撃、29,750人の個人情報が漏洩 問い合わせ機能の脆弱性を悪用、パスワード再設定メールで発覚|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeC00SWtHNjQzd0JHblc5MDk0b1B0N1U2NVpON0o3dW1QYVVNaWhqOUVFNjFzd1lYSXJIQkh5VGgwMmhKa0tfbVBDcmFmTUQ3dGl2WkpLaUUzblQzYWZXYTQzQV9ERGo3S25paDZLTHVyY1pKYndJNm81bWM2bzhXWkJPbklPQnRSelo1Y2J4ZF9rZXV0LTdGaWFR?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-15T20:22+09:00"
+  },
+  {
+   "title": "名鉄観光サービスにサイバー攻撃、最大約400万件の情報を調査-パスポート番号など個人情報漏洩の恐れ、Web予約を停止",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT1ljY3I5d004VE9XVHp4SE5XTWVXWkVlaDBOQXNOU3VXdC1rUzgwUmtCYWNVNUxEbWtvWGJMTXBuVXM2eHktUWxDR2NEdUlRVXZJNi1naUM2NHZSSmtYMTJWT0l5dTNTY3lwSGh0TkticUxmOHBYdE5lUkdFVkI0SUN1anV2cTZablFFb1Q2SWU2YWR1MlYzS1Z6S21acnhoUXUyRWZWaw?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-15T20:20+09:00"
+  },
+  {
    "title": "名鉄観光サービス、パスポート番号など情報流出か＝不正アクセスで最大400万件(時事通信)",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUjR2a1JkMUxzN1F4M2hTQ2ZtMjFvdjNZX0YwNnRMTmIwSFA4UzFDSmh0TGttSVlxS01uSG9fTXktemViRUR3c3pQSkpkMGxRLXV1Tm11QzNhLXlOZGFmM2JiSXVCLXREbEpaZ3RfN3NHR0JDc1JwNVZzT0VSU1R0QVdNNlU5MUk?oc=5",
    "source": "Yahoo!ファイナンス",
@@ -453,6 +467,12 @@
    "at": "2026-12-15T18:53+09:00"
   },
   {
+   "title": "タッチ決済ができるクレジットカードおすすめ12選｜見分け方・やり方・上限も解説",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aOUJTVW0wVlUwZlQ2VHo3QWh6ZjZfR21CQUxWNzJPM0xvQnVZekhXNzBOR20tZVdKT2JrNFN5M3VfNEh1MlprWEhhOUo4NXZvNWxzR0lWSUhrR2psOFR2TA?oc=5",
+   "source": "株探",
+   "at": "2026-12-15T18:53+09:00"
+  },
+  {
    "title": "ANA、会員向けサービスを一部再開 不正アクセス検知も流出なし（Impress Watch）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oMk1SQ1JuNFJncDZfZ0tGVGgzME1nR1NKVVQ0SzY5N0ZlZmxXaXVxdTlqMFFEUUgzWU1Lc041dVI3MWZzZVJQLW8waUZWbEQzTVVWWlNDczB2eThMMEt6MXphLWI3aGpHVDhILV9JMnJmZjIyOEh1ZklhUlFlcWs?oc=5",
    "source": "Yahoo!ニュース",
@@ -460,32 +480,21 @@
   },
   {
    "title": "オープンＡＩ、政府に協力 サイバー攻撃対策で協議",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UZlhkRkZuemotQUJuRU5Hbzk5NlRoTTlwa0xlTzdjSmM4MmNxaExpUkZPOEJDa1Q3N0FRM2stZzNMc0UyYm9JdWd0aEFwcklfYTdGbmRlS2xJM20t?oc=5",
-   "source": "琉球新報デジタル",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNTUxYZUhjbXBwdUJvYUpzT3FlbldUcmdqbVFGNGZ5MW84ZTBZRTdTLVFZOXVnQU4xTXdyWU9DRkxxUnVCcHVPV3lseXlWYXZU?oc=5",
+   "source": "日本海新聞",
    "at": "2026-12-15T18:43+09:00"
-  },
-  {
-   "title": "オープンAI、政府に協力　サイバー攻撃対策で協議",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZUw4NE5kNkxhU1BLLVhucHNGZTItb3RtS3p2aXhHeXNVR2x3ZXZWS1g4TUFLQlUxam1KX1B6Z2NnaDNmUHZ6b0pCYVA0U3ViZ09QSkFyaWpSMW5LVnZGY3NpN3E2U3BTQ3FCUGJJelh2dzFxcnViY0YySXloRVRNUG9QdFFCUUFqTE1TV2N30gGTAUFVX3lxTE5PckJISllZaFBLVXNzV1BEcE1uNjRhaFBFeDVIbkRQTGRucFJ2bVFiWE5YQUVMT2dPdHRUa2N5V3I1RUJUdGxBN3hzWU5mUVhGWHB2UktleDI3VDEwOUx2cUJ5TFd5LUx2WXo0U0MtZXQtMEY2MzhBNjJDSUZoTjVSQWpzcmQ4cjI5NUg0RTFXU3E2QQ?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-15T18:43+09:00"
-  },
-  {
-   "title": "コーセー「コスメデコルテ」の顧客約3000人の顔写真が流出 不正アクセスで",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50V0R4R1NQSTBBeGw3cUpwdjk3eWVtdkczRXhXblBwOUxFLWZ4dUJTdE5IMHpHSG9aZFFCN21MS1BTcmxuY0xncHFaU0pqeWExSHJB?oc=5",
-   "source": "WWDJAPAN",
-   "at": "2026-12-15T18:39+09:00"
-  },
-  {
-   "title": "ヒマラヤに相次ぐサイバー攻撃被害、アプリから1,542人の個人情報漏洩 12日間で3件の情報漏洩を公表",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNWFpdG5NZ0ViWmxVaUdMb3pMTDN3QnhKaUlKaFpNRHIzdmdPLXVHcEJkN2dRRGpuVURsUWoxdDQtbGRRazJUTTFMNHo0NXhQUVFnTWhKVi1lX3hPdEZ5S2NjRmVrbFFDMXhncmwteFNlS0Y3SW1PWHctSHUtN1FZY3lURmoyMEJvc3VPUFFINkNzaU5oLVlZQklJZVNabm1ZUGIyUFUyc3c?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-15T18:33+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "欧州首脳、ウクライナの反論「代行」 プーチン氏は会議離脱か",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzSVlkdkdVOTBVT2tXZTRuZ0dvQ25HdDkyTjNjdlhmSjY1LU5zYUpMQmZYaDlfc2ZyUzNyckhBZXEtTm5hTFR0MGs4YVFCMkw3dEx3SDI1Q1RXX2ZWdWgyZk5fTjlwZlo1?oc=5",
+   "source": "毎日新聞",
+   "at": "2026-12-15T19:50+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "北朝鮮、核戦力強化で「追加措置」年末に協議　中露と同調し日本の長射程ミサイル配置を牽制",
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeEtSSHpqajZVQXBhYkVuS0ZRVTFYWjgwX0Y1Rlk4UXk5cS1YSTQ3MkY4aHgtZTFOa2JfUmtuSldiQW5OWHhzeF9sYV9NWHA1bVRmaklVaW83VVhzenAxNEhkS1NaaE45emVvYmUwWjJYbkE5WEM4TUNpWFoxTzVwMjhCeUZKQy1YZGJObmZtODVVRFVYOFBiN2hjRUtVSFNxWG9OMU40dEdDdFpHYXFiQnhrUURMYm1mOXZ0MHJ2cjlYYlhyT1h0dkotZm9tRWRxYkVMZVE3aHBIbnRSY2p2c2xlR1AwTGRrTmprMVRmUVN2OWhLQkHSAaYBQVVfeXFMT3BNei1hbDM0WF9WanB5cjVTT3lyb1J5Z1hucUlabFY3YkhRNVcxMWdTNzA5SnFUX2xVbDFuUFhQQzFOOF9wZUFlczBBN2N3UGZTMFlMOVJxLXQ5U0dNM3FTcWNLMExBbDZCLVg0Sm9IbDFxVjFPa204T1pzWGZhTHRVLWtDRnRCdTNGb1dSSlM1VllJdnVRckptR0thUkcxQ0lwUlRiUQ?oc=5",
@@ -506,6 +515,13 @@
    "source": "アラブニュース",
    "at": "2026-12-15T18:58+09:00",
    "topic": "北朝鮮"
+  },
+  {
+   "title": "ロシア軍、ウクライナ南部ザポリッジャを航空攻撃　９名負傷",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUVNoa2FyT1M5b0l1X0wwQmtOdmtoT0JjRXZET1BoclNNVHMtTjFvOUpaQU05YWx5djZoX1J0SG9uQldyMXJLRXFvVlhpbS1wRDFuQ1BjRDFHbG1DOXU4NHlfMUdzWnk2WHk0anhnLXJtb2JfanhEa0V2UzZsaUM2SDliT0VUQ1Vkbkd5Vmk3bklqb25VQVFOOGxaXzliak5DYzQzYXJkdW5NN0NkODJHTmNWVTM3SnPSAbwBQVVfeXFMTU12SGJwVEhKNUMtNEROUmJfWlFHbXlreVY4dklNMkszV2g1bENCb0JTa1haTlg0TTRfc2toZDBQMTNPbnA0c3NTdUYyX1Y1WjFsY1RRbWNmV1ZqelhKeGRJdXhERG9qMTJlTUdXRUJEejNabE9XLWNfLVdlcjVGb0NTQVJsQ3RWalNpMkVWSUdRYjV5dUhMRU5IRm5ZX3hDUVExS2ZFdlFuWFdqc1NnODhuekx1X1ZEQ1dtTWU?oc=5",
+   "source": "ウクルインフォルム通信",
+   "at": "2026-12-15T18:57+09:00",
+   "topic": "ロシア"
   },
   {
    "title": "G20 “戦争やめろ”ロシアに非難相次ぐ",
@@ -540,20 +556,6 @@
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5LU29IRldlUXVuUEQ1ZnVWTnV2eXo1NHh2TGllSmM4XzZlWDlrNHlKZkRRaDQwUUxheGctQ0s2WlpHbWMxVUE?oc=5",
    "source": "Togetter",
    "at": "2026-12-15T17:42+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "トランプ氏、G20サミットでのプーチン氏批判に反論　戦争終結には「2人必要」だと",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFbG1oc1JoX0pOTms2MzZWZnh0bkFnREhzTXY1WldJLU5EdGFaS2JzN1FLYTZMRFF5Y3gweUFYR3lyMGJBUkRxdUFOVFVGQTJGajBDaHY2eWo4aDVXQy1fUtIBZkFVX3lxTE1nYk5pYnViMW4tWDFKWEtfSG5kYmVzVk4wM2JUVTIwcVZ3V0U2YVVQUE4zaGV3b0dRcUc5UnF5cVlkbDNLMGxaWW9wOXNsNS1JakVsR0JlLW1ka1hzSGdlZFhqTi1QUQ?oc=5",
-   "source": "BBC",
-   "at": "2026-12-15T17:33+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "プーチン氏、Ｇ２０首脳会議でウクライナに選挙と憲法裁判所に関する要求を提示",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPck5LQ1BmUXBGT0FRcWlTZHZBNVI4M0JwNUdaQ1hfX05Rd180YWd0VEQ0VUQtcGJKQjdMVXB2dGJEWHhoZ2JTakFkTk9xSjdORnU1UXlLanBaendFN1JpUHFaMTRnbHh1OXlXQlIxY2Y5U3U0RTN1TFhlbTlnY3A1TXhIWGVsNjd2QTFJTXJ2ME81Rklkc3NZbEdlLVhLUlQ4MTNjenFBQzRVd2VxcjhlVGZjVkN3R0NmZ1JTN1FmZFdLQlBLaVlyZHYyQURKRFhWUWNyanhXMjVsMlg5QWhwc2xha9IB6AFBVV95cUxPdlZsNURkdVNheHNSczRwcTlzcmVWRWkxN3ZBM2V6SmVXX2Jpc2M2dWhPcU9iUGFzMGtWMTJidWhBNDJ1cnp2YnF5UzZEUlU1c3BGa09hWlliVndOSjVZOHpHQ0x4d2pJaXo1blhmblkxUTU5WVpWd2tsZ1ptX01aU0gtLWV2WXJQZGVFMkJvTWd1VHdsbGNPMTJyY2ExMlJzaVNOVENKOEM3cnRISlVkbmFiZzhlV1RSRWVTQVNpSlJLRS1UOFQ4VE1VX3d2SFpuRzFWdjV6cVgyQjZDN29YSFpjUzVCUnFh?oc=5",
-   "source": "ウクルインフォルム通信",
-   "at": "2026-12-15T17:19+09:00",
    "topic": "ロシア"
   },
   {
@@ -646,7 +648,7 @@
     "イラン・アメリカ：「攻撃」「封鎖」3件",
     "中国・台湾：「攻撃」1件",
     "北朝鮮：「攻撃」「ミサイル」2件",
-    "ロシア：「侵攻」1件",
+    "ロシア：「攻撃」「侵攻」2件",
     "欧州・NATO：「攻撃」「侵攻」5件"
    ],
    "items": [
