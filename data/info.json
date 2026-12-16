@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:00+09:00",
+ "updated": "2026-12-16T11:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-16T11:04:00+09:00",
+   "place": "和歌山県北部",
+   "mag": "2.7",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-16T10:47:00+09:00",
    "place": "熊本県天草・芦北地方",
@@ -72,16 +82,6 @@
    "at": "2026-12-14T18:58:00+09:00",
    "place": "熊本県熊本地方",
    "mag": "2.8",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-14T17:56:00+09:00",
-   "place": "八丈島東方沖",
-   "mag": "4.8",
    "maxi": "1",
    "maxiRank": 1,
    "osaka": "",
@@ -170,7 +170,7 @@
      "title": "アメリカの世界覇権維持のために“中露への当て馬”にされる高市防衛費増額。「台湾有事」などあり得ない！(山田順)へのコメント",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYnItT01vRzJ1bFpmRDJMSEtsUVR5NmhzOGVXOWF2YTB1R19JZlJhSTBZVElqUE5BNEp0aWNKbUVjNnVvdzZneWctM045Um5Wblk2MjY1alpWbDhtaTFaSFlTLWM0N2pHV25Ib0ltdDgycFdCMXFyNFNDdDV4R21IWGk1M0ZnQmMwRkw0WnBB?oc=5",
      "source": "Yahoo!ニュース",
-     "at": "2026-12-16T00:46+09:00"
+     "at": "2026-12-16T00:37+09:00"
     }
    ]
   },
@@ -303,16 +303,22 @@
  ],
  "nankai": [
   {
+   "title": "アマ無線+スターリンク、津波避難タワーに中継局 災害時の命綱に [高知県] [南海トラフ地震]",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsOEdYc1paRWtNTVQ3TW5rR0dFX2RoQjQ3anpJX3NrY0xPclFXRWtBT0xhTHZtajNZMjRGLWV6aEhoMlNvQ0RyT0lQdW5zbFlUOWJwaWcyUDMxdXBtSUdRNFB6VHBVVnM?oc=5",
+   "source": "朝日新聞",
+   "at": "2026-12-16T11:00+09:00"
+  },
+  {
+   "title": "徳島市ごみ施設計画 南海トラフ地震時の被害想定を求める 後藤田知事が意見書",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yS2pBWU51aDR6UlBXQzRiQUNPYkxKbmMwOUxKdkZzSUNqX0EtMWVTY3hHRFJZaDZmR1h2WHhTbzdJS09WRlVrTEt5R0ZJcG1GRWJjNHF3?oc=5",
+   "source": "徳島新聞デジタル",
+   "at": "2026-12-16T10:50+09:00"
+  },
+  {
    "title": "滋賀県が12年ぶり見直し「南海トラフ巨大地震」震度7想定地域が増加、どの市町が加わった？",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EV2Q3SDkxcG5NV0RhUGJ1U21JV0xybDh1dlJoRlhfOU80Y2tnSjFPQjZ6OW9IV1Q4SWdzdWxhd0d0NXNlVGV6cEo0anBqZ3pkVDRTbVpXalc?oc=5",
    "source": "京都新聞デジタル",
    "at": "2026-12-16T05:10+09:00"
-  },
-  {
-   "title": "徳島市ごみ施設計画 南海トラフ地震時 被害想定を求める 知事が意見書",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yS2pBWU51aDR6UlBXQzRiQUNPYkxKbmMwOUxKdkZzSUNqX0EtMWVTY3hHRFJZaDZmR1h2WHhTbzdJS09WRlVrTEt5R0ZJcG1GRWJjNHF3?oc=5",
-   "source": "徳島新聞デジタル",
-   "at": "2026-12-16T05:00+09:00"
   },
   {
    "title": "芸予地震25年、愛媛大でフォーラム 経験生かし南海トラフ巨大地震へ備え考える",
@@ -331,12 +337,6 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41OTVoYU9nYi0tMDBJZUFlaTRubGtsalN1WWo2eElDOFhkUFU5eW1JWXRkR3pZWU9PNnlxSjhoeXFzMldGbkMxdUIyZWtoRkZobloyQ1V2UkpQYW1V?oc=5",
    "source": "ソフトバンク",
    "at": "2026-12-15T14:45+09:00"
-  },
-  {
-   "title": "訪日旅行客を災害時に守る 三重県、事業者マニュアル策定へ…南海トラフ地震に備え対応強化 ：地域ニュース",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XWG9BaWdTRDk5VG5zeFM4d2xsZ1VjM08yaG5xUXZDenphMkhRaEpXcTJvSXlxZ0p3YUVacTFUbVpGaFh6dUFLZThjUG1YdWZJMjF2YjNmbGg2SE1KYkt3Ylc3ZWctZG9pamcwY1drd0w?oc=5",
-   "source": "読売新聞",
-   "at": "2026-12-15T11:10+09:00"
   }
  ],
  "outage": [
@@ -374,6 +374,18 @@
  "japan": [],
  "cyber": [
   {
+   "title": "PagerDuty（ページャーデューティー）、2026年システム障害調査結果を発表：拙速なパッチ適用・老朽システム・AI導入が障害急増の要因に",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWkFnbWFTYlh3RUVLeVpxUDZScnFxWnV3Rk9XSEM1RmxXNy1vT1U3MDRkdE15VG5VQnd1OE54Mm5GRnZ3akx2RG1tYXZ4bEdENDFXb0NkVnJ6ODVPcTQ4UmJwNGJPdW5nSjM2QXR0cGtXRVF3Z00wNDFSSzBuWkxYUjdTOXE1ZnVNZjlIdXVZT3RndlFVWmtVVENXcWNHbTA?oc=5",
+   "source": "DXable News",
+   "at": "2026-12-16T11:12+09:00"
+  },
+  {
+   "title": "システム障害時の連絡手段、「電話」が最多 「FAX」が続く--帝国データバンク調査",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kYmZaZ05fS1ZuM19nYlV5aXBWTjR2cnVRcVgwc3ZMZDRiS21TTjNGdnRXRmllUnVud1QyNUxfclBBQVdKYWdxSy00dzBjQVpDZ3c?oc=5",
+   "source": "CNET Japan",
+   "at": "2026-12-16T11:05+09:00"
+  },
+  {
    "title": "パイフォトニクス、公式ウェブサイト閲覧障害のお知らせ",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhbHVwS2RoX1czSGt5LWNBbWhkeUVHMDhzemFLeWZYNzNaVGZYRE9Ta2s2NEtmZmJaYWwwY2JFaGt5M3o1NU45TF9vUWJBS1dTR0w0b2tEUzhULWtCdk5ISERkS2ozVVVGYUtVSDZsMDktbE0?oc=5",
    "source": "Excite エキサイト",
@@ -384,6 +396,12 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GSE1uQkJmU29PRmxEUGtmYWN6TXg2ZVdtYXhqRTBqdWZpLUNCOFlHMjluZ3BMc1RIUU5QdmpyNk0yUUJyS3VGdkxJNEpsVUZPMFJOektIU3pZV0EwdzRR?oc=5",
    "source": "NHKニュース",
    "at": "2026-12-16T10:48+09:00"
+  },
+  {
+   "title": "ペンタセキュリティ、Cyber Threat Allianceとスティムソン・センターによるサイバー攻撃の攻撃主体特定に関する共同研究に参加",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SaHpkdk5LNnRzWXQxS2xSS1g1dW0tMjRMbUZFZXhrWkkybGlEUVdpSHl2MDZnZWdYZXEwemRWMjVrSUdhcVZ5SXVtVVhsdEtzd2lDRllhbk5ZdlM0TVZDMVZVWHcwVnNrci1vMExkelRlbmk4bE9YTw?oc=5",
+   "source": "RBB TODAY",
+   "at": "2026-12-16T10:46+09:00"
   },
   {
    "title": "名鉄観光サービスに不正アクセス、パスポート番号など最大約400万件が漏えいのおそれ 予約サービスは停止、再開未定",
@@ -444,24 +462,6 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbmJGSVB0VkFVY2dkbnY1YlowMXczaGwtV1llaDhTeEpKZV9qQWo3NWMzQUVfczJBclBVckFndkJFd0prTlRRVUtmdmItdXBWa2laQXp1cjl6NFFQYTNibmJpR3JzWlFRcElyQ3BES0d5R0F4bDU3VU51V21PWWlUWFZ0dldVazlBYUEwNTZiUjZXVHNYd3NENUNqeTQ1alM3TWZMRzZhTFVFTzlU?oc=5",
    "source": "合同会社ロケットボーイズ",
    "at": "2026-12-16T10:24+09:00"
-  },
-  {
-   "title": "韓国・仁川空港の警備子会社がランサムウェア感染…現職の役職員や退職者の個人情報流出の恐れ",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56aGQ4R2djQXFwNDBOZm9fMDVhTmNhYjNhWG52WFAtdWx2cHZzd3RlTzJEMDVCTjM2a2VSTTBwSGIxRi1VbW5ndUJJNERFQ1cyT0MzdC1PeVVzNVVWeTkxT1VpcS3SAWpBVV95cUxQMkM3SG8takRkbmxaNHBDbEQ4VVExY0VvUDFMblhldWFsV3BuTEEwMWVsLW8za25EQ0ozVlUwLUFuc0xYR1QxWEl5M1d5VHRFc2dsdy1vcUszb2FfNHhENlF2YjE5OTFJdU1R?oc=5",
-   "source": "Infoseek",
-   "at": "2026-12-16T10:20+09:00"
-  },
-  {
-   "title": "不正アクセスで停止の「お名前.com」「ConoHa WING」サーバ再開遅延 データ閲覧の恐れも……ユーザーに不満",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0d2tNOG9OaXF0blJhZURCZ1l1bzd3SUh0YmFjLVZtN05oYUxCWFV1bE9TWFM5THNmMnRVZlFBVmxFNkx5UUhnRHpOS1JJN1lhS2hDX1lEU0R5Smo3SUpsUHA1NzQxY1JERkE?oc=5",
-   "source": "ITmedia",
-   "at": "2026-12-16T10:17+09:00"
-  },
-  {
-   "title": "Studioが不正アクセスの調査結果を公表。流出の可能性がある登録情報は約95万件",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jWXZjNDlicGN4NFZ4V2FHNUlEYXVMbURuODFYVEhCZW8wTWVXWTJnRVNYdzJwUTctU2IzU3Zpc3RETlpQV0JPWUZtUTlvY2dFaE5lc2pLWENnY3NjbGpj?oc=5",
-   "source": "株式会社マイナビ",
-   "at": "2026-12-16T10:00+09:00"
   }
  ],
  "tokyo": [],
