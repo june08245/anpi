@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:30+09:00",
+ "updated": "2026-12-16T13:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-16T13:34:00+09:00",
+   "place": "熊本県熊本地方",
+   "mag": "3.6",
+   "maxi": "2",
+   "maxiRank": 2,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-16T11:04:00+09:00",
    "place": "和歌山県北部",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-14T18:58:00+09:00",
-   "place": "熊本県熊本地方",
-   "mag": "2.8",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -137,6 +137,12 @@
    "label": "中国・台湾",
    "items": [
     {
+     "title": "米大統領は台湾指導者の考え支持せずと中国",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QOHJrelYyRzZJWUlsc2pUQllYVkF6cTZ2dVgwbkxLemZFOWhtcEtSNkFxZzVMeDBXeW9hZFpVMklYM0NqOEFoUmZEN2NYT1FHUl9LdkNMa01IeWhQZVE?oc=5",
+     "source": "沖縄タイムス社",
+     "at": "2026-12-16T13:27+09:00"
+    },
+    {
      "title": "中国、演習中にサイバー攻撃＝台湾情報機関が分析",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xSVFzNXM0dzZ0NmY4YVp1dTJuY0tRNGs0MGJ3SUl3X1VXaUlieXU4ZkFoWGFXeXNsQ0dPakZGcXpTMC1uMEplRHpna1JxRTg1RVVCRTFUUkFnVHV6Mnc?oc=5",
      "source": "リスク対策.com",
@@ -165,12 +171,6 @@
      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1sUkRJR3Z5VUppUkhldUcwRjZZeWhVV1hrVzRwZGpMRVVSdmtXbmZDN0ZvX1hiQkNZem40UHBtd2x3djZ6QzFUWldLV04tamdDb2I0RzYtaXhFYm9LZkRZZFdSZTExeGFuaTJPY2w4T3UzWWhuWXRHYQ?oc=5",
      "source": "世界日報DIGITAL",
      "at": "2026-12-16T06:20+09:00"
-    },
-    {
-     "title": "アメリカの世界覇権維持のために“中露への当て馬”にされる高市防衛費増額。「台湾有事」などあり得ない！(山田順)へのコメント",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYnItT01vRzJ1bFpmRDJMSEtsUVR5NmhzOGVXOWF2YTB1R19JZlJhSTBZVElqUE5BNEp0aWNKbUVjNnVvdzZneWctM045Um5Wblk2MjY1alpWbDhtaTFaSFlTLWM0N2pHV25Ib0ltdDgycFdCMXFyNFNDdDV4R21IWGk1M0ZnQmMwRkw0WnBB?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-16T00:37+09:00"
     }
    ]
   },
@@ -222,9 +222,9 @@
    "items": [
     {
      "title": "ロシア軍攻撃で８人死亡",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KNU51RzNwTzVkckdiWmZSS0FLYnowZWttcWFWVnR6MEptUExNU05VaHNaZFVfQnB6X3RqX2wyZXBSaDItcEhERk9zZDhfQ1pW?oc=5",
-     "source": "佐賀経済新聞",
-     "at": "2026-12-16T13:06+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jdlFYLVREMXNGdS1hc1dGTzJreDdsbE5MZTJlTnpIcmVzNGJyVk9Eb09FaFVSMGgtVGFDdTQ1aXN4THpfTlYzMFYxU3M0ODlXeTRKdHVR?oc=5",
+     "source": "加古川経済新聞",
+     "at": "2026-12-16T13:07+09:00"
     },
     {
      "title": "ロシア軍、キーウへのミサイル攻撃で7人死亡・12人負傷 ゼレンスキー氏は和平妨害と非難",
@@ -303,16 +303,22 @@
  ],
  "nankai": [
   {
+   "title": "南海トラフ巨大地震を想定 上関町で住民参加の避難所開設訓練",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aUkZzZjF1MGlmMmpQUkhRSUV0QVlvaHF4Z0ZOZzRFb3JWVklmM3FJU0sxUVQ4SUtPSlFyLUdHcGFpLWdwTHpqeU9FYw?oc=5",
+   "source": "TVer",
+   "at": "2026-12-16T13:31+09:00"
+  },
+  {
    "title": "徳島市ごみ施設計画 南海トラフ地震時の被害想定を求める 後藤田知事が意見書",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yS2pBWU51aDR6UlBXQzRiQUNPYkxKbmMwOUxKdkZzSUNqX0EtMWVTY3hHRFJZaDZmR1h2WHhTbzdJS09WRlVrTEt5R0ZJcG1GRWJjNHF3?oc=5",
    "source": "徳島新聞デジタル",
    "at": "2026-12-16T12:27+09:00"
   },
   {
-   "title": "南海トラフ巨大地震を想定 上関町で住民参加の避難所開設訓練（2026年12月15日掲載）｜KRY NEWS NNN",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQekVqZTg4M25XSUJvWHg2ZjBfUVdtZUxQRGVnbUppSlZwWnV4WnNPQlEzMFVBNTUyTFFkelJrOEVkRERsOGI0ek9BdmRnUnkydTBYWGhuVkw3RkxmbzllZHA1aWxVMGJLdl9sN0l0ckNxZnVMamdWRUQ0NlJhdUhZODlubDlna1E?oc=5",
-   "source": "日テレNEWS NNN",
-   "at": "2026-12-16T11:53+09:00"
+   "title": "南海トラフ地震臨時情報「調査終了」 巨大地震が発生する可能性の高まり認められず 気象庁 | TBS NEWS DIG",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12TUttSjBRRy0zdFdzZmszdGptYnVKX0JoQUZlak1kMDVHNlh4ZXhWYXhKdmNpQi1nWVRtclBUanNJaG1DVDBXcFpkNlFNdFhaaU9RM3k1NHkyVklH?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-16T11:40+09:00"
   },
   {
    "title": "アマ無線+スターリンク、津波避難タワーに中継局 災害時の命綱に [高知県] [南海トラフ地震]",
@@ -331,12 +337,6 @@
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93RHNTeHdwYmZmUGVsQmlrZU5mUDNCTVh6QlJzeHN3Z3lHcTY5NHVVQ09jdUdCUGJHdXh6YU56V0Jaa2ZLUFNOOUdNcTZ2SF83WXBLLS1BX255b2FLd2c?oc=5",
    "source": "リスク対策.com",
    "at": "2026-12-16T10:14+09:00"
-  },
-  {
-   "title": "芸予地震25年、愛媛大でフォーラム 経験生かし南海トラフ巨大地震へ備え考える",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VeVp1dEdnOUVzclZjd081cGdhY2MyRFNENjBZeXlRdFFna214TDN3eVc3SDNJZmFmSnlGV1RiZ3pRZVRVbUdBNWVWRlZlMEt3VXltX092Y2NzQjdIaFd5WQ?oc=5",
-   "source": "愛媛新聞",
-   "at": "2026-12-15T21:44+09:00"
   }
  ],
  "outage": [
@@ -362,6 +362,12 @@
  "japan": [],
  "cyber": [
   {
+   "title": "iOS 27.3にアップデートできない原因と対処法を解説｜システム不具合時の選択肢として「Tenorshare ReiBoot」を紹介",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05b193eHVucXRQdUpvSE9JUTd3dXB3MDBCR2xPQU1aZXpzLXFwdXFZMGRfTWxtRHVETEo4SWRCUUJNMDY3QXFxT3RFel9qQ2dRYjU3TkNJdGMtaTc5Ymh2SnB5LThNWGY5TWc?oc=5",
+   "source": "Excite エキサイト",
+   "at": "2026-12-16T13:30+09:00"
+  },
+  {
    "title": "システム障害時の連絡手段、「電話」が最多 「FAX」が続く 帝国データバンク調査",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUEJGRzN1SmRwUEI2YXFqY2VlbkhKWDBjVVloSUE3THo1LXU2TEJ3YTZ4VFZjMTdUMTQtQXFDaEhYRHE0OTBoMWFqUW82cVBzWVZhQ1k1WWtwSUxrZnBPWmlGMlBiUi1NcF93T3pocVF1aDF3Nl9kT1RhTlJPb0NTcw?oc=5",
    "source": "UQライフ",
@@ -384,6 +390,18 @@
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuODkzZy1uRko4TkhlNUdQNUlBUTN4WGpNODdQZDY1TnFNWEV1N0dURU44b2VPdGxkZDkxS21RYmk0eGRkd2ZjaENhT254M2k3X0psTg?oc=5",
    "source": "財経新聞",
    "at": "2026-12-16T11:08+09:00"
+  },
+  {
+   "title": "アステリアの株主総会システムに不正アクセス、個人株主1万4,414名の情報漏洩の恐れ 議決権行使データや質問内容も対象",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNXBXYlRybW9Zb21paWVRVHI5TTB2cTdOZlBkYTdMX0JQbTM0TlNmbkU1c211Y3MtbHR1c0hOTVhKVk83LW43TnZwak1FemJSeFpEWUlwUEJ0dnZOcnVyZTdsZS1RbF9NZVYwTGxaaGlDbXpET3pQZjJpRmdTZC0yV1lDNVFPZlNqZnZ1SnhiTno0eS1YeWJoRXNSai14MFYxcU1TQUtR?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-16T13:29+09:00"
+  },
+  {
+   "title": "オールステート、AI主導のサイバー攻撃を開示 新規販売一時中断、株価2%下落",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vZXJyUUFuNDhpb0lqYXJNOXlNYlBBbzFVOFhFZnBUM3FNZWd2a1drZS1pbjRSbVV5RkEydGdHQndjdlVrX0M5UW5rQy1VVndTOFd4eDhJUkZSd0YzaFhCTERFdmE2QjBxVmU0d2VrZDJXNjVk?oc=5",
+   "source": "BigGo ファイナンス",
+   "at": "2026-12-16T13:25+09:00"
   },
   {
    "title": "電算システムの決済ゲートウェイに不正アクセス、注文情報最大9,435件と加盟店最大1,016社の情報漏洩の恐れ",
@@ -416,6 +434,12 @@
    "at": "2026-12-16T12:45+09:00"
   },
   {
+   "title": "水晶玉をのぞいて：2027年サイバーセキュリティ予測",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaEJuTGNOeHFmRXFjMVgzcFIxc0dMT2NDWm1QdGFDTjB1OGpXLUYyNVhHZmd5UUgyeElnZVRRVjZnX2M0ek9pNTJQYnNZUG44eUtVQnRJS1h0aFRvc3dhUkFsSkFSTDR4NktqTnJWWkpFTFhFUVo5Z0pkNF9udksxUDlsZTE?oc=5",
+   "source": "ESET",
+   "at": "2026-12-16T12:41+09:00"
+  },
+  {
    "title": "お名前.com、サービス再開延期 不正アクセスで一部データ閲覧の恐れ 復旧に遅れ「深くお詫び」（スポニチアネックス）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtcUIyVEp3cmcwbjUzOVRIQXIyb3J0Y3huNWt0dWVvTG5wYllCM21aTUlWd2pwQ2pMQXZtOW1pdk54R0JQcmh0eHVPbU0wZnR3dEVTbS0xWThEYmdLWHZYQ215bjNhcnBZUUF2X2NESG9hekFxRDJwUGVLWEt2d2s?oc=5",
    "source": "Yahoo!ニュース",
@@ -426,40 +450,23 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zcGtvbE1nekVCM0Z5bUt2UG9mck1HcGVnNWc5UWl5Q2QxYzRHdUZ1QlBDWmhYVzRXUGlMaFdBVy12bkZOVUwwNjFVbVItUXBmU3dlN2QzODNjWUMzc19vSGR2WnhOU1lvS05TcXRRV0VzQdIBVEFVX3lxTFBLcXFjX2I1WWt1T2ViaUVSSHU2bDFPbWRfN2o4MHJfOHhzQ2dwdFpPcW5leW5rcWFMWVlhRFE1cUJCRUhyQk9BQ0Q3T1hZMTBmTjU5UA?oc=5",
    "source": "AFPBB News",
    "at": "2026-12-16T12:18+09:00"
-  },
-  {
-   "title": "バローHD、不正アクセスで従業員の個人情報14万件流出",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkWTZ6d3NtZEJkZFJQMWpkQXZoRmtsNDUyUVdZLWdkemVIYzRtd0dBdnE1Y0hNaThPMW1vTUJ0NjJEdUh4VXlnb3lGRnM3ak4zeURXYjMydXhsVzZzek5kbEUyRkZIdVhDeUsyLQ?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-16T12:08+09:00"
-  },
-  {
-   "title": "AI-Hulud：コーディングエージェントを狙った新しいタイプのサイバー攻撃",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdzE1c2M2dnJTOHlpRnJubWlmcExRWXQzdUdQLV9sZ0tWNXR4cDRKRnNCLW9VTFZEMEpfQ3RKZU1Zc0p2VHF1Z0pGcjhjRGpCZHcyNnNBNVZBZmtvNkxVM0xHZHp3Q3pKREx6Q0I5YjdQaTNkRGF0b0d6T2s1ank0SmNWZFQ?oc=5",
-   "source": "株式会社マキナレコード",
-   "at": "2026-12-16T11:57+09:00"
-  },
-  {
-   "title": "一部は給与情報や年金番号なども…バローHDに不正アクセス 従業員や退職者の個人情報のべ14万件余りが漏洩（東海テレビ）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tSTB4ZkxPMW94UVdMTzNGemY3Z1pfQlhuSXVna1ZRcnoyc3V0eldPekNxeGVpWlFGQTFaTFRiUjBVc2hFN0JlRmRwaFNTVXdWOUYwUWxwbzlmYVluLTdPOG1yVnNHQkF5THlmLU1IVGdNbzRHUE9nRy11eUpBTTA?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-16T11:56+09:00"
-  },
-  {
-   "title": "岡山県がマッチングシステム停止 保守業者が不正アクセス被害（山陽新聞デジタル）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnSEdEeEg5YlNncnc2Q085cHFOTHBtUVNMVENVY0h5dkR1MlNhZkZ5OXdKWlZpSVhLTFBham45RGI4NEFaY1I1dUtndWp4M1l0LTVpc1VUc1E2MTBQQmlyMnJ0c2tWd1ZnZk9HNnA5ZDhhX2RNR2h6LWFVeHdqdTA?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-16T11:47+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
   {
+   "title": "米大統領は台湾指導者の考え支持せずと中国",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QOHJrelYyRzZJWUlsc2pUQllYVkF6cTZ2dVgwbkxLemZFOWhtcEtSNkFxZzVMeDBXeW9hZFpVMklYM0NqOEFoUmZEN2NYT1FHUl9LdkNMa01IeWhQZVE?oc=5",
+   "source": "沖縄タイムス社",
+   "at": "2026-12-16T13:27+09:00",
+   "topic": "中国・台湾"
+  },
+  {
    "title": "ロシア軍攻撃で８人死亡",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KNU51RzNwTzVkckdiWmZSS0FLYnowZWttcWFWVnR6MEptUExNU05VaHNaZFVfQnB6X3RqX2wyZXBSaDItcEhERk9zZDhfQ1pW?oc=5",
-   "source": "佐賀経済新聞",
-   "at": "2026-12-16T13:06+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jdlFYLVREMXNGdS1hc1dGTzJreDdsbE5MZTJlTnpIcmVzNGJyVk9Eb09FaFVSMGgtVGFDdTQ1aXN4THpfTlYzMFYxU3M0ODlXeTRKdHVR?oc=5",
+   "source": "加古川経済新聞",
+   "at": "2026-12-16T13:07+09:00",
    "topic": "ロシア"
   },
   {
@@ -587,13 +594,6 @@
    "source": "동아일보",
    "at": "2026-12-16T08:50+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "イラン「米軍の海上封鎖を打破へ」 軍事当局に作戦命令 緊張高まるおそれ",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FT015VTAzbXpQbXA2UUZJcVZobE1QZEEwVEdrTVNoc2YwWFc2SnNKaW5IaXl0czBIdGd2VXh5bjVaZWJ1QlRzZWhOQlRUT01saktzbjJoVFowcmRzYzhsUWlsd2o0YWZQNGRLWVRCV3B5emM?oc=5",
-   "source": "Excite エキサイト",
-   "at": "2026-12-16T08:00+09:00",
-   "topic": "イラン・アメリカ"
   }
  ],
  "status": {
@@ -632,9 +632,9 @@
     },
     {
      "title": "ロシア軍攻撃で８人死亡",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KNU51RzNwTzVkckdiWmZSS0FLYnowZWttcWFWVnR6MEptUExNU05VaHNaZFVfQnB6X3RqX2wyZXBSaDItcEhERk9zZDhfQ1pW?oc=5",
-     "source": "佐賀経済新聞",
-     "at": "2026-12-16T13:06+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jdlFYLVREMXNGdS1hc1dGTzJreDdsbE5MZTJlTnpIcmVzNGJyVk9Eb09FaFVSMGgtVGFDdTQ1aXN4THpfTlYzMFYxU3M0ODlXeTRKdHVR?oc=5",
+     "source": "加古川経済新聞",
+     "at": "2026-12-16T13:07+09:00"
     }
    ]
   }
