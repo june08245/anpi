@@ -1,11 +1,24 @@
 {
- "updated": "2026-12-17T04:30+09:00",
+ "updated": "2026-12-17T04:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
-  "items": [],
-  "headline": "注意報を解除します。",
-  "reported": "2026-12-08T07:35:00+09:00"
+  "items": [
+   {
+    "code": "15",
+    "name": "強風注意報",
+    "level": 2,
+    "status": "発表"
+   },
+   {
+    "code": "16",
+    "name": "波浪注意報",
+    "level": 2,
+    "status": "発表"
+   }
+  ],
+  "headline": "大阪府では、強風に注意してください。",
+  "reported": "2026-12-17T04:40:00+09:00"
  },
  "quakes": [
   {
@@ -113,6 +126,12 @@
      "at": "2026-12-16T23:43+09:00"
     },
     {
+     "title": "イラン、米封鎖突破へ具体的措置 予定通り作戦開始へ＝安保トップ",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd2pqcXBRMWgzelk1NHBkWFpqeHp2U0lPeGh1aWpPU2Z3Tlk4SFNBRnFjYnZhVWZBUjlHZzZ3cmdUWWROdjUxLVM1Y19CYU9iazNqYzc4MnZ3RU5CUVl0NFpwUFFOVXJjRlJpZTk3X0NSVHFELTNna2pZU004Q0VIZllBVG00NEY2dGhSZzN6ZzlNbUxlRVhKYmw2NldXNjNsMHE0b0JVQThjQ3RIMVpuckx2T2MyS1FQRkow?oc=5",
+     "source": "VOV5.VN",
+     "at": "2026-12-16T19:41+09:00"
+    },
+    {
      "title": "イラン国会副議長；「敵は過去の冒険から教訓を得るべき」/政府軍副調整官；「封鎖への対処計画が実行」",
      "link": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxNVGstT2NDT3QxQUZhcElTMEhQSmpfWE00YVdlR3F0VUIwcERxaEVmak0tZm0tWUdFMDJ2b2gySWxOelVrMEVTd0l1Q0ZVNG5YeldQT1NIUUlpa0huNEprczVqNTRtd3doM1d5QnZjcGVMckRhOUMzNkpudHlFelBjSXVxQ1RXVGJTWlFFN0hIVlhTd0Q2bGp0WUZjY0VMVkl6S2hqNldyanhxVkRLVU9hYVVKMTBjY0FRdnl5OUJuUnhPc1d6QXpibS1HUUhLQm0xM2thajR4WlJOVklaT3huT0pWYTRvX3V1YnIzRUYyZ0hnYXdlZXhHRFRsNFA0c21RbC1xRDFDU1l6akI1dFVlQ0JsV2NsYmYxMk0zclo0bHZ0Z24tdWlIS0E5Tl96NzZ1ME5NMEY2b0hnbDhNVUR1NFRhUVJwTk1lOWlVWUs1RDJIYUt1cjJoekp3SVMtNWp2X1NGQXBHd1dXVUM0d2s3QkZwUXltRlFod2liWTRYUUM5cG85R182Y1BPMUhmeU5NWURaSW56c3JLYkh5ZzVrZVRfV3NaMVBHMnd2d0t5TUVXRHlQOW0td3ljVURSNkhLbnh0dExpb2ZobThvSXRCdUEzZWJjZ1RrZ19kUDNhMzdDTU9nT0VlUTIyaDRHZDdMTkVpbVBtLTFLYjVhNS1ObTkyOWNNOWUycnkzaTVxNWV2SjBTcDRvbDlucjNhNjRIZ3dSQWJTbjQ2M2dPNUNRN2NQMWFtcWMxVkNIZlF5bjJBRW9ERnBOaWNqWnNPZkNJ?oc=5",
      "source": "Pars Today",
@@ -121,12 +140,6 @@
     {
      "title": "イラン、米海上封鎖の打破へ「措置に着手」―軍に命令とレザイ書記",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LUmRxV29LMDRSeWViZ3N3OUFoNHgwNzlBRTc5YXdEZks1dE9mZmVuOGxKdW5KNlo2Qm1yWFJxTFAzNkl5SWZEdXdZS2pkRzEtTWlaZVZEalFXOGdZbE0zSVpYc9IBaEFVX3lxTE5Ub2FpeXVyZ2JrSkZLaUhUZlQzVm5uSEJXdDZGTnpCckFSaXN5cDV1WVpCcC16NVgxZEFSV09CS3hlTjNiMXFGRmpSai1zbVNnZ0JXMkVhcVpzOEtEZVc1QTVTZzVPb2dv?oc=5",
-     "source": "財経新聞",
-     "at": "2026-12-16T14:27+09:00"
-    },
-    {
-     "title": "[写真]イラン、米海上封鎖の打破へ「措置に着手」―軍に命令とレザイ書記",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSLTBhbFh0ekg1UFdHX3VhSGFpYTZZMWZCS0QyYjJoeFhFcjJzTjk5TU84NFlubTNqeFZNNnp4aXBVNmZhekszVThodUtYM3pLQ2Vtaw?oc=5",
      "source": "財経新聞",
      "at": "2026-12-16T14:27+09:00"
     }
@@ -222,9 +235,9 @@
    "items": [
     {
      "title": "ロシアとウクライナが侵攻以降最大規模の捕虜交換 2日間で2004人解放 アメリカ特使らも立ち会い",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82RjBOaE1rV2NaQkRhTmtCemphXzN2NXAwQVhXZnROaE5EbEVmNzJocVU3ODZicC02dEhHRk9Zb2JfRk5fNnRENE95Q2FGdw?oc=5",
-     "source": "FNNプライムオンライン",
-     "at": "2026-12-17T03:24+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wbmIwV3lrUVVnZUgzeWFqMzNzOGs0ejVjMndkWVdzaFZKSVM3WXh0emJFcDUtcVVyWjlDQTRqNHRCR3owVU5XenltbGNSQVQ0elZuaHFEUWtQRFZlRzRV?oc=5",
+     "source": "千葉テレビ放送株式会社",
+     "at": "2026-12-17T03:28+09:00"
     },
     {
      "title": "コードネームは「レゴランド」ロシアにサイバー攻撃 オランダと北欧情報機関",
@@ -327,16 +340,16 @@
    "at": "2026-12-16T15:00+09:00"
   },
   {
-   "title": "東京・大阪・名古屋で「非常に大きい揺れ」が発生する…「南海トラフ巨大地震」で引き起こされる「長周期地震動」の恐ろしさ",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kblp1QnpOelVZT21kRlBacVNGVVlPcU9EOEVpZ3dNWGVwVzVsTzNESnhRd21abG5nTmF4YnkwaU9rd0FZWENPSkYzaGIwUVllNGE3dVJn?oc=5",
-   "source": "現代ビジネス",
-   "at": "2026-12-16T14:37+09:00"
-  },
-  {
    "title": "西条高など４校が合同避難訓練 南海トラフ地震に備え児童・生徒1000人が参加",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00VlBBdGJleVBZZUVoSmNpUlJob0VlbzZ4RWo3d2xTU01kNUk1MS05R0JlQW9kQmVBVGY4MXQzT0ZkVlRLSmtaTFQtV254WWwzZUQ4S1dydzNTV216b2ZaQw?oc=5",
    "source": "愛媛新聞",
    "at": "2026-12-16T13:47+09:00"
+  },
+  {
+   "title": "南海トラフ巨大地震を想定 上関町で住民参加の避難所開設訓練",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aUkZzZjF1MGlmMmpQUkhRSUV0QVlvaHF4Z0ZOZzRFb3JWVklmM3FJU0sxUVQ4SUtPSlFyLUdHcGFpLWdwTHpqeU9FYw?oc=5",
+   "source": "TVer",
+   "at": "2026-12-16T13:31+09:00"
   }
  ],
  "outage": [],
@@ -458,16 +471,16 @@
    "at": "2026-12-17T00:00+09:00"
   },
   {
+   "title": "ブルネロ・クチネリ サイバー攻撃、エンペラドールが30万ドル要求",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Ya3BncHdnNjhNR004Z3FKRlkwQlNhcEpXcThfa2NtQTFhNFljZllaM0FWdlVGV0ZBenZDX3pBTWtpQ1k4QlRxRlktVHIyMS1QWExYNF8yazU2eFNwcVJmU0VrdkMtNkNQbWdObnY2TFRjZllfZlloZUtR?oc=5",
+   "source": "FinanceFeeds",
+   "at": "2026-12-16T23:21+09:00"
+  },
+  {
    "title": "岡山県倉敷市の水島ガス、顧客情報1968件流出 ウェブサービス提供業者に不正アクセス（山陽新聞デジタル）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ma3diMVJsN2x1MFM3WHl3b1ZwNjF5eUoyU0RaWWEzbjZpemd0UUc0UHc0Z1FDaWFITGtoNjB1VkEzeGpfSGdFZkZCOUlmQ0d0TWlKazM2Z2FyUlU0SG4wakJzZHg1VDQ3Q2FLUTdyMm1CRnY4VlJEMkFfMVRNMW8?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-16T22:30+09:00"
-  },
-  {
-   "title": "りそな銀行、顧客情報３万４０００件漏えいの可能性…マンション管理会社や組合向けサービスに不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nUzZVRWliOVJKY0JOMFpPNjl6Y0xxWGlQT0x2cWVURGtPZFo2NDdFWlloVEcxbUhoQVJlZlJKNTdJNkRVY1AzRFFhTmZWYU5UVi1tMDR3a0lLbGZ6LWltVTdJYUY?oc=5",
-   "source": "読売新聞",
-   "at": "2026-12-16T22:26+09:00"
   }
  ],
  "tokyo": [],
@@ -489,9 +502,9 @@
   },
   {
    "title": "ロシアとウクライナが侵攻以降最大規模の捕虜交換 2日間で2004人解放 アメリカ特使らも立ち会い",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82RjBOaE1rV2NaQkRhTmtCemphXzN2NXAwQVhXZnROaE5EbEVmNzJocVU3ODZicC02dEhHRk9Zb2JfRk5fNnRENE95Q2FGdw?oc=5",
-   "source": "FNNプライムオンライン",
-   "at": "2026-12-17T03:24+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wbmIwV3lrUVVnZUgzeWFqMzNzOGs0ejVjMndkWVdzaFZKSVM3WXh0emJFcDUtcVVyWjlDQTRqNHRCR3owVU5XenltbGNSQVQ0elZuaHFEUWtQRFZlRzRV?oc=5",
+   "source": "千葉テレビ放送株式会社",
+   "at": "2026-12-17T03:28+09:00",
    "topic": "ロシア"
   },
   {
