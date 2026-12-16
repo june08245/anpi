@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:15+09:00",
+ "updated": "2026-12-17T06:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -21,6 +21,16 @@
   "reported": "2026-12-17T04:40:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-17T06:24:00+09:00",
+   "place": "福井県嶺南",
+   "mag": "2.5",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-17T01:01:00+09:00",
    "place": "熊本県天草・芦北地方",
@@ -90,16 +100,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-16T03:26:00+09:00",
-   "place": "新島・神津島近海",
-   "mag": "2.5",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -150,6 +150,12 @@
    "label": "中国・台湾",
    "items": [
     {
+     "title": "ホンダが「防衛案件」を辞退 中国のレアアースに揺さぶられる日本の製造業",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkRlFrV0dMa2FBWXVoclU1ZFB5WGMxZU1GOWI1dXdGaElyUVRYLWppQllsX3VKazZ5MmVTZUxPOEV3QVBzQ0xubmZwOFVLcmkwb0RYdXBQTUtaUjNXSUtMMENXbm8yNDlHOHY0c0JR?oc=5",
+     "source": "au Webポータル",
+     "at": "2026-12-17T06:21+09:00"
+    },
+    {
      "title": "【27年の第1列島線情勢】強圧的な中国の威嚇に日米フィリピンが対抗姿勢、「2027年台湾侵攻説」の現在地",
      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84OWc0S1d1RWFDVHhlLTA4bFczckNyem1OSEdlZkpiT3hwYWJVblo3ZFpCcVNVeVJLS3dra3ZlMmd2Y1NaSGRaUkR0azU?oc=5",
      "source": "ダイヤモンド・オンライン",
@@ -178,12 +184,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UemtoOWt6TTJBakpEc0VVWXR0cmlLVjU5ZVRkUkJIMUgwUnRFRkNyelluZl92RnJmQ2dzbUp5aTNSVHpsbFBTQWwwMnhLMUtuVG1OWXdFUW9xVUtx?oc=5",
      "source": "Rti 中央廣播電臺",
      "at": "2026-12-16T20:11+09:00"
-    },
-    {
-     "title": "海外業者の衛星基準局、台湾全土70カ所の軍施設カバー 政府、全面捜査へ",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMM3l1WnhERFc2bGlzamZyNG5FRHBQMWZaU192SFhqMDA3MHhqaW5GY29LZ0JLWG5CYnkzVWdfSmFoR3hSaktiYXAzZVFYN1ZtQkxOeEdEQ1I0NGdXSFpV?oc=5",
-     "source": "ライブドアニュース",
-     "at": "2026-12-16T19:48+09:00"
     }
    ]
   },
@@ -191,6 +191,12 @@
    "key": "nk",
    "label": "北朝鮮",
    "items": [
+    {
+     "title": "「２歳の孫まで公開処刑」金正恩、軍高官の“一派”を粛清…韓国誌が複数証言（金賢） - エキスパート",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc0h4OXNDXzlfdU16OGlEcGx4aWYtUWZ1ekdxSkVPUjZsaHg0T3ZrMzRzdHVoZUljaEZWOHh0cGx1ZG41ZlZqZ0FkU0N3d2laX0xfNTFEb2N6bkZsOUs2NVBiX0hscjNHS0tEZDNiQ0Q0VDd0MHVwOXhSRDdMNmhPSGZIT29sUllD?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-17T06:24+09:00"
+    },
     {
      "title": "金正恩体制15年 核増強と経済再建に注力、父の権威継ぎ独裁固める",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JMXJGVW1uVl96UjhFa1I0MUZDbVV5cFJaSmtfYkN5dGdwWk91dk5xN3BHTnFaZFZvcTVYVVN2dlFranc4Y1dCcUU4czNrMFhSWkh5MmxCeEdNZmhuZkhTZTRRRjhqbjQ?oc=5",
@@ -220,12 +226,6 @@
      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFByWWJaZllmSXFibkhrWER4UV80MDRuU2lZdnlfby1TSTBpell6YmtwZWh6UkVmOG45bDRiaUVxdHk3UkpEVXc?oc=5",
      "source": "NNAアジア",
      "at": "2026-12-17T00:00+09:00"
-    },
-    {
-     "title": "北朝鮮、西海に向けて複数の近距離ミサイルを発射：韓国政府",
-     "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNODU4M1I1THZScHJzdW1HLVV1R3VBSGVUeXg3Zkp6LThTSGl1cGhQRlJOVC1EVWs4QlVDNFFHMzdpUm1zTGZwWGtsM3NITVJQVHYyLWZQRG5HMjZLSTF2LV9UYUxRczNMdDBEMUpoaTQtMndiSERLRzBTWTlFWkIxSVhhNWFUYlpFbzUxdGdpS1FkMTdGODRxSWZPOGFUc3Q1MHE3ZF9VRnFMRmgxcmlRUzNhYndGWGJja0pJRFpLQXJzd0NPQUx0S180bUxHUEFJMGFwcndESUFMRW05MktoU0MxUFBBXzAtSGQ2cnhwbDVoZHd5SmdOdW5LemRwYzJSV1lJcUt5allWcFh6SThWaFNBS2ZhbERPNXFLbjJiZU5GQ2xxc29xUzZrVUZ2Z2ZaUUFKTS1qWjJscEZ3YlNzQVZwTERfTTRkcTlLTVVzWEVUQTQ?oc=5",
-     "source": "NK News",
-     "at": "2026-12-16T23:13+09:00"
     }
    ]
   },
@@ -234,28 +234,22 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "コードネームは「レゴランド」ロシアにサイバー攻撃 オランダと北欧情報機関",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zLVhfYjZHanVzbWpOUklpbi02LU1CVHVPWFc5ZVJQaVMwc2d4c2FxS2N1QTdBVVEtMHlDeUdteDhDbloxYTZORjg4MjFnWXlBLUNVdUlYSllIVnFvdkhia3l0LW5HbGQ3S3k0X0FmZks2eTByX2FkX3NB?oc=5",
+     "source": "テレ朝NEWS",
+     "at": "2026-12-17T06:01+09:00"
+    },
+    {
      "title": "ロシア軍への偽装勧誘にClaudeやChatGPTを悪用、フィリピン・インドネシアも標的 ビザ申請アプリで応募者を監視",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdzlQWVV5QUprR3lDcHV6RVczUFhJb1pOaTU3WVB4MndaSWRzd3UzdmhsZndOYTlkQmdNNGtxRlhGZjN6XzJIZGhZa0E5TGpNUVpLUHl5OTBncVJBdVZCREk2MjlxdENmLXJCV0hIWGg1UktDbjBrbm9SdUF1aHBqM2daWVRiZF8zTV9oc1Bvd0pvbjNDdTRsVHl0bzlqNGNVZUM0NWZvRndfZzJ3QUw3b3dB?oc=5",
      "source": "合同会社ロケットボーイズ",
      "at": "2026-12-17T05:00+09:00"
     },
     {
-     "title": "トルコ、Ｓ４００処分巡りロシア・インドネシアと協議 米との対立解消狙う",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTkQwSzdRcFR4ejFaanVmQkM1TVBSakhpcTg4dVhUMXVsT1lvSVhFQnc1YlVDUFRFdjZqck8xb01HWjZ5QmV4enRWbFNkVFNOY1FnQnEtT2VWcW9SUmtWQlJ1amI0SFVoSnZsZTNiOVhtRVBIME9IMFpUVGVveVdiTGhUVlc0M2c?oc=5",
-     "source": "Reuters",
-     "at": "2026-12-17T04:57+09:00"
-    },
-    {
      "title": "ロシアとウクライナが侵攻以降最大規模の捕虜交換 2日間で2004人解放 アメリカ特使らも立ち会い",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82RjBOaE1rV2NaQkRhTmtCemphXzN2NXAwQVhXZnROaE5EbEVmNzJocVU3ODZicC02dEhHRk9Zb2JfRk5fNnRENE95Q2FGdw?oc=5",
-     "source": "FNNプライムオンライン",
-     "at": "2026-12-17T03:24+09:00"
-    },
-    {
-     "title": "コードネームは「レゴランド」ロシアにサイバー攻撃 オランダと北欧情報機関",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zLVhfYjZHanVzbWpOUklpbi02LU1CVHVPWFc5ZVJQaVMwc2d4c2FxS2N1QTdBVVEtMHlDeUdteDhDbloxYTZORjg4MjFnWXlBLUNVdUlYSllIVnFvdkhia3l0LW5HbGQ3S3k0X0FmZks2eTByX2FkX3NB?oc=5",
-     "source": "テレ朝NEWS",
-     "at": "2026-12-17T03:22+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wbmIwV3lrUVVnZUgzeWFqMzNzOGs0ejVjMndkWVdzaFZKSVM3WXh0emJFcDUtcVVyWjlDQTRqNHRCR3owVU5XenltbGNSQVQ0elZuaHFEUWtQRFZlRzRV?oc=5",
+     "source": "千葉テレビ放送株式会社",
+     "at": "2026-12-17T03:28+09:00"
     },
     {
      "title": "ウクライナとロシア、2日間で捕虜2004人解放 侵攻後で最大規模（朝日新聞）",
@@ -268,6 +262,12 @@
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkZkM4dHhyMTIybnlST3NhNjVHclpWMkliRmpTb3I1T0NBOU1VQnNhYUJGZER3MzE2OF8xeWlRV0Y1MjhfNzM1c09WSWtVbkRCbG9tRjAtR2tGUW90WDhFQ3FpblFycFdyZUtiejdibWNRdGZZRFhCNzU2OFo?oc=5",
      "source": "TBS NEWS DIG",
      "at": "2026-12-17T00:30+09:00"
+    },
+    {
+     "title": "ハルキウでロシア軍の航空攻撃により３名死亡、２５名負傷",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQkhxeEJXOU1paUd5akkzOVF6dG9vQXFZUkFza1dLN0NZRFJGdThadkJUeG1IbU9hMTRfeU9nOVBvQXpCc1FhODJ1SlFoV1pqeEFiTjBVU2gtZTc1VXQ0VDVHbllnUFpuNkpQSU9nbDV4Ymd3enBBSzhKUEg0TF9xS0JwX3VoV1M0V3oyeG9zTFh4NFhiR1FJZ2RKUWMtMEN4ZTExMnU1WG10VENfSnhwRnlzVXJUZEJ1dGZV0gHAAUFVX3lxTE9JWlpTY3hCX2Rnem1GM240T1I5aXZqM3RNY2hLUUhVelMxTjI5bnpLRFlZeW5oR1VtckFPTG1kYllvaUFzakRJejJfOHlKc3lsRFljeXMtdnY3UjhaUExtb3dPNkpvU3o4SmViMTltMWpzbm1JenZVeWJFT2FiQUVFaEh6SElFV0JTemRVdDZpS0F4OE9BZ2tuODFUZ2pDckNtTVFaQWdzZGFoUWppWHl6eEVrM2VKWlR1eEhjR05TOQ?oc=5",
+     "source": "ウクルインフォルム通信",
+     "at": "2026-12-16T23:34+09:00"
     }
    ]
   },
@@ -279,7 +279,7 @@
      "title": "コードネームは「レゴランド」ロシアにサイバー攻撃 オランダと北欧情報機関",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zLVhfYjZHanVzbWpOUklpbi02LU1CVHVPWFc5ZVJQaVMwc2d4c2FxS2N1QTdBVVEtMHlDeUdteDhDbloxYTZORjg4MjFnWXlBLUNVdUlYSllIVnFvdkhia3l0LW5HbGQ3S3k0X0FmZks2eTByX2FkX3NB?oc=5",
      "source": "テレ朝NEWS",
-     "at": "2026-12-17T03:22+09:00"
+     "at": "2026-12-17T06:01+09:00"
     },
     {
      "title": "🤡💡！ウクライナに提案！カリーニングラードで破壊工作をすれば即時EU、NATOに加盟できるぞ！｜けん",
@@ -379,10 +379,10 @@
    "at": "2026-12-16T19:28+09:00"
   },
   {
-   "title": "北朝鮮が黄海に向け近距離弾道ミサイルなど数発発射 米韓首脳会談をけん制か （FNNプライムオンライン）",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nRUlBS18yajhrdjJEbnJrSlhmdUozOWZlLTZob2l4aU5LTVNGb1ptZERTUG5OaF9GYkFrc2ZGMUtjemNLbjhFSkdJbEUtZ3pmb3ZmeUhPZGVveFVVQ0s2Rmc2VjhtS19EWXVpcWtn?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-16T19:10+09:00"
+   "title": "北朝鮮が黄海に向け近距離弾道ミサイルなど数発発射 米韓首脳会談をけん制か （FNNプライムオンライン（フジテレビ系））",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmh5V0lGeTNaOVNRTE1XMl9ZMS1RekMtdzA4M0hYMjNvSzhpd0lJazRaTV95S0xzOTVaZElYdzNyeTV1TU5HMTZnc0NKWndwR3VXLU4tekt1X0hCYWNmRmdtdXhnT2tQZjBRM1MzLTVmbzN2Wk9pVHljOU5zclU?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-16T19:11+09:00"
   },
   {
    "title": "北朝鮮、黄海に短距離弾道ミサイル発射 韓国軍発表、関係国協議を牽制か",
@@ -392,6 +392,12 @@
   }
  ],
  "cyber": [
+  {
+   "title": "【イナイレクロス】バグ・不具合報告掲示板【イナズマイレブンクロス】",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fRG1NQS1LcVZPQzU5T0x4MjZjQk5seDZzVWZCd050OEp6aWh2RHBJUWtETi1CSk1teEpJanZNS0diYkhxZWI2M0pKckFWTVhQemhLTw?oc=5",
+   "source": "AppMedia",
+   "at": "2026-12-17T04:08+09:00"
+  },
   {
    "title": "【搭乗システム障害】岡山空港・高松空港でも一部の便に欠航や遅れなどの影響 | TBS NEWS DIG",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wM3NESEZMX1JtTUlJc2VtYzVJR1QtU2dPbVhKTUF4Y0R4VVh6NlpyeUYxbmdiNmU5QjZtZXpYeEphZzkxOTJzcXM5a0FhbTZhVDl5OUhkVWxQNnpI?oc=5",
@@ -415,6 +421,18 @@
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZTI3WUp2aF9CamRoR2s1X0xlRGFzLTJCOGNKX0ZIWFhUSnRSZ19UN2dGdHdRLW5uQ1VaYTQ2aDd3ekJPZldvTjZQU3Q2UU8tMFJkaGNhNEtqalZDMkZFTExNbTZsVW5ydHBPUXBGME52SHgtbFJ6LUlkT3g1OWdWaGdqdlNRUQ?oc=5",
    "source": "Cryptopolitan",
    "at": "2026-12-16T22:45+09:00"
+  },
+  {
+   "title": "伊藤忠テクノソリューションズの「StageCrew」で認証情報が漏洩 同じIPアドレスから契約企業の別システムにも不正アクセスの試み|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONnZFM3Q0dzE3Qm9hWFlMaUN3b1VvcnJSZ0VvWlhXSmI4U1FpaHZmZ3FJbW5Ucnk4WmpDTlF4TElCMGpITTRKS1d2bEFiNzVVWk9fQllnODVPeHUxVXl5WGNrZ0pVUUVkVWVuSldpRkRBV25JQ2g4UDBjdDJmNFhQNUVqSmptMzFQUGI4ZXdPS0oyZFZBVHpPcVZvaEhsV05TSWxFRURB?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-17T06:15+09:00"
+  },
+  {
+   "title": "コードネームは「レゴランド」ロシアにサイバー攻撃 オランダと北欧情報機関",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zLVhfYjZHanVzbWpOUklpbi02LU1CVHVPWFc5ZVJQaVMwc2d4c2FxS2N1QTdBVVEtMHlDeUdteDhDbloxYTZORjg4MjFnWXlBLUNVdUlYSllIVnFvdkhia3l0LW5HbGQ3S3k0X0FmZks2eTByX2FkX3NB?oc=5",
+   "source": "テレ朝NEWS",
+   "at": "2026-12-17T06:01+09:00"
   },
   {
    "title": "AIで暗号が破られる時代が来たのか…米政府やIT大手まで動かした騒動から考える、サイバーセキュリティの新たな現実",
@@ -441,10 +459,10 @@
    "at": "2026-12-17T04:49+09:00"
   },
   {
-   "title": "コードネームは「レゴランド」ロシアにサイバー攻撃 オランダと北欧情報機関",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zLVhfYjZHanVzbWpOUklpbi02LU1CVHVPWFc5ZVJQaVMwc2d4c2FxS2N1QTdBVVEtMHlDeUdteDhDbloxYTZORjg4MjFnWXlBLUNVdUlYSllIVnFvdkhia3l0LW5HbGQ3S3k0X0FmZks2eTByX2FkX3NB?oc=5",
-   "source": "テレ朝NEWS",
-   "at": "2026-12-17T03:22+09:00"
+   "title": "情報漏洩・ランサムウェア対策を強化！「Box標準機能」と「Box Shield機能」で実現するセキュリティ対策",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNcS1KUnBUeWpHMXpSZjNhVmNwOHM4UmtiUDM2X01OMUNTeDdhUWdBUXZLc3A2Rl9ua1RIRERmMElzZ0RPNlNHVkhBbzhlT1lTX2RLTm9oYnNFT2tWcExrRXVzZ0VpYkJoX3c?oc=5",
+   "source": "週刊BCN＋",
+   "at": "2026-12-17T04:31+09:00"
   },
   {
    "title": "英国のバーナム首相、AIサイバー脅威が銀行の現金引き出しを妨げる恐れを指摘 迅速な対応を要請",
@@ -453,39 +471,42 @@
    "at": "2026-12-17T03:15+09:00"
   },
   {
-   "title": "アジア・アジパラ大会中に50万件超のサイバー攻撃を観測 タイム計測などに影響の可能性も全て防ぐ 大会後初めての議員連盟総会で明かす",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pc0lDR1F2WWZBYkZlenE5RnZNVGNiM1N1VkxpT1RCRjV0Vk1WRXNwcE1pa1FsNEFveWZTaDlseEV1RU5PQ2tFam1qTWFicGxkbUZFbW42YXd2ell2?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-17T03:12+09:00"
-  },
-  {
-   "title": "「東海オンエア」てつや経営のホテル 予約管理システムに不正アクセス 個人情報流出の可能性受け謝罪（スポニチアネックス）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42ekxTSHR0elRLUUJjM05VRG8wYUF1eWhhZnNncHk5MGFjLTRKeEVtQ2VhZTRsaW5naXFrbjJud1BXNmJxR3kzT2lpdlZ5M2gxNjdPRTZkY2pGUlJJY2lEbnZsSTA4cGpBdVJrdmg4SmotWjl5dE95Q0hCWjZvM2s?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-17T03:09+09:00"
+   "title": "世界の金融業界、サイバー攻撃急増に苦慮",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQWHIyVGg0X2VSQ24wc0lBM0lZOWFFU0tBcXNaa2J1SVhCbUdQRjA4VUMwTlhyNXBpZkVLOFdmQnVzcGUtbFV5R2NGaF9JOUx6NXhpeFFqM3lsWTFaLVdRQ3U0ekJwYmRFMTJSTnRTME9fWXVzZlNiRw?oc=5",
+   "source": "TradingView",
+   "at": "2026-12-17T02:03+09:00"
   },
   {
    "title": "Google、サイバー攻撃対抗AIモデル「Gemini Titanium」発表",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3UWhsMURsQTRPT0Q2VGI4elV2SnRWZWJGZDh4Nm94NjVEQ2lQSGI0aW1EN20wcEU5dEJiQnRKcEdPSlV2THhLRVdOZ29JYTFONlFKVmRJeEh5MnZNZi1US2VDTUJ1aXVkd3Ria2ZUUlRFdw?oc=5",
    "source": "Jetstream",
    "at": "2026-12-17T02:01+09:00"
-  },
-  {
-   "title": "本紙デジタル版に不正アクセス 会員情報が流出、11日に再開 ログインをメール認証に切り替え",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tZV9ad19zc1FGeWY2Q1ZJZ2dCaFdOS2YwblZhcTE4TTNVQ0N5TFZ1REJaZTllVVlTVmJzajdaWVBCTGRNNl9rby05bVJSUVVfbVE?oc=5",
-   "source": "文化通信",
-   "at": "2026-12-17T00:44+09:00"
-  },
-  {
-   "title": "Allstate、11月のサイバー攻撃はAI主導だったと判断",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbTVOY0xyNXFiQ1ZwMzF6VnVUN1ZkM0hqWUUtU202ZVN2N3p2T0RjaWtyZU9RNkh0YnZoODk5Yzh6SFhhdXpDYWxmZnJXdTlMQ042NUZQRlpQV2Jfb0w3NnJkZmFwNF81d1VIMVV4ZEtuTDEtTktYckdQUlJ4OTlnQzZR?oc=5",
-   "source": "Pasquale Pillitteri",
-   "at": "2026-12-17T00:30+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "「２歳の孫まで公開処刑」金正恩、軍高官の“一派”を粛清…韓国誌が複数証言（金賢） - エキスパート",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc0h4OXNDXzlfdU16OGlEcGx4aWYtUWZ1ekdxSkVPUjZsaHg0T3ZrMzRzdHVoZUljaEZWOHh0cGx1ZG41ZlZqZ0FkU0N3d2laX0xfNTFEb2N6bkZsOUs2NVBiX0hscjNHS0tEZDNiQ0Q0VDd0MHVwOXhSRDdMNmhPSGZIT29sUllD?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-17T06:24+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "ホンダが「防衛案件」を辞退 中国のレアアースに揺さぶられる日本の製造業",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkRlFrV0dMa2FBWXVoclU1ZFB5WGMxZU1GOWI1dXdGaElyUVRYLWppQllsX3VKazZ5MmVTZUxPOEV3QVBzQ0xubmZwOFVLcmkwb0RYdXBQTUtaUjNXSUtMMENXbm8yNDlHOHY0c0JR?oc=5",
+   "source": "au Webポータル",
+   "at": "2026-12-17T06:21+09:00",
+   "topic": "中国・台湾"
+  },
+  {
+   "title": "コードネームは「レゴランド」ロシアにサイバー攻撃 オランダと北欧情報機関",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zLVhfYjZHanVzbWpOUklpbi02LU1CVHVPWFc5ZVJQaVMwc2d4c2FxS2N1QTdBVVEtMHlDeUdteDhDbloxYTZORjg4MjFnWXlBLUNVdUlYSllIVnFvdkhia3l0LW5HbGQ3S3k0X0FmZks2eTByX2FkX3NB?oc=5",
+   "source": "テレ朝NEWS",
+   "at": "2026-12-17T06:01+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "金正恩体制15年 核増強と経済再建に注力、父の権威継ぎ独裁固める",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JMXJGVW1uVl96UjhFa1I0MUZDbVV5cFJaSmtfYkN5dGdwWk91dk5xN3BHTnFaZFZvcTVYVVN2dlFranc4Y1dCcUU4czNrMFhSWkh5MmxCeEdNZmhuZkhTZTRRRjhqbjQ?oc=5",
@@ -508,13 +529,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "トルコ、Ｓ４００処分巡りロシア・インドネシアと協議 米との対立解消狙う",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTkQwSzdRcFR4ejFaanVmQkM1TVBSakhpcTg4dVhUMXVsT1lvSVhFQnc1YlVDUFRFdjZqck8xb01HWjZ5QmV4enRWbFNkVFNOY1FnQnEtT2VWcW9SUmtWQlJ1amI0SFVoSnZsZTNiOVhtRVBIME9IMFpUVGVveVdiTGhUVlc0M2c?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-17T04:57+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "【27年の第1列島線情勢】強圧的な中国の威嚇に日米フィリピンが対抗姿勢、「2027年台湾侵攻説」の現在地",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84OWc0S1d1RWFDVHhlLTA4bFczckNyem1OSEdlZkpiT3hwYWJVblo3ZFpCcVNVeVJLS3dra3ZlMmd2Y1NaSGRaUkR0azU?oc=5",
    "source": "ダイヤモンド・オンライン",
@@ -530,16 +544,9 @@
   },
   {
    "title": "ロシアとウクライナが侵攻以降最大規模の捕虜交換 2日間で2004人解放 アメリカ特使らも立ち会い",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82RjBOaE1rV2NaQkRhTmtCemphXzN2NXAwQVhXZnROaE5EbEVmNzJocVU3ODZicC02dEhHRk9Zb2JfRk5fNnRENE95Q2FGdw?oc=5",
-   "source": "FNNプライムオンライン",
-   "at": "2026-12-17T03:24+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "コードネームは「レゴランド」ロシアにサイバー攻撃 オランダと北欧情報機関",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zLVhfYjZHanVzbWpOUklpbi02LU1CVHVPWFc5ZVJQaVMwc2d4c2FxS2N1QTdBVVEtMHlDeUdteDhDbloxYTZORjg4MjFnWXlBLUNVdUlYSllIVnFvdkhia3l0LW5HbGQ3S3k0X0FmZks2eTByX2FkX3NB?oc=5",
-   "source": "テレ朝NEWS",
-   "at": "2026-12-17T03:22+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wbmIwV3lrUVVnZUgzeWFqMzNzOGs0ejVjMndkWVdzaFZKSVM3WXh0emJFcDUtcVVyWjlDQTRqNHRCR3owVU5XenltbGNSQVQ0elZuaHFEUWtQRFZlRzRV?oc=5",
+   "source": "千葉テレビ放送株式会社",
+   "at": "2026-12-17T03:28+09:00",
    "topic": "ロシア"
   },
   {
@@ -592,18 +599,18 @@
    "topic": "イラン・アメリカ"
   },
   {
+   "title": "ハルキウでロシア軍の航空攻撃により３名死亡、２５名負傷",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQkhxeEJXOU1paUd5akkzOVF6dG9vQXFZUkFza1dLN0NZRFJGdThadkJUeG1IbU9hMTRfeU9nOVBvQXpCc1FhODJ1SlFoV1pqeEFiTjBVU2gtZTc1VXQ0VDVHbllnUFpuNkpQSU9nbDV4Ymd3enBBSzhKUEg0TF9xS0JwX3VoV1M0V3oyeG9zTFh4NFhiR1FJZ2RKUWMtMEN4ZTExMnU1WG10VENfSnhwRnlzVXJUZEJ1dGZV0gHAAUFVX3lxTE9JWlpTY3hCX2Rnem1GM240T1I5aXZqM3RNY2hLUUhVelMxTjI5bnpLRFlZeW5oR1VtckFPTG1kYllvaUFzakRJejJfOHlKc3lsRFljeXMtdnY3UjhaUExtb3dPNkpvU3o4SmViMTltMWpzbm1JenZVeWJFT2FiQUVFaEh6SElFV0JTemRVdDZpS0F4OE9BZ2tuODFUZ2pDckNtTVFaQWdzZGFoUWppWHl6eEVrM2VKWlR1eEhjR05TOQ?oc=5",
+   "source": "ウクルインフォルム通信",
+   "at": "2026-12-16T23:34+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "🤡💡！ウクライナに提案！カリーニングラードで破壊工作をすれば即時EU、NATOに加盟できるぞ！｜けん",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsR1h6VlcyLVppUjNlcXZkbjF5eW8wWm9OdC13dXVRRnhlclVsV2tlMlNSeG1FZVozWElJ?oc=5",
    "source": "Howl.Link",
    "at": "2026-12-16T23:28+09:00",
    "topic": "欧州・NATO"
-  },
-  {
-   "title": "北朝鮮、西海に向けて複数の近距離ミサイルを発射：韓国政府",
-   "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNODU4M1I1THZScHJzdW1HLVV1R3VBSGVUeXg3Zkp6LThTSGl1cGhQRlJOVC1EVWs4QlVDNFFHMzdpUm1zTGZwWGtsM3NITVJQVHYyLWZQRG5HMjZLSTF2LV9UYUxRczNMdDBEMUpoaTQtMndiSERLRzBTWTlFWkIxSVhhNWFUYlpFbzUxdGdpS1FkMTdGODRxSWZPOGFUc3Q1MHE3ZF9VRnFMRmgxcmlRUzNhYndGWGJja0pJRFpLQXJzd0NPQUx0S180bUxHUEFJMGFwcndESUFMRW05MktoU0MxUFBBXzAtSGQ2cnhwbDVoZHd5SmdOdW5LemRwYzJSV1lJcUt5allWcFh6SThWaFNBS2ZhbERPNXFLbjJiZU5GQ2xxc29xUzZrVUZ2Z2ZaUUFKTS1qWjJscEZ3YlNzQVZwTERfTTRkcTlLTVVzWEVUQTQ?oc=5",
-   "source": "NK News",
-   "at": "2026-12-16T23:13+09:00",
-   "topic": "北朝鮮"
   },
   {
    "title": "G20サミットで米中首脳が日本・台湾を協議 高市首相と習氏が90秒対話",
@@ -617,13 +624,6 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FcXVWZVRHNGtSMEw3OHBwQXVReVFkN215Z19NMTdUeXZId19fTFNwOE81bnRKYTdRQ2hoeUgzRWJkMW1nX3hoSVJZNUw5dlVfajhaMU9zcThyR2VXVmpR?oc=5",
    "source": "ライブドアニュース",
    "at": "2026-12-16T22:13+09:00",
-   "topic": "中国・台湾"
-  },
-  {
-   "title": "台湾の暴力団が金銭で軍人を中国側へ取り込むか 国安局が630超の地点を調査",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UemtoOWt6TTJBakpEc0VVWXR0cmlLVjU5ZVRkUkJIMUgwUnRFRkNyelluZl92RnJmQ2dzbUp5aTNSVHpsbFBTQWwwMnhLMUtuVG1OWXdFUW9xVUtx?oc=5",
-   "source": "Rti 中央廣播電臺",
-   "at": "2026-12-16T20:11+09:00",
    "topic": "中国・台湾"
   }
  ],
@@ -645,8 +645,8 @@
    "reasons": [
     "イラン・アメリカ：「報復」「封鎖」6件",
     "中国・台湾：「ミサイル」「侵攻」2件",
-    "北朝鮮：「ミサイル」2件",
-    "ロシア：「攻撃」「侵攻」3件",
+    "北朝鮮：「ミサイル」1件",
+    "ロシア：「攻撃」「侵攻」4件",
     "欧州・NATO：「攻撃」「封鎖」3件"
    ],
    "items": [
