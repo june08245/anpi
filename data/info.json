@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:15+09:00",
+ "updated": "2026-12-16T18:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-16T18:15:00+09:00",
+   "place": "千葉県東方沖",
+   "mag": "2.8",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-16T16:23:00+09:00",
    "place": "長野県北部",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-15T11:20:00+09:00",
-   "place": "沖縄本島近海",
-   "mag": "4.5",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -137,6 +137,12 @@
    "label": "中国・台湾",
    "items": [
     {
+     "title": "台湾指導者を支持せずと米大統領 米中首脳会談、中国外務省が発表",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSSUFGN0l6cWdHMUhLRHVVdXZiaXNwRGphT3dURmNWdWVhMzJsUUZtVWY2LWlmd0NXeUF3bzFkeS1RTXIzSE9rSXdaNW9KOFpGd1RV?oc=5",
+     "source": "東京新聞",
+     "at": "2026-12-16T17:43+09:00"
+    },
+    {
      "title": "韓国製の魚雷発射管を台湾に違法輸出か 元海軍中佐を捜査、国産潜水艦「海鯤」との関連も | 李靖棠（リ・セイタン） | ニュース",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyT0hnTXY0Mzdna0g2Y29mYmt2RzZaZGc2TUJHYjctOTVnN3pSM2RpQ1lTWjlDQlpyZ2ZFVjRlY21SUkpyVmg1b0tqd0M5ZGRm?oc=5",
      "source": "風傳媒",
@@ -161,16 +167,10 @@
      "at": "2026-12-16T17:15+09:00"
     },
     {
-     "title": "台湾指導者を不支持と米大統領　米中首脳会談、中国外務省が発表",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmF3ZThOSEs0SDJLb3gzckVNZU9sd2VSSFp6akp2aGNpWUtrWVZJRUVsNmtraFcxNVozV2tKTVUxb1JnSE9UR2NVV08wcS1SMWVJWThOUFU4NXpFSlFzNGJXQjJzM2tlRTFIV09Pc1ZSaHlTUXlaRkRGMXJ0SE5MZExTYWN6WnEtX2fSAY8BQVVfeXFMTXo1M1ltUEtSTVhOS19uWC1uWGJYTDlUNzY5d1NZalMxNkJaM1pYRWRBUUpDQlZwNEw2ZEk5WWZVYlJKbFROM1hxTmpyTVhDLTVZWW8zdHloNHI2TlVPLWhuRW5ubkdGX2c0Z1hrMGNXYzNGWDJnc3lPSGV0dERZV3lyYTQyY3VHTFlTWmtwY00?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-16T15:01+09:00"
-    },
-    {
-     "title": "米大統領 台湾巡り習氏に理解示す",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96YkVKQklFZERDU3NxWXdHV0lCV29zbW45YzZoeENrazlpMFZoVDZpOVpzR0hCaU1sN3Bnamxudk1jc3JVU3VEblVKU1dzNDY3?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-16T14:12+09:00"
+     "title": "台湾指導者を不支持と米大統領 米中首脳会談、中国外務省が発表",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03NXc5SktNX3ZpVTNtUUVyc1ZQeHhiZHMxWDFINGhhQURWMHgwXzdqekd4aGdkNXpteUlVNHZXN1hQUmIwckF1UWZJOA?oc=5",
+     "source": "47NEWS",
+     "at": "2026-12-16T17:12+09:00"
     }
    ]
   },
@@ -178,6 +178,24 @@
    "key": "nk",
    "label": "北朝鮮",
    "items": [
+    {
+     "title": "韓国軍「北朝鮮が黄海に飛しょう体を発射」",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VTkg3RUNmVU1iUTY2TGowbHZiTndjcWpZYm5HSFZoaFZNdTZxdEpscUMwV193SHNpT282MjRoNmw1RVhISk9fMVZ5N1JlUlM0bV81dmhzaUFlclRSZG1J?oc=5",
+     "source": "NHKニュース",
+     "at": "2026-12-16T18:27+09:00"
+    },
+    {
+     "title": "北朝鮮、短距離弾道ミサイル数発発射 韓国軍（テレビ朝日系（ANN））",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxSW9waWZWcVhBQXhPc3ppUTZmWEVwNmQxa18xZlRHOGtZbFRPWTlpeUlzVWNGazhtWXVsUzlNZWZlOGlHR3duMG9CRFFpR3lZNUhJLWJOc3Q1RWMxLXBLcXR2RHBxRWZFYmxuV3FRaUlxME9TZ0JPSDZGNEVaQUU?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-16T18:22+09:00"
+    },
+    {
+     "title": "北朝鮮、黄海に向け近距離弾道ミサイルなど数発発射 韓国軍（2026年12月16日掲載）",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaDVEV3Yxc1E0UVU0ZTV5WGdWWGJHSU55UlF1ZDcwSXNsbm1FY1BtTU80NGd0b1VmYUNZeVRsWk5RbElCb3VrMEpGRkFJRl9BNENIR2sybmZlQlZmRDc4VXFCMmVrb1ZqMTh4Yk9GSU9kSU9jZkVSVzlZNWt5c0Jkbm9pVTc?oc=5",
+     "source": "日テレNEWS NNN",
+     "at": "2026-12-16T18:14+09:00"
+    },
     {
      "title": "北朝鮮が黄海に向け飛翔体発射",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYZVlmNGVrNV81d280anpGQnlWOGoweFljZGtzZFRYNXFHSVZOOG1QZkZSdkUwT2ZfLTdtVl9lX1JKMksxOTh5aDlhbHM1ZTlpSkdsc01XNmdpUjExT1RWaVYwbk9Ddw?oc=5",
@@ -191,28 +209,10 @@
      "at": "2026-12-16T18:09+09:00"
     },
     {
-     "title": "北朝鮮が黄海に向け飛翔体発射 韓国軍が詳細分析",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3TERtS0F0b0EybUtock83NHhBbWJ5QkRSNW94VUtsWmFIY0F1ZVc2bUFVdHJGa1h0MDFXM0ZUdFJsWjBDZ1ZQdXB2QjBlMWdCdThxWXJYZk1EWmNwODVmSDBmVVcwODNxV1FR?oc=5",
-     "source": "信濃毎日新聞デジタル",
+     "title": "北朝鮮が黄海に向け飛翔体発射　韓国軍が詳細分析",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNmRHMEVmSFNRaFY4TkJSSG5PcmZRVHIwbUxzWFN2STlvM1JlYjR2ZzdsMnFNb3FTbC03YktUb3dmaWpKellFYi13WTJ6Z3NnU2V1ODBlbU5PeWsyenl2dFJYTGRjMGJFSGFuODQ2aXo5OVAzaHdXd0w0R0tlSV9ESXNaNkVyZGdmMGfSAY8BQVVfeXFMUEkwRzF6VU5MMTd5dDhhU0FYM2xyMDhwaDNIdUlCOXBKYkxWX2ZITUc0ZFdEMnp6Mm01cjhYdXM5cnNVWXlvckl6NGZoajBCYzB5ZldfWU40NTZXc2RjYjJSNlVnZDRtSzhYSzJqRGhJU2N1RDdGSk1SZmdIb3lINmVvak5VbEVmZEFiTjEtVW8?oc=5",
+     "source": "ｄメニューニュース",
      "at": "2026-12-16T18:08+09:00"
-    },
-    {
-     "title": "【速報】北朝鮮が黄海へ向け飛翔体を発射 韓国軍",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jcjZvRnpKNW52RzVaaEZZNUtkRlVmcWRlVDVKNFpsSTJvdms0Wlc1OUNkaFNxV256Y0RSb0ZNdWhiNkVRMVlyVU1xcVJaV0FKX1VRTXNn?oc=5",
-     "source": "KAB 熊本朝日放送",
-     "at": "2026-12-16T17:28+09:00"
-    },
-    {
-     "title": "合同参謀本部「北朝鮮、朝鮮半島西の黄海上に未確認飛翔体を発射」",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wX3Z5eG1hQm56Sy1hQnBpeEx6X3pjRmlRTHluUF8xYUZmVXlpdEpaQUNpWkZYVm13N2xHVlhscDd4ekJ6aGczOUgzcjdFSlZzUmtV?oc=5",
-     "source": "매일경제",
-     "at": "2026-12-16T17:09+09:00"
-    },
-    {
-     "title": "北朝鮮が黄海に飛翔体を発射と韓国軍",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6bnhtXzk3S1dPeS1vQ2pmVmFla0VCWHg0U3JlaHIzaEg4Vk9menBybF9UWTdhdlZGUFB2SkhGQVduMDFRNkIxeXN0NE1fbENJemRBbURGUGtVTmE3UlE?oc=5",
-     "source": "沖縄タイムス社",
-     "at": "2026-12-16T17:08+09:00"
     }
    ]
   },
@@ -239,22 +239,22 @@
      "at": "2026-12-16T16:56+09:00"
     },
     {
+     "title": "ロシア軍、ウクライナ中部クロピウニツィキーの住宅を攻撃　２名死亡",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcS1tOU9yZUsxU2gyM2l6RGZuWmx4Sy1WOG9GanNKZ3pGWG9lS3cxUm4zUkJfdGE3aGNjWTYxNzZQam1NVF9FWnk3T2FORkNlVW5ZNXNhbEZENlgySklsTjZXOG1oVWJPMzE2LVNheTZGMGJXdXJiejI4YmJtcG9TMEZtOGpCV3h3QnJsSE9FRFctZVRkelBxcS1RcjRIeU5ZN1lNSW1FRFh5Y0gzeF9xb2FRU21QYWpIbmJlbURWemFHUdIBxwFBVV95cUxQYWx4aHdBT09EUzZiWmduOVJpTGxHemdjb0NqYnFwSW1ROGdOYzJFSDgxZURYX3V1Nnpnb1gyX0tQRjJtQ01nbjBxaEhuazZkaTc0V1ZIX25pR1NlRGcyVHhQVXNzVUpHSEdZWGVpa21udVlfMUp4QkFTSjFxZUZNRFoyVmJaLTBMRWllZVhnR2ltUmhNYUhleEF5TEFieW5Qb1hKcWRQUnF2S21OOGVoc29KcFU2UGIzamhreGhHYlBRVlZqdTA0?oc=5",
+     "source": "ウクルインフォルム通信",
+     "at": "2026-12-16T16:48+09:00"
+    },
+    {
+     "title": "キーウ、ロシア軍のミサイル攻撃により７名死亡、２０名負傷",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPazRpdzNwYUJ5Z0sySXlKaGRKZEU3NmVJcm1pRDMtWGpzWXlvR08yRkJNOExNTXdGaEFTQ2NVSXVvQlc5MVF4MlhaQ29YWWVuRElZS0xVamdqLXZKS29UT3Q2QjViZ2tyMUVVQm1ZS3ZTWHVQbWFvSm1Wb21McFloQmhEaWlVNGIyd2U0M2JzeDhPRGl3QWJjYzBFSVZlOWhvQXJnQnFEdHFDZl9TN0hn0gG0AUFVX3lxTFBvSTFxYmJMT0swWVVUM1VmQXh3RlRPMmkyczZMOVNvajJfT2hmVzNVVS1KWWJZU1lXUDNUSGt3WW5NaENEWUJSb0F3MWJTZkRyV2VqZkRCdmF3U0dDWi1ZbFRQZWQtNXcxTURfWHRKRUdKN1JCODdWVHV4a2JxOXdMUmZDeHBWNDRSaTlyM2pBRlhqRVVBSExkODRzNjVlbko1YU1qNDVHM2JJamR5dm9kSUhaRA?oc=5",
+     "source": "ウクルインフォルム通信",
+     "at": "2026-12-16T16:38+09:00"
+    },
+    {
      "title": "ロシア、G20首脳会議で「復権」アピール 米高官と親密写真を公開",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IemhESU9SYU5kb1VCRFQxbkYxVUdtdEVVOTNPRHhCVEMwdmJPU182dGI2d3dEaU9FazFUaDFZR2tSbTU4MVh3dmFKbGkwSnVjQnRtV25qb2c3ZGxIMnFPOHdqbFVuNEU?oc=5",
      "source": "朝日新聞",
      "at": "2026-12-16T16:30+09:00"
-    },
-    {
-     "title": "ロシアと米国は戦略ミサイルに関する特別な通知チャンネルを維持することで合意",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX2NmUlZYUXh0ZGJTUkc3NXRsTnVNZTJhN21Sbk9QNllIS3dRY0h0bFByaS1KYXJEYXhkMEV5azZtSEJmbWN1LV9iSk1VTEtEd1otLS1PZ3N4RlRRWFUzS0NCcEY2aFpqalFySURCbmxQM2hRcDVPUkJEZTM1YU1ZRS1vcmJlSnpRekg3bzV1bVgtRGhJQ3pXSlgwVkxjM3RDdnNvSktvekljbHNzcjByNHdlWkxERDd4?oc=5",
-     "source": "Laodong.vn",
-     "at": "2026-12-16T15:00+09:00"
-    },
-    {
-     "title": "OpenAI・Anthropic・Metaが「SNS経由で民間企業の求人に偽装してロシア軍が外国人を勧誘していた」と報告、偽装求人もあれば契約軍人を求めていることを隠さないケースも",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY2I3WmZZM3ZNd1dYSUxuTlhjWkFHQjRoUkx4ZDVYbk9IZFJLbXgwaFpfSlBUVmVKb04xcllQbEU4aUZnVGswNU9BTXA5V0hKbVZJRXNmRkRsMU80QlNqVldpdXZ2WFAyYkZVN3ozMzI0Uk1xN2lLS1BZOEZkb1FXSzZrV244TFBxZnowcw?oc=5",
-     "source": "GIGAZINE",
-     "at": "2026-12-16T14:37+09:00"
     }
    ]
   },
@@ -321,6 +321,12 @@
    "at": "2026-12-16T15:00+09:00"
   },
   {
+   "title": "東京・大阪・名古屋で「非常に大きい揺れ」が発生する…「南海トラフ巨大地震」で引き起こされる「長周期地震動」の恐ろしさ",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kblp1QnpOelVZT21kRlBacVNGVVlPcU9EOEVpZ3dNWGVwVzVsTzNESnhRd21abG5nTmF4YnkwaU9rd0FZWENPSkYzaGIwUVllNGE3dVJn?oc=5",
+   "source": "現代ビジネス",
+   "at": "2026-12-16T14:37+09:00"
+  },
+  {
    "title": "西条高など４校が合同避難訓練 南海トラフ地震に備え児童・生徒1000人が参加",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00VlBBdGJleVBZZUVoSmNpUlJob0VlbzZ4RWo3d2xTU01kNUk1MS05R0JlQW9kQmVBVGY4MXQzT0ZkVlRLSmtaTFQtV254WWwzZUQ4S1dydzNTV216b2ZaQw?oc=5",
    "source": "愛媛新聞",
@@ -331,16 +337,29 @@
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aUkZzZjF1MGlmMmpQUkhRSUV0QVlvaHF4Z0ZOZzRFb3JWVklmM3FJU0sxUVQ4SUtPSlFyLUdHcGFpLWdwTHpqeU9FYw?oc=5",
    "source": "TVer",
    "at": "2026-12-16T13:31+09:00"
-  },
-  {
-   "title": "南海トラフ地震臨時情報「調査終了」 巨大地震が発生する可能性の高まり認められず 気象庁 | TBS NEWS DIG",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12TUttSjBRRy0zdFdzZmszdGptYnVKX0JoQUZlak1kMDVHNlh4ZXhWYXhKdmNpQi1nWVRtclBUanNJaG1DVDBXcFpkNlFNdFhaaU9RM3k1NHkyVklH?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-16T11:40+09:00"
   }
  ],
  "outage": [],
- "japan": [],
+ "japan": [
+  {
+   "title": "北朝鮮、短距離弾道ミサイル数発発射 韓国軍（テレビ朝日系（ANN））",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxSW9waWZWcVhBQXhPc3ppUTZmWEVwNmQxa18xZlRHOGtZbFRPWTlpeUlzVWNGazhtWXVsUzlNZWZlOGlHR3duMG9CRFFpR3lZNUhJLWJOc3Q1RWMxLXBLcXR2RHBxRWZFYmxuV3FRaUlxME9TZ0JPSDZGNEVaQUU?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-16T18:22+09:00"
+  },
+  {
+   "title": "北朝鮮、黄海に向け近距離弾道ミサイルなど数発発射 韓国軍",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oc1RNRFRiYjNKN0hac1dRUGc1TGdsbUFDeWlKT3dSSXpQLXgzazhhanVYT1Vab2VXYzg1TDM5dmVBWVJ1LTVHR0lTdWlZZHRPcmJxYWQwOExiSlVQdUU4OUhvckYyZzVWbUE1dEdn?oc=5",
+   "source": "Excite エキサイト",
+   "at": "2026-12-16T18:15+09:00"
+  },
+  {
+   "title": "北朝鮮が発射したのは短距離弾道ミサイル",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMlZycEp1NTVwdGVJMkdJdXV1Qmh2WVNRTzMzcml2NGp5TjZsYUwtUG9nTzhwUE9nUUFDY1JhYnFwcVFVbjJGWEtjc2FUM2FvWVJxdF9OQUh1ZzlWMlIzMllldXZYcnNFejFlZkFXRFlXSm5qa29XNk5jSGd4YXZubUFlWVQxZXA4UGfSAY8BQVVfeXFMTkczYXNhQ1dpTVRlUWswalNYOXY1ZUdqOUs5dVl6bUJYQ1B1My1CenZqaC1rOExRRm5vVEVTaXo5Z0lUSllfWEl5OUljNDFwTU1TazdjZ25YbmZDd2xTNFJCS3NSYjF5M0JQM1BqV1MwVjA2c01rZG1QNFZCZVJMN2ZGMzNoUTA0VUhXRjY5cEk?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-16T18:09+09:00"
+  }
+ ],
  "cyber": [
   {
    "title": "システム障害で、電話・FAXに「アナログ回帰」。帝国データバンク、企業の対応実態を調査",
@@ -349,10 +368,28 @@
    "at": "2026-12-16T16:33+09:00"
   },
   {
-   "title": "カナダ政府、家庭向けデジタル障害対策指針 現金や紙の書類備え呼びかけ",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcXZnTTNXa1ItUkVLdGg3MHdjLTJtRzB6WWhGT3BNSGNhUDN0ZVFnT2RxdkpzdGxzcTFsSDQ3dEJEaXVEejFSd21XeGtuQ0dyX21tbGNIVUxSZHZQQVN2bjZYWmdZd0tEVTJrbmhxVTJPVW1rX09TRzRkeWpKSHl0eUhMT19RekgyWk5VMzVkSHdXU1JBNFh5WjlYaWRUUE4xbjRaSkRfa1J3SlFMYUY4WnJHelhvU3Vvd25LZVhLWHM1Nk9oODc1V1JxZENSSGVkNFlhUDRwV2tLQzlsaWFiRzIzT1FhVDFwRFE?oc=5",
-   "source": "디지털투데이",
-   "at": "2026-12-16T14:53+09:00"
+   "title": "GMO、不正アクセスのサーバー貸し再開を延期 作業が想定より長期化",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JQndWVTNGOFh5MjdvYnVqTWxQSjFvdElWM203Y1VtZzNZYkw0alRNaFFOUkhTempxNVUwTFJPN0huLU9LWDVvQzR5NWxkZ2VuTk9hdmV2SWVhT0pnZXdsTEQ4ZF9YVFFKcGtNZg?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-16T18:29+09:00"
+  },
+  {
+   "title": "「高校教員マイページ」関連サーバーへの不正アクセスについて（お詫び）",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4waENUaUlnSlVlU0tjQnR4R2tkRlNZVEU3VWRGM1EtRjdNS2dZNngyYmdaSmQ3WWt2QV9BTzJxb29KTHFmbHRpemg2LUgyM2xwQml2NnBLU0NfbVE?oc=5",
+   "source": "東洋大学",
+   "at": "2026-12-16T18:28+09:00"
+  },
+  {
+   "title": "ＭＫグループ「空港定額タクシー」「貸切サービス」受注システムに不正アクセス 新規予約などのサービス停止",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90c3Zob0RyOUdVSFdNb1VXVFI4Y19aZ1luRXlWcEdhd2NtNVBPblF1X3VWQlNNbGdGUEJUaGFyOTFiNm9LSTEzSXIxcGdFOVFCa0JyYlJpOGRSdm1MQUFZN3UxUzh3YTFLTkcwenlSRlAzQ1E1eGxqaTRrakZqUUk?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-16T18:27+09:00"
+  },
+  {
+   "title": "県教委企画の海外研修、高校生のパスポート番号など漏えいか 委託先に不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nU3RqSE5GVVRkTDl0cnp4V0Q0SkhjR2xjTWhjZmZCSk9aT0MxcWhsV1F2SHNhX2V0TWxxcXc2WWlGalZZZXpWZk1jZw?oc=5",
+   "source": "47NEWS",
+   "at": "2026-12-16T18:20+09:00"
   },
   {
    "title": "「タイムズカー」 西川社長がはじめて謝罪 不正アクセスから約3か月 来月辞任へ",
@@ -377,6 +414,12 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc1RHdnFwWDBqVEpZc2dQajhGS2RxQ2JBTWR3U2RvQVlUZTl1QTc4cFg3Q1lfcVAya2NQZ29fV0d5cVNWVU1XQjBOaGVVVmRyMGRiWlBDZUNhZ2VUUmhOOFFrMUFlNXQyTlFYV19wNTlNLS1zYmJTOGNQWXd6WnlXbjBOM0pzU1hpMG1VUTg0MjR0WlpaYjhCaXlnbl83alNtVVkxU0JsMjlBdjQ?oc=5",
    "source": "合同会社ロケットボーイズ",
    "at": "2026-12-16T17:51+09:00"
+  },
+  {
+   "title": "「AI時代のサイバー攻撃と情報漏えいへの対策に係る政府への提言」について",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5QWnhCVGM1V3hfeEx5WERpRnpjWTVuQUt3Um1hZmFzTmlQT3Q3YWV3M1pyT21LeHBTR09wOUluMU56T0Y2RXRJ?oc=5",
+   "source": "参政党",
+   "at": "2026-12-16T17:25+09:00"
   },
   {
    "title": "豪ウールワース、ネット通販再開は年明けに 大規模サイバー攻撃で",
@@ -407,35 +450,32 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42ckhtR2dJTnQ0ci1OdEFHWHQyWkVGSGIteE40M2VWS2dzWk1ZS1FGSHcyV09USUtaNGFfd0tWQkYzSDZKNzhIQkY0MV9rU0JMOUNyUE0tOWVESTAyZzloWEtobi1oMWdSZHY3Vw?oc=5",
    "source": "日本経済新聞",
    "at": "2026-12-16T16:59+09:00"
-  },
-  {
-   "title": "名鉄観光サービスに不正アクセス、パスポート番号など漏えいの可能性",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqSVNNaDlJRTItRjA1X1lNVmREdVllbVNZazBDaUFVUmRmUUUtNU5lQ3FWNUlBaThqa1llTTNXN2ozb0lmX2JnWUdDQmJvNFBra2pKMA?oc=5",
-   "source": "ASCII.jp",
-   "at": "2026-12-16T16:50+09:00"
-  },
-  {
-   "title": "ウールワースのオンラインサービス、サイバー攻撃を受け2027年まで停止へ",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1taFZuenlFR3BramQwdGJLTU10OVBpUFFyQWo5UnZQTVhYT2RNeGpaRVJ0S2xweDViU2oyNDlfenhHdXc4X05hU3BpQ0JzQ1VjSzVwMzNEVjZOdFU3NE13ZTBUcVdpMnZrQ0xiNXZmcG54WkdzWkRN?oc=5",
-   "source": "Investing.com - FX",
-   "at": "2026-12-16T16:43+09:00"
-  },
-  {
-   "title": "配信委託先に不正アクセス…東海テレビが愛知県から受託したイベント巡り最大2602件のメールアドレス漏洩の可能性",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JdWhSMlBneWw4blB0SHZkQU16UTZwSmY1T0xfdjhXOXdDMjJmWjVFWDRZTjY0ckxRdHlCZ18tMWZSenFtYk9mb0JPdDdHanJ3Skdmb2lQTGZjSjJ4UnIyMVVPY0RNcERxYW9uSkxjbTZNUnBUQ1RUakdESGxqUTg?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-16T16:35+09:00"
-  },
-  {
-   "title": "東海オンエア・てつやプロデュースのホテル、不正アクセスで個人情報流出の可能性（テレビ朝日系（ANN））",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JQkFZYk5LWGpPaGF1ZGFPRzhqOENMZHFTMEJTeWYtck5scXdlQmFPTngtdmlUaVVxQmlMUUp1LUs0N3ZkUnQ0UVVQdXE2TzJRNGhqTmVzNVNubURpampnNkt4bFZ0NzhMVlhzcDczS3U3T0RUNGtVUHoxOVFFU0k?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-16T16:30+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "韓国軍「北朝鮮が黄海に飛しょう体を発射」",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VTkg3RUNmVU1iUTY2TGowbHZiTndjcWpZYm5HSFZoaFZNdTZxdEpscUMwV193SHNpT282MjRoNmw1RVhISk9fMVZ5N1JlUlM0bV81dmhzaUFlclRSZG1J?oc=5",
+   "source": "NHKニュース",
+   "at": "2026-12-16T18:27+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "北朝鮮、短距離弾道ミサイル数発発射 韓国軍（テレビ朝日系（ANN））",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxSW9waWZWcVhBQXhPc3ppUTZmWEVwNmQxa18xZlRHOGtZbFRPWTlpeUlzVWNGazhtWXVsUzlNZWZlOGlHR3duMG9CRFFpR3lZNUhJLWJOc3Q1RWMxLXBLcXR2RHBxRWZFYmxuV3FRaUlxME9TZ0JPSDZGNEVaQUU?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-16T18:22+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "北朝鮮、黄海に向け近距離弾道ミサイルなど数発発射 韓国軍（2026年12月16日掲載）",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaDVEV3Yxc1E0UVU0ZTV5WGdWWGJHSU55UlF1ZDcwSXNsbm1FY1BtTU80NGd0b1VmYUNZeVRsWk5RbElCb3VrMEpGRkFJRl9BNENIR2sybmZlQlZmRDc4VXFCMmVrb1ZqMTh4Yk9GSU9kSU9jZkVSVzlZNWt5c0Jkbm9pVTc?oc=5",
+   "source": "日テレNEWS NNN",
+   "at": "2026-12-16T18:14+09:00",
+   "topic": "北朝鮮"
+  },
   {
    "title": "北朝鮮が黄海に向け飛翔体発射",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYZVlmNGVrNV81d280anpGQnlWOGoweFljZGtzZFRYNXFHSVZOOG1QZkZSdkUwT2ZfLTdtVl9lX1JKMksxOTh5aDlhbHM1ZTlpSkdsc01XNmdpUjExT1RWaVYwbk9Ddw?oc=5",
@@ -451,9 +491,9 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "北朝鮮が黄海に向け飛翔体発射 韓国軍が詳細分析",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3TERtS0F0b0EybUtock83NHhBbWJ5QkRSNW94VUtsWmFIY0F1ZVc2bUFVdHJGa1h0MDFXM0ZUdFJsWjBDZ1ZQdXB2QjBlMWdCdThxWXJYZk1EWmNwODVmSDBmVVcwODNxV1FR?oc=5",
-   "source": "信濃毎日新聞デジタル",
+   "title": "北朝鮮が黄海に向け飛翔体発射　韓国軍が詳細分析",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNmRHMEVmSFNRaFY4TkJSSG5PcmZRVHIwbUxzWFN2STlvM1JlYjR2ZzdsMnFNb3FTbC03YktUb3dmaWpKellFYi13WTJ6Z3NnU2V1ODBlbU5PeWsyenl2dFJYTGRjMGJFSGFuODQ2aXo5OVAzaHdXd0w0R0tlSV9ESXNaNkVyZGdmMGfSAY8BQVVfeXFMUEkwRzF6VU5MMTd5dDhhU0FYM2xyMDhwaDNIdUlCOXBKYkxWX2ZITUc0ZFdEMnp6Mm01cjhYdXM5cnNVWXlvckl6NGZoajBCYzB5ZldfWU40NTZXc2RjYjJSNlVnZDRtSzhYSzJqRGhJU2N1RDdGSk1SZmdIb3lINmVvak5VbEVmZEFiTjEtVW8?oc=5",
+   "source": "ｄメニューニュース",
    "at": "2026-12-16T18:08+09:00",
    "topic": "北朝鮮"
   },
@@ -472,18 +512,18 @@
    "topic": "ロシア"
   },
   {
+   "title": "台湾指導者を支持せずと米大統領 米中首脳会談、中国外務省が発表",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSSUFGN0l6cWdHMUhLRHVVdXZiaXNwRGphT3dURmNWdWVhMzJsUUZtVWY2LWlmd0NXeUF3bzFkeS1RTXIzSE9rSXdaNW9KOFpGd1RV?oc=5",
+   "source": "東京新聞",
+   "at": "2026-12-16T17:43+09:00",
+   "topic": "中国・台湾"
+  },
+  {
    "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月16日の動き）",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qVjZEM1I1azl3S3gzUWdVT3dXSm9Id19rSzE1X0RMN09Wa3FQMWdyYkx6TjgzUTIxNzRoSlpxXzdPV3lRSFR3Y2JWWkRxMTBoV3Z5ekdLdU1QMzk4NlVj?oc=5",
    "source": "NHKニュース",
    "at": "2026-12-16T17:43+09:00",
    "topic": "ロシア"
-  },
-  {
-   "title": "【速報】北朝鮮が黄海へ向け飛翔体を発射 韓国軍",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jcjZvRnpKNW52RzVaaEZZNUtkRlVmcWRlVDVKNFpsSTJvdms0Wlc1OUNkaFNxV256Y0RSb0ZNdWhiNkVRMVlyVU1xcVJaV0FKX1VRTXNn?oc=5",
-   "source": "KAB 熊本朝日放送",
-   "at": "2026-12-16T17:28+09:00",
-   "topic": "北朝鮮"
   },
   {
    "title": "韓国製の魚雷発射管を台湾に違法輸出か 元海軍中佐を捜査、国産潜水艦「海鯤」との関連も | 李靖棠（リ・セイタン） | ニュース",
@@ -514,24 +554,31 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "合同参謀本部「北朝鮮、朝鮮半島西の黄海上に未確認飛翔体を発射」",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wX3Z5eG1hQm56Sy1hQnBpeEx6X3pjRmlRTHluUF8xYUZmVXlpdEpaQUNpWkZYVm13N2xHVlhscDd4ekJ6aGczOUgzcjdFSlZzUmtV?oc=5",
-   "source": "매일경제",
-   "at": "2026-12-16T17:09+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "北朝鮮が黄海に飛翔体を発射と韓国軍",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6bnhtXzk3S1dPeS1vQ2pmVmFla0VCWHg0U3JlaHIzaEg4Vk9menBybF9UWTdhdlZGUFB2SkhGQVduMDFRNkIxeXN0NE1fbENJemRBbURGUGtVTmE3UlE?oc=5",
-   "source": "沖縄タイムス社",
-   "at": "2026-12-16T17:08+09:00",
-   "topic": "北朝鮮"
+   "title": "台湾指導者を不支持と米大統領 米中首脳会談、中国外務省が発表",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03NXc5SktNX3ZpVTNtUUVyc1ZQeHhiZHMxWDFINGhhQURWMHgwXzdqekd4aGdkNXpteUlVNHZXN1hQUmIwckF1UWZJOA?oc=5",
+   "source": "47NEWS",
+   "at": "2026-12-16T17:12+09:00",
+   "topic": "中国・台湾"
   },
   {
    "title": "G20、欧州首脳がロシアを批判…も、大竹「ウクライナを抜いての首脳会議というのはちょっとバランスに欠くよね」",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WN21nb1IxWVJJOHF6UktPVG1fc0VwN0liVTZnMXh5bEh6ZTNFeXMzNGFCYjBPc2YzNmI3dGlVYkRrZGtqU0Q1TER3dnAyVUIzSFplRE5GRENOYk5TeG93?oc=5",
    "source": "radiko news",
    "at": "2026-12-16T16:56+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "ロシア軍、ウクライナ中部クロピウニツィキーの住宅を攻撃　２名死亡",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcS1tOU9yZUsxU2gyM2l6RGZuWmx4Sy1WOG9GanNKZ3pGWG9lS3cxUm4zUkJfdGE3aGNjWTYxNzZQam1NVF9FWnk3T2FORkNlVW5ZNXNhbEZENlgySklsTjZXOG1oVWJPMzE2LVNheTZGMGJXdXJiejI4YmJtcG9TMEZtOGpCV3h3QnJsSE9FRFctZVRkelBxcS1RcjRIeU5ZN1lNSW1FRFh5Y0gzeF9xb2FRU21QYWpIbmJlbURWemFHUdIBxwFBVV95cUxQYWx4aHdBT09EUzZiWmduOVJpTGxHemdjb0NqYnFwSW1ROGdOYzJFSDgxZURYX3V1Nnpnb1gyX0tQRjJtQ01nbjBxaEhuazZkaTc0V1ZIX25pR1NlRGcyVHhQVXNzVUpHSEdZWGVpa21udVlfMUp4QkFTSjFxZUZNRFoyVmJaLTBMRWllZVhnR2ltUmhNYUhleEF5TEFieW5Qb1hKcWRQUnF2S21OOGVoc29KcFU2UGIzamhreGhHYlBRVlZqdTA0?oc=5",
+   "source": "ウクルインフォルム通信",
+   "at": "2026-12-16T16:48+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "キーウ、ロシア軍のミサイル攻撃により７名死亡、２０名負傷",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPazRpdzNwYUJ5Z0sySXlKaGRKZEU3NmVJcm1pRDMtWGpzWXlvR08yRkJNOExNTXdGaEFTQ2NVSXVvQlc5MVF4MlhaQ29YWWVuRElZS0xVamdqLXZKS29UT3Q2QjViZ2tyMUVVQm1ZS3ZTWHVQbWFvSm1Wb21McFloQmhEaWlVNGIyd2U0M2JzeDhPRGl3QWJjYzBFSVZlOWhvQXJnQnFEdHFDZl9TN0hn0gG0AUFVX3lxTFBvSTFxYmJMT0swWVVUM1VmQXh3RlRPMmkyczZMOVNvajJfT2hmVzNVVS1KWWJZU1lXUDNUSGt3WW5NaENEWUJSb0F3MWJTZkRyV2VqZkRCdmF3U0dDWi1ZbFRQZWQtNXcxTURfWHRKRUdKN1JCODdWVHV4a2JxOXdMUmZDeHBWNDRSaTlyM2pBRlhqRVVBSExkODRzNjVlbko1YU1qNDVHM2JJamR5dm9kSUhaRA?oc=5",
+   "source": "ウクルインフォルム通信",
+   "at": "2026-12-16T16:38+09:00",
    "topic": "ロシア"
   },
   {
@@ -542,36 +589,8 @@
    "topic": "ロシア"
   },
   {
-   "title": "台湾指導者を不支持と米大統領　米中首脳会談、中国外務省が発表",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmF3ZThOSEs0SDJLb3gzckVNZU9sd2VSSFp6akp2aGNpWUtrWVZJRUVsNmtraFcxNVozV2tKTVUxb1JnSE9UR2NVV08wcS1SMWVJWThOUFU4NXpFSlFzNGJXQjJzM2tlRTFIV09Pc1ZSaHlTUXlaRkRGMXJ0SE5MZExTYWN6WnEtX2fSAY8BQVVfeXFMTXo1M1ltUEtSTVhOS19uWC1uWGJYTDlUNzY5d1NZalMxNkJaM1pYRWRBUUpDQlZwNEw2ZEk5WWZVYlJKbFROM1hxTmpyTVhDLTVZWW8zdHloNHI2TlVPLWhuRW5ubkdGX2c0Z1hrMGNXYzNGWDJnc3lPSGV0dERZV3lyYTQyY3VHTFlTWmtwY00?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-16T15:01+09:00",
-   "topic": "中国・台湾"
-  },
-  {
-   "title": "ロシアと米国は戦略ミサイルに関する特別な通知チャンネルを維持することで合意",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX2NmUlZYUXh0ZGJTUkc3NXRsTnVNZTJhN21Sbk9QNllIS3dRY0h0bFByaS1KYXJEYXhkMEV5azZtSEJmbWN1LV9iSk1VTEtEd1otLS1PZ3N4RlRRWFUzS0NCcEY2aFpqalFySURCbmxQM2hRcDVPUkJEZTM1YU1ZRS1vcmJlSnpRekg3bzV1bVgtRGhJQ3pXSlgwVkxjM3RDdnNvSktvekljbHNzcjByNHdlWkxERDd4?oc=5",
-   "source": "Laodong.vn",
-   "at": "2026-12-16T15:00+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "OpenAI・Anthropic・Metaが「SNS経由で民間企業の求人に偽装してロシア軍が外国人を勧誘していた」と報告、偽装求人もあれば契約軍人を求めていることを隠さないケースも",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY2I3WmZZM3ZNd1dYSUxuTlhjWkFHQjRoUkx4ZDVYbk9IZFJLbXgwaFpfSlBUVmVKb04xcllQbEU4aUZnVGswNU9BTXA5V0hKbVZJRXNmRkRsMU80QlNqVldpdXZ2WFAyYkZVN3ozMzI0Uk1xN2lLS1BZOEZkb1FXSzZrV244TFBxZnowcw?oc=5",
-   "source": "GIGAZINE",
-   "at": "2026-12-16T14:37+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "イラン、米海上封鎖の打破へ「措置に着手」―軍に命令とレザイ書記",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LUmRxV29LMDRSeWViZ3N3OUFoNHgwNzlBRTc5YXdEZks1dE9mZmVuOGxKdW5KNlo2Qm1yWFJxTFAzNkl5SWZEdXdZS2pkRzEtTWlaZVZEalFXOGdZbE0zSVpYc9IBaEFVX3lxTE5Ub2FpeXVyZ2JrSkZLaUhUZlQzVm5uSEJXdDZGTnpCckFSaXN5cDV1WVpCcC16NVgxZEFSV09CS3hlTjNiMXFGRmpSai1zbVNnZ0JXMkVhcVpzOEtEZVc1QTVTZzVPb2dv?oc=5",
-   "source": "財経新聞",
-   "at": "2026-12-16T14:27+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "[写真]イラン、米海上封鎖の打破へ「措置に着手」―軍に命令とレザイ書記",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSLTBhbFh0ekg1UFdHX3VhSGFpYTZZMWZCS0QyYjJoeFhFcjJzTjk5TU84NFlubTNqeFZNNnp4aXBVNmZhekszVThodUtYM3pLQ2Vtaw?oc=5",
    "source": "財経新聞",
    "at": "2026-12-16T14:27+09:00",
    "topic": "イラン・アメリカ"
@@ -585,17 +604,17 @@
    ]
   },
   "japan": {
-   "level": "green",
+   "level": "yellow",
    "reasons": [
-    "大きな地震やミサイルの報道なし"
+    "弾道ミサイルの報道（北朝鮮、短距離弾道ミサイル数発発射 韓国軍（テレビ朝日系（A）"
    ]
   },
   "world": {
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「封鎖」4件",
-    "北朝鮮：「ミサイル」1件",
-    "ロシア：「ミサイル」「侵攻」3件",
+    "北朝鮮：「ミサイル」3件",
+    "ロシア：「攻撃」「ミサイル」4件",
     "欧州・NATO：「封鎖」1件"
    ],
    "items": [
@@ -606,10 +625,10 @@
      "at": "2026-12-16T14:27+09:00"
     },
     {
-     "title": "北朝鮮が発射したのは短距離弾道ミサイル",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00WU54VkdWRXZoZkRVWEt6YUVVY1pCdmxNNWFaeHhya010VXU2emQxNXBvWTF3SF80UUFkYVU1TDlnQTYtTVFmck1oblhYQUZjek1TZUVhY0lGdndVVlE?oc=5",
-     "source": "沖縄タイムス社",
-     "at": "2026-12-16T18:09+09:00"
+     "title": "北朝鮮、短距離弾道ミサイル数発発射 韓国軍（テレビ朝日系（ANN））",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxSW9waWZWcVhBQXhPc3ppUTZmWEVwNmQxa18xZlRHOGtZbFRPWTlpeUlzVWNGazhtWXVsUzlNZWZlOGlHR3duMG9CRFFpR3lZNUhJLWJOc3Q1RWMxLXBLcXR2RHBxRWZFYmxuV3FRaUlxME9TZ0JPSDZGNEVaQUU?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-16T18:22+09:00"
     },
     {
      "title": "G20にオンラインで参加してウクライナ侵攻を正当化するプーチン…その裏で「ロシアの影響力低下」が浮き彫りに",
