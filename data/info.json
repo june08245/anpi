@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:15+09:00",
+ "updated": "2026-12-16T16:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-16T16:23:00+09:00",
+   "place": "長野県北部",
+   "mag": "2.2",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-16T13:34:00+09:00",
    "place": "熊本県熊本地方",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-15T11:15:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "mag": "2.9",
-   "maxi": "2",
-   "maxiRank": 2,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -149,10 +149,10 @@
      "at": "2026-12-16T14:34+09:00"
     },
     {
-     "title": "米大統領 台湾巡り習氏に理解示す",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96YkVKQklFZERDU3NxWXdHV0lCV29zbW45YzZoeENrazlpMFZoVDZpOVpzR0hCaU1sN3Bnamxudk1jc3JVU3VEblVKU1dzNDY3?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-16T14:12+09:00"
+     "title": "中国軍 国防利用のチップにエヌビディア製半導体 調達か　",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcF9NMDc1RExGZDJJT0RUQUFockZUSjFsbzduU2hadkRqclg5R08xZXNyMFp1TnJueG92ZVNFYkxwVkVDQkt2UG1ERWdZdnlSSGhUNUdpbnJoMnJpYnpQTkFUMWJ3cml5dFg0ampraTR6Q3RpUFZUX1ZqVkdrNHBsdkk4dU1Va2dCRmpB0gGLAUFVX3lxTE5wX00wNzVETEZkMklPRFRBQWhyRlRKMWxvN25TaFp2RGpyWDlHTzFlc3IwWnVOcm54b3ZlU0ViTHBWRUNCS3ZQbURFZ1l2eVJIaFQ1R2lucmgycmlielBOQVQxYndyaXl0WDRqamtpNHpDdGlQVlRfVmpWR2s0cGx2STh1TVVrZ0JGakE?oc=5",
+     "source": "ｄメニューニュース",
+     "at": "2026-12-16T14:05+09:00"
     },
     {
      "title": "「中国に軍拡競争で勝とうと思うな」高市首相の防衛費増で安保関連費90兆円へ…専門家が危惧する“対中軍拡と財政破綻リスク”（女性自身）",
@@ -252,9 +252,9 @@
     },
     {
      "title": "ロシア軍攻撃で８人死亡",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRQlFpcGNIYjRRWWpMaVFkT2dEWEVMZEE3RmRqZXVEYUFqZ2VwZkFKLXhPR0MzcDBxV1NwVjhmNHhkcVhZQTUtUkZicW1UcEwwZUhv?oc=5",
-     "source": "中野経済新聞",
-     "at": "2026-12-16T13:53+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByU1RNWXNQS2t0TloxM1hheS1kQzE3QnhKSHpWbW9UR21pa3BhQm0tY0hqNVBwc1RFUTFubEJ2aG5JZGlPV19iUFFDNlc3SkVhZTA4Qw?oc=5",
+     "source": "浅草経済新聞",
+     "at": "2026-12-16T13:46+09:00"
     }
    ]
   },
@@ -303,6 +303,12 @@
  ],
  "nankai": [
   {
+   "title": "写真・図版（1枚目）| 南海トラフ「地震発生後すぐ避難して」と専門家 30m級の津波が7分後に到達も 誰とどこに逃げるか決めていますか？〈2026年特選スペシャル〉",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TN21FTWljQkxiNjJhY0locnRSNjdyMEtGMGNjc3NsRTNXX1Zsd01saVNSeTcyNW5LRWlkNVg5UWRBWHNNZGZxdmJ3MV9GTWc4TWhFNFVB?oc=5",
+   "source": "AERA DIGITAL",
+   "at": "2026-12-16T15:51+09:00"
+  },
+  {
    "title": "南海トラフ「地震発生後すぐ避難して」と専門家 30m級の津波が7分後に到達も 誰とどこに逃げるか決めていますか？〈2026年特選スペシャル〉",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxMWxndnBZTk1IZ0lLQUNLdFFCSjdvd0NLSG9GWTN1US1DQVYyVVd6blprT0pUY0VRQnRsNnpMalRtZHhJVlhlUXNEMUpRTTN4UDZDaDRHTzdFQQ?oc=5",
    "source": "AERA DIGITAL",
@@ -331,23 +337,10 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12TUttSjBRRy0zdFdzZmszdGptYnVKX0JoQUZlak1kMDVHNlh4ZXhWYXhKdmNpQi1nWVRtclBUanNJaG1DVDBXcFpkNlFNdFhaaU9RM3k1NHkyVklH?oc=5",
    "source": "TBS NEWS DIG",
    "at": "2026-12-16T11:40+09:00"
-  },
-  {
-   "title": "アマ無線+スターリンク、津波避難タワーに中継局 災害時の命綱に [高知県] [南海トラフ地震]",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsOEdYc1paRWtNTVQ3TW5rR0dFX2RoQjQ3anpJX3NrY0xPclFXRWtBT0xhTHZtajNZMjRGLWV6aEhoMlNvQ0RyT0lQdW5zbFlUOWJwaWcyUDMxdXBtSUdRNFB6VHBVVnM?oc=5",
-   "source": "朝日新聞",
-   "at": "2026-12-16T11:00+09:00"
   }
  ],
  "outage": [],
- "japan": [
-  {
-   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83bHYyRW9odDZtc3NIZ2FKWlY2Q2oyMHpNWU9BRTk3R1UzVUM1V0hSR1NnUDc0RTZlSV9qZTVpaVMxZktFeWFXTGlVSGpCelJwMENJNkZSS2xoLXVUbmNYT3JtanozNm1ZVlVWYjd3OTN5QQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-16T11:18+09:00"
-  }
- ],
+ "japan": [],
  "cyber": [
   {
    "title": "カナダ政府、家庭向けデジタル障害対策指針 現金や紙の書類備え呼びかけ",
@@ -362,22 +355,40 @@
    "at": "2026-12-16T13:30+09:00"
   },
   {
-   "title": "システム障害時の連絡手段、「電話」が最多 「FAX」が続く 帝国データバンク調査",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUEJGRzN1SmRwUEI2YXFqY2VlbkhKWDBjVVloSUE3THo1LXU2TEJ3YTZ4VFZjMTdUMTQtQXFDaEhYRHE0OTBoMWFqUW82cVBzWVZhQ1k1WWtwSUxrZnBPWmlGMlBiUi1NcF93T3pocVF1aDF3Nl9kT1RhTlJPb0NTcw?oc=5",
-   "source": "UQライフ",
-   "at": "2026-12-16T12:11+09:00"
+   "title": "JERAの発電所員向けタスク管理アプリに不正アクセス、社員・取引先の個人情報395件が流出 発電所の運転や電力供給に影響なし|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV0JzbDYyUGhDSmxsY08yNVBJRWxDcHl5M0VQQnV1SGI4YWQtZWdKd2wtUElTWXoydi1udFBzZ1I2ZDZkdUpOTzlfNTZ2X2hZNUNYWWpreXhzSzdHX3FGNnlLd3ZBd29waHE4TXBBN3pBMUVMaXVhYTRnalVGc01oenE5QmpLQ05Uc2tDME5jWWdOdTlMQjduYWtNQXFwdw?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-16T16:25+09:00"
   },
   {
-   "title": "GMOインターネットへのサイバー攻撃、お名前.comレンタルサーバー・ConoHa WINGの復旧延期 Web表示停止から3日超、再開日時は未定|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMlFKQmVVVDJMLTM0cFJVaGdWRDQzUzZPdzdtRWlqaERiR24ySzdrdUdoVmhiMWJXQWN1Q2NqOTJtTU1XN1kzUmJyRGRZODVhS2ZnNmFHMVl5NUxVSG5HMDlyNDBfUHViWmY4Zkk4RzE1N212YURGMGNjWXFHVjRGMUNrM2NQMWRueUxjNEJnRnNzTDlyTW5QcjczZExZSGM4LWtQNGg5WQ?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-16T16:07+09:00"
+   "title": "【重要】（お詫び・お知らせ）業務委託先システムへの不正アクセスによる個人情報漏洩の可能性に関するお詫びとお知らせ（第二報）2026年12月16日更新",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4ODFqenl0aUhwZHJERHB2TGJwaFhQdXlJTExCT1BuaFhLR3g5Zl9qd1pnMm91Slc4b3htWGkwd2VGWDdOZUZSS29XNlIxUnp6WTMw?oc=5",
+   "source": "岩手県 花巻温泉郷",
+   "at": "2026-12-16T16:22+09:00"
   },
   {
-   "title": "DeSCヘルスケアの「kencom」にサイバー攻撃、8万594件の会員IDとギフトコードが不正取得される 86団体に影響、健診結果なども調査|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTV9uWG5nRTc5d1pCcEx0cUt2TDZfTnNWQmNHTm44LVNZNGlNVkFCaWFXdmVPVHVOcWl3d3ZEYTl5elZmQ2FfengzeXdQbUlYQ1ZUN0pGejBTd0prQVBMV0R0WVFCVm5LbGV2OVgxeEJ1Wi1pR29SWUpPVzVadWs5WXZBb0lQTHgwMEFVcGZnNjBKLUNpY1BVb0JNbzE0MFE?oc=5",
+   "title": "MKタクシーの受注システムに不正アクセス、空港定額・貸切のWeb予約やキャンセルに影響 顧客情報が漏洩した恐れ",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2trZ21lQ2tXSkV5d29CLUg4QnNqaDdtU2gwbGJGdUN4ZlBndUV2MmdUanBkdU9VM0JQcndkelIwTHBDck9MemtDWk0tZjNMT2dyUEVnbk1uOHdHS2JUVWgxYkhvMC1sNVBlZUxOZVI1SG94aG5SZU5PaV9ZMFpqZjlDbkxBQzVxay1MUEpWdnBsbzM4M0FoZE4yTkRUdU9r?oc=5",
    "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-16T16:00+09:00"
+   "at": "2026-12-16T16:21+09:00"
+  },
+  {
+   "title": "六花亭の不正アクセスで約5000件の情報流出確定と発表 カード再発行や不審メール、郵便物への注意呼びかけ",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wMFU5b2ZGYnlyUXo1YUlUQVhnMmxiSDNLU0pfYXF3SERKRDlVRzAzb0NZYXBLWXU2YTFkVjhXUzdZTmZFX3hzU2tVMW5LbGZIQTRxbFNRcU9Ydw?oc=5",
+   "source": "HTB 北海道テレビ",
+   "at": "2026-12-16T16:16+09:00"
+  },
+  {
+   "title": "コープこうべに不正アクセス、公式アプリの新規登録や口コミ機能などを一時停止 電子マネー・ポイントの不正利用は未確認",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFp1NS0xY2NhU2dlM1pGLTAwX0ZMLVprTGFaay1FNDhCWXBqM0VTc3JDZzBPbEs2X3ZXZGlTUzFNbEJkazZ1UC1qdzUtek5ScEYtd2lIeHJYOHZNcXhLbXNTS1J5aFdnMDdFQ3J0ZUhZQnFWaktmOHRjelA0Tkw3UXlrU3hYSld4ZGJ2SU8tSmtJam8?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-16T16:14+09:00"
+  },
+  {
+   "title": "神戸ウェストメンバーズアプリの会員情報10件漏えいか 5商業施設で利用、不正アクセス確認（神戸新聞NEXT）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SOV9CVDUxT1hMNk9tTzl6X1VhVGFSRHFPMFdpVU5XSEpwc2w3bmpnMjdMbUpMQm1SOHh0d1ZnT3ZEVmRSR2wyNEtXSjNaYk8zSjJaVVZsX3VOYWlFaEUxbVVtQzJGMG5sbUMyZUExVWt5eG56RTgxT1BhSEloMjg?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-16T16:05+09:00"
   },
   {
    "title": "企業でAI活用とサイバー攻撃に備える「クラウド化」を進める動き",
@@ -386,10 +397,10 @@
    "at": "2026-12-16T16:00+09:00"
   },
   {
-   "title": "パスポート番号などの個人情報 最大約400万件流出のおそれ 名鉄観光サービスのウェブシステムに不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fQWRVdzVCZzlWMnAtcjJIUW9ycXFESDAwVTdVdkRUdUx0RTdUOWdyUDdVU2FKNU9WUTdCSi1zZjl2T1BldS1BNEp4d2xFT0JHTkJKWDUtN19HUQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-16T15:57+09:00"
+   "title": "パスポート番号などの個人情報 最大約400万件流出のおそれ 名鉄観光サービスのウェブシステムに不正アクセス（CBCテレビ）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MdHlqcU1IeEFOUS1LODY1TFVlTXRuMUpCMTd6Y3lGLWhodnhpUlhRQzQwM1MxNW5tUTN1MGpYUGVNQ2Y2ak9ESlVCVjcxSDhKYi1FYUhXMHZlRHRmZml1QzR4blRPbVBBUDVOMWpDWUpINWw1eVB1QzhxSEdLbjA?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-16T15:58+09:00"
   },
   {
    "title": "スマイルゲートで個人情報6953件流出、不正アクセスで",
@@ -398,28 +409,10 @@
    "at": "2026-12-16T15:55+09:00"
   },
   {
-   "title": "イオンリテールの介護情報サイト「MySCUE（マイスキュー）」に不正アクセス、個人情報漏洩 退会者のiAEON IDや管理者のパスワード再設定用の値も|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd1BnSzB0VW8teXlwN1B0dTdjZEctVzAyVVd0YVVmWHBydWkyTVoxV3pTeU9PWGhZSXAzUU5TMExPVjFCV0R3elRPQldOdzJhSll2Q2xoRjZGU2JtU3VLSlU2aEpSRm9DTGYwRW92REVFWHB5bDZva29oYXFhNVFSd0p5anhmd0ZyQmZHd3luR3I5a2dL?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-16T15:49+09:00"
-  },
-  {
    "title": "不正アクセスの影響「岡山県保育士・保育所支援センター」のシステムとホームページを停止 岡山県（KSB瀬戸内海放送）",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdi10YzY1VXVUU2JGOGF6Qm9tTE1rMUJnSV9nRlAxTHF2d0RSeDZtYlZmU1pGeTMwa21pYXNNZXQtZlRKSVl2TDRCSmZXV2dYajhudUtjTGQxQ01maDNNZXRYaG4tLW1yT1ctR1EySTM4eGUxN1pDYzYxdThRUjZoYWxhbUhZVDNVTlIzbUJR?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-16T15:45+09:00"
-  },
-  {
-   "title": "サイバー攻撃50万件超、日程変更20回 アジア・パラ大会（毎日新聞）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tTnRHRjc2YlM0bjZPR0ZGM0tObHNCcjhzamRvUV9oTWZCYlF1SnZtNEs2a3I1RWhzVnBBNFU3N24zTnVfRjV0VktzNFljUTZ0WWE2SFhUYXY0QzZnZkxFVXdYa2lwNml5STBNZXgtUV9CR21xV0t3TUhvYWFyX2c?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-16T15:33+09:00"
-  },
-  {
-   "title": "不正アクセスの影響 「おかやま縁むすびネット」のシステムとホームページを停止 岡山県（KSB瀬戸内海放送）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwVEZvbUZ1QkFqMVBiVExCWWVVNUItTGtzS0pFYmJYdGJBUUlhMmV3NFRPaFZUUWx1eUtHTlBPQkdHRld3QVdIV2VvN2hvT2VfbHFoWEsxTTQ4Si12R0xxNG5VUHEtUk1EZTJCTWtNYm5JYzMtcHFqWGRJemJpdUk?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-16T15:30+09:00"
   },
   {
    "title": "名鉄観光サービスに不正アクセス パスポート番号など流出の可能性",
@@ -486,10 +479,10 @@
    "topic": "ロシア"
   },
   {
-   "title": "米大統領 台湾巡り習氏に理解示す",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96YkVKQklFZERDU3NxWXdHV0lCV29zbW45YzZoeENrazlpMFZoVDZpOVpzR0hCaU1sN3Bnamxudk1jc3JVU3VEblVKU1dzNDY3?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-16T14:12+09:00",
+   "title": "中国軍 国防利用のチップにエヌビディア製半導体 調達か　",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcF9NMDc1RExGZDJJT0RUQUFockZUSjFsbzduU2hadkRqclg5R08xZXNyMFp1TnJueG92ZVNFYkxwVkVDQkt2UG1ERWdZdnlSSGhUNUdpbnJoMnJpYnpQTkFUMWJ3cml5dFg0ampraTR6Q3RpUFZUX1ZqVkdrNHBsdkk4dU1Va2dCRmpB0gGLAUFVX3lxTE5wX00wNzVETEZkMklPRFRBQWhyRlRKMWxvN25TaFp2RGpyWDlHTzFlc3IwWnVOcm54b3ZlU0ViTHBWRUNCS3ZQbURFZ1l2eVJIaFQ1R2lucmgycmlielBOQVQxYndyaXl0WDRqamtpNHpDdGlQVlRfVmpWR2s0cGx2STh1TVVrZ0JGakE?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-16T14:05+09:00",
    "topic": "中国・台湾"
   },
   {
@@ -521,18 +514,18 @@
    "topic": "ロシア"
   },
   {
-   "title": "ロシア軍攻撃で８人死亡",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRQlFpcGNIYjRRWWpMaVFkT2dEWEVMZEE3RmRqZXVEYUFqZ2VwZkFKLXhPR0MzcDBxV1NwVjhmNHhkcVhZQTUtUkZicW1UcEwwZUhv?oc=5",
-   "source": "中野経済新聞",
-   "at": "2026-12-16T13:53+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "イラン「米軍の海上封鎖を打破へ」 軍事当局に作戦命令 緊張高まるおそれ",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlWTBwTDZBTFRGcml2cVoxazJXNVFxNXZQUm8zQ2k2cXNPRDJDOTA2NWg2eTdQN0pPeVAzcVBNbVNFeFBNMV9nX3hCM1p0R2R1S01fZk9lNA?oc=5",
    "source": "TBS NEWS DIG",
    "at": "2026-12-16T13:46+09:00",
    "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "ロシア軍攻撃で８人死亡",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByU1RNWXNQS2t0TloxM1hheS1kQzE3QnhKSHpWbW9UR21pa3BhQm0tY0hqNVBwc1RFUTFubEJ2aG5JZGlPV19iUFFDNlc3SkVhZTA4Qw?oc=5",
+   "source": "浅草経済新聞",
+   "at": "2026-12-16T13:46+09:00",
+   "topic": "ロシア"
   },
   {
    "title": "【速報】米大統領は台湾指導者の考え支持せずと中国",
@@ -592,9 +585,9 @@
    ]
   },
   "japan": {
-   "level": "yellow",
+   "level": "green",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か）"
+    "大きな地震やミサイルの報道なし"
    ]
   },
   "world": {
