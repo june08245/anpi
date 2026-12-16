@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:00+09:00",
+ "updated": "2026-12-17T01:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-17T01:01:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "mag": "2.5",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-16T18:15:00+09:00",
    "place": "千葉県東方沖",
@@ -74,16 +84,6 @@
    "mag": "2.5",
    "maxi": "1",
    "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-15T18:40:00+09:00",
-   "place": "茨城県南部",
-   "mag": "3.6",
-   "maxi": "2",
-   "maxiRank": 2,
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
@@ -197,6 +197,12 @@
      "at": "2026-12-17T00:00+09:00"
     },
     {
+     "title": "北朝鮮、西海に向けて複数の近距離ミサイルを発射：韓国政府",
+     "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNODU4M1I1THZScHJzdW1HLVV1R3VBSGVUeXg3Zkp6LThTSGl1cGhQRlJOVC1EVWs4QlVDNFFHMzdpUm1zTGZwWGtsM3NITVJQVHYyLWZQRG5HMjZLSTF2LV9UYUxRczNMdDBEMUpoaTQtMndiSERLRzBTWTlFWkIxSVhhNWFUYlpFbzUxdGdpS1FkMTdGODRxSWZPOGFUc3Q1MHE3ZF9VRnFMRmgxcmlRUzNhYndGWGJja0pJRFpLQXJzd0NPQUx0S180bUxHUEFJMGFwcndESUFMRW05MktoU0MxUFBBXzAtSGQ2cnhwbDVoZHd5SmdOdW5LemRwYzJSV1lJcUt5allWcFh6SThWaFNBS2ZhbERPNXFLbjJiZU5GQ2xxc29xUzZrVUZ2Z2ZaUUFKTS1qWjJscEZ3YlNzQVZwTERfTTRkcTlLTVVzWEVUQTQ?oc=5",
+     "source": "NK News",
+     "at": "2026-12-16T23:13+09:00"
+    },
+    {
      "title": "米中首脳会談 日本 北朝鮮について意見交わされたか",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qTVhfLUdtN1BvRVBuSFBjaVBIVTk5aTFuZWdKVHN2YnZGUFhGWGZLWi1MS2g3Y1d6anBRd250YXhPOTNjSFpyRXNSb2ZPZjVjOTBIODVscHpvdmgybHBN?oc=5",
      "source": "NHKニュース",
@@ -207,12 +213,6 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XSWRXempwWDUwTXJrQ1g2UllpNXJFSHMxS2FoaW1IcGIyZWZ3UVpfd0R4SERYREprQ3RJdWd5NXlZeUdoS3p0STZvbmNUWnZzRmJqaURuTFBueWpkSEFfTG9QMmV4M2tU?oc=5",
      "source": "毎日新聞",
      "at": "2026-12-16T20:09+09:00"
-    },
-    {
-     "title": "制裁下の北朝鮮がまさかの好景気？ 衛星画像から見えてきた経済復活の実態",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11VVJZaVVReGhOUUpxMjV5aDJpWUYzM2NnTWx2SGRuVEtJNmU5b2sxckxCSzNPLWljYjFKSjh0aDgxN01SSHpDQ0hObEdnZEpGTWpjVVYxd1IxY09PZk1NOExBMy1yOG8?oc=5",
-     "source": "ニューズウィーク日本版",
-     "at": "2026-12-16T20:07+09:00"
     }
    ]
   },
@@ -327,16 +327,16 @@
    "at": "2026-12-16T15:00+09:00"
   },
   {
-   "title": "東京・大阪・名古屋で「非常に大きい揺れ」が発生する…「南海トラフ巨大地震」で引き起こされる「長周期地震動」の恐ろしさ",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kblp1QnpOelVZT21kRlBacVNGVVlPcU9EOEVpZ3dNWGVwVzVsTzNESnhRd21abG5nTmF4YnkwaU9rd0FZWENPSkYzaGIwUVllNGE3dVJn?oc=5",
-   "source": "現代ビジネス",
-   "at": "2026-12-16T14:37+09:00"
-  },
-  {
    "title": "西条高など４校が合同避難訓練 南海トラフ地震に備え児童・生徒1000人が参加",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00VlBBdGJleVBZZUVoSmNpUlJob0VlbzZ4RWo3d2xTU01kNUk1MS05R0JlQW9kQmVBVGY4MXQzT0ZkVlRLSmtaTFQtV254WWwzZUQ4S1dydzNTV216b2ZaQw?oc=5",
    "source": "愛媛新聞",
    "at": "2026-12-16T13:47+09:00"
+  },
+  {
+   "title": "南海トラフ巨大地震を想定 上関町で住民参加の避難所開設訓練",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aUkZzZjF1MGlmMmpQUkhRSUV0QVlvaHF4Z0ZOZzRFb3JWVklmM3FJU0sxUVQ4SUtPSlFyLUdHcGFpLWdwTHpqeU9FYw?oc=5",
+   "source": "TVer",
+   "at": "2026-12-16T13:31+09:00"
   }
  ],
  "outage": [],
@@ -458,9 +458,9 @@
    "at": "2026-12-16T21:51+09:00"
   },
   {
-   "title": "りそな マンション管理組合口座番号に漏えい恐れ 提供サービスい不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGR2pvay1QTGtMMTBocldUbnRoMzZmbURjbU1YQVR1QlBqaEhFQ3l0QmpEbXBOang2azZZa3FUQlVVblBQNzJTNU1wV1NDZnZ6NzFCYy1KSkduVUpOWFdZbkhUWC13aDlGMUtKdEcyTVdZdw?oc=5",
-   "source": "テレ朝NEWS",
+   "title": "りそな マンション管理組合口座番号に漏えい恐れ 提供サービスい不正アクセス（テレビ朝日系（ANN））",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHZFJzWnlFUmdqM2FLYmUxdlNTcVhCdjhxMFVHc2VBRHBndFZoTDFRUGhlU0IxbWxpNkEzUWpOVE5IUHM4MXR3UmNTenpJOXd4Z2Q2dng5dVEwUGl1NFBraVliNS1rV21xZnN4M0JvUTlvWDNBUmdDQWhVNUtMS3M?oc=5",
+   "source": "Yahoo!ニュース",
    "at": "2026-12-16T21:36+09:00"
   },
   {
@@ -523,6 +523,13 @@
    "topic": "欧州・NATO"
   },
   {
+   "title": "北朝鮮、西海に向けて複数の近距離ミサイルを発射：韓国政府",
+   "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNODU4M1I1THZScHJzdW1HLVV1R3VBSGVUeXg3Zkp6LThTSGl1cGhQRlJOVC1EVWs4QlVDNFFHMzdpUm1zTGZwWGtsM3NITVJQVHYyLWZQRG5HMjZLSTF2LV9UYUxRczNMdDBEMUpoaTQtMndiSERLRzBTWTlFWkIxSVhhNWFUYlpFbzUxdGdpS1FkMTdGODRxSWZPOGFUc3Q1MHE3ZF9VRnFMRmgxcmlRUzNhYndGWGJja0pJRFpLQXJzd0NPQUx0S180bUxHUEFJMGFwcndESUFMRW05MktoU0MxUFBBXzAtSGQ2cnhwbDVoZHd5SmdOdW5LemRwYzJSV1lJcUt5allWcFh6SThWaFNBS2ZhbERPNXFLbjJiZU5GQ2xxc29xUzZrVUZ2Z2ZaUUFKTS1qWjJscEZ3YlNzQVZwTERfTTRkcTlLTVVzWEVUQTQ?oc=5",
+   "source": "NK News",
+   "at": "2026-12-16T23:13+09:00",
+   "topic": "北朝鮮"
+  },
+  {
    "title": "ウクライナ・ロシア大型捕虜交換２日目　さらに５０２名のウクライナ軍人が帰還",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUVZPdThfRW1FUUFPbDZ5Skh4SF9LSzhGSTBOMDYxZTMxcmhYQUc1R2g1NXM3d0szd0VxTl9hdXhDaGR2ZTdxdHJFSWRXM0xiTEdsU0dqZXhDX05yVzRpWGZHY3ZlWVBUdDNjdDk3TzBKZmw2UjF6Q2RmcjhsS0lDWEdlZWVrcVZ1MzZmTXZTWW9qRlFpRlJzNmR6X2RydUlUOUxZOVJsS185cjVsTGZBVDVqcU1jRlNEWElzb2hVZmp2RTJ2UWoycWxCenhXY2w00gHWAUFVX3lxTE5pdk55VkFTQmlWQzFsV0kxMUpGeUhCS0c3WFpoRXJDQ0dqeHptejVoeUdkQk9INTBROGVrQUJsUEpHaDc3Snoxa1JScFQzWkZzY09yS3BPbTBXYXgyRkQ2VjFac1lGNHZPa2llXzFyN3V5WTYySjlGYTRUbTEzRGphU3B6WnJzMXRza3ZJQ3RUdzltRjR1ZW9kZ0draWkzenlTMmJsU2JMUTVVaEdGTjVkei1mcUFTaUEtUk51LUpEcVhvbEdXRTUxU0g0emVuUXFBZXY1NHc?oc=5",
    "source": "ウクルインフォルム通信",
@@ -579,13 +586,6 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "制裁下の北朝鮮がまさかの好景気？ 衛星画像から見えてきた経済復活の実態",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11VVJZaVVReGhOUUpxMjV5aDJpWUYzM2NnTWx2SGRuVEtJNmU5b2sxckxCSzNPLWljYjFKSjh0aDgxN01SSHpDQ0hObEdnZEpGTWpjVVYxd1IxY09PZk1NOExBMy1yOG8?oc=5",
-   "source": "ニューズウィーク日本版",
-   "at": "2026-12-16T20:07+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "ロシア、フィンランド湾東部の旧ソ連軍基地を再稼働",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSlAtTjlFOXNSZjNNazNQX3VlRHpxLWNpSFFpc1BKV1pZd25ZQmNtRTBfazZUY0UtOWJ1bFlJdl9NbElZWTdiamtCUFc5SUs5dmxpLW1mUjQxZEgwZXp4U0FvZHVOTjlqNVI3Q0xxTEp2Y3Axa0UwVEY4U2FnNW1jdzhlSmNhaDFPWGhxa2w4VFMtaEJTWGE0T0JMbUpyc2I0VFl4NGpMT0xfWWZXSW1vbW9Tb2xycUJP?oc=5",
    "source": "Informat.ro",
@@ -631,7 +631,7 @@
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「報復」「封鎖」5件",
-    "北朝鮮：「ミサイル」2件",
+    "北朝鮮：「ミサイル」3件",
     "ロシア：「攻撃」「侵攻」3件",
     "欧州・NATO：「封鎖」「破壊工作」2件"
    ],
