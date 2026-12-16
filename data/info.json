@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:30+09:00",
+ "updated": "2026-12-16T11:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -221,12 +221,6 @@
    "label": "ロシア",
    "items": [
     {
-     "title": "トランプ大統領 ウクライナ和平「ゼレンスキー氏が望んでいるとは信じられない」 プーチン氏は「合意を望んでいる」とも主張",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wYXdXM2hoSVN5aTB3c09MQnh3cTRCSjlVYkQ4LWJpam5uNW1MXzhMaGNWcU5jdjN5N3dQV0FwTzZFb0c5TGlOMmJydERlNGQ5bnpVTmhiQm5nZ3NZeTV0LXpuMUJFTi0tLVFqcmFsT2c3ZkxB?oc=5",
-     "source": "TBS NEWS DIG",
-     "at": "2026-12-16T10:02+09:00"
-    },
-    {
      "title": "ゼレンスキー氏「ロシア軍、2026年はウクライナ前線で攻勢成功せず」 ロイターに語る",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5maElwN0t2ZWxvWXJheHF4RUhXR3FsNzlMVDBrVkJLSkhoZUE5cU9SMnFHekVtSDA0VW9ELWt6TlR3ZmdKb2N4WnZ5YVpHVlhKLUJMTW16cVFlblJZNjFtNWhmRmR4QkJCYmdDM3hsdWpEWk93T0VzOW9ZNk9xZw?oc=5",
      "source": "Reuters",
@@ -255,6 +249,12 @@
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQlZaTkZVX05fMHRuTjNmYkRHV1FHWG9vQWk3TTZXNzVsMnlBS1NUMUxocF92M3IxMlhPbF9VNnpxRnVBWGhiLTk2bkUtNlNuNkU2eW0tenZMRjYwb2ZiOXM1YXI0enJfak9NSE85LTFhcUhBdmlpOVpsbVZwOUd0YXVocGo0UQ?oc=5",
      "source": "Reuters",
      "at": "2026-12-16T08:31+09:00"
+    },
+    {
+     "title": "ロシア国内の「もっと深く」へ ウクライナのドローン、航続距離を延ばし続ける",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd2ZLYjhiem05VHhkTE1lNmZRMUQxLWJNY2hwYkJUaWdvdWp5NVF1bXZVTmgyX1ZqUDA1UXZTS0tEb19QQVJIalNYaW9zaWt5SW10c1hsdGF0dEFMN1NRQ2E3LVcwVUJTRmU5UkEzRlJ1SE5ERDAtU0tOTmc4a2NkbkVScUM4ZldVVWRlREhn?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-16T07:00+09:00"
     }
    ]
   },
@@ -398,16 +398,34 @@
    "at": "2026-12-16T11:05+09:00"
   },
   {
-   "title": "パイフォトニクス、公式ウェブサイト閲覧障害のお知らせ",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhbHVwS2RoX1czSGt5LWNBbWhkeUVHMDhzemFLeWZYNzNaVGZYRE9Ta2s2NEtmZmJaYWwwY2JFaGt5M3o1NU45TF9vUWJBS1dTR0w0b2tEUzhULWtCdk5ISERkS2ozVVVGYUtVSDZsMDktbE0?oc=5",
-   "source": "Excite エキサイト",
-   "at": "2026-12-16T09:45+09:00"
+   "title": "豪州でサイバー攻撃拡大、電力・保険も被害－首相が州首脳会議招集へ",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHBXNG5vSmppQ0w0MEh1RGtYNlBoNzkzdG0yOEVab1pnTko4R1NURGFyZmxzcnYtdmRKUDZUMEFsNU85QjFMWVdnVGJpVm4ydk1BZkh2czBLQmZnOEo4ay1Td1VadGdXUlQwTTUxelhMT0c1UHFTOU80UG5sdEJlbXMzbHFtbk91eEU4VDhn?oc=5",
+   "source": "Bloomberg",
+   "at": "2026-12-16T11:37+09:00"
+  },
+  {
+   "title": "スーパーホテルの予約システムに不正アクセス、5万5,079件の個人情報漏洩の可能性 予約情報を悪用した詐欺メッセージも確認|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORGxMMDhmQms2VTR1OS1DQ1hkekpRTGJ3RWtfVW11ZjN1dVYtSW82WTFlV010SnFCRUJiS3BZMzAtQUEzLXRlNEYxbjJOQUNLNUlDcGpxTWlQeGJfYzE1RW5kRkRJZzY2Z1ZVMGJ6M3Y5c3pNLWNsemhZWDRjY0pDTG9tc3RXVkdOYVBDejllTHJUQ1ZqcVdRaU10Y2VPcW85VExfdWg2UjBrUQ?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-16T11:33+09:00"
+  },
+  {
+   "title": "韓国プルムウォンの通販サイトに不正アクセス…顧客約57万人の個人情報流出（KOREA WAVE）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DZnI3elRrUktYNUpqZ00zd0U4SnFac3QyNlN3TENDbjJOLVdDYWlSR1N0WkVwYUZDQ0ZjZTg2aTBGVU54eE56VXJXenFoRVZ6djI5ZlFNakcyMzJtZFRqQVM4UzduRkZIbzNSV0dXRUZUdVIzXzlHNDJGWmRKSVU?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-16T11:33+09:00"
   },
   {
    "title": "リクルート「じゃらん観光ガイド」に不正アクセス、旅行記を作成した会員最大357人の個人情報漏洩の恐れ",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONUtlZG1NR1BsTnp4LUs1MTQ1M0tybjNna2lkMkRhbTdtN1pBSXZCZHZpdlR4QVM2RmRaZ2F0YmhjX1dCMDMwaFFrR2k5cXJBTHRqckh6TU5EZ3NGckZDd29Ha1Y5bUlWSC1NNUlKYVAxX3NFMGIza0M2RlBMYVdET08yOXE4ZzFtX0QzYnBvTko1V0tjZzhscFpCa3UwbXc?oc=5",
    "source": "合同会社ロケットボーイズ",
    "at": "2026-12-16T11:11+09:00"
+  },
+  {
+   "title": "国家サイバー統括室、OpenAIとサイバー防御能力のため協力、MoCに署名（INTERNET Watch）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kYjFreHBmTWNGQm05QnZwbHhja295Q3Z1ZEFVWjFXZG9sejdzZDRwTElmQVZsbUJVS3FGc0o5c1lXaFhtVFBtS0dXb1otSWMzenVaczJxTFRMQVVuekYxTXdvRDdQU2s2TU83WFQydmdPelVEdVNHblFTbl9GVEE?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-16T10:55+09:00"
   },
   {
    "title": "山形県や市町村に関係する不正アクセス件数が前年度比7倍超",
@@ -444,24 +462,6 @@
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sRkNzQWpGTlJmRXIzVVpzYVc0X2JueHFJQkpLV1JHSHJ6YzFuRWZYVlJzWlRVMlctX01tOWhhb25VYVU0ZXpJbG84dlNTTDFtU2I2V1RlbGRXakE2UEE?oc=5",
    "source": "リスク対策.com",
    "at": "2026-12-16T10:31+09:00"
-  },
-  {
-   "title": "アドバンテストにサイバー攻撃＝情報流出など影響確認中",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wdjJpOGMtVXlnX01CNTctZVhqLWlGaTZFN1NkUnlXdVpkX2JzLXN1YkVWS0lsYnBVZ3JiZFRENlQ2QVJwRi1mZko5VWt1U3lyVnhWNGI3R3pBRl94S2c?oc=5",
-   "source": "リスク対策.com",
-   "at": "2026-12-16T10:31+09:00"
-  },
-  {
-   "title": "休暇村にサイバー攻撃、23,385件の個人情報漏洩の恐れ 12年以上前の予約者データがテスト環境に残存、パスワードも対象",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa2ZBN3AwM0VQWnN4R2RBbHd6V2xsZTRmZDEzM2YyS1hJeGF1cEFkT1JrOW13WC1sVkRiMUYzTnJxUlJZc1JPdm9ycHRoeTVxWGU4eUl4R1lvRHl6czB2dGl2dXJxbHB0Qk90QUtPSUpsa0hQQktYT2ZWdUpBMUF6c0tTRlpHN2NwN1o3d3gtLU1LN21BNmxlNnlTSHhjdnBkejhxSk9UMG1ydlphZGJB?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-16T10:30+09:00"
-  },
-  {
-   "title": "ハッカー集団がデータ公開＝ニチレイへのサイバー攻撃で",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1POEZHbDBVM3ZWTnczVjJvcnZ6Tjd6UlhiSGtod1ptZWdId1FueEtnd1FNZkUxWkVkc3pOWGM0M3FPWFRER0RrZEMySk9adi13emZzZDFqVWhPOHJwQWc?oc=5",
-   "source": "リスク対策.com",
-   "at": "2026-12-16T10:28+09:00"
   }
  ],
  "tokyo": [],
@@ -494,13 +494,6 @@
    "source": "AFPBB News",
    "at": "2026-12-16T10:22+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "トランプ大統領 ウクライナ和平「ゼレンスキー氏が望んでいるとは信じられない」 プーチン氏は「合意を望んでいる」とも主張",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wYXdXM2hoSVN5aTB3c09MQnh3cTRCSjlVYkQ4LWJpam5uNW1MXzhMaGNWcU5jdjN5N3dQV0FwTzZFb0c5TGlOMmJydERlNGQ5bnpVTmhiQm5nZ3NZeTV0LXpuMUJFTi0tLVFqcmFsT2c3ZkxB?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-16T10:02+09:00",
-   "topic": "ロシア"
   },
   {
    "title": "ゼレンスキー氏「ロシア軍、2026年はウクライナ前線で攻勢成功せず」 ロイターに語る",
@@ -599,6 +592,13 @@
    "source": "ライブドアニュース",
    "at": "2026-12-16T07:00+09:00",
    "topic": "中国・台湾"
+  },
+  {
+   "title": "ロシア国内の「もっと深く」へ ウクライナのドローン、航続距離を延ばし続ける",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd2ZLYjhiem05VHhkTE1lNmZRMUQxLWJNY2hwYkJUaWdvdWp5NVF1bXZVTmgyX1ZqUDA1UXZTS0tEb19QQVJIalNYaW9zaWt5SW10c1hsdGF0dEFMN1NRQ2E3LVcwVUJTRmU5UkEzRlJ1SE5ERDAtU0tOTmc4a2NkbkVScUM4ZldVVWRlREhn?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-16T07:00+09:00",
+   "topic": "ロシア"
   },
   {
    "title": "台湾有事で危険なのは中国の侵攻でなく日本の参戦だ",
