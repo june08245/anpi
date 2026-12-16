@@ -1,8 +1,6 @@
 {
- "updated": "2026-12-16T10:00+09:00",
- "errors": [
-  "osaka"
- ],
+ "updated": "2026-12-16T10:15+09:00",
+ "errors": [],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -10,6 +8,16 @@
   "reported": "2026-12-08T07:35:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-16T10:02:00+09:00",
+   "place": "小笠原諸島西方沖",
+   "mag": "6.0",
+   "maxi": "2",
+   "maxiRank": 2,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-16T03:26:00+09:00",
    "place": "新島・神津島近海",
@@ -74,16 +82,6 @@
    "at": "2026-12-14T16:02:00+09:00",
    "place": "奄美大島北西沖",
    "mag": "4.2",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-14T15:38:00+09:00",
-   "place": "熊本県熊本地方",
-   "mag": "2.7",
    "maxi": "1",
    "maxiRank": 1,
    "osaka": "",
@@ -160,7 +158,7 @@
      "title": "アメリカの世界覇権維持のために“中露への当て馬”にされる高市防衛費増額。「台湾有事」などあり得ない！(山田順)へのコメント",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYnItT01vRzJ1bFpmRDJMSEtsUVR5NmhzOGVXOWF2YTB1R19JZlJhSTBZVElqUE5BNEp0aWNKbUVjNnVvdzZneWctM045Um5Wblk2MjY1alpWbDhtaTFaSFlTLWM0N2pHV25Ib0ltdDgycFdCMXFyNFNDdDV4R21IWGk1M0ZnQmMwRkw0WnBB?oc=5",
      "source": "Yahoo!ニュース",
-     "at": "2026-12-16T00:37+09:00"
+     "at": "2026-12-16T00:46+09:00"
     },
     {
      "title": "トランプ氏、台湾への140億ドルの武器売却を「交渉カード」に 米中首脳会談前に米超党派議員が早期手続き求める",
@@ -180,6 +178,12 @@
    "key": "nk",
    "label": "北朝鮮",
    "items": [
+    {
+     "title": "韓国・李在明大統領が「核開発停止」に言及した翌日、北朝鮮は「核活動を加速」…韓国の専門家が指摘する3つの狙い",
+     "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPNy1MWmlsdTZUb19TcUNQaThRTU9oVzZYTG5OMG5tM2lWQURTenVmd0Zta3EyWFRjYmI5SEZDUGJ6QlpXdjJlOEdLSXdHY21NQmVuNU53d1BDSElQMDh4VVZ3bnlVNDRIVHRrY210TE5TTE9QWjk4VUF1ck9KTEJDOVRUTHZJUDNySjFfSGNQcTV5czRIcTFFWmRrbGhLWGppOFR1OWo3YU9CZW1TR1JjSlhLeWowMnpxN1JYWHdWNUdvaWNlM1ZYSHpYNVBqWVd6Wm1DdHdEOGV6bjJvY3BXYVlJTlFwc0Y3Zk9UdHY3UjNPREdfYm1xMVJYMDZ1eHhNY0ZwNzZ2dERPTFVMcUdadlg4eHdtalIyTHNISk9QUEMzdkpFTURvQm10RHUzcWtGa0hWdGtYdU1GVGpraS1sQURn?oc=5",
+     "source": "KOREA WAVE",
+     "at": "2026-12-16T10:05+09:00"
+    },
     {
      "title": "サイバー安保戦略から北朝鮮の脅威を削除 北朝鮮によるハッキングが急増しているのに",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SOEF0YUg0WGlKcDYwakJETkJnZ1V3OUVROGMyWXI2dmczS3Rxa3lBelNzQzI5b2R0M2ZtZEs0MXdvV2lWYTU1NlJaV2pncXZ1dXNtUXczYnVVeGg1RHBXRWpjeXE1QQ?oc=5",
@@ -205,16 +209,10 @@
      "at": "2026-12-16T08:21+09:00"
     },
     {
-     "title": "中朝首脳会談から10日、中国大使が北朝鮮の馬息嶺スキー場を視察…団体旅行再開に注目",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85N21pUWwzSG1RZ01YZlpwWVBrTkQ1UElTeFN4dTlZZUkxNkhXWEZwcW1ZWjhFNkZEUkc0TDNDdDBUSk1UTjNaQmZWdTBfalNHWU90edIBVEFVX3lxTE85N21pUWwzSG1RZ01YZlpwWVBrTkQ1UElTeFN4dTlZZUkxNkhXWEZwcW1ZWjhFNkZEUkc0TDNDdDBUSk1UTjNaQmZWdTBfalNHWU90eQ?oc=5",
-     "source": "AFPBB News",
-     "at": "2026-12-16T08:18+09:00"
-    },
-    {
-     "title": "北朝鮮ハッカー関与の取引所事件が影響、2026年の暗号資産サイバー被害は前年比2.5倍へ(NADA NEWS)",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQmJfQkRIbzdLTzVFTDZ1TFVMUWY3bF9wUXktTjJLOFpjeXRNS2tjaXZqS0p0dmhLTnhyTW4xbUpkZmVCcjczbGthNk02OTh3Q1N4NjVIYlRUZHgtUEJyYmZ2Mldxb05qOWFNX3UyUWIzOVA2UHJHVWJYOGZKa1lCRGhpbEVnemc?oc=5",
-     "source": "Yahoo!ファイナンス",
-     "at": "2026-12-16T08:00+09:00"
+     "title": "北朝鮮ハッカー関与の取引所事件が影響、2026年の暗号資産サイバー被害は前年比2.5倍へ（NADA NEWS）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12Sm5SZVZYN1ViQjRPdE9sVFlYRzkxNkpQV2M2a2ktVmlvQmVmdGxXOFhGeGZENzhBaTZxTGRyTlhtZkk2RzVPOElnTThPNmlkMmxkelEzM3E0cEVVTUcwbl9WTlNKV2hwODlXM2hrS3RGaVd5bmFOYkFfNElKZkk?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-16T08:16+09:00"
     }
    ]
   },
@@ -223,10 +221,22 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "トランプ大統領 ウクライナ和平「ゼレンスキー氏が望んでいるとは信じられない」 プーチン氏は「合意を望んでいる」とも主張",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wYXdXM2hoSVN5aTB3c09MQnh3cTRCSjlVYkQ4LWJpam5uNW1MXzhMaGNWcU5jdjN5N3dQV0FwTzZFb0c5TGlOMmJydERlNGQ5bnpVTmhiQm5nZ3NZeTV0LXpuMUJFTi0tLVFqcmFsT2c3ZkxB?oc=5",
+     "source": "TBS NEWS DIG",
+     "at": "2026-12-16T10:02+09:00"
+    },
+    {
      "title": "ゼレンスキー氏「ロシア軍、2026年はウクライナ前線で攻勢成功せず」 ロイターに語る",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRzhMbXFBQWttdTFOWG4xZUpodTN3WVczR2txUElHV1RiTDBTWWdxTS1pYjc2a0pVMjFFVjdWUzFZZnpZRVZORU5Vc3JxQ2QxaW9HQ2RkWFVlRks4LUduVnI3UVllZzU5dnFqQnJCWGhFUG1VOWRuTGNHUnJ4MmJVdHZ2UDBFRGFZSE0zSnNkeENCdGRqbE9Gd3hLVzVvN2ZLR2MtQ2poaTRGTlotV3lMSDZMT1lZUQ?oc=5",
      "source": "Reuters",
      "at": "2026-12-16T09:40+09:00"
+    },
+    {
+     "title": "ロシア軍、26年の前線攻勢に成功なし＝ゼレンスキー大統領",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMGlJNm5UNUZhWHdIb1lRMm5MbHJOaFJUWm9BNE1ZSHFjQVpSNjNpNWVISmlaeGZIeWJsUDZqS2JraU45S0NwVHg1cFBXV2VXRTBURjJNemRGeUdhMmpqdlRtZkJhYWJxcUY1VzRnNS0yY3RZSnYzbDVuVmFaNHRjeXRKczRZUQ?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-16T09:27+09:00"
     },
     {
      "title": "米特使、ロシアの不法侵攻への明言控える G20サミット CNN EXCLUSIVE",
@@ -241,22 +251,10 @@
      "at": "2026-12-16T08:58+09:00"
     },
     {
-     "title": "ロシア軍、26年の前線攻勢に成功なし＝ゼレンスキー大統領",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMGlJNm5UNUZhWHdIb1lRMm5MbHJOaFJUWm9BNE1ZSHFjQVpSNjNpNWVISmlaeGZIeWJsUDZqS2JraU45S0NwVHg1cFBXV2VXRTBURjJNemRGeUdhMmpqdlRtZkJhYWJxcUY1VzRnNS0yY3RZSnYzbDVuVmFaNHRjeXRKczRZUQ?oc=5",
-     "source": "Reuters",
-     "at": "2026-12-16T08:35+09:00"
-    },
-    {
      "title": "ロシア、欧州首脳のプーチン氏批判に反論 「和平に寄与せず」",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQlZaTkZVX05fMHRuTjNmYkRHV1FHWG9vQWk3TTZXNzVsMnlBS1NUMUxocF92M3IxMlhPbF9VNnpxRnVBWGhiLTk2bkUtNlNuNkU2eW0tenZMRjYwb2ZiOXM1YXI0enJfak9NSE85LTFhcUhBdmlpOVpsbVZwOUd0YXVocGo0UQ?oc=5",
      "source": "Reuters",
      "at": "2026-12-16T08:31+09:00"
-    },
-    {
-     "title": "ロシア国内の「もっと深く」へ ウクライナのドローン、航続距離を延ばし続ける",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONExfWnF4R2lFVWpqMzBPNnl0WWQ4REh5UWVaU1BLc2NVeDJRaTQwNGZKLS13UGVkVWlIeVhNY2k1QVBMSXpaeDNNSEgxbnppSjBzQThEUS1VcVFJdF8xUEExbVhaOEYzMFY4MUtWZVVHWlVZLTFPV3JSSkRMRlVLbXVFN1h5NVNj?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-16T07:56+09:00"
     }
    ]
   },
@@ -289,7 +287,7 @@
      "at": "2026-12-15T17:30+09:00"
     },
     {
-     "title": "ダン・ネクラエスク氏は、カルフィル・ブラショフでの破壊工作を受け、ロシアのハイブリッド攻撃に対するEUの断固たる対応を求めた。",
+     "title": "ルーマニアはブリュッセルで、ロシアによるハイブリッド攻撃に対する断固たる対応を求めた",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaGcwRXZQZHFscVdtdHdSVE11Rk55QjZpTURXdjBUX3dFVkwwTjhyOEhORWR0dkl1OE50TjhGSUp4RjFWVTY3VnZqajV6bEV4bF9OeHVqbUNNMk9PNUpqVE1YMlpTWjliX1BaWnJWZlNwS0pvNV9JNXo4cWxIQm1zYjJmYmVfYVowZGFab2gxZHlwejJHbW8xcjV6eEV3aEtFb2Q5OEFUWS1ZMVhSRXVjUVdYRGVib0dl?oc=5",
      "source": "Informat.ro",
      "at": "2026-12-15T14:51+09:00"
@@ -383,34 +381,22 @@
  ],
  "cyber": [
   {
-   "title": "システム障害で一時的に「アナログ回帰」、影響を受けた企業の4割超が電話、3割近くがFAXで対応～帝国データバンク調査",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KQi1ZcFpuejMwMkxKbnFLb3RBY1IyNnRLcTdxdGlXaGlUS2g2NW5ST3RtUWFrZmZNU1A2aFg0aC1tSnZtTVdLenNQbHA1b3phcG1RdVE3WXlzQzQ5TWdJ?oc=5",
-   "source": "千葉テレビ放送株式会社",
-   "at": "2026-12-16T06:41+09:00"
+   "title": "デジタルアーツへのサイバー攻撃、山口県・周南市・徳島県で児童生徒延べ約3万2,300人分の情報が閲覧可能に 「i-FILTER@Cloud」に影響|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzVDVjNxbjNDakZzMXMxdmRMWjVObmVRUlNXNGotSmtEMWhOaE5HU2QtaGRsS2YzdC1RQ1BoWFFRZElndXJDUWhWMUdSREdLM2FvMVRDZGVETjB5UUpNZnZReW9YdWRHMFRSc0tDUmVKMkVSM19uX09yYjdIWTFZekd6SVptZXBGZnRhckRiemp3bUJMSVpjNw?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-16T10:11+09:00"
   },
   {
-   "title": "米国で銃販売が急増、民主党大勝とシステム障害で-規制強化を警戒（TBS CROSS DIG with Bloomberg）",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZzVWcnZDRDNPVnNOZmR2MnJOWmJSMHR4UmMxWjFGUjZpZ3NkNXZGSm1sM2lrbWZ1aWJFX3c3aGFEdFVWcnFmbDNsVUpDV0ZlcW80NW1tZW44Tml2ZHMtWkl3OEZPbWVIc2tlOHB6SzAxQUhaTHVmMy1BNFJSaHBLeUJJUTZ0LVNj?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-16T05:26+09:00"
+   "title": "Studioが不正アクセスの調査結果を公表。流出の可能性がある登録情報は約95万件",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jWXZjNDlicGN4NFZ4V2FHNUlEYXVMbURuODFYVEhCZW8wTWVXWTJnRVNYdzJwUTctU2IzU3Zpc3RETlpQV0JPWUZtUTlvY2dFaE5lc2pLWENnY3NjbGpj?oc=5",
+   "source": "株式会社マイナビ",
+   "at": "2026-12-16T10:00+09:00"
   },
   {
-   "title": "ＬＣＣインディゴがシステム障害、既に復旧",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9lVnpsek43QVpmT2NiejkyeUQ0eHdIb0IzZGlkYUVFTTFXNTdxM3F2UXRWdF95V3dCbkRmTVByS1cxeUw5TXc?oc=5",
-   "source": "NNAアジア",
-   "at": "2026-12-16T01:40+09:00"
-  },
-  {
-   "title": "システム障害への対応、 電話やFAXなど 一時的に「アナログ回帰」の動き セキュリティ見直し進むも、サービス分散は低水準",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWEctN1FNZTYxUXJuM2hmTHd4amVqYlY0SzRyWmFOeE9lTjNxeXd3endta3EzbTExY0ZobFkwR1VOMzVLUFVLb0swWWVWUDEzRm0wODJyODMtQUJ1YjdRb1E4NVJnR3Y0cFNDRXQwTzUzWFE2ZTE2RmNaYkh2bW1yNDdn?oc=5",
-   "source": "Excite エキサイト",
-   "at": "2026-12-15T22:15+09:00"
-  },
-  {
-   "title": "92歳祖父👴🏻とのソフトウェア開発 #02｜Meta通信障害につき、サービス開始7日目で全館臨時休業。｜くれちゃん",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1DenpibmhlMjlUY3dDdWstNXpsbDBVbTZiNHlUM0hJUWVkakxuS0VneGxOQjZLcU5qd1JF?oc=5",
-   "source": "Howl.Link",
-   "at": "2026-12-15T22:03+09:00"
+   "title": "企業版ふるさと納税「river」「企ふるオンライン」にサイバー攻撃、2,919人の個人情報漏洩 74自治体の職員情報が流出、企業など1,473組織に影響|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSUxfWlRkeVQ0N0FaM3hLZHNBR2tKUmZYVHJlTVlaMlVtUDFadHVWTFdlM1psU3hKYlNuaTFjWHpiQVF2UFMwaXVFV3BnMzF0MUtJQkNza1pmX0dPMlhpU2Rrd2pMS0F6aXhnaHhXX1E5T21qeW1uanBDaDNraXh3aU1iaG9HSWpRZXhmZXNpYTl0RHBobVljUUNUQkJJVms?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-16T10:00+09:00"
   },
   {
    "title": "米メットライフ、サイバー攻撃で個人情報流出 不正利用確認されず",
@@ -419,22 +405,34 @@
    "at": "2026-12-16T09:56+09:00"
   },
   {
-   "title": "アエナのECアプリへのサイバー攻撃、偽造された認証情報による不正ログインが判明 認証方式を刷新、最大81万7,215人の情報漏洩の恐れで最終報告|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa0g5ZDlWX3NrY3hfLUFMZkZZdTM2ZGZhY1o5V2UxeHc0dzJHUU84RnJwQUg5b0pUclpIZVlqY0F6VHh0RnVsWnc3UWhKaXYtaWxzcHlETnByMGdwTmR0ZlozeGhFVzd0Z1BzeVg3RDBURHF1OVhheUhBbVRzZnNsZkE2VzhxZEd4WkpIcGloNWo5QkRsUGI3aHFUMFh5VWFFZy1n?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-16T09:30+09:00"
+   "title": "政府、米オープンAIと協力覚書締結 不正アクセス対策を強化（毎日新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9odl9yTVNieWlucjNZQWdXSHM2MnQyYy1RdU9aUnF4RXptcnF3SVdKNkhnbnR1MVM1VnE1a3IwTzdsbF9vZHZTZXBIQmswZ05vWG5relJQaG5FNHdtM3N0Skl4Nm1YNldXR1NTYVMwZGYyN2N4eHpsUkFrUXZGNTg?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-16T09:52+09:00"
   },
   {
-   "title": "コロプラにサイバー攻撃、ジョーシス（Josys）から窃取された認証情報を悪用し業務端末で不正プログラムを実行 従業員の氏名など146件が流出|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMmxkMU5oUTNRRGNvOUlOSGpxOUdjZU9nQ0tEQ1o3cXE2MERkWTFvenl1c1FZcDRKdUVrU2djLTFBY3JwLWxydXpCcmxEc1JOZGNvNkFkTlpDVjI2MnBPakNtaVNFNmU2YU05alJEWUVGNDJ1QVZJVzNWcEZfMHlPRDRZdGp2OFhPMEJOMEc4eUZrNkdUM2ZjZ2NMX3FGNXVlQV9iWnpKX0xSM0pNMzA0Smhn?oc=5",
+   "title": "オービックビジネスコンサルタント（OBC）、奉行AIフォーラムなど4イベントで最大10,515件の個人情報漏洩の恐れ 「eventos」に不正アクセス|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMWJUNjVVMWk5dWlieVYyY2JQOUxHTHhTMTd3MTlnVC1RNWxuRmp0LTRTLWlPWG9OS3hUZ243MjRnWDMxdjNFOFYxSE53a3Zpbm4taDFyVEJwNU95b2NRU2ZNa294Sy0tOWJfdklVbk1PYlhfQjE1dlkyY09NTUVta1g3WWVwdkNWOVZBTUpwQXc?oc=5",
    "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-16T09:22+09:00"
+   "at": "2026-12-16T09:48+09:00"
   },
   {
-   "title": "東証スタンダード上場のアスリナ、委託先へのサイバー攻撃で公式サイト停止 減資に伴う電子公告も閲覧できず",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdXlLVEZXbDVUeEJJYUQ5QVJCVlpZYnAwSnpRb2o3RmVWeFZoVDlQcmJEVm1admRhZGZWbktubTF1VWRLYmZ2QjYzV0dhNXRkQ0dRYVBPMHJINVJEVUlPOVpoZHlfS2NhZW9LaWdsaTJTWmtBWEhNdHpuWXdUWVdZZFRfQ2lSbWx4VjRIVHdETE9ZSWdXVFc3YXRHbkRRRDZqNnIwZFNvbzI?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-16T09:20+09:00"
+   "title": "バローHD、委託先経由でクラウド環境に不正アクセス 従業員・退職者の個人情報延べ14万536件が漏えい",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBVYUlTWGhmdjRxZFM2aURBV2pGd294MGhLbkF6ZktiVVJpNzBLLVcyakRpY0tianRHRnN4RThEaHdlc2dwX1M2Vg?oc=5",
+   "source": "株式会社アクト",
+   "at": "2026-12-16T09:35+09:00"
+  },
+  {
+   "title": "クロスプラスのECサイトに不正アクセス 顧客宛てメールの閲覧からマイページ乗っ取り、8万9,040名分の情報漏えいの可能性",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9tdjhlVE9YcWJuTmgwWG9FaHJzVzdtYlhJRTRiQV9RZ2diME9Ra3lkcTA1Q1N1THljZjBRdWczWWY5aDRHWk9wMw?oc=5",
+   "source": "株式会社アクト",
+   "at": "2026-12-16T09:35+09:00"
+  },
+  {
+   "title": "コーセーのカウンセリングサービスに不正アクセス 肌解析画像など漏えい",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9tVXRIWWEtbUxRQ2IyaklVT1o0MXdxeTdwVVF4U1h1eVVpM2JxMmFpcFQ2LVFNemRMZkxWcmNyRVdXSjlRa2hnVg?oc=5",
+   "source": "株式会社アクト",
+   "at": "2026-12-16T09:35+09:00"
   },
   {
    "title": "ペンタセキュリティ、Cyber Threat Allianceとスティムソン・センターによるサイバー攻撃の攻撃主体特定に関する共同研究に参加",
@@ -449,38 +447,59 @@
    "at": "2026-12-16T09:00+09:00"
   },
   {
+   "title": "ヨドバシカメラ、不正アクセスで1043万件超のメールアドレス流出――フィッシング詐欺への警戒呼びかけ、メルマガを一時停止し「BIMI」導入へ（ネットショップ担当者フォーラム）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VVm4tVGExZTdabGFGSkxwQWo3Z183QlNEY3QwdjAzQmlPZHRNWGt1Ry1PS01UVkFGdnI5Zk5fMy12TEt2ZGtObHBVUnE1cHFpVWp2N0t5YnFweEl4UE5oZWhMZ2RpREREUUd1WG44bnBxZl9UNjI1OGFsWmhocDg?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-16T09:00+09:00"
+  },
+  {
    "title": "トレンドマイクロにサイバー攻撃、パスワードなど流出 マイクロソフトの脆弱性悪用",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50MzVRTkQ0ak9hSmlKa2hUd3JYOFozdWxVeE4yaVJUY01USDlQR3pibVhmZFZVMWFfLXlrbUlaZkZNU2k5dXJKQ0htOFdrb2JWYXd0SWJNVEU1UXNCckhZ?oc=5",
    "source": "千葉テレビ放送株式会社",
    "at": "2026-12-16T08:57+09:00"
   },
   {
-   "title": "米通貨監督庁、サイバー攻撃でも銀行預金は「心配ない」と議会で主張",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xZG9TcllER05qUVpvbW1FaktyeXFOTW9ycU81eWp6Q29GYlU0eVlGQ1JpNjAzYzBMMExXR0Jod0dsRGdJRDkybVQ2UWNHX1ZTdEJHTWtMNHZ4V196SlJCS0sxNmR3S3lqeVN2bEpWRnk1ZDBUdWRnYnlhUDlVVUU?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-16T08:18+09:00"
+   "title": "保育ICTサービス「ルクミー」への不正アクセスに関するお知らせ",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY2lMa0R3eUg2X0RGWkpZZmR1azFfVVhpUEFSc1FxanBqR0w0bGU0emxlY1ZsaFZzSmNUdnhOWHlyN2p1N2JPU09DTVdndTUyS3JYLWcycGZjbl8yVXpha210amZjUFVhQ3REOEEzLWY0bFhEcXExUnpXMmJvdDFtTw?oc=5",
+   "source": "加古川市",
+   "at": "2026-12-16T08:53+09:00"
   },
   {
-   "title": "2時間で終わるサイバー攻撃をどう防ぐ？ 数十秒で防御を実現する4つの対策（画像）（4/4枚目）",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZTUFVSlEtRDRudmpNVU5zVHEyS1QzSmZSckMySExfamotdGFmeVFaYUtDYy03R1VqOE1sUDRURldPc1B5NjliaWJJTWV4Z0YtXy1iTWhFZnZ5UWNNTVBfV1BkbWRMWHBMWjlQdHZidXR3MG9fbW1mYU1R?oc=5",
-   "source": "キーマンズネット",
-   "at": "2026-12-16T07:32+09:00"
-  },
-  {
-   "title": "サイバー攻撃被害で日本が世界1位に 日経225の96％で起きた「認証情報漏えい」の現実（画像）（3/3枚目）",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNTTVublc5SWozclFqMHBEWDBUX0xYd2JLNC1TRDJOUTRXanFGeTJ0eFRacWwzZHVUcmxoeGk3aWhRSDZlcHdPMkVucVN6bC1FYmhETmx3bXhzMFFQRWpjY1hMUF9Fd1E0cV9ZSU5LSmdGN2ZVcjN0bllB?oc=5",
-   "source": "キーマンズネット",
-   "at": "2026-12-16T07:32+09:00"
+   "title": "SaaS管理「ジョーシス」不正アクセス、コロプラで二次被害 認証情報悪用され社内ファイル名流出",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3cjJ2MDB0dkhkTF9VSkUzeERJM29CU2NleTdKT2NBZjFSX2tka2JjeFFKRVA0aEh6dXhpdjdtSlpRdUJodlZVNkdaRFpFbUkyVkY5WlM2eFJuY2l0cmlkSDFQUVJMcHMzYWc?oc=5",
+   "source": "ITmedia",
+   "at": "2026-12-16T08:39+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
   {
+   "title": "韓国・李在明大統領が「核開発停止」に言及した翌日、北朝鮮は「核活動を加速」…韓国の専門家が指摘する3つの狙い",
+   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPNy1MWmlsdTZUb19TcUNQaThRTU9oVzZYTG5OMG5tM2lWQURTenVmd0Zta3EyWFRjYmI5SEZDUGJ6QlpXdjJlOEdLSXdHY21NQmVuNU53d1BDSElQMDh4VVZ3bnlVNDRIVHRrY210TE5TTE9QWjk4VUF1ck9KTEJDOVRUTHZJUDNySjFfSGNQcTV5czRIcTFFWmRrbGhLWGppOFR1OWo3YU9CZW1TR1JjSlhLeWowMnpxN1JYWHdWNUdvaWNlM1ZYSHpYNVBqWVd6Wm1DdHdEOGV6bjJvY3BXYVlJTlFwc0Y3Zk9UdHY3UjNPREdfYm1xMVJYMDZ1eHhNY0ZwNzZ2dERPTFVMcUdadlg4eHdtalIyTHNISk9QUEMzdkpFTURvQm10RHUzcWtGa0hWdGtYdU1GVGpraS1sQURn?oc=5",
+   "source": "KOREA WAVE",
+   "at": "2026-12-16T10:05+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "トランプ大統領 ウクライナ和平「ゼレンスキー氏が望んでいるとは信じられない」 プーチン氏は「合意を望んでいる」とも主張",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wYXdXM2hoSVN5aTB3c09MQnh3cTRCSjlVYkQ4LWJpam5uNW1MXzhMaGNWcU5jdjN5N3dQV0FwTzZFb0c5TGlOMmJydERlNGQ5bnpVTmhiQm5nZ3NZeTV0LXpuMUJFTi0tLVFqcmFsT2c3ZkxB?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-16T10:02+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "ゼレンスキー氏「ロシア軍、2026年はウクライナ前線で攻勢成功せず」 ロイターに語る",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRzhMbXFBQWttdTFOWG4xZUpodTN3WVczR2txUElHV1RiTDBTWWdxTS1pYjc2a0pVMjFFVjdWUzFZZnpZRVZORU5Vc3JxQ2QxaW9HQ2RkWFVlRks4LUduVnI3UVllZzU5dnFqQnJCWGhFUG1VOWRuTGNHUnJ4MmJVdHZ2UDBFRGFZSE0zSnNkeENCdGRqbE9Gd3hLVzVvN2ZLR2MtQ2poaTRGTlotV3lMSDZMT1lZUQ?oc=5",
    "source": "Reuters",
    "at": "2026-12-16T09:40+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "ロシア軍、26年の前線攻勢に成功なし＝ゼレンスキー大統領",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMGlJNm5UNUZhWHdIb1lRMm5MbHJOaFJUWm9BNE1ZSHFjQVpSNjNpNWVISmlaeGZIeWJsUDZqS2JraU45S0NwVHg1cFBXV2VXRTBURjJNemRGeUdhMmpqdlRtZkJhYWJxcUY1VzRnNS0yY3RZSnYzbDVuVmFaNHRjeXRKczRZUQ?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-16T09:27+09:00",
    "topic": "ロシア"
   },
   {
@@ -519,13 +538,6 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "ロシア軍、26年の前線攻勢に成功なし＝ゼレンスキー大統領",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMGlJNm5UNUZhWHdIb1lRMm5MbHJOaFJUWm9BNE1ZSHFjQVpSNjNpNWVISmlaeGZIeWJsUDZqS2JraU45S0NwVHg1cFBXV2VXRTBURjJNemRGeUdhMmpqdlRtZkJhYWJxcUY1VzRnNS0yY3RZSnYzbDVuVmFaNHRjeXRKczRZUQ?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-16T08:35+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "ロシア、欧州首脳のプーチン氏批判に反論 「和平に寄与せず」",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQlZaTkZVX05fMHRuTjNmYkRHV1FHWG9vQWk3TTZXNzVsMnlBS1NUMUxocF92M3IxMlhPbF9VNnpxRnVBWGhiLTk2bkUtNlNuNkU2eW0tenZMRjYwb2ZiOXM1YXI0enJfak9NSE85LTFhcUhBdmlpOVpsbVZwOUd0YXVocGo0UQ?oc=5",
    "source": "Reuters",
@@ -547,10 +559,10 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "中朝首脳会談から10日、中国大使が北朝鮮の馬息嶺スキー場を視察…団体旅行再開に注目",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85N21pUWwzSG1RZ01YZlpwWVBrTkQ1UElTeFN4dTlZZUkxNkhXWEZwcW1ZWjhFNkZEUkc0TDNDdDBUSk1UTjNaQmZWdTBfalNHWU90edIBVEFVX3lxTE85N21pUWwzSG1RZ01YZlpwWVBrTkQ1UElTeFN4dTlZZUkxNkhXWEZwcW1ZWjhFNkZEUkc0TDNDdDBUSk1UTjNaQmZWdTBfalNHWU90eQ?oc=5",
-   "source": "AFPBB News",
-   "at": "2026-12-16T08:18+09:00",
+   "title": "北朝鮮ハッカー関与の取引所事件が影響、2026年の暗号資産サイバー被害は前年比2.5倍へ（NADA NEWS）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12Sm5SZVZYN1ViQjRPdE9sVFlYRzkxNkpQV2M2a2ktVmlvQmVmdGxXOFhGeGZENzhBaTZxTGRyTlhtZkk2RzVPOElnTThPNmlkMmxkelEzM3E0cEVVTUcwbl9WTlNKV2hwODlXM2hrS3RGaVd5bmFOYkFfNElKZkk?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-16T08:16+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -559,20 +571,6 @@
    "source": "Yahoo!ニュース",
    "at": "2026-12-16T08:09+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "北朝鮮ハッカー関与の取引所事件が影響、2026年の暗号資産サイバー被害は前年比2.5倍へ(NADA NEWS)",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQmJfQkRIbzdLTzVFTDZ1TFVMUWY3bF9wUXktTjJLOFpjeXRNS2tjaXZqS0p0dmhLTnhyTW4xbUpkZmVCcjczbGthNk02OTh3Q1N4NjVIYlRUZHgtUEJyYmZ2Mldxb05qOWFNX3UyUWIzOVA2UHJHVWJYOGZKa1lCRGhpbEVnemc?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "at": "2026-12-16T08:00+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "ロシア国内の「もっと深く」へ ウクライナのドローン、航続距離を延ばし続ける",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONExfWnF4R2lFVWpqMzBPNnl0WWQ4REh5UWVaU1BLc2NVeDJRaTQwNGZKLS13UGVkVWlIeVhNY2k1QVBMSXpaeDNNSEgxbnppSjBzQThEUS1VcVFJdF8xUEExbVhaOEYzMFY4MUtWZVVHWlVZLTFPV3JSSkRMRlVLbXVFN1h5NVNj?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-16T07:56+09:00",
-   "topic": "ロシア"
   },
   {
    "title": "イラン 米の海上封鎖打破へ命令 (2026年12月16日掲載)",
@@ -636,7 +634,7 @@
     "イラン・アメリカ：「封鎖」3件",
     "中国・台湾：「侵攻」1件",
     "ロシア：「侵攻」1件",
-    "欧州・NATO：「攻撃」「破壊工作」3件"
+    "欧州・NATO：「攻撃」「ハイブリッド攻撃」3件"
    ],
    "items": [
     {
