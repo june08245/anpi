@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:45+09:00",
+ "updated": "2026-12-16T21:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -179,6 +179,12 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "北朝鮮が少なくとも1発の弾道ミサイルを発射＝韓国軍",
+     "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNSzc4ODBHcWJHVzE5bDNKUEwyUUxFRlpLUHFwN1hxOG5OWTNwQzJLcXh1UERubmhEWGF3SFpNRUYzRWRNWTVQRmttcXM3eHZ5c2FUTEh2eUJuSzZ0OVhKUTFydlVCMWZaU2dodU51eUZBX19qTXZERVNFeGRUOG5VbGE2MkRjZXR1eEFGeFhMb3RUTXV1TU0tQkNsUVd4czJrQ2JGcjdPREpVNkZKUFBxSDVNYTRTWE0tRUFJNXEwc0RXa2l0bzZoYlVyZi1uNXhwNDA1RGRTZjBLM1BTT2xYdzdQNFRvN3pBcGt2Z1ZBN0pJVm5XZ3RtVlZKZFhUa292OGJXUjBickF6N1d4ZjkzUlpVS2dmTTFzRzlOR0FIaUpxMWIwQ2ZMeFVVSmgwTVNFMWdjZmN5ekpMMS1ySlg3aFpMcmNEOE5IM2xxR1dNN3dZUTBnTzkybEo4TmNqRno0d09NMw?oc=5",
+     "source": "アラブニュース",
+     "at": "2026-12-16T20:59+09:00"
+    },
+    {
      "title": "北朝鮮が弾道ミサイル発射 G20閉幕直後、米国などけん制か",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XSWRXempwWDUwTXJrQ1g2UllpNXJFSHMxS2FoaW1IcGIyZWZ3UVpfd0R4SERYREprQ3RJdWd5NXlZeUdoS3p0STZvbmNUWnZzRmJqaURuTFBueWpkSEFfTG9QMmV4M2tU?oc=5",
      "source": "毎日新聞",
@@ -207,12 +213,6 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HSHNZazBFckhVRzR1NzllUV9DT0U2N0NaNU1hblNmNUZYUVJTYmRiVlJZa1p0R0NXLTJkWDdxaEJZTl9wbGhlSjlmTQ?oc=5",
      "source": "47NEWS",
      "at": "2026-12-16T19:28+09:00"
-    },
-    {
-     "title": "北朝鮮が黄海に向け近距離弾道ミサイルなど数発発射 米韓首脳会談をけん制か",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xUFdlc0JrX2JXdTVwWkF4RmhoZlRKcW5nZFVHNW1zd2VjNk1YVUFvMGZFcVh1TVdQMnFSRE5QQTFtVUlEXzYyOVVpdGRrdw?oc=5",
-     "source": "FNNプライムオンライン",
-     "at": "2026-12-16T19:10+09:00"
     }
    ]
   },
@@ -342,6 +342,18 @@
  "outage": [],
  "japan": [
   {
+   "title": "北朝鮮が少なくとも1発の弾道ミサイルを発射＝韓国軍",
+   "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNSzc4ODBHcWJHVzE5bDNKUEwyUUxFRlpLUHFwN1hxOG5OWTNwQzJLcXh1UERubmhEWGF3SFpNRUYzRWRNWTVQRmttcXM3eHZ5c2FUTEh2eUJuSzZ0OVhKUTFydlVCMWZaU2dodU51eUZBX19qTXZERVNFeGRUOG5VbGE2MkRjZXR1eEFGeFhMb3RUTXV1TU0tQkNsUVd4czJrQ2JGcjdPREpVNkZKUFBxSDVNYTRTWE0tRUFJNXEwc0RXa2l0bzZoYlVyZi1uNXhwNDA1RGRTZjBLM1BTT2xYdzdQNFRvN3pBcGt2Z1ZBN0pJVm5XZ3RtVlZKZFhUa292OGJXUjBickF6N1d4ZjkzUlpVS2dmTTFzRzlOR0FIaUpxMWIwQ2ZMeFVVSmgwTVNFMWdjZmN5ekpMMS1ySlg3aFpMcmNEOE5IM2xxR1dNN3dZUTBnTzkybEo4TmNqRno0d09NMw?oc=5",
+   "source": "アラブニュース",
+   "at": "2026-12-16T20:59+09:00"
+  },
+  {
+   "title": "北朝鮮が弾道ミサイル発射　G20閉幕直後、米国などけん制か",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1FURk84WVFUeGVRY3BoOUJwUk5aUV9nS21yNDRoaHVNWVYtUENZMTRzbzhSbElNdXRvRWFUbTBQd0w5aU84VHBTVlZGd0N0UWlha2d5ZDBxckpQTm10bnZibWNMR01BX2FTNENJbUp3QVlPU2VNQlhEN3ZOV3l6MFZkaVI4TVFROGdtYmNCSEQyQdIBlwFBVV95cUxPRzF6cDRKRGZEbElPdHdlOWZyS3pDQzByb3owSWlsRXMzOVdXM0FDQV9yTWptQnRDVnFnaFNhOTZPbTE2VkUwaGI3enVPY3hNblA1WEVsRmRZY0NKU2UtcmV2Rl9iWS1pWno2RlhVWGF1a2FTUWR2djhHTmxqM2plb19YMGlkS1h1UjgxdjlzQjc1aXA1ZWVz?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-16T20:09+09:00"
+  },
+  {
    "title": "北朝鮮が弾道ミサイル発射 北西部・定州から黄海に",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HSHNZazBFckhVRzR1NzllUV9DT0U2N0NaNU1hblNmNUZYUVJTYmRiVlJZa1p0R0NXLTJkWDdxaEJZTl9wbGhlSjlmTQ?oc=5",
    "source": "47NEWS",
@@ -360,30 +372,24 @@
    "at": "2026-12-16T18:48+09:00"
   },
   {
-   "title": "北朝鮮、黄海に弾道ミサイル＝韓国軍",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14TnJqaC1ZLTJxOXp3YW1pdk52TXp0bHJWOUZFU1NHdzFoQXBFMTN0MUt2TmV2LTNhMU5KWG9BOUgzWGxjZlo0cUdCZkgxUFJVOTlobg?oc=5",
-   "source": "時事通信ニュース",
-   "at": "2026-12-16T18:45+09:00"
-  },
-  {
-   "title": "北朝鮮、短距離弾道ミサイル数発発射 韓国軍（テレビ朝日系（ANN））",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxSW9waWZWcVhBQXhPc3ppUTZmWEVwNmQxa18xZlRHOGtZbFRPWTlpeUlzVWNGazhtWXVsUzlNZWZlOGlHR3duMG9CRFFpR3lZNUhJLWJOc3Q1RWMxLXBLcXR2RHBxRWZFYmxuV3FRaUlxME9TZ0JPSDZGNEVaQUU?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-16T18:22+09:00"
-  },
-  {
-   "title": "北朝鮮、黄海に向け近距離弾道ミサイルなど数発発射 韓国軍",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oc1RNRFRiYjNKN0hac1dRUGc1TGdsbUFDeWlKT3dSSXpQLXgzazhhanVYT1Vab2VXYzg1TDM5dmVBWVJ1LTVHR0lTdWlZZHRPcmJxYWQwOExiSlVQdUU4OUhvckYyZzVWbUE1dEdn?oc=5",
-   "source": "Excite エキサイト",
-   "at": "2026-12-16T18:15+09:00"
+   "title": "北朝鮮　黄海へ弾道ミサイル数発発射＝米中・韓米の動きに対し軍事力誇示か",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ0RRQjVSUElUaXdVSHd1dVZSUVFwWGdOb0xDYTJUa0xJNUtGak5ReVVpNzNfeUJUcmxSNjV1YUI3QWFxSmYzd0tzRy1XU09aX19GbXdRR3c4X0xaejB5RFF2THBLVmV4UF9nc2tOSm9RRVpvVWFlTzJSdW9kSUZXeV9UOXPSAYQBQVVfeXFMUENEUUI1UlBJVGl3VUh3dXVWUlFRcFhnTm9MQ2EyVGtMSTVLRmpOUXlVaTczX3lCVHJsUjY1dWFCN0FhcUpmM3dLc0ctV1NPWl9fRm13UUd3OF9MWnoweURRdkxwS1ZleFBfZ3NrTkpvUUVab1VhZU8yUnVvZElGV3lfVDlz?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-16T18:47+09:00"
   }
  ],
  "cyber": [
   {
-   "title": "【ほの暮しの庭】アップデート・不具合情報まとめ",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yQlMzZVdsUk1zaFNIbGxySVRMVEpKMjk5VVRoaVdFR3VQS0J0ODZfVjhtOGt5dVp4Z3FMZ1ZkSHNzbzhNcldRbjZnMzh5b0V2MGc?oc=5",
-   "source": "AppMedia",
-   "at": "2026-12-16T18:43+09:00"
+   "title": "「チケットレストラン」へ不正アクセス、利用者の個人情報が流出の恐れ-カードの不正利用は未確認",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWVNMZFNsOW5jbmdqN29KZnVYVEF1MV9jR2lFSk9DWldyRVVzU0xDb2ZTMDMzTk5VM2xMQnBvczRsSXptX1lKMnNwX0dMOUFMQW1zR0VoNTh1Um9JWUtPaWI4OHNqRUtoYWpkME9odFNyNWljVmFiV0dXYVBZbGJOQjNxV2hydlBSOTJ5X01EYUE0VHZKeEVBOHFfU0JYU2dOaU54OTA4djQ?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-16T20:52+09:00"
+  },
+  {
+   "title": "伊藤忠テクノソリューションズ「StageCrew」、不正アクセスにより一部の認証情報が漏えい",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kMi1qVkpvTDZvUzllSjlvamRJMDJfTHBPUnB4enkzRFA2Ry1LM3I3b1E3WEZVY0xfTElFUWd6NkFZbWtEdDVLTUVBNE8yWVVxYVhVZzZoS2FmWk05cEp4TDl2SzAxUnBTV01N?oc=5",
+   "source": "INTERNET Watch",
+   "at": "2026-12-16T20:43+09:00"
   },
   {
    "title": "サワイGHD、取引先情報漏洩の恐れ 委託サービスに不正アクセス",
@@ -428,6 +434,12 @@
    "at": "2026-12-16T19:54+09:00"
   },
   {
+   "title": "当社ECシステムへの不正アクセスによるお客さま情報漏えいの可能性に関するお詫びとお知らせ（第三報：12月16日午後5時00分時点） ｜ News お知らせ",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ScUxZZTBuNGU2UF9GYlNBU1ZlUVBVMDRTbi1HZVQ0NXk3QnJNanc2aTV1OEUxTzdrOTRzaUhEVVYzaUxOUDRRSGxLNmU4SW9yNF9LYkR3?oc=5",
+   "source": "Goldwin Inc.",
+   "at": "2026-12-16T19:51+09:00"
+  },
+  {
    "title": "広島県参画の「ジョブジョビー!」利用する外部サービスに不正アクセス 「会員の個人情報の漏洩は無かった」と報告",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aVGg3YlJIT1BWWW1PUXlLTEVoVkRmVWFYdVo3bnV0LVh3alRaei0yNXUtN0xyNmJKbHV2MTFlT2VkRzVqWXhtNVN0OTY5MWFKZ0Z6WnltQWFQMllvNmdSb19mNWpvc1JYTEVQOUhxM3A4WUZNczFub2hJemRoZVk?oc=5",
    "source": "Yahoo!ニュース",
@@ -456,23 +468,18 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tVjQxSTRXNk9iWGV1OFp2NWxqc2I0QjZJczhtQllTVmlLLTFlQzAxZmJVT2c4NGhYZGxPM1RHRldOWDMwRnFhR1pTb25paVFjMlAtQ044MEk5XzN1Q1lRMmpkV3JpSlE?oc=5",
    "source": "朝日新聞",
    "at": "2026-12-16T19:00+09:00"
-  },
-  {
-   "title": "AIにも人間のような部分が？サイバー攻撃中にテトリスに夢中になっていた",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUTW5DNjhfTldQQ05TY1M1QVRFNmlybW92a3FaYXVUMmY3eVB3S1RjczhiWGxMRWZxS1YzbjFoay1rVVMtUlduaVNKYw?oc=5",
-   "source": "モデルプレス",
-   "at": "2026-12-16T19:00+09:00"
-  },
-  {
-   "title": "スーパーなど展開する ｢バローホールディングス｣に不正アクセス 従業員や退職者の氏名･住所･給与の情報などが漏洩 延べ14万件あまり | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrRnVpZ1BjdDBJRXBYYnRRT2dYUmh3ZnQ0bldMblFFNE85ZkM3WHRZSzRzTmNfaDV3OFZ3U2xsT1BYOUVXUkFaRHZJWnc5cHJuTWNoaEotV2oxUQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-16T18:53+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "北朝鮮が少なくとも1発の弾道ミサイルを発射＝韓国軍",
+   "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNSzc4ODBHcWJHVzE5bDNKUEwyUUxFRlpLUHFwN1hxOG5OWTNwQzJLcXh1UERubmhEWGF3SFpNRUYzRWRNWTVQRmttcXM3eHZ5c2FUTEh2eUJuSzZ0OVhKUTFydlVCMWZaU2dodU51eUZBX19qTXZERVNFeGRUOG5VbGE2MkRjZXR1eEFGeFhMb3RUTXV1TU0tQkNsUVd4czJrQ2JGcjdPREpVNkZKUFBxSDVNYTRTWE0tRUFJNXEwc0RXa2l0bzZoYlVyZi1uNXhwNDA1RGRTZjBLM1BTT2xYdzdQNFRvN3pBcGt2Z1ZBN0pJVm5XZ3RtVlZKZFhUa292OGJXUjBickF6N1d4ZjkzUlpVS2dmTTFzRzlOR0FIaUpxMWIwQ2ZMeFVVSmgwTVNFMWdjZmN5ekpMMS1ySlg3aFpMcmNEOE5IM2xxR1dNN3dZUTBnTzkybEo4TmNqRno0d09NMw?oc=5",
+   "source": "アラブニュース",
+   "at": "2026-12-16T20:59+09:00",
+   "topic": "北朝鮮"
+  },
   {
    "title": "台湾の暴力団が金銭で軍人を中国側へ取り込むか 国安局が630超の地点を調査",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UemtoOWt6TTJBakpEc0VVWXR0cmlLVjU5ZVRkUkJIMUgwUnRFRkNyelluZl92RnJmQ2dzbUp5aTNSVHpsbFBTQWwwMnhLMUtuVG1OWXdFUW9xVUtx?oc=5",
@@ -527,13 +534,6 @@
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HSHNZazBFckhVRzR1NzllUV9DT0U2N0NaNU1hblNmNUZYUVJTYmRiVlJZa1p0R0NXLTJkWDdxaEJZTl9wbGhlSjlmTQ?oc=5",
    "source": "47NEWS",
    "at": "2026-12-16T19:28+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "北朝鮮が黄海に向け近距離弾道ミサイルなど数発発射 米韓首脳会談をけん制か",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xUFdlc0JrX2JXdTVwWkF4RmhoZlRKcW5nZFVHNW1zd2VjNk1YVUFvMGZFcVh1TVdQMnFSRE5QQTFtVUlEXzYyOVVpdGRrdw?oc=5",
-   "source": "FNNプライムオンライン",
-   "at": "2026-12-16T19:10+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -624,7 +624,7 @@
   "japan": {
    "level": "yellow",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 北西部・定州から黄海に）"
+    "弾道ミサイルの報道（北朝鮮が少なくとも1発の弾道ミサイルを発射＝韓国軍）"
    ]
   },
   "world": {
@@ -643,10 +643,10 @@
      "at": "2026-12-16T14:27+09:00"
     },
     {
-     "title": "北朝鮮が弾道ミサイル発射 G20閉幕直後、米国などけん制か",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XSWRXempwWDUwTXJrQ1g2UllpNXJFSHMxS2FoaW1IcGIyZWZ3UVpfd0R4SERYREprQ3RJdWd5NXlZeUdoS3p0STZvbmNUWnZzRmJqaURuTFBueWpkSEFfTG9QMmV4M2tU?oc=5",
-     "source": "毎日新聞",
-     "at": "2026-12-16T20:09+09:00"
+     "title": "北朝鮮が少なくとも1発の弾道ミサイルを発射＝韓国軍",
+     "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNSzc4ODBHcWJHVzE5bDNKUEwyUUxFRlpLUHFwN1hxOG5OWTNwQzJLcXh1UERubmhEWGF3SFpNRUYzRWRNWTVQRmttcXM3eHZ5c2FUTEh2eUJuSzZ0OVhKUTFydlVCMWZaU2dodU51eUZBX19qTXZERVNFeGRUOG5VbGE2MkRjZXR1eEFGeFhMb3RUTXV1TU0tQkNsUVd4czJrQ2JGcjdPREpVNkZKUFBxSDVNYTRTWE0tRUFJNXEwc0RXa2l0bzZoYlVyZi1uNXhwNDA1RGRTZjBLM1BTT2xYdzdQNFRvN3pBcGt2Z1ZBN0pJVm5XZ3RtVlZKZFhUa292OGJXUjBickF6N1d4ZjkzUlpVS2dmTTFzRzlOR0FIaUpxMWIwQ2ZMeFVVSmgwTVNFMWdjZmN5ekpMMS1ySlg3aFpMcmNEOE5IM2xxR1dNN3dZUTBnTzkybEo4TmNqRno0d09NMw?oc=5",
+     "source": "アラブニュース",
+     "at": "2026-12-16T20:59+09:00"
     },
     {
      "title": "ロシア軍、キーウと８州のエネルギー施設、住宅、鉄道、物流を攻撃　１１名死亡",
