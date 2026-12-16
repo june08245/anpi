@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:00+09:00",
+ "updated": "2026-12-16T16:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -149,10 +149,10 @@
      "at": "2026-12-16T14:34+09:00"
     },
     {
-     "title": "中国軍 国防利用のチップにエヌビディア製半導体 調達か　",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcF9NMDc1RExGZDJJT0RUQUFockZUSjFsbzduU2hadkRqclg5R08xZXNyMFp1TnJueG92ZVNFYkxwVkVDQkt2UG1ERWdZdnlSSGhUNUdpbnJoMnJpYnpQTkFUMWJ3cml5dFg0ampraTR6Q3RpUFZUX1ZqVkdrNHBsdkk4dU1Va2dCRmpB0gGLAUFVX3lxTE5wX00wNzVETEZkMklPRFRBQWhyRlRKMWxvN25TaFp2RGpyWDlHTzFlc3IwWnVOcm54b3ZlU0ViTHBWRUNCS3ZQbURFZ1l2eVJIaFQ1R2lucmgycmlielBOQVQxYndyaXl0WDRqamtpNHpDdGlQVlRfVmpWR2s0cGx2STh1TVVrZ0JGakE?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-16T14:05+09:00"
+     "title": "米大統領 台湾巡り習氏に理解示す",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96YkVKQklFZERDU3NxWXdHV0lCV29zbW45YzZoeENrazlpMFZoVDZpOVpzR0hCaU1sN3Bnamxudk1jc3JVU3VEblVKU1dzNDY3?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-16T14:12+09:00"
     },
     {
      "title": "「中国に軍拡競争で勝とうと思うな」高市首相の防衛費増で安保関連費90兆円へ…専門家が危惧する“対中軍拡と財政破綻リスク”（女性自身）",
@@ -252,9 +252,9 @@
     },
     {
      "title": "ロシア軍攻撃で８人死亡",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByU1RNWXNQS2t0TloxM1hheS1kQzE3QnhKSHpWbW9UR21pa3BhQm0tY0hqNVBwc1RFUTFubEJ2aG5JZGlPV19iUFFDNlc3SkVhZTA4Qw?oc=5",
-     "source": "浅草経済新聞",
-     "at": "2026-12-16T13:46+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRQlFpcGNIYjRRWWpMaVFkT2dEWEVMZEE3RmRqZXVEYUFqZ2VwZkFKLXhPR0MzcDBxV1NwVjhmNHhkcVhZQTUtUkZicW1UcEwwZUhv?oc=5",
+     "source": "中野経済新聞",
+     "at": "2026-12-16T13:53+09:00"
     }
    ]
   },
@@ -340,7 +340,14 @@
   }
  ],
  "outage": [],
- "japan": [],
+ "japan": [
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83bHYyRW9odDZtc3NIZ2FKWlY2Q2oyMHpNWU9BRTk3R1UzVUM1V0hSR1NnUDc0RTZlSV9qZTVpaVMxZktFeWFXTGlVSGpCelJwMENJNkZSS2xoLXVUbmNYT3JtanozNm1ZVlVWYjd3OTN5QQ?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-16T11:18+09:00"
+  }
+ ],
  "cyber": [
   {
    "title": "カナダ政府、家庭向けデジタル障害対策指針 現金や紙の書類備え呼びかけ",
@@ -361,6 +368,30 @@
    "at": "2026-12-16T12:11+09:00"
   },
   {
+   "title": "GMOインターネットへのサイバー攻撃、お名前.comレンタルサーバー・ConoHa WINGの復旧延期 Web表示停止から3日超、再開日時は未定|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMlFKQmVVVDJMLTM0cFJVaGdWRDQzUzZPdzdtRWlqaERiR24ySzdrdUdoVmhiMWJXQWN1Q2NqOTJtTU1XN1kzUmJyRGRZODVhS2ZnNmFHMVl5NUxVSG5HMDlyNDBfUHViWmY4Zkk4RzE1N212YURGMGNjWXFHVjRGMUNrM2NQMWRueUxjNEJnRnNzTDlyTW5QcjczZExZSGM4LWtQNGg5WQ?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-16T16:07+09:00"
+  },
+  {
+   "title": "DeSCヘルスケアの「kencom」にサイバー攻撃、8万594件の会員IDとギフトコードが不正取得される 86団体に影響、健診結果なども調査|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTV9uWG5nRTc5d1pCcEx0cUt2TDZfTnNWQmNHTm44LVNZNGlNVkFCaWFXdmVPVHVOcWl3d3ZEYTl5elZmQ2FfengzeXdQbUlYQ1ZUN0pGejBTd0prQVBMV0R0WVFCVm5LbGV2OVgxeEJ1Wi1pR29SWUpPVzVadWs5WXZBb0lQTHgwMEFVcGZnNjBKLUNpY1BVb0JNbzE0MFE?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-16T16:00+09:00"
+  },
+  {
+   "title": "企業でAI活用とサイバー攻撃に備える「クラウド化」を進める動き",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqdElDS0JoaTJkQW1VNEFleE5uNzJtaGJEeWo5TmxZZUlXS2NMUFI3NkRGUHl2MWlWNnZEQlpYUnp6OE5hRWtUdVJOaUFyY2w5ZVBR?oc=5",
+   "source": "ZDNET Japan",
+   "at": "2026-12-16T16:00+09:00"
+  },
+  {
+   "title": "パスポート番号などの個人情報 最大約400万件流出のおそれ 名鉄観光サービスのウェブシステムに不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fQWRVdzVCZzlWMnAtcjJIUW9ycXFESDAwVTdVdkRUdUx0RTdUOWdyUDdVU2FKNU9WUTdCSi1zZjl2T1BldS1BNEp4d2xFT0JHTkJKWDUtN19HUQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-16T15:57+09:00"
+  },
+  {
    "title": "スマイルゲートで個人情報6953件流出、不正アクセスで",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jWmIyQTNQLTh6RW9xWjFMMDltM2F3MHZwY3ZoU052V0xfemRjZkNXdndYUzNrdG9qVW1jY2x2bG5XUE9VdUZMa1lLTzVVWEJaMXBBWUlTbXJJZkY3QXpQNFNhQ2gxb1ZVc3pDREthQkEwRVRPX3c0SURB0gGOAUFVX3lxTE9pWUtneW9VcnBOSTB2X2dBUUNXc0xjVmZZMkJ6Zkt2MWhDN2RWZTNMQ3VnYi11UVNRM2pxbmNEUnV3TjlkQUVwcHdxbDFtaV9yNW1MSy1FSHk3VFNXd0xjRmotcHNOLS14a1NIeUxOSndQOFR2RlJlUEdJb3JHQ2dvT1NFSWtIekRXUG1yd2c?oc=5",
    "source": "Chosunbiz",
@@ -373,16 +404,10 @@
    "at": "2026-12-16T15:49+09:00"
   },
   {
-   "title": "不正アクセスの影響「岡山県保育士・保育所支援センター」のシステムとホームページを停止　岡山県",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05OHBlMDFRaW00ZHRtZmNFajd4OFpaRzc5Rm1oVzVoTEUydE5iWHZZSFc5amVNd19lNXVDNFppeldMNXFZR01uMVhOYWxMYTgtZ1l3a0d6cXVIZllxWXfSAWNBVV95cUxPRFpKVXAzbWcwSHpRUmU1QzdDYVkzcC05b3lJbEluWEVfVjg4RTZ1Z01JR1B0TVVtLXVqTmZfSkQ0OFgtMVJHNWF4Uk83Vno4M25qeVI0ZlhNdEZQMmg0b3pleGs?oc=5",
-   "source": "Infoseek",
-   "at": "2026-12-16T15:44+09:00"
-  },
-  {
-   "title": "藤本病院、GMOのレンタルサーバー「WADAX」へのサイバー攻撃で手術室予定表などが漏洩した恐れ 電子カルテに影響なし",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWnk5STM0dnVPM1duWm55LTJLSnJjM3hkSnhZNUNtVk1McDRwOU9uQ2w0OGJUSXM4QzhxRl8zUmRUdDBvaVZHa1BwOGpXN0N2MjNHdzFxYm9DR2U4TU9naW44NTJibWY5d3J2WGttdGVRbnFLaHp2LUsybGtIWXhjWnFQd0FYdXJlWmxUUzVzSzlIaTJ6Vk42MTJSWQ?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-16T15:41+09:00"
+   "title": "不正アクセスの影響「岡山県保育士・保育所支援センター」のシステムとホームページを停止 岡山県（KSB瀬戸内海放送）",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdi10YzY1VXVUU2JGOGF6Qm9tTE1rMUJnSV9nRlAxTHF2d0RSeDZtYlZmU1pGeTMwa21pYXNNZXQtZlRKSVl2TDRCSmZXV2dYajhudUtjTGQxQ01maDNNZXRYaG4tLW1yT1ctR1EySTM4eGUxN1pDYzYxdThRUjZoYWxhbUhZVDNVTlIzbUJR?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-16T15:45+09:00"
   },
   {
    "title": "サイバー攻撃50万件超、日程変更20回 アジア・パラ大会（毎日新聞）",
@@ -403,12 +428,6 @@
    "at": "2026-12-16T15:24+09:00"
   },
   {
-   "title": "日本ピザハット、不正アクセスで407万4,382件の情報漏洩を確認 カード番号下4桁と有効期限も1万4,570件流出",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS0Y2bVo4bEIxZDJtVkZNTm9HRlplWDU3OTEzS2pIOWhZQ3BoSkM1aHZ1a3JNMllxREZnSUIxbjk1dFlhTmVJakRxZk1aOGV6ZlhnVUxlbDJpWFhWZ29vYWUwbDF6dWliQVBxaVBvVWtlMl9pemlrNWJjNzBkR1B5ZEZid2VkUkM1aHNiSG5ibThXTkVB?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-16T15:24+09:00"
-  },
-  {
    "title": "日本棋院のネット対局「幽玄の間」に不正アクセス メールアドレス284件以上が流出、全会員のパスワードなども流出のおそれ",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ZZmE2amN5S2tuZjlqNDZNMzhsNFk2cGNrdTA0TjF6aG1pdWNhX3NfazduckhCNTRKd1d6RFZSREl0M3NYV1BaMg?oc=5",
    "source": "株式会社アクト",
@@ -419,18 +438,6 @@
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9sYzl3c3FBdW4wM0VwUUhZTXlXZEtzQ2swMEc5UXhuRVFDNWFsbTJPMFNhYi1lM0FIcGJpRlNsa09vUHktdUtURg?oc=5",
    "source": "株式会社アクト",
    "at": "2026-12-16T15:21+09:00"
-  },
-  {
-   "title": "国民 安保3文書“サイバーや認知戦強化 非核三原則堅持”提言",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wOXB6VFNoWkI2QmNmaTB2NVQ3MzliTlhkSWtYRGs3QnA3WU5yLWRsYzQ4QkF6Q3pyTGpfNFZ2d2lOX2lzLURjaS1GNUpyd3p5d0FJcjAwZy1mODgxZmww?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-16T14:45+09:00"
-  },
-  {
-   "title": "「東海オンエア」てつや経営のホテル 予約管理システムに不正アクセス 個人情報流出の可能性受け謝罪（スポニチアネックス）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42ekxTSHR0elRLUUJjM05VRG8wYUF1eWhhZnNncHk5MGFjLTRKeEVtQ2VhZTRsaW5naXFrbjJud1BXNmJxR3kzT2lpdlZ5M2gxNjdPRTZkY2pGUlJJY2lEbnZsSTA4cGpBdVJrdmg4SmotWjl5dE95Q0hCWjZvM2s?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-16T14:39+09:00"
   }
  ],
  "tokyo": [],
@@ -479,10 +486,10 @@
    "topic": "ロシア"
   },
   {
-   "title": "中国軍 国防利用のチップにエヌビディア製半導体 調達か　",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcF9NMDc1RExGZDJJT0RUQUFockZUSjFsbzduU2hadkRqclg5R08xZXNyMFp1TnJueG92ZVNFYkxwVkVDQkt2UG1ERWdZdnlSSGhUNUdpbnJoMnJpYnpQTkFUMWJ3cml5dFg0ampraTR6Q3RpUFZUX1ZqVkdrNHBsdkk4dU1Va2dCRmpB0gGLAUFVX3lxTE5wX00wNzVETEZkMklPRFRBQWhyRlRKMWxvN25TaFp2RGpyWDlHTzFlc3IwWnVOcm54b3ZlU0ViTHBWRUNCS3ZQbURFZ1l2eVJIaFQ1R2lucmgycmlielBOQVQxYndyaXl0WDRqamtpNHpDdGlQVlRfVmpWR2s0cGx2STh1TVVrZ0JGakE?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-16T14:05+09:00",
+   "title": "米大統領 台湾巡り習氏に理解示す",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96YkVKQklFZERDU3NxWXdHV0lCV29zbW45YzZoeENrazlpMFZoVDZpOVpzR0hCaU1sN3Bnamxudk1jc3JVU3VEblVKU1dzNDY3?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-16T14:12+09:00",
    "topic": "中国・台湾"
   },
   {
@@ -514,18 +521,18 @@
    "topic": "ロシア"
   },
   {
+   "title": "ロシア軍攻撃で８人死亡",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRQlFpcGNIYjRRWWpMaVFkT2dEWEVMZEE3RmRqZXVEYUFqZ2VwZkFKLXhPR0MzcDBxV1NwVjhmNHhkcVhZQTUtUkZicW1UcEwwZUhv?oc=5",
+   "source": "中野経済新聞",
+   "at": "2026-12-16T13:53+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "イラン「米軍の海上封鎖を打破へ」 軍事当局に作戦命令 緊張高まるおそれ",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlWTBwTDZBTFRGcml2cVoxazJXNVFxNXZQUm8zQ2k2cXNPRDJDOTA2NWg2eTdQN0pPeVAzcVBNbVNFeFBNMV9nX3hCM1p0R2R1S01fZk9lNA?oc=5",
    "source": "TBS NEWS DIG",
    "at": "2026-12-16T13:46+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "ロシア軍攻撃で８人死亡",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByU1RNWXNQS2t0TloxM1hheS1kQzE3QnhKSHpWbW9UR21pa3BhQm0tY0hqNVBwc1RFUTFubEJ2aG5JZGlPV19iUFFDNlc3SkVhZTA4Qw?oc=5",
-   "source": "浅草経済新聞",
-   "at": "2026-12-16T13:46+09:00",
-   "topic": "ロシア"
   },
   {
    "title": "【速報】米大統領は台湾指導者の考え支持せずと中国",
@@ -585,9 +592,9 @@
    ]
   },
   "japan": {
-   "level": "green",
+   "level": "yellow",
    "reasons": [
-    "大きな地震やミサイルの報道なし"
+    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か）"
    ]
   },
   "world": {
