@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:45+09:00",
+ "updated": "2026-12-17T19:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -21,6 +21,16 @@
   "reported": "2026-12-17T04:40:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-17T18:46:00+09:00",
+   "place": "奄美大島近海",
+   "mag": "3.6",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-17T16:35:00+09:00",
    "place": "熊本県熊本地方",
@@ -84,16 +94,6 @@
   {
    "at": "2026-12-17T06:24:00+09:00",
    "place": "福井県嶺南",
-   "mag": "2.5",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-17T01:01:00+09:00",
-   "place": "熊本県天草・芦北地方",
    "mag": "2.5",
    "maxi": "1",
    "maxiRank": 1,
@@ -192,6 +192,12 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "北朝鮮の金正恩総書記が軍需工場を視察 兵器生産能力の拡大指示",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObmxYZGZWSXVNMXhvSXZ5alZDR3lTZ2RLRFJwVXpjUU5TZV9Bd3YyREZIck9CNXZOUDJ5OWdOdUg4cm1RTTNjQXU4ZllLd2JhSG5Xc1hiNE5POXlfR29iMUFFamdiOFpadFl6bjhPekZZVlN1emhBaVVBUDVIYlRqMjJSRTVIelRkM1ZYYTRiVGc4anRRNW5RYlpoV3YybnVJOGgtVlluRTlaSnFQSlBubnc3TTl6V1pnZ3V1WTd0YkJvTl8zbmluQlZ1czFkVk5hNVlISjFfMkZsSlhhWEgxTXBzS1lSQU85?oc=5",
+     "source": "ABEMA",
+     "at": "2026-12-17T18:44+09:00"
+    },
+    {
      "title": "金正恩氏 軍需工場を視察 兵器の量産指示 ミサイル発射当日に",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44bktEM29aNmxTd3VJRVBVQ3JLdEJMbXMwNUxhYVNWRlZhV2dhcnI1TXV1bS1FMHlVRWk2NXg0ZHBKT2FZcFloVnREbmgwT29sRHd0UDNB?oc=5",
      "source": "KSBニュース",
@@ -220,12 +226,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FNjFvbVFNci1pWlZ5VGN0ZUNLR0FwNHIyQTk0UDZ4VWgyR2p4bldsMVhrRG1Wd2JiQ253RXVBVUsyRlltVzNfX2NteEhnc1FZWEg5ZXZzSnJ2NkI0aXZrLTBqWmdvTEFhNVE1bHJBSl9MR293TUxhMGZnQU1GNzg?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-17T15:54+09:00"
-    },
-    {
-     "title": "北朝鮮・金正恩総書記、2026年の公開活動は12月15日までに152回…4割が軍事関連、韓国統一省が集計",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ITHp2aUtsTmpuMDhaZGpfNURnUVdDVklzdGUybEdIZUtJcGZPb0FFN1hZV2dwd0YyTnBvNFEzbEFobWxJVGo5TEh6TUNtQlR1aENZdtIBVEFVX3lxTE1ITHp2aUtsTmpuMDhaZGpfNURnUVdDVklzdGUybEdIZUtJcGZPb0FFN1hZV2dwd0YyTnBvNFEzbEFobWxJVGo5TEh6TUNtQlR1aENZdg?oc=5",
-     "source": "AFPBB News",
-     "at": "2026-12-17T15:43+09:00"
     }
    ]
   },
@@ -233,6 +233,12 @@
    "key": "russia",
    "label": "ロシア",
    "items": [
+    {
+     "title": "ロシア攻撃、ウクライナ2州で8人死亡 70人超負傷",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa1pnU2JGdzJTb1J1SXNLak1CMHYtX3BSbFhJYWpUdUJjcWwzLU1kWTFNSmIzdkVkbkp2MDJOT0pBTmdkUENKZ1pzdDBsNHVyWE4xSEdTSFk3OVNFSFRjMTlpS3pxSGZucjRNNnZoOVRUX21EczZGOFB4cl9uVnphZWtFSm5IQQ?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-17T18:41+09:00"
+    },
     {
      "title": "既にレーザー兵器は実戦稼働 ウクライナ軍が「60機撃墜達成」ロシアの自爆ドローン対策にどの程度役立っている？（1/2 ページ）",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5BVTd0QWluZVpFR2E1TFNrTHBJSUVscUdsMEhBNFE1T1pqUlFLR1FNMDBzeGZjNjlEX3V1aU1vc0d3NzlmUzdHUm9R?oc=5",
@@ -262,12 +268,6 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zQWJxUTJfYzdCYWdqTm8zX0Rja1lDbDBsbHpzbFN3clp6R1ZYV1d4MFZmS3lrQ2s3YV9lci1fakQ5dDNJMHQtaFFSX252Z2RYVlFkSTlKeDVYM05RaXFz?oc=5",
      "source": "NHKニュース",
      "at": "2026-12-17T16:06+09:00"
-    },
-    {
-     "title": "日本の自衛隊とロシア軍が「本気で戦った」場合、どちらが強いのか？最新データで見る日露の軍事力",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51SkhlZ2JiT2RsWDUxTUF0aWNIY1V5d0lZMVpaZmtoSkVZaXJFck9QUGpaclFKR0Z6ODVDd0pTdjZVdDRqRldQUzBTLU9EZUhJMFhWdjVKUDdRbFZxaEww?oc=5",
-     "source": "千葉テレビ放送株式会社",
-     "at": "2026-12-17T16:01+09:00"
     }
    ]
   },
@@ -316,10 +316,22 @@
  ],
  "nankai": [
   {
+   "title": "静岡県焼津沖 南海トラフ地震で海底地すべりが起きる可能性を指摘 海底地すべりにより沿岸部の沈降や津波発生の恐れ 静岡大学・北村晃寿教授ら",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZaTdKaXlnNW43LUFNaGd5UzBzMzlydUx1dnJzYWpoMUNWUExBN0ZFelFIRTJPWkdqVHhMNGpjaWZNM19RYTBfYnNJNFFsTU1aSFZ4aUotYkVIYk9ZTGdGRw?oc=5",
+   "source": "LOOK 静岡朝日テレビ",
+   "at": "2026-12-17T18:53+09:00"
+  },
+  {
+   "title": "【南海トラフ巨大地震】防災庁が発足後初の訓練 大阪と東京をオンラインで結び対応を確認",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaE8zRGhueXVERk9sdXVrSGFDd1p0eExlVGZkcDlfU1ZIM0NPdGltXzZVdFI4RDJaRFExQS1jNHA2cVJLZVFKakRiTm1weTBnNzQ4NDNmZ283dy1BbC1zMUtnSWUydHk4WXBzaWxQb19wTWw5eVZ4UHRDZkxzVEhHbmRwd0xJVnc?oc=5",
+   "source": "日テレNEWS NNN",
+   "at": "2026-12-17T18:45+09:00"
+  },
+  {
    "title": "南海トラフ地震を想定「災害対策本部」運営訓練 防災庁が発足後初 被害状況の把握や救援部隊の配置など手順を確認",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iYWRldzNfLWhNd2ZZRFBTYjhMS0kxYmY1cFhRdnJzTU5Va1hTWEIyVlRNbDY3MWdUTWxPVXR6NGNPUUVuRXZ0UlFwdUx5aEJuSWc3VW1LTQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JTTRtV0RmTHRkNmU3amJTT3VhOFY4amZhaWJJVmwzNnU4Unp6cm5neGNQa0ExTVBSQ3h0OXcyZHlESEpoaDA1NWV0VXRwWXEyZjJaMDJ3VmxzQmxa?oc=5",
    "source": "TBS NEWS DIG",
-   "at": "2026-12-17T17:20+09:00"
+   "at": "2026-12-17T17:38+09:00"
   },
   {
    "title": "南海トラフ地震から48時間後を想定 政府が緊急災害対策本部運営訓練 支援の流れなど確認",
@@ -338,33 +350,33 @@
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGdTZWRm5ENGpJblo0OW1TNXJFV21KV2ZqdjZVUC1EUkY5czlVS0J3N3haLVpCdEpmbE1ZRl9wOVdlalRzNkh4SWQ0bkJ5UHFpZDBIZWVPTQ?oc=5",
    "source": "TBS NEWS DIG",
    "at": "2026-12-17T15:14+09:00"
-  },
-  {
-   "title": "三重・尾鷲市の高校で「防災DAY」 南海トラフ地震や災害に備え“自ら考え行動する力を”",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56dGdfZldGbDVCNklWVUl1Ukt1V2ZKN2h0WkhTQlM5NGpjWHFqZThFcWhKQ3FHYUVEamdRZUl2czA5VnVKWVRFTWJBWQ?oc=5",
-   "source": "TVer",
-   "at": "2026-12-17T14:01+09:00"
-  },
-  {
-   "title": "防災庁が発足後初、南海トラフ地震想定「緊急災害対策本部」の運営訓練実施…東京と大阪つなぎ",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KSmlfTUx1Q1Rld3NmTUZfTG5QZ0JITFgxY3pOUG9iMkVmY2sxaUVPamh2aWtZSUctT2I4LXduSjJHbkw3MndsM2ZRa2hQMlFpZUlwbG5kSDlDS1NKbnlLTXJwUkg5UQ?oc=5",
-   "source": "読売新聞",
-   "at": "2026-12-17T13:08+09:00"
   }
  ],
  "outage": [],
  "japan": [
   {
-   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MY2duQ24wVzczSmYxT1Vad2NRYVBwSG5yWTlmbVp2Qm9RYkNURGpXLVNmYjNvWHdfaEVlOVNzZUpCazRkeEtJOE55MnpLYmNnaHd0bGhibmtsQQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-17T08:57+09:00"
+   "title": "弾道ミサイル迎撃システム「フレイヤ」、年明け実験へ 欧州とウクライナが共同開発",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JS3JiWnN3UGhPczJFQ01zSFFaTUdVSkQ5ZVJ6SWlRRlVMTnlhR3BvNmVJXzdUdng1bnlObjZ1cXFFdDN1VS1KWERBRnZkbjgycDU3dWd2Z1hLZ0tpVmpOa05GNlRLdVlZbTZKZUJtZ1UxelFYX1E?oc=5",
+   "source": "産経ニュース",
+   "at": "2026-12-17T09:37+09:00"
   },
   {
    "title": "北朝鮮、6日ぶり西海に弾道ミサイル発射…米中の韓半島問題協議に存在感誇示（中央日報日本語版）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54RlB3SFBkQUNSQ19pZDlJSk9EMkFodnhVb2ZqQWJZTFhRZk83NmpiT2VxejFaN01PN1hMdjJsNFFkV1BpeDZyT2pTNU12cThqOThQMW0zcjljNzFuRXdRU2VRWGs1d2VCbFlHaDdBZ1BYSFJhTEFuU0RtWlNxM2c?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-17T08:00+09:00"
+  },
+  {
+   "title": "北朝鮮が弾道ミサイル発射 ７００キロ飛行、日本ＥＥＺ外に",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OTjFSMi1iejhlVDZkbXNnZmlhNnk4RHkzOG0yaXdKSUhBSVl2bGYtMUdJZVBuMFk4a1BGN0Z5MHVtSFM2UjJaSzdlQnBzRklqQThxaWJnUHJhdkZWWEhWaDVBaUJUZw?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-17T07:31+09:00"
+  },
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBic09GelJKOUZhMVpZd2VsaHIwVW8zUVNnZXpEaEdORTdQS2lCM2lHanRDN1NoY3ZKTkpCYzREWHY4dFNuNlY5ZnpyOE5vTXI2QklFLW9RYm1hS3VRYUQ0SzVoRm4xZmhpWmlvZnlFczktTmtwZHc?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-17T06:59+09:00"
   },
   {
    "title": "北朝鮮が少なくとも1発の弾道ミサイルを発射＝韓国軍",
@@ -377,32 +389,20 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSnctZ3BZU2xnNWlSTnZiZWxkdXFCa0NsR0txR1E5N0FQc2JsR0N0blFGVUxlVWFkMVVpc2VOeHRfN2ZELU1jZGlrb2gzRS1WemxSNzA0dkhjTUpMMDZaTkd4b044TWMtTmI3dUd0bFlYSDlfNVRGbVNRZ2wzSmZIR3ZNUldYUHFHcmhZNGhKQlU2Tm9fWW13bVkwVVl3a3V0WFhMNVhGd0lSSEdCOGNV?oc=5",
    "source": "Informat.ro",
    "at": "2026-12-16T20:15+09:00"
-  },
-  {
-   "title": "北朝鮮が弾道ミサイル発射　G20閉幕直後、米国などけん制か",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRzF6cDRKRGZEbElPdHdlOWZyS3pDQzByb3owSWlsRXMzOVdXM0FDQV9yTWptQnRDVnFnaFNhOTZPbTE2VkUwaGI3enVPY3hNblA1WEVsRmRZY0NKU2UtcmV2Rl9iWS1pWno2RlhVWGF1a2FTUWR2djhHTmxqM2plb19YMGlkS1h1UjgxdjlzQjc1aXA1ZWVz0gGXAUFVX3lxTE9HMXpwNEpEZkRsSU90d2U5ZnJLekNDMHJvejBJaWxFczM5V1czQUNBX3JNam1CdENWcWdoU2E5Nk9tMTZWRTBoYjd6dU9jeE1uUDVYRWxGZFljQ0pTZS1yZXZGX2JZLWlaejZGWFVYYXVrYVNRZHZ2OEdObGozamVvX1gwaWRLWHVSODF2OXNCNzVpcDVlZXM?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-16T20:09+09:00"
-  },
-  {
-   "title": "北朝鮮が弾道ミサイル発射 北西部・定州から黄海に",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qcXhnb0Zsb1JfdXlXTWlyOWxkNWtzekFaRWhkUGxRa2kxRXpRLXF4VU9UY3pqa25OZkF0TTE5UWYwYmFHNF9xSFByLUx6b1R6bHAxWV9ZR0YtWDhLVXZR?oc=5",
-   "source": "ライブドアニュース",
-   "at": "2026-12-16T19:28+09:00"
   }
  ],
  "cyber": [
+  {
+   "title": "ドコモ、3度の通信障害で延べ495万人に影響 ソフトの不具合と作業ミスが原因",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9UMnd3MWJGWk05LWV6dEpzdEo1ci1CazFHWk5JQTFCZTM1N0NfNkRmRGNXMTZRZ1RUdmdUbE5SWWJkXzRPWkZQNnN3?oc=5",
+   "source": "ふくおかナビ",
+   "at": "2026-12-17T18:53+09:00"
+  },
   {
    "title": "ドコモ通信障害で「5G SA離れ」を防げるか　坪谷副社長「品質の向上」「丁寧な説明」を重視 - ITmedia Mobile",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuR3F0aVB0aVlZM2JQNkZTblJnMnVwU3dydlc3TFF3MkhqaVE4dkhxMC1sUEFaY29ZSFZ1NjV4aTlaVHBjQjRPSl9ueTJ5QXVqVnJnZ1hEbWIzbUhsWHJzQ3R6QWpBdG9YRzNVM1pRONIBaEFVX3lxTE9GUVQ2Y3BYLUY4WlFPR0YzTGJQeEE2WDBBek0zMExPdWxvMlB1Y3cxOUJOdDd6OXZXYWNUb1RPV3hWcHI2cl92UkxIVGRDdHRwcUU1dW55dVVjS2VVNlRBaXFYSG90aU1E?oc=5",
    "source": "ITmedia",
    "at": "2026-12-17T18:13+09:00"
-  },
-  {
-   "title": "GMOインターネット、お名前.com・ConoHa WINGの復旧進捗率は10％ 今夜23時にPHP重大更新、復旧と脆弱性対応を両立できるか|セキュリティとシステム障害のニュース-セキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLUpVMkxyVmJ6MjJSM0Rha2FQVUpGQWxlUk9jaWkxemhUcTRxeXdtZkJZcUNzOEFneTJLOVRPYjZlNmVIZUVPejkydHlyVU9DYkFlbTdfVGVHcElVdEg5UkdDZHZRN3BneGE5RWFwd3Q3bVZ6Q2FrNE5kdUhmNEVUVG8wajk2Sm5OUHBheFVkWnlVY3hfSjZ6d2wwZzhJQVhlUUlyQ1pWc2t3ZUhaVllrdTRNVWx5OTU3WUo3bQ?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-17T18:07+09:00"
   },
   {
    "title": "NTTドコモ副社長 通信障害で謝罪 3度の障害で495万人に影響",
@@ -453,39 +453,53 @@
    "at": "2026-12-17T17:06+09:00"
   },
   {
-   "title": "ドコモ、欠陥と判断ミス重なる 3度の通信障害で説明 (共同通信)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT1hoSGE3RFFxMlBfS2tYWV94dG1mekZNVFlfWDlqdHpDcnZlYm9Ra3hKSkJ4dmJnSkJ4WkZXeG5wT29HVWdIMUJtd1ZzaWVuU0FhNG1YTC1yV1BwNUFZNEE0TjJqWFVYWnkzZEZ2T1hEOTBJVWliampVS1pLb0ptYVlncXVLUG42cmZqNnN3?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-17T17:05+09:00"
-  },
-  {
    "title": "ドコモ、欠陥と判断ミス重なる ３度の通信障害で説明",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yZ1d6RjdWOTFoOGpCdmN6RnJQcGZCVXpQMno4NUw1aHBiMWhEeU1iX0kzTVZjUVgtMUUxM0xYZXpDUC1MNDZFaHducWQxN0pBWDR1cmIxRHBlVk5oLXhZV2VfdTI4N2VmNGc?oc=5",
    "source": "南日本新聞",
    "at": "2026-12-17T17:04+09:00"
   },
   {
-   "title": "ソニー銀行に不正アクセス、121人分の口座番号が漏えい 氏名や住所も",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yOWdza3o3V1d2dURDTFZKMEFFeU5zMnRuSGplcmdTZ19FNTdqOVEwbVpMWVhzRWRXWFVUY1MwM254QlI3cmhmRW9zYXEya2VTY1JNNG43UWpMLXlveTVrdjlra3RjVEwxOEE?oc=5",
-   "source": "ITmedia",
-   "at": "2026-12-17T18:39+09:00"
-  },
-  {
-   "title": "万代news｜不正アクセス検知で一部Webサイト･サービスを休止",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iZm94dUVrX2VDZUxkeUV1ZWJTTnFGUk95STBEc256Tmw5WDJyUnJxcWZHbmJUMFFsOHg1NWVJeHViTGhBeEg0ZVBZcjRWbmlUMXFHYg?oc=5",
-   "source": "流通スーパーニュース",
-   "at": "2026-12-17T18:36+09:00"
-  },
-  {
-   "title": "ナカトミショップにサイバー攻撃、最大7,628件の情報漏洩の恐れ Webスキミングで70名のクレジットカード情報も対象",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYWM2ZFc2M0cxMlFsQXAxeUl3emRWR1BMVzZOWUdjZjdvRFRSYTI3ZkF0cWdIcGt5NjlGNF9rS1NRNEQwcnRyNWNQME1naVJva0pMZXFWYWZsaGFmanRqSWxkWXpUSkJNNXZ0UDVkc01FVHQzaUxGT05yWnhKWm5OUkdpUm9lSHl1RktyVWI4VjlUaVVGcUZB?oc=5",
+   "title": "ソニー銀行にサイバー攻撃、顧客121名の氏名・住所・口座番号などが漏洩 パスワードは対象外、不正取引は確認されず",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUHlYOTFtU0hTcTQ3ZDAwcW0tV1Y1djFlR01OXzVSTlR5alFxMXk1eTREN1AtRjg5SE9fUU9mRmxuN2hHNG1ZZTlRMjA2ZGNGdEJyeVRsaU1aUEs0QU5DMmYzNkoyNlYzMlFyZnFDY1A1Mlg0TU1pTlhiWDhIUzhYYllZTEo2QkJRYmhJLXF5cU11M0dqVXEtX2hEa25kMjAzUFpJR1NqZTY0QUplREFlVW5hOXM5Y0V2?oc=5",
    "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-17T18:30+09:00"
+   "at": "2026-12-17T18:54+09:00"
+  },
+  {
+   "title": "SBI子会社で不正アクセス＝地銀で個人情報漏えい(時事通信)",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2hWQ1pCRXVkZGs0NGJRTzFiakdlSXFuMm5BWV9pWGMzRkg5czRIa1RTSnpUeG80R1dha3M5MEZjeHdYd3NXR0RuQk1oMHFmUTFua1JvaUY1bGVFZGItVFRUcktzV2xGNW9RNUVkRGxtWHVUU2hfTnVwdG92SFBVUGIxaXIyc0U?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "at": "2026-12-17T18:53+09:00"
+  },
+  {
+   "title": "銀のさら・釜寅・すし上等へのサイバー攻撃で停止していた3ブランドの公式注文も再開-個人情報漏洩の恐れが最大約650万件から約210万件に縮小 |セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQTd4TGwwUFNicHlUeUdmaTdjY3lrWFBNQmhmRTRrWWNvdnl6QnJFRzhpcHBsSG05SGtxTkZIUEJ6VHl2eEg0X0lrcTdBNHAwandvZ0luMkE3X0tvZEt4SU5TQ3JUdS1CU2txOW10QnpGdlJidm13UlAwRmpsSHY1WjYwd2kyRlREZnZCOTBiZy1jbTJkY2ZTX2hPaUgtdmxHMXVoZVRpUVRubFpPSzNtdVE3NA?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-17T18:45+09:00"
+  },
+  {
+   "title": "愛媛銀行提携先のシステムに不正アクセス 個人情報が漏えい（eat愛媛朝日テレビ）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LZ0RIbmVkQ1N3dUE5cGtoTDdad0RoUTJIMEdfZEotbkNqWFVqMEpXb3RXQjBTbmRuSDFwaGd5ZlRlbkIySmtXbWdwVUsxSWlkbGtlSDZlNFl1d0wtWDhmc282ZWQ1VlJVanZqdUpEX0lCSWtMRFZEZWYtZHNiTUk?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-17T18:43+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "北朝鮮の金正恩総書記が軍需工場を視察 兵器生産能力の拡大指示",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObmxYZGZWSXVNMXhvSXZ5alZDR3lTZ2RLRFJwVXpjUU5TZV9Bd3YyREZIck9CNXZOUDJ5OWdOdUg4cm1RTTNjQXU4ZllLd2JhSG5Xc1hiNE5POXlfR29iMUFFamdiOFpadFl6bjhPekZZVlN1emhBaVVBUDVIYlRqMjJSRTVIelRkM1ZYYTRiVGc4anRRNW5RYlpoV3YybnVJOGgtVlluRTlaSnFQSlBubnc3TTl6V1pnZ3V1WTd0YkJvTl8zbmluQlZ1czFkVk5hNVlISjFfMkZsSlhhWEgxTXBzS1lSQU85?oc=5",
+   "source": "ABEMA",
+   "at": "2026-12-17T18:44+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "ロシア攻撃、ウクライナ2州で8人死亡 70人超負傷",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa1pnU2JGdzJTb1J1SXNLak1CMHYtX3BSbFhJYWpUdUJjcWwzLU1kWTFNSmIzdkVkbkp2MDJOT0pBTmdkUENKZ1pzdDBsNHVyWE4xSEdTSFk3OVNFSFRjMTlpS3pxSGZucjRNNnZoOVRUX21EczZGOFB4cl9uVnphZWtFSm5IQQ?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-17T18:41+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "金正恩氏 軍需工場を視察 兵器の量産指示 ミサイル発射当日に",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44bktEM29aNmxTd3VJRVBVQ3JLdEJMbXMwNUxhYVNWRlZhV2dhcnI1TXV1bS1FMHlVRWk2NXg0ZHBKT2FZcFloVnREbmgwT29sRHd0UDNB?oc=5",
@@ -550,13 +564,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "日本の自衛隊とロシア軍が「本気で戦った」場合、どちらが強いのか？最新データで見る日露の軍事力",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51SkhlZ2JiT2RsWDUxTUF0aWNIY1V5d0lZMVpaZmtoSkVZaXJFck9QUGpaclFKR0Z6ODVDd0pTdjZVdDRqRldQUzBTLU9EZUhJMFhWdjVKUDdRbFZxaEww?oc=5",
-   "source": "千葉テレビ放送株式会社",
-   "at": "2026-12-17T16:01+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "金正恩委員長、核に続き軍需生産の高度化も指示…労働党全員会議を控え国防力強化の動き（中央日報日本語版）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FNjFvbVFNci1pWlZ5VGN0ZUNLR0FwNHIyQTk0UDZ4VWgyR2p4bldsMVhrRG1Wd2JiQ253RXVBVUsyRlltVzNfX2NteEhnc1FZWEg5ZXZzSnJ2NkI0aXZrLTBqWmdvTEFhNVE1bHJBSl9MR293TUxhMGZnQU1GNzg?oc=5",
    "source": "Yahoo!ニュース",
@@ -569,13 +576,6 @@
    "source": "Excite エキサイト",
    "at": "2026-12-17T15:52+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "北朝鮮・金正恩総書記、2026年の公開活動は12月15日までに152回…4割が軍事関連、韓国統一省が集計",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ITHp2aUtsTmpuMDhaZGpfNURnUVdDVklzdGUybEdIZUtJcGZPb0FFN1hZV2dwd0YyTnBvNFEzbEFobWxJVGo5TEh6TUNtQlR1aENZdtIBVEFVX3lxTE1ITHp2aUtsTmpuMDhaZGpfNURnUVdDVklzdGUybEdIZUtJcGZPb0FFN1hZV2dwd0YyTnBvNFEzbEFobWxJVGo5TEh6TUNtQlR1aENZdg?oc=5",
-   "source": "AFPBB News",
-   "at": "2026-12-17T15:43+09:00",
-   "topic": "北朝鮮"
   },
   {
    "title": "米中首脳会談 外交部「状況を十分に把握」／台湾（中央社フォーカス台湾）",
@@ -631,13 +631,13 @@
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "「ドコモ通信障害で「5G SA離れ」を防げるか　坪谷副社長「品質の向上」「丁寧な説」"
+    "「ドコモ、3度の通信障害で延べ495万人に影響 ソフトの不具合と作業ミスが原因」"
    ]
   },
   "japan": {
    "level": "yellow",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か）"
+    "弾道ミサイルの報道（北朝鮮、6日ぶり西海に弾道ミサイル発射…米中の韓半島問題協議）"
    ]
   },
   "world": {
@@ -645,7 +645,7 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」「封鎖」4件",
     "北朝鮮：「ミサイル」2件",
-    "ロシア：「攻撃」「ミサイル」4件",
+    "ロシア：「攻撃」「ミサイル」5件",
     "欧州・NATO：「攻撃」「破壊工作」2件"
    ],
    "items": [
@@ -662,10 +662,10 @@
      "at": "2026-12-17T18:33+09:00"
     },
     {
-     "title": "コードネームは「レゴランド」 ロシアにサイバー攻撃 オランダと北欧情報機関",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zLVhfYjZHanVzbWpOUklpbi02LU1CVHVPWFc5ZVJQaVMwc2d4c2FxS2N1QTdBVVEtMHlDeUdteDhDbloxYTZORjg4MjFnWXlBLUNVdUlYSllIVnFvdkhia3l0LW5HbGQ3S3k0X0FmZks2eTByX2FkX3NB?oc=5",
-     "source": "テレ朝NEWS",
-     "at": "2026-12-17T17:53+09:00"
+     "title": "ロシア攻撃、ウクライナ2州で8人死亡 70人超負傷",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa1pnU2JGdzJTb1J1SXNLak1CMHYtX3BSbFhJYWpUdUJjcWwzLU1kWTFNSmIzdkVkbkp2MDJOT0pBTmdkUENKZ1pzdDBsNHVyWE4xSEdTSFk3OVNFSFRjMTlpS3pxSGZucjRNNnZoOVRUX21EczZGOFB4cl9uVnphZWtFSm5IQQ?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-17T18:41+09:00"
     }
    ]
   }
