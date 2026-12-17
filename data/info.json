@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:45+09:00",
+ "updated": "2026-12-17T15:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -21,6 +21,16 @@
   "reported": "2026-12-17T04:40:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-17T14:46:00+09:00",
+   "place": "茨城県北部",
+   "mag": "3.6",
+   "maxi": "2",
+   "maxiRank": 2,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-17T14:35:00+09:00",
    "place": "日高地方中部",
@@ -90,16 +100,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-16T16:23:00+09:00",
-   "place": "長野県北部",
-   "mag": "2.2",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -114,9 +114,9 @@
      "at": "2026-12-17T12:20+09:00"
     },
     {
-     "title": "イラン攻撃を「良心的拒否」で米軍除隊 空軍少尉、初の事例か",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sTnJpdkRwVkxZMDhUeUpVdzVScmU5VUZKcXZtZDctVVE0bUR1RGFQdUg3X2xDWmpXNmRWQ1RnNzd4U3JtQTExeHE5bVRtdGJRZ0FwR20xamNBZHBLam1qRnZCaUhNQXdldm5QVEw2UnZ6Y3pmOUE?oc=5",
-     "source": "産経ニュース",
+     "title": "イラン攻撃を「良心的拒否」で米軍除隊　空軍少尉、初の事例か",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZUEluN0I3NzA1dkxzcXhUVjJodl9ZdjZKUHZXOWhjb0Y2V2Z1NHp4WnNOckhiRkROS182WVV1UnhzNEFIZ20zX1dZRG1Xd0ZCNG9sZ1N6WGlEdU9LNEtBLWl4Tm4wZWNYeUM3RW5oVTFoUnl60gGIAUFVX3lxTE9mN2dUcFcyVkRscTF1NjhSRHNqWnhoV29LeUFVOHFSdkJaQzNiMXRQeUxPbHFWYzZtLURVMjl2MHd4TzNDMzhiWDdYX0JhRnpOT05UTUktRkx6SDB6MDVlUWdDR09iYkhNc0Z2SmhJZlJSV0ZmVmY2TnBPUE5KRFJDaEdhT01zaDY?oc=5",
+     "source": "イザ！",
      "at": "2026-12-17T11:07+09:00"
     },
     {
@@ -150,10 +150,16 @@
    "label": "中国・台湾",
    "items": [
     {
-     "title": "米中首脳会談 外交部「状況を十分に把握」／台湾",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUdUFRVmpaR2U4QWhRNU1XZWdneEVxUXlZeTBQS3BoUVNHNGNvUXRMWk5IbFJnUjNDVElFbnVTNDlSeVJGT1g2bjliMjhRckh5QWN0Q3FiZS0wSnBzc1ZYY08wWlQtNFpwTWY0a1Q5aE1NcDE5MTdleA?oc=5",
-     "source": "Excite エキサイト",
-     "at": "2026-12-17T14:07+09:00"
+     "title": "米中首脳会談 外交部「状況を十分に把握」／台湾（中央社フォーカス台湾）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wUVJrYUtoeWJMMGE3N1NpVWpmYlA2S2tTYjFyWWNKU3htTnJzTEpMcUEzVlE0d2dDYlFhWjlrZXllakdzUEFnRWZnRnhRQUxpT2pOcjlkcVhIbEQ0UVJETU9Fdm9yWTV6T0xaWDhaLW1FVmYtV2h1dlNFaHhuS2M?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-17T13:07+09:00"
+    },
+    {
+     "title": "【池田清彦氏】「高市首相じゃ絶対無理」防衛費66.3兆円の方針を痛烈批判「中国と戦争になったら日本は負ける」と警告",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5vY1FiNjE3QnlHN2pKV1RHal9iTmJqdHNCQk9kUHZoQ2dpVDB3QUE1NFJuRi00amtCQTJr?oc=5",
+     "source": "Howl.Link",
+     "at": "2026-12-17T12:53+09:00"
     },
     {
      "title": "米国の対中輸出規制にもエヌビディアAI半導体求める中国軍",
@@ -178,12 +184,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EbUJmRFlNWmM4LVctUFFjR2hnUU9mMnFLeDVfMUFVRHZuUEpsVmhtMmJ6SW4xZERXRXVjU21rYm8xb3hUdGlsNENJdG1RaG1ieWdmblJqbzRHc2NVZlVyWUI3YXJQY2Jwdk54SG5KU05xc016UUw2U3lWTFhnWmPSAX9BVV95cUxORG1CZkRZTVpjOC1XLVBRY0doZ1FPZjJxS3g1XzFBVUR2blBKbFZobTJiekluMWREV0V1Y1Nta2JvMW94VHRpbDRDSXRtUWhtYnlnZm5Sam80R3NjVWZVcllCN2FyUGNicHZOeEhuSlNOcXNNelFMNlN5VkxYZ1pj?oc=5",
      "source": "ｄメニューニュース",
      "at": "2026-12-17T09:26+09:00"
-    },
-    {
-     "title": "米中首脳会談、トランプ氏「ＡＩの安全策を協議」…台湾問題は「あまり議論せず」",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzcHcyUml5aEhOb1VOMjk1QmxDSjFrV2NUMFNwaWktbF9DVjZveXZXS3NpekQ1dmZCYkVLSUlXektheGxidEtuNHlIXzN4aEt0ZW13Z2ttMm9pRVFHNzhxajlQMEM4UzIwWHd2WlJR?oc=5",
-     "source": "au Webポータル",
-     "at": "2026-12-17T07:53+09:00"
     }
    ]
   },
@@ -191,6 +191,12 @@
    "key": "nk",
    "label": "北朝鮮",
    "items": [
+    {
+     "title": "トランプ氏 米中会談「台湾問題あまり議論せず」 AI安全対策や北朝鮮問題など協議",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRjVPV2pRSnBOZHdIUTd3UEd5VmgxWnQtTEVGUFozRUdxU3dDd2xkR09UdnVETXFqaUpaYUlmZmpkQUVmNW5taFgxWUlHV1JQLVkyVE9DZ2xZdTcwd3RaRnBVUXN6clE3cmpGMW1tZVFnMUQtX3VScUU5VjEzdFRWVFdYV2QzMmZTMnJ4dG10NW50ejg2YVRKMWUyRVAzVkNNNlJIb2dFSUw5S1BxT3Y3b3BJdk0?oc=5",
+     "source": "ABEMA",
+     "at": "2026-12-17T14:36+09:00"
+    },
     {
      "title": "トランプ大統領「習近平主席と北朝鮮について協議した」（中央日報日本語版）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaZHNmRmJxOEhydTVnc0pmUjlPNm9SQ3gtb3Jkdmw1MHFYTzFEUmo4MHpxOE1MemxnNUxLQkNqVXRWdmtReENEU3hzSE5weVlMQjFhOUJxV2VpVmotbmVncTluU25qazA3aXBxQUJ6TklqUkF5Q2ZpcFktNl9QcWM?oc=5",
@@ -220,12 +226,6 @@
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XNW5DMURydVQ0Y1htMWRwbkhQbndBb0J0YUhwcXlqVFRUMTJsaWlESUdsM1RGdTFhemhEeHZuczI4V19EMnQwSHVES1RTVlJES2tBa1hZOEpMTGRzalNqV0x6c9IBaEFVX3lxTE9nTE8xcGFrU0hwLTJHaVpmQ1BZbFJBSi1QOHAxcXltbzQxTFdMWDBvZ1FDU0w3aGlCbC0tSC10T3pOV2VuQnVOWWhsNV93dFd0djdmLWdENDJGTW03ZllXRTkyN3ROZk4w?oc=5",
      "source": "財経新聞",
      "at": "2026-12-17T11:05+09:00"
-    },
-    {
-     "title": "[写真]北朝鮮、核戦力をさらに増強へ―日米韓の「脅威」を理由に追加措置も",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtNlZyeWVpaEpVa2RudUR5NVRBSjVfRHZGQ2o5OVE5XzhocnZUM1BHeHp5OFlNS3JncUJZUDZEd1BrZFoyMExDSlFwY3hMR0pkRDg0NQ?oc=5",
-     "source": "財経新聞",
-     "at": "2026-12-17T11:05+09:00"
     }
    ]
   },
@@ -241,8 +241,8 @@
     },
     {
      "title": "EU首脳会議 ロシア非難 “無条件の停戦”を要求",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93dVFaQU5SeFA5ZFNLUWJfZUdFM3NxTnk1SlJ2T3c1M21iNFM5UUdvYkR4TGxDNnlYdVd5b2cwTzlJcVlHMnJjNEN6TS1GblpXS3poQmNB?oc=5",
-     "source": "KFB福島放送",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9nRVpNM181Z3pXZmF4OHZxekNoNmVPTVZneW5jS0dsTHV1cjVNdXpCMW9LSFZVWDZrNUktZV9YTUp2ZzJjM0J6VEFjYjkzWVVMTm84NXVIM1FnV3RZZmtyVmhJdUtHbHlLSjBBVmlsLUFpMWlVWXd0UTFR?oc=5",
+     "source": "テレ朝NEWS",
      "at": "2026-12-17T12:19+09:00"
     },
     {
@@ -367,6 +367,12 @@
    "at": "2026-12-17T07:31+09:00"
   },
   {
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBic09GelJKOUZhMVpZd2VsaHIwVW8zUVNnZXpEaEdORTdQS2lCM2lHanRDN1NoY3ZKTkpCYzREWHY4dFNuNlY5ZnpyOE5vTXI2QklFLW9RYm1hS3VRYUQ0SzVoRm4xZmhpWmlvZnlFczktTmtwZHc?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-17T06:59+09:00"
+  },
+  {
    "title": "北朝鮮が少なくとも1発の弾道ミサイルを発射＝韓国軍",
    "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNSzc4ODBHcWJHVzE5bDNKUEwyUUxFRlpLUHFwN1hxOG5OWTNwQzJLcXh1UERubmhEWGF3SFpNRUYzRWRNWTVQRmttcXM3eHZ5c2FUTEh2eUJuSzZ0OVhKUTFydlVCMWZaU2dodU51eUZBX19qTXZERVNFeGRUOG5VbGE2MkRjZXR1eEFGeFhMb3RUTXV1TU0tQkNsUVd4czJrQ2JGcjdPREpVNkZKUFBxSDVNYTRTWE0tRUFJNXEwc0RXa2l0bzZoYlVyZi1uNXhwNDA1RGRTZjBLM1BTT2xYdzdQNFRvN3pBcGt2Z1ZBN0pJVm5XZ3RtVlZKZFhUa292OGJXUjBickF6N1d4ZjkzUlpVS2dmTTFzRzlOR0FIaUpxMWIwQ2ZMeFVVSmgwTVNFMWdjZmN5ekpMMS1ySlg3aFpMcmNEOE5IM2xxR1dNN3dZUTBnTzkybEo4TmNqRno0d09NMw?oc=5",
    "source": "アラブニュース",
@@ -383,15 +389,33 @@
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRzF6cDRKRGZEbElPdHdlOWZyS3pDQzByb3owSWlsRXMzOVdXM0FDQV9yTWptQnRDVnFnaFNhOTZPbTE2VkUwaGI3enVPY3hNblA1WEVsRmRZY0NKU2UtcmV2Rl9iWS1pWno2RlhVWGF1a2FTUWR2djhHTmxqM2plb19YMGlkS1h1UjgxdjlzQjc1aXA1ZWVz0gGXAUFVX3lxTE9HMXpwNEpEZkRsSU90d2U5ZnJLekNDMHJvejBJaWxFczM5V1czQUNBX3JNam1CdENWcWdoU2E5Nk9tMTZWRTBoYjd6dU9jeE1uUDVYRWxGZFljQ0pTZS1yZXZGX2JZLWlaejZGWFVYYXVrYVNRZHZ2OEdObGozamVvX1gwaWRLWHVSODF2OXNCNzVpcDVlZXM?oc=5",
    "source": "ｄメニューニュース",
    "at": "2026-12-16T20:09+09:00"
-  },
-  {
-   "title": "北朝鮮が弾道ミサイル発射 北西部・定州から黄海に",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qcXhnb0Zsb1JfdXlXTWlyOWxkNWtzekFaRWhkUGxRa2kxRXpRLXF4VU9UY3pqa25OZkF0TTE5UWYwYmFHNF9xSFByLUx6b1R6bHAxWV9ZR0YtWDhLVXZR?oc=5",
-   "source": "ライブドアニュース",
-   "at": "2026-12-16T19:28+09:00"
   }
  ],
  "cyber": [
+  {
+   "title": "ドコモ「5G SA」3回の通信障害、延べ約495万人に影響 原因は2つのバグと作業ミス (2026年12月17日掲載)",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aU285UzF6eV9SMHdYNDI2NXhHdHJ4S0hBMnlwbFREUkRaUnktYTBuOC1MN0VEdmJqWGg1RHlRUUc5ZG51U2Y5TmF6WmdKdy1Ua0dtb0cxSFdSdU1VMEE?oc=5",
+   "source": "ライブドアニュース",
+   "at": "2026-12-17T14:57+09:00"
+  },
+  {
+   "title": "iPhoneのドコモメール、不具合解消 iOS 27.3への更新を推奨",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yTy1jVDFlZ0g0OXFyQl9fcU90UFhKcTFXTFZsMWp3UjZ5d1hKaWhlZFdrU0xPNkZHd0VpUnA2cjdlSWFwN1Y4LTRtajJtcVlkYzc5WQ?oc=5",
+   "source": "ASCII.jp",
+   "at": "2026-12-17T14:55+09:00"
+  },
+  {
+   "title": "ドコモがようやく障害会見。バグを事前に検知・修正したのに、なぜ5G SA障害は3度も起きたのか",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV0RvOUd1aGVPVUtESTN2Um1xWnVCYWh6MmpiU1JNN0xXWFVFeG1RajFkekRlYVJmYTdXWGV6ZnFUM0Rjb2xoSkl0NXlOLXJyYWJmVzBlYUdxNUJiMGFlUEs4UUt5OGc0bW1yRXl2UE1OVTNqSklqWVloODl3bFFwMkZCSlZwUWtobDVGVG80Wmt2M2xibzFyZQ?oc=5",
+   "source": "携帯総合研究所",
+   "at": "2026-12-17T14:50+09:00"
+  },
+  {
+   "title": "ドコモ「5G SA」で3週連続発生の障害について説明 同社ネットワークへの信頼回復に道半ば",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tMnhkUkJhekRqMDJyRk0zdHFwNHQtVkpCVWFiS2g4UXVteTZ1MUpoaVpSaXl1NjNfUlRXZ2Uyby1VenlkMUIxbFJ0RUFkbV9EN3lINQ?oc=5",
+   "source": "ASCII.jp",
+   "at": "2026-12-17T14:45+09:00"
+  },
   {
    "title": "NTTドコモ 先月の相次ぐ通信障害 原因はシステムのバグと人的判断ミス",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBiZVVBeTdpQjM3cWNsbm5nNk5Dc1oxMzlKMzRlYjY1cWU2Qy1SZnEwaGZfbmNJc01hUFRjTUpNbmVlZnlQa2MwV1NEb0tDQXJlTEtRTmkzOA?oc=5",
@@ -411,10 +435,16 @@
    "at": "2026-12-17T13:26+09:00"
   },
   {
-   "title": "ドコモ「5G SA」3回の通信障害、延べ約495万人に影響 原因は2つのバグと作業ミス",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tanM4REZOVVZNX09tR2VMTFhVdkVXOTFhTzNoNmpHaDMxN3cxT24wZG5mR0paYzJHVmRoLTBsenhhOTVRbVM1anNrSzlmTllpbnkyUmpEYl8tV3hOejI1OHNWZ0NSRDFkNnFVeGhRMWEwbTVZVThEaA?oc=5",
-   "source": "Excite エキサイト",
-   "at": "2026-12-17T13:16+09:00"
+   "title": "冷凍食品／2026年トレンド大賞に「サイバー攻撃被害」、冷凍物流への影響が話題に",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGZ2h5Y2hFZjdTRGRveTU1RThhS3k3VW96dlRLOUlKdXZRTmVocmlraHVqV1pZa1d2eXRnems0YmJENjZXWXd2ams2bzdQMmtNVVhFbQ?oc=5",
+   "source": "物流ニュースのLNEWS",
+   "at": "2026-12-17T14:48+09:00"
+  },
+  {
+   "title": "東急スポーツシステム、レンタルサーバーへの不正アクセスの可能性で公共スポーツ施設の4サイトが閲覧不能 新サーバーへの切り替えで復旧へ|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUjVaQ0RudFNHZ0dxSUFyV0xqR3dvYUJrVzVOQkhBREh1NThKdDNJYVl6UUZuZE0wSUtaU2p6Sk1nYzdDelk3RjRFcG9QWmNuWHZVZVNEcWtaaWFyMHVHYnBab0hodWhRRGk2UmRTYTkxRnU5YTBzTzMtelBqOUVuZFNjZmRTd1BOUGtLY2J6S3NreGJmRzVlY3EzMmQyUWRueE4yMnFFc0hMejRDVV9Z?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-17T14:43+09:00"
   },
   {
    "title": "愛媛銀行 提携先の会社が不正アクセス受ける 顧客情報漏えい",
@@ -441,56 +471,40 @@
    "at": "2026-12-17T13:55+09:00"
   },
   {
-   "title": "USEN-ALMEXのホテル予約管理システム「Wincal」にサイバー攻撃、サーバー5台への不正アクセスを確認 予約者の個人情報漏洩の可能性を調査|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQmZMQnNEMzVtY1NGZnpKbkVfNzgycFJQQ0JQbmlEdTlZVk9UNk9CcDJmc1FBSFdGb1RqUGp5ZUJnbnBXOFVsLVZSZ3BsTjBQMEFfZVFWd1N4YmNiaTRPQWM4ekpaRWN0S0JxVnRzTVdtMXNpRzJXOEY3VDZ3SjVONjFfdXRBYUZMand4cHpLaUQxb2F0UjhYcEpyQ1RfNXJNbllVUUR0NktIUWY4T0tlR2hRT1luZHM?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-17T13:45+09:00"
-  },
-  {
    "title": "「冷凍食品トレンド大賞2026」大賞は『サイバー攻撃被害』。業界関係者が選ぶ今年の冷食トレンドランキングを発表！",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xRmctNE9OdTlSWkdJbmFudW8waUZ1T0k1RWJacDN0aTJEU0dEc21RSERqU3R6bE1PSE9CMW85M1QtZ3oyNTZlSXFzTUxteFNOVkN4UGdJZnMyZm95T0FzdjVNYllSQUJlLUpRY2U1X3YzMlBy?oc=5",
    "source": "Excite エキサイト",
    "at": "2026-12-17T13:45+09:00"
   },
   {
-   "title": "GMO、停止サーバーを一部再開＝不正アクセスから復旧、予定より遅れ(時事通信)",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVkZ5d0xDQkhNV1Exc3o0S2MwZThwai1wYWZfLWQ0UVJybHdDMnhaelM4QkpJeFplTjI0WlBwMzZzNkdXX0tOQkFZN3BkUFg0WXVCQzM5c3REQnpYT1BGdkZ1SW1EWVdXdGRONGtLZTZJUmZmLXBFZ2JpdFVoOGlxSmdZV0Y0MmM?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "at": "2026-12-17T13:33+09:00"
-  },
-  {
-   "title": "ジェイドグループ、ECに不正アクセス クレカ除き流出の可能性（日本ネット経済新聞）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ETS1qdnNWZnJpRXJ4cEtIa3V3VzZwaERmOElXbjRGNGxTQzA0b0oyRDVyMkpCUlBRVUFVM3ZoS25vcVllOGlib194OTBaVlBTR2ZmazJPRjk0eGROajVHc0pqOVBBMUk2R0w4ZmMxMnUwWGJub21KVHROVE4xYkE?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-17T13:30+09:00"
-  },
-  {
-   "title": "人気YouTuberプロデュースのホテルが不正アクセスを報告 「お客様の個人情報が流出した可能性」",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Ba1VHTXhXZmJ2N0dRd2pyMFdSNGdwTWFXamFqU3hmWUg1c3A5bUhKRGJtbW9Pd0t4M3RXTnk0cnZjbVBqWFBZZGxDeUphX1pib2xWYS15Mnh2VllqNkVxRm45VEZCT05zeXpBVWl3?oc=5",
-   "source": "au Webポータル",
-   "at": "2026-12-17T13:22+09:00"
-  },
-  {
-   "title": "サイバー攻撃によるメール配信停止でお困りの法人様へ。MALINEが最短5分の配信再開窓口を開設。既存の顧客リストをそのまま引き継ぎ、Eメール、公式LINE、SMSの配信をスピーディーに再開支援",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wMnJjU212dC12YThmYjlzZGYteVhaSFh0YXVaQUlyNU9IU3lKQ1RlUFVxVXZNYUNSRloxbTNrSHBMS2k1Mmx3YmMxcS1JbVpWc0hSTHZTdHYtMFdOQkx6eHZvOHdUOU9wb25DSlp0R2ZiQQ?oc=5",
-   "source": "Infoseek",
-   "at": "2026-12-17T13:15+09:00"
-  },
-  {
-   "title": "冷凍食品の今年の大賞は「サイバー攻撃被害」／冷凍食品PR連盟",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0WFN6N0FBdk41Z3pIWFZWeFVvTjU5dl9vR3Q1Y05tSDBBWDRJajdxSDNJS1VwZTBybDU3Z2JxSXpLb0RWcmFuY2hDT3JTVG84?oc=5",
-   "source": "フードウイークリーWEB",
-   "at": "2026-12-17T13:10+09:00"
+   "title": "不正アクセスによる個人情報漏えいが確認されたお客様への個別のお知らせについて（第4報）",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1scks3SURLelh6eEFWYnlWNDU2UjdacGVzemZHX2w5d2M2NkdnRE0zMjJCaFlBazhWUVFwY0N3ZWdUc3U1b0tURTY4UFc2RU8zTW5WYUpxcTFNNTkxYWloS1N1M21QQQ?oc=5",
+   "source": "株式会社学研ホールディングス",
+   "at": "2026-12-17T13:35+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
   {
-   "title": "米中首脳会談 外交部「状況を十分に把握」／台湾",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUdUFRVmpaR2U4QWhRNU1XZWdneEVxUXlZeTBQS3BoUVNHNGNvUXRMWk5IbFJnUjNDVElFbnVTNDlSeVJGT1g2bjliMjhRckh5QWN0Q3FiZS0wSnBzc1ZYY08wWlQtNFpwTWY0a1Q5aE1NcDE5MTdleA?oc=5",
-   "source": "Excite エキサイト",
-   "at": "2026-12-17T14:07+09:00",
+   "title": "トランプ氏 米中会談「台湾問題あまり議論せず」 AI安全対策や北朝鮮問題など協議",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRjVPV2pRSnBOZHdIUTd3UEd5VmgxWnQtTEVGUFozRUdxU3dDd2xkR09UdnVETXFqaUpaYUlmZmpkQUVmNW5taFgxWUlHV1JQLVkyVE9DZ2xZdTcwd3RaRnBVUXN6clE3cmpGMW1tZVFnMUQtX3VScUU5VjEzdFRWVFdYV2QzMmZTMnJ4dG10NW50ejg2YVRKMWUyRVAzVkNNNlJIb2dFSUw5S1BxT3Y3b3BJdk0?oc=5",
+   "source": "ABEMA",
+   "at": "2026-12-17T14:36+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "米中首脳会談 外交部「状況を十分に把握」／台湾（中央社フォーカス台湾）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wUVJrYUtoeWJMMGE3N1NpVWpmYlA2S2tTYjFyWWNKU3htTnJzTEpMcUEzVlE0d2dDYlFhWjlrZXllakdzUEFnRWZnRnhRQUxpT2pOcjlkcVhIbEQ0UVJETU9Fdm9yWTV6T0xaWDhaLW1FVmYtV2h1dlNFaHhuS2M?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-17T13:07+09:00",
+   "topic": "中国・台湾"
+  },
+  {
+   "title": "【池田清彦氏】「高市首相じゃ絶対無理」防衛費66.3兆円の方針を痛烈批判「中国と戦争になったら日本は負ける」と警告",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5vY1FiNjE3QnlHN2pKV1RHal9iTmJqdHNCQk9kUHZoQ2dpVDB3QUE1NFJuRi00amtCQTJr?oc=5",
+   "source": "Howl.Link",
+   "at": "2026-12-17T12:53+09:00",
    "topic": "中国・台湾"
   },
   {
@@ -516,8 +530,8 @@
   },
   {
    "title": "EU首脳会議 ロシア非難 “無条件の停戦”を要求",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93dVFaQU5SeFA5ZFNLUWJfZUdFM3NxTnk1SlJ2T3c1M21iNFM5UUdvYkR4TGxDNnlYdVd5b2cwTzlJcVlHMnJjNEN6TS1GblpXS3poQmNB?oc=5",
-   "source": "KFB福島放送",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9nRVpNM181Z3pXZmF4OHZxekNoNmVPTVZneW5jS0dsTHV1cjVNdXpCMW9LSFZVWDZrNUktZV9YTUp2ZzJjM0J6VEFjYjkzWVVMTm84NXVIM1FnV3RZZmtyVmhJdUtHbHlLSjBBVmlsLUFpMWlVWXd0UTFR?oc=5",
+   "source": "テレ朝NEWS",
    "at": "2026-12-17T12:19+09:00",
    "topic": "ロシア"
   },
@@ -592,9 +606,9 @@
    "topic": "ロシア"
   },
   {
-   "title": "イラン攻撃を「良心的拒否」で米軍除隊 空軍少尉、初の事例か",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sTnJpdkRwVkxZMDhUeUpVdzVScmU5VUZKcXZtZDctVVE0bUR1RGFQdUg3X2xDWmpXNmRWQ1RnNzd4U3JtQTExeHE5bVRtdGJRZ0FwR20xamNBZHBLam1qRnZCaUhNQXdldm5QVEw2UnZ6Y3pmOUE?oc=5",
-   "source": "産経ニュース",
+   "title": "イラン攻撃を「良心的拒否」で米軍除隊　空軍少尉、初の事例か",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZUEluN0I3NzA1dkxzcXhUVjJodl9ZdjZKUHZXOWhjb0Y2V2Z1NHp4WnNOckhiRkROS182WVV1UnhzNEFIZ20zX1dZRG1Xd0ZCNG9sZ1N6WGlEdU9LNEtBLWl4Tm4wZWNYeUM3RW5oVTFoUnl60gGIAUFVX3lxTE9mN2dUcFcyVkRscTF1NjhSRHNqWnhoV29LeUFVOHFSdkJaQzNiMXRQeUxPbHFWYzZtLURVMjl2MHd4TzNDMzhiWDdYX0JhRnpOT05UTUktRkx6SDB6MDVlUWdDR09iYkhNc0Z2SmhJZlJSV0ZmVmY2TnBPUE5KRFJDaEdhT01zaDY?oc=5",
+   "source": "イザ！",
    "at": "2026-12-17T11:07+09:00",
    "topic": "イラン・アメリカ"
   },
@@ -606,24 +620,10 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "[写真]北朝鮮、核戦力をさらに増強へ―日米韓の「脅威」を理由に追加措置も",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtNlZyeWVpaEpVa2RudUR5NVRBSjVfRHZGQ2o5OVE5XzhocnZUM1BHeHp5OFlNS3JncUJZUDZEd1BrZFoyMExDSlFwY3hMR0pkRDg0NQ?oc=5",
-   "source": "財経新聞",
-   "at": "2026-12-17T11:05+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "ホルムズ海峡でタンカー4隻が爆発・炎上、イラン革命防衛隊が発表",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSlE3bUZSMFN6elU3V2lWZ2pST0tlWVJ2b09tRnFCc3pyMW1vNU5rMHQyUVAtQUhwRDJ0N2NhbWljeno3ZGsxd3NPbnRHSTg4VnlkLTV0SjVVWmcybERKNFhIMmpEODlKNldkaVNuWmI3MWZXMWhMVndKSHZ6X2ZBUE9PdEQ3ZHM?oc=5",
    "source": "Reuters",
    "at": "2026-12-17T10:59+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "イラン、米海上封鎖の打破へ行動開始と表明―軍幹部は米艦船への先制作戦を警告",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tOExYZnp3M1ExaFhFbWJodl9ReXFIcjBNQ2J0YnNmUFlpeVVBTm16UG9wcVBULXhaWmRfMWpzZXF6U0wwa2RsVDFnRGg5VXBTdGY5ZVJGYmVmNHNHSGVqajJQa9IBaEFVX3lxTE1tM3lSTjJZVTJiQXRwTmZfOGpLZkZteGRib3lqRVlYdmxzOUFqOFY5QnU3Q0F6aVdqWVBQbEZGaDl3Z2l0Q2xDTEJicGFhNGIxeUZ6ZXFzcmVJRS1LdGFpejNZOEpCWkRu?oc=5",
-   "source": "財経新聞",
-   "at": "2026-12-17T10:22+09:00",
    "topic": "イラン・アメリカ"
   }
  ],
@@ -631,7 +631,7 @@
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "「NTTドコモ 先月の相次ぐ通信障害 原因はシステムのバグと人的判断ミス」"
+    "「ドコモ「5G SA」3回の通信障害、延べ約495万人に影響 原因は2つのバグと作」"
    ]
   },
   "japan": {
@@ -649,9 +649,9 @@
    ],
    "items": [
     {
-     "title": "イラン攻撃を「良心的拒否」で米軍除隊 空軍少尉、初の事例か",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sTnJpdkRwVkxZMDhUeUpVdzVScmU5VUZKcXZtZDctVVE0bUR1RGFQdUg3X2xDWmpXNmRWQ1RnNzd4U3JtQTExeHE5bVRtdGJRZ0FwR20xamNBZHBLam1qRnZCaUhNQXdldm5QVEw2UnZ6Y3pmOUE?oc=5",
-     "source": "産経ニュース",
+     "title": "イラン攻撃を「良心的拒否」で米軍除隊　空軍少尉、初の事例か",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZUEluN0I3NzA1dkxzcXhUVjJodl9ZdjZKUHZXOWhjb0Y2V2Z1NHp4WnNOckhiRkROS182WVV1UnhzNEFIZ20zX1dZRG1Xd0ZCNG9sZ1N6WGlEdU9LNEtBLWl4Tm4wZWNYeUM3RW5oVTFoUnl60gGIAUFVX3lxTE9mN2dUcFcyVkRscTF1NjhSRHNqWnhoV29LeUFVOHFSdkJaQzNiMXRQeUxPbHFWYzZtLURVMjl2MHd4TzNDMzhiWDdYX0JhRnpOT05UTUktRkx6SDB6MDVlUWdDR09iYkhNc0Z2SmhJZlJSV0ZmVmY2TnBPUE5KRFJDaEdhT01zaDY?oc=5",
+     "source": "イザ！",
      "at": "2026-12-17T11:07+09:00"
     },
     {
