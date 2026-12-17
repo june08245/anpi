@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:15+09:00",
+ "updated": "2026-12-18T00:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -309,12 +309,6 @@
    "at": "2026-12-17T21:36+09:00"
   },
   {
-   "title": "南海トラフ地震が発生したら… 名古屋大学病院で災害対応訓練 状況把握やトリアージを実施 医療物資を運ぶロボットも登場",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PRTNfUEhaZ1F3Q3JLcy1zNUZQT3NLX3dSTktOX20tZmdUVUtrczdicXFuWWJnNVRPSUpTc2JfT3NyYkNycC1uTkp5TFNybmFaWlJubUZnb0RMT1JH?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-17T21:12+09:00"
-  },
-  {
    "title": "静岡県焼津沖 南海トラフ地震で海底地すべりが起きる可能性を指摘 海底地すべりにより沿岸部の沈降や津波発生の恐れ 静岡大学・北村晃寿教授ら（静岡朝日テレビ）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yN2xZcTNxVThpMHByUDIyYm5mcmlObXRhN3AwaTVianN1ZWxkZGoyc0JwZUViN0FvRGRmSFRPaE1Hc3ppWkpEcDdhLThjRlR1RXBBMVNFMzMyRW03MkpuREk1cEdnVk1yOFJZVGJoV1dGMlB0My05RjlXWkF6VVk?oc=5",
    "source": "Yahoo!ニュース",
@@ -337,9 +331,22 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xcnJQcmw3d1gxRTlsSjBvMWNPRTFVS1hTMC1saGM3S2pPVk44WVp5cFBRazg5eEp5Qi1HZHN0eHM0MlJXVDl1Zk9nMDdUcXpaRWtnaEF0Q1hnVnJG?oc=5",
    "source": "TBS NEWS DIG",
    "at": "2026-12-17T17:32+09:00"
+  },
+  {
+   "title": "南海トラフ地震から48時間後を想定 政府が緊急災害対策本部運営訓練 支援の流れなど確認",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1yX2xzSUpFRGwyeWpEM3dMbHBqTEF1VnNGZ2txZWlYRElUV3ZqSWROOVV4OVFWV1V2TnhOeGFnOFIwa2trSHRlYlVIY09Rdw?oc=5",
+   "source": "静岡新聞DIGITAL",
+   "at": "2026-12-17T17:02+09:00"
   }
  ],
- "outage": [],
+ "outage": [
+  {
+   "title": "大阪府の停電情報",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iRTZJREIxVWNNU3V0N3ZKcTQ1RWZ4OUVkeHBYdFkySmEwc0UzOHhWSjZ5SXNCNzd3ejBJWGpOTVVJM3duYngwQ011Vi14R0ZZaGFLTHBFSFBFLUVCbkN4QlhweTE?oc=5",
+   "source": "ウェザーニュース",
+   "at": "2026-12-16T18:50+09:00"
+  }
+ ],
  "japan": [
   {
    "title": "弾道ミサイル迎撃システム「フレイヤ」、年明け実験へ 欧州とウクライナが共同開発",
@@ -366,6 +373,12 @@
    "at": "2026-12-17T08:00+09:00"
   },
   {
+   "title": "北朝鮮が弾道ミサイル発射 ７００キロ飛行、日本ＥＥＺ外に",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OTjFSMi1iejhlVDZkbXNnZmlhNnk4RHkzOG0yaXdKSUhBSVl2bGYtMUdJZVBuMFk4a1BGN0Z5MHVtSFM2UjJaSzdlQnBzRklqQThxaWJnUHJhdkZWWEhWaDVBaUJUZw?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-17T07:31+09:00"
+  },
+  {
    "title": "北朝鮮が少なくとも1発の弾道ミサイルを発射＝韓国軍",
    "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNSzc4ODBHcWJHVzE5bDNKUEwyUUxFRlpLUHFwN1hxOG5OWTNwQzJLcXh1UERubmhEWGF3SFpNRUYzRWRNWTVQRmttcXM3eHZ5c2FUTEh2eUJuSzZ0OVhKUTFydlVCMWZaU2dodU51eUZBX19qTXZERVNFeGRUOG5VbGE2MkRjZXR1eEFGeFhMb3RUTXV1TU0tQkNsUVd4czJrQ2JGcjdPREpVNkZKUFBxSDVNYTRTWE0tRUFJNXEwc0RXa2l0bzZoYlVyZi1uNXhwNDA1RGRTZjBLM1BTT2xYdzdQNFRvN3pBcGt2Z1ZBN0pJVm5XZ3RtVlZKZFhUa292OGJXUjBickF6N1d4ZjkzUlpVS2dmTTFzRzlOR0FIaUpxMWIwQ2ZMeFVVSmgwTVNFMWdjZmN5ekpMMS1ySlg3aFpMcmNEOE5IM2xxR1dNN3dZUTBnTzkybEo4TmNqRno0d09NMw?oc=5",
    "source": "アラブニュース",
@@ -375,15 +388,21 @@
  "cyber": [
   {
    "title": "ドコモ 11月に3度の通信障害発生で謝罪",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTM0dZV0JaTGd5VV9FeFBpdzhoemwyLVc4WV9JendSRzJBbG5venFXVHk3QW05T0VRdEJxdl9vSkhWSkZsVTdjYlVJNnFzUVc4cGxiMA?oc=5",
-   "source": "ABEMA TIMES",
-   "at": "2026-12-17T23:53+09:00"
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcGRFZnVrWndyWTNyY3phejhXNndRdWdybkZOQjlVbGduTWNGWUtIdDhCQUtjUmJnNHFmclp5NWtGRlJBZ2FlQmtzX2UwS254dnRadmwwTGZtRm1CN3c3eGlSd1RoNjJiVElJRzJXTURBVzQyU05QLTY0M0EtZ21IYzBtS200cVUtYXZ0MWswU0FiQjFYOWlOUG8wOUh4d0hDUDA5ZnhDbUNGNElkMWFrN0RkY3RXNkxGTkFHQlRSZ3FwbGt2QmlfTzhaY0pISjk3cHVsOWdWd1BXT0EwbUk4NjBnb2JZbFpn?oc=5",
+   "source": "ABEMA",
+   "at": "2026-12-18T00:20+09:00"
   },
   {
    "title": "ドコモ 11月に発生した3件の通信障害 総務省に対し重大な事故報告書を提出 「構造的な課題についても対策を実施」",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55UUlfRG41WWlOQWs4Q3hfSklLeWxDRGhFN09JZzUyczRWQzEwQXo4TVRKUVlUZ01yazQ5LUtOMWE2am5pQVktVm1Uem4wN1AwS0JFUnhfaGtiQQ?oc=5",
    "source": "ABEMA",
    "at": "2026-12-17T22:45+09:00"
+  },
+  {
+   "title": "ドコモ、欠陥と判断ミス重なる 3度の通信障害で説明",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQjlfa0g1TG9GeUxyNHBLOFM0STl5dTJXLWQ4akJHaC0zRVFlN1U2ZExLX2lydjlTZ3djbU1PUjVqck9BQk1aUW94OXJpaGJMdy1aS2o2eGtnN0M1Y3ZUZG9YaUJTT1FJeVBYX1hybjBtYU1UeEdaR0pUSzlDVWxfeGx0aF9Wam5V?oc=5",
+   "source": "北海道新聞デジタル",
+   "at": "2026-12-17T22:38+09:00"
   },
   {
    "title": "ドコモ、11月の5G SA通信障害は6月にも不具合の兆しか 再発時は1時間以内復旧へ（ケータイ Watch）",
@@ -452,16 +471,10 @@
    "at": "2026-12-17T21:55+09:00"
   },
   {
-   "title": "【速報】SBI子会社、不正アクセスで情報漏えい",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVZURWSnY0ZHZYek9ibDI3TGxLS1dOUlVncFlaNDRZbDRGMTltMDFBbDNUWXpVbThMaTZFUlNYUDJ2dFhuQU1KSjJCQQ?oc=5",
-   "source": "47NEWS",
-   "at": "2026-12-17T21:23+09:00"
-  },
-  {
-   "title": "ＳＢＩ子会社、不正アクセスで情報漏えい",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xZFRiZnJwSkNLd2FtVi1sLVhVMmRFLXlZLTZxOHUtbmU2WWpOU0xDX0FDZ1JjVUlGS0Q2Y3J1UGpLRDlBb1R4bF94QUlISDQ4eE1xb0FQN1VaQVRpcEE?oc=5",
-   "source": "沖縄タイムス社",
-   "at": "2026-12-17T21:23+09:00"
+   "title": "｢そこが動かなくなると会社全体が止まる｣､意外と見えない\"自社の急所\"をあぶり出すサイバー対策5つのポイント",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HRFQxU1BMUE5PVmNQZDlhQ01GN1VnM1R2Z0VxX09fLTZMMUtxQ0Y4MnJxb1FXaTVlbEdENXpROUxtOUVtTEUzNGhreVFUbjNDekVCeFN0Tm52WlE?oc=5",
+   "source": "東洋経済オンライン",
+   "at": "2026-12-17T21:45+09:00"
   }
  ],
  "tokyo": [],
