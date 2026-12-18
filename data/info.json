@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-18T10:15+09:00",
- "errors": [],
+ "updated": "2026-12-18T10:30+09:00",
+ "errors": [
+  "nankai",
+  "outage",
+  "osaka"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -95,18 +99,6 @@
    "label": "イラン・アメリカ",
    "items": [
     {
-     "title": "ホルムズ海峡でタンカー2隻が触雷し炎上＝イラン革命防衛隊",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UVHV6Zm81S3FscFk5SWN2UTlLMWFuMGtlMlJSc3g0bzI1eEx6M2RjT1dZRFZUY2tjTXpwekhueGZhYXVHN1VvVWFmdGpvMXhmamN1dWQtUkF0b1BVNms2WlBKcjhQVUdyelo3T25pTEVvVXhxM2FGam1wUHdGTFU?oc=5",
-     "source": "Reuters",
-     "at": "2026-12-18T08:05+09:00"
-    },
-    {
-     "title": "イスラエル新首相 22日にトランプ大統領と初会談へ　イランへの攻撃再開をめぐる両首脳の判断が焦点",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qdkRPR1dLWjVGZWJhSDYzZnFZY2ZtcWtXdk1QNDdGamFiUkctdF9oZms3c1VzTHl6RllEWHozWFYwaTJvS1lhMno2NmZscVpySTV3ODJMNDB0WkZyZHNTdVM3U21SMlBiZmNBQ0p30gFzQVVfeXFMTUs3UEpfSFlyclVIOFhhLW9FdnFsVXp5eVV1Nk82NlY1S1VsaGwwc1hvZDE3NlNjQ3JGTFgxM20wdE5LR1ZFMzNLNFlLSFJhM2ZIYUg1elNKS0tqWU1aell5cjdtT3YtVTZwVjh3SndtbHpBNA?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-18T04:19+09:00"
-    },
-    {
      "title": "イランが米海上封鎖の打破を宣言―ホルムズ海峡で攻撃拡大、米艦船への先制作戦も警告",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByUFY5QnliNmc4elh1X1RyS0xkSkxvVHpkUWtBTFlZcC14LWR3bXZ5T19CVkxOT3UzbzlmcEptRUJwNzFqdDhnWktwVm9RdXhtYWg5TzdUMENzaWFFV1laNEhvRdIBaEFVX3lxTE4yM2pXQkFDa2ltSWRIWkZJZW5WY3hEWTgtZkZlMnJha3RkWE1yeURRVkV6YlM2MkF3TUoxc1JtUE05LXJDUTM3akpzOGJ6WHFfaHduUzhPOFI5bGZJVEVQb2R2QTR4MkJz?oc=5",
      "source": "財経新聞",
@@ -119,16 +111,28 @@
      "at": "2026-12-17T20:08+09:00"
     },
     {
-     "title": "米中首脳会談 イラン情勢・AI安全対策を議論",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IcWVrRktXeDlkZnFJdG03cThtbi1qQmM0d1hmcXptX1d5bmdQWEpKRHpFcnE4dVAtd2VJanNmWHU2cXNsMHpES3pMaVRCTTBMTFJvcmZqVUFxa2UxYXNqMXRwRlVZQllUU05EWlVTZkp3TU1YdDRn?oc=5",
-     "source": "Excite エキサイト",
-     "at": "2026-12-17T15:52+09:00"
+     "title": "イラン攻撃を「良心的拒否」で米軍除隊 空軍少尉、初の事例か",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sTnJpdkRwVkxZMDhUeUpVdzVScmU5VUZKcXZtZDctVVE0bUR1RGFQdUg3X2xDWmpXNmRWQ1RnNzd4U3JtQTExeHE5bVRtdGJRZ0FwR20xamNBZHBLam1qRnZCaUhNQXdldm5QVEw2UnZ6Y3pmOUE?oc=5",
+     "source": "産経ニュース",
+     "at": "2026-12-17T11:07+09:00"
     },
     {
-     "title": "「習主席はフアン氏を尊敬」トランプ氏が首脳会談の内容明かす 主題はイランと半導体 AI安全策「習氏やるなら私も」",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tYnRGRHYxU2FsbXp2T25vWlZwZ2pGdXBfVC1TOUxuY3RxNVQ4cjFUOWxXQmhTSjMyOFFHWDZ4MmVpbnBjeDZCUEktVWoxQkFsU1p6cTR0bi1xWVNRT0JmQU9udmxCRzhZYlNKdkx3?oc=5",
-     "source": "Excite エキサイト",
-     "at": "2026-12-17T12:20+09:00"
+     "title": "イランの首都テヘランで、3月の米イスラエルによる攻撃で倒壊した建物＝8月22日（WANA＝ロイター）",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT3ZxMkJsWmxRVGREMWpqQjhGbXpCeXJiTEQ5T291YnN5cThxakdvVmlVaVhmOE5lSkxCVm1BRXVWd2E1UkJLclpSWVFGRjlQSEVZWnBOYkJWUU5qcVFiZVc1M01nT2NCUEZ4al9UOWFuOWlMZ3ZaLXpvdlpJVjN6OVFvb2xRLW82TGxnNm9pS3A1dUVUWE9ZeTFnYTlBWUQ2OHc?oc=5",
+     "source": "産経ニュース",
+     "at": "2026-12-17T11:07+09:00"
+    },
+    {
+     "title": "ホルムズ海峡でタンカー4隻が爆発・炎上、イラン革命防衛隊が発表",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSlE3bUZSMFN6elU3V2lWZ2pST0tlWVJ2b09tRnFCc3pyMW1vNU5rMHQyUVAtQUhwRDJ0N2NhbWljeno3ZGsxd3NPbnRHSTg4VnlkLTV0SjVVWmcybERKNFhIMmpEODlKNldkaVNuWmI3MWZXMWhMVndKSHZ6X2ZBUE9PdEQ3ZHM?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-17T10:59+09:00"
+    },
+    {
+     "title": "イラン、米海上封鎖の打破へ行動開始と表明―軍幹部は米艦船への先制作戦を警告",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tOExYZnp3M1ExaFhFbWJodl9ReXFIcjBNQ2J0YnNmUFlpeVVBTm16UG9wcVBULXhaWmRfMWpzZXF6U0wwa2RsVDFnRGg5VXBTdGY5ZVJGYmVmNHNHSGVqajJQa9IBaEFVX3lxTE1tM3lSTjJZVTJiQXRwTmZfOGpLZkZteGRib3lqRVlYdmxzOUFqOFY5QnU3Q0F6aVdqWVBQbEZGaDl3Z2l0Q2xDTEJicGFhNGIxeUZ6ZXFzcmVJRS1LdGFpejNZOEpCWkRu?oc=5",
+     "source": "財経新聞",
+     "at": "2026-12-17T10:22+09:00"
     }
    ]
   },
@@ -233,6 +237,18 @@
      "at": "2026-12-18T09:09+09:00"
     },
     {
+     "title": "ロシア、来年極東で大規模演習 北方領土も対象区域か―プーチン氏",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52SkdpNXFXdDItdzhzenA3ajk1VjkyQUVZMTRUSl93b0J0MjFqdF82TEVTcmJuZFJnUTJxUVc5aV9jellnOWgwdDZSNTl6T2p0RVdGSjZsV0dsX191ZWZRaVhtRQ?oc=5",
+     "source": "時事ドットコム",
+     "at": "2026-12-18T07:12+09:00"
+    },
+    {
+     "title": "「戦争しかできない国」へ...プーチンの軍事産業偏重が食いつぶすロシア経済の未来（ニューズウィーク日本版）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42TjlNbWJUQXJfSzhWcGt2Rk9iaTZQdTN4cDh4dGpoSGJ2MnoySFNoS2lQZnNKU3ZPSUZXR2x2bWdGUlBEY1I5U2dHckVKM0Y4clhmdjNMYmtSaXIwR2s2eExpSC1sY2N4dDBLeHFmT0E3SUNwM1NJWVNibGw3MkE?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-18T07:10+09:00"
+    },
+    {
      "title": "ウラジーミル・プーチンは、ロシアがNATOを攻撃する可能性があるとの非難を退ける",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNmFCNU4wUmU3LVRValhBOFY0X1hzNG54azBGNy16SUlRbk4wbUdjMG4ycEZXaVpBcmhZeTQzZTRSNF9Uc0QzWHFkWE1PQW1Ic1JqWnU1R1hOZDc3VVB1MUc3T2dfLTlaV3p0MnI1VF9WSVdoWElGYS1pUTI5Q29nVV9wNVNSTGpGWXpzVUZmZVlQNHd3SWl3X1hwbUgxbV84bmhnb0pWdXRTc28?oc=5",
      "source": "Informat.ro",
@@ -243,18 +259,6 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CN3FXczV0Rnl1QzIzajBuQ0tnT05PUnJmSU9fbnI5eElpNU5KSUVBbmJDMFctb1BlWTdMalJMTlY2Y0pYRzNTXzFSbXBHUU9lYXhHVnRDMnRoTXBGLTBHeC1iZUZQdHk40gFuQVVfeXFMTUZfdk9Mb1o0aWV4SGZ4dWhzUlhQSHNYaldYTElwNGgxTzFQWlc3UWYtYW42YWVxelJlVGREel9jNDZNU0FrTlZCQUNIN29HaXdneGhUa0dQdGNQMXk5VU1nVFA4S0k5LUhBMDg4VUE?oc=5",
      "source": "Infoseek",
      "at": "2026-12-18T06:00+09:00"
-    },
-    {
-     "title": "ロシア、ウクライナでの核兵器使用巡り意識調査-大統領府が指示 (TBS CROSS DIG with Bloomberg)",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbU1fWTZEWHRNSHQtQXlXejlibW5DMmQ4ZkZYWFU4OUFtMHhvWW9SZndGaFk0dVNVOUpLd041WEQ5LXBfNjg5ZDd2X1NWUEQ1OVVSYlpSVzd0LTF6Z0VidC1oZ1RnSkJiM3FncnZ4VzRrdnVnX01KOUVrNkljNWNsYU5UMmtpVlVxMjNjWjJn?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-18T05:34+09:00"
-    },
-    {
-     "title": "【27年のロシア・ウクライナ戦争】終結の鍵を握るのはプーチン大統領、AI×ドローンで戦争の性格そのものが変わりつつある",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uMWRXQXNJbnRpcE1nQl9URXIzQVdad01jX0pNczJJY2FjRHUxVHhYMXlFcW44UnltSFNKRDlHMGQtLUwwLVpXcS1ydTk?oc=5",
-     "source": "ダイヤモンド・オンライン",
-     "at": "2026-12-18T04:50+09:00"
     }
    ]
   },
@@ -350,10 +354,10 @@
  "japan": [],
  "cyber": [
   {
-   "title": "ドコモ障害 補償･値引せず 「障害は合計 28時間、連続24時間ではなく約款外、都度復旧もした」と強調",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBHUXhJYVlBV1h4Ulo3QmN1UzhTWjViRkxGUEFRSUxFa0VMOUplMjE4QWhwWWdVR2szcXRF?oc=5",
-   "source": "Howl.Link",
-   "at": "2026-12-18T09:37+09:00"
+   "title": "画像 1/2｜5G SAをもう一度使ってもらうには？3度の通信障害でドコモが抱えた新たな課題",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNW1fYUZHeEF2U3I0ZHQzRHZZTkpCSzVjMzBxN2thenN5Uk5FREpndzNLT3JWdEFCV2FWNUNlbWNRUkc3VVgtMGRNUFAwVUN3aU5Jd21uMS1oMU5fSFBlQkp5UnBwZTBPZHFjUmFVNWlCM2ZNZkptN0hTaVhxTTZHM0ItZDQ2Tl9uN2poMEVyb0dVbWVTbDBMOE51MHQ1OUk?oc=5",
+   "source": "携帯総合研究所",
+   "at": "2026-12-18T09:19+09:00"
   },
   {
    "title": "5G SAをもう一度使ってもらうには？3度の通信障害でドコモが抱えた新たな課題",
@@ -362,10 +366,34 @@
    "at": "2026-12-18T09:13+09:00"
   },
   {
+   "title": "オーストラリアでサイバー攻撃の影響広がる 銀行のシステム障害、スーパーの供給にも波及 クリスマス商戦に懸念",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zb1BHcng1VmNGZHZTdVFJMmJFWXB4ZnJ0ekhnM1lNWEpEblZyTHpoRk8zcmVrZEp5NE1uU1JMcEZFWEZmeG92eXRKYjB6dS13YU1v?oc=5",
+   "source": "NICHIGO PRESS",
+   "at": "2026-12-18T08:42+09:00"
+  },
+  {
+   "title": "不正アクセス、年末年始の対策を 古川担当相（時事通信）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5U2Q1VlRVV05neHhRMGVSSUhDaUtXVDZ2cHcyMko4QXo2UXZhSXJ0YXpGRFEwZHQ2QV9RT0dKMXRHQWxPbGs2cXk5ZGdqb19Pa1FuUkFQcjdJcU92bDJYVUNxc1lsYjFtUnJidzlSNG9kS2Jwd01yTnBpV0J1UG8?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-18T10:21+09:00"
+  },
+  {
    "title": "Viteの脆弱性「CVE-2026-140097」、CVE公開の14日前にサイバー攻撃への悪用の試みを観測",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONG1XN1NxMkN3Z1pTemE4dkVwNkRjUjFjcFhBcTZpLXlEZlJ6ZUlpelR1UG5jNmZ1NVpTU3BDaTdua1JMckw3c29aTWpaOWo5QUFnU2dUOFVneFRocy1KZ3BLQjZFQ2h0WTlKYWRSaUE0blNmRnhxcVkwNFE2QTNLTnhlOUtPSlBEU1VnNTdzVVNGREk2Z0pjRG1kMGJBbDQ4djB0Z0VEWUc?oc=5",
    "source": "合同会社ロケットボーイズ",
    "at": "2026-12-18T10:00+09:00"
+  },
+  {
+   "title": "【Q&Aで解説】ランサムウェアの侵入口「VPN」を網屋の「Verona」でふさぐ 少人数の情シス担当者でも運用を任せてゼロトラストへ",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYY0JpLUxhQ245Q0szdzJNcTRpanUydUR1elA5NU5BSWwzZWNsaHZKbERwaHI3R2I4b3JMdF9DbWZ1ZUNBOXVzLTFCcXZSVDNFZmNjX3V6YnZxWC1rZlNHN0xCM3ZwMFlkX1BsV1RiTTF4WDRQ?oc=5",
+   "source": "ITmedia",
+   "at": "2026-12-18T10:00+09:00"
+  },
+  {
+   "title": "年末年始にサイバーセキュリティー対策を 政府が注意喚起",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE84a3ppVnNlMzFxUDg0dDlVX3FGNGRNNU5INm5uVUt6WVJNaFhjQ0xaSE9qSjhmbTExcEQyblFiWHJOd3ZaaTlaNUE1UkdsN0x3RnE2Y182QWk2eFBLdnUxdERyUE9aRGYySXpaYzd0alpIUQ?oc=5",
+   "source": "テレ朝NEWS",
+   "at": "2026-12-18T09:57+09:00"
   },
   {
    "title": "アスクルは４日ぶり反発、第２四半期累計の黒字転換でサイバー攻撃から復調",
@@ -414,30 +442,6 @@
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15UktrN0thajVhS0ZmRjRoLXpaV0RsbWMtVDhvZ1BFX2JDWmpSSkZnQ2tlSDZPQUJwa0JrNllES3pTcTYwa3pFU1VBYXJETWtNZlVFYVhWUVJCcmVDRUg5TC1KLVJSQXpMVkJV?oc=5",
    "source": "Impress Watch",
    "at": "2026-12-18T09:00+09:00"
-  },
-  {
-   "title": "韓国旅行の決済アプリ最新事情2026｜現地で本当に使えるアプリはどれ？",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FQzZyQzNPb0MtTkZFQjVMRHpVVGtjT0hQWlVHZWVZc1EwVGQ3SEZ5R1FDQ3poaE5YX19JcW5saXNrX3ZWd0hGOEV3bk1aX0hjM0RtY2tCd3YtMmQyRlY3akpWS0o3U2E3a1E?oc=5",
-   "source": "Excite エキサイト",
-   "at": "2026-12-18T09:00+09:00"
-  },
-  {
-   "title": "SBI系に不正アクセス、地銀5行がアプリ停止 口座番号や生年月日など流出",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42MjhXWHRUdmNlSUlRS21ZYWZMZU5VWk1UMnpSUFpuWE4yVEJKS1c2VktTd2I5MHJERjhoQ0U0REF2QlpWM3FqQnFoTklJZnFRV2x2dEEzSllUa3dNbnBn?oc=5",
-   "source": "千葉テレビ放送株式会社",
-   "at": "2026-12-18T08:42+09:00"
-  },
-  {
-   "title": "米大手保険Allstateが「AI駆動型サイバー攻撃」でシステム停止 — SEC開示文書に「AI-driven」と明記",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTbXBrUGIxS1dndG5sa3BRVklZZVk0Vm5nSEI1amRoYUZzd3VJa3BqaFpjVTJLbUFwdkpCSFVDQkxnNU1vbTRRdHdGdUNtUmQzcFRnU0NoMHhmX1JfYTFMRW43cmF4WWRmWEJFZTdB?oc=5",
-   "source": "ai.freelance-job.com",
-   "at": "2026-12-18T08:35+09:00"
-  },
-  {
-   "title": "サイバー攻撃6分に1件、AIの脅威はまだ序章－重大事件待つ余裕なし",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWHNhQnR6VGVYM3QzUnlDRWFMTlkwUkQwZ3lIN1VXWldjMnRrcXpJX0tUYWFBRnFfaTZQTHZlc0RYZjZYMm8tUERMdnFYbTdRLTdObWZsUElmaTFkT3VEQk1ic3Q1aWxXWi1teDJ4cktBNDNuVGVlLXN0TTFGaExFMy1WSVVWaUNqeVBkNFN3?oc=5",
-   "source": "Bloomberg.com",
-   "at": "2026-12-18T08:34+09:00"
   }
  ],
  "tokyo": [],
@@ -479,11 +483,18 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "ホルムズ海峡でタンカー2隻が触雷し炎上＝イラン革命防衛隊",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UVHV6Zm81S3FscFk5SWN2UTlLMWFuMGtlMlJSc3g0bzI1eEx6M2RjT1dZRFZUY2tjTXpwekhueGZhYXVHN1VvVWFmdGpvMXhmamN1dWQtUkF0b1BVNms2WlBKcjhQVUdyelo3T25pTEVvVXhxM2FGam1wUHdGTFU?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-18T08:05+09:00",
-   "topic": "イラン・アメリカ"
+   "title": "ロシア、来年極東で大規模演習 北方領土も対象区域か―プーチン氏",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52SkdpNXFXdDItdzhzenA3ajk1VjkyQUVZMTRUSl93b0J0MjFqdF82TEVTcmJuZFJnUTJxUVc5aV9jellnOWgwdDZSNTl6T2p0RVdGSjZsV0dsX191ZWZRaVhtRQ?oc=5",
+   "source": "時事ドットコム",
+   "at": "2026-12-18T07:12+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "「戦争しかできない国」へ...プーチンの軍事産業偏重が食いつぶすロシア経済の未来（ニューズウィーク日本版）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42TjlNbWJUQXJfSzhWcGt2Rk9iaTZQdTN4cDh4dGpoSGJ2MnoySFNoS2lQZnNKU3ZPSUZXR2x2bWdGUlBEY1I5U2dHckVKM0Y4clhmdjNMYmtSaXIwR2s2eExpSC1sY2N4dDBLeHFmT0E3SUNwM1NJWVNibGw3MkE?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-18T07:10+09:00",
+   "topic": "ロシア"
   },
   {
    "title": "ウラジーミル・プーチンは、ロシアがNATOを攻撃する可能性があるとの非難を退ける",
@@ -514,13 +525,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "ロシア、ウクライナでの核兵器使用巡り意識調査-大統領府が指示 (TBS CROSS DIG with Bloomberg)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbU1fWTZEWHRNSHQtQXlXejlibW5DMmQ4ZkZYWFU4OUFtMHhvWW9SZndGaFk0dVNVOUpLd041WEQ5LXBfNjg5ZDd2X1NWUEQ1OVVSYlpSVzd0LTF6Z0VidC1oZ1RnSkJiM3FncnZ4VzRrdnVnX01KOUVrNkljNWNsYU5UMmtpVlVxMjNjWjJn?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-18T05:34+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "北朝鮮のサイバー攻撃は「武力行使」か 国際法、日米は新規制に慎重",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZUTgyQ2s3SUN3MHNfV09RNzZGbm9kNTBXaWszTDdyR3FZa3BsNlVEWm42dlVUM3ZudXpzWmVuRlpPdTZocUdscnl1VUplV0E3UWFVZXZpT3otU0JQWmVaX19nWFhYZUp6b0J0Tg?oc=5",
    "source": "日本経済新聞",
@@ -528,25 +532,11 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "【27年のロシア・ウクライナ戦争】終結の鍵を握るのはプーチン大統領、AI×ドローンで戦争の性格そのものが変わりつつある",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uMWRXQXNJbnRpcE1nQl9URXIzQVdad01jX0pNczJJY2FjRHUxVHhYMXlFcW44UnltSFNKRDlHMGQtLUwwLVpXcS1ydTk?oc=5",
-   "source": "ダイヤモンド・オンライン",
-   "at": "2026-12-18T04:50+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "【27年の朝鮮半島情勢】北朝鮮は中ロとの関係強化をてこに軍事・経済・外交力を増強、日韓関係改善の真価が問われる年に",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA1SkRCVUVrdHFUWDBaZUF0UmpteU9MWDE1YmlRQXBoV21YdXQwTF9YZUo1M1JiTnNNSjhBb1lDOHNNX2p0cUF1dmxUTDA?oc=5",
    "source": "ダイヤモンド・オンライン",
    "at": "2026-12-18T04:45+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "イスラエル新首相 22日にトランプ大統領と初会談へ　イランへの攻撃再開をめぐる両首脳の判断が焦点",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qdkRPR1dLWjVGZWJhSDYzZnFZY2ZtcWtXdk1QNDdGamFiUkctdF9oZms3c1VzTHl6RllEWHozWFYwaTJvS1lhMno2NmZscVpySTV3ODJMNDB0WkZyZHNTdVM3U21SMlBiZmNBQ0p30gFzQVVfeXFMTUs3UEpfSFlyclVIOFhhLW9FdnFsVXp5eVV1Nk82NlY1S1VsaGwwc1hvZDE3NlNjQ3JGTFgxM20wdE5LR1ZFMzNLNFlLSFJhM2ZIYUg1elNKS0tqWU1aell5cjdtT3YtVTZwVjh3SndtbHpBNA?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-18T04:19+09:00",
-   "topic": "イラン・アメリカ"
   },
   {
    "title": "エストニアは、長期滞在許可を持たないロシア人とベラルーシ人による不動産購入を禁止し、破壊工作やスパイ活動のリスクを抑制する",
@@ -582,13 +572,27 @@
    "source": "財経新聞",
    "at": "2026-12-18T00:32+09:00",
    "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "米イスラエル両首脳、22日に会談 イラン情勢やガザ和平協議か",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42b25hZkRLcENnTHBwYW5PaW4weUxad0kxOE9Kclh3ZnhZWndNWGM2WUlhTmdJWlBkeVVPNU8tUTZ4TFJmNl9aOWpkWGxlTUc2cHNhLUxwbVZucldJZEdydy16U0kyQTFm?oc=5",
+   "source": "毎日新聞",
+   "at": "2026-12-17T20:08+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "中国、韓半島・台湾・日本を一括して米国と「ビッグディール」狙う？ 米中首脳会談の発表文に注目",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWXJ0enFlZTlYanRERktESGZJOFQ4dUV0SURZQTFFaFR4dXFNNllKM21Ob1lKVWhUeUhXQ1hVRm5EYnFRSThuTjBySGl5TzRHVm9LQVNEN2U4RG41VlV1Q0ZieWpUQ3JUU3ZtWFFhWm5vYVdQMGRPV3l3Y3poaGJQdllEcWJ3V3c5eGNYb01NYknSAYwBQVVfeXFMTk82TjNqSUV3TmdFbExMTlpzNWR0Z1o3Qm1jQ1ZuQjdrbjR5azRFcVR5RVpGaXZXek92dzQxeFByRXg1LXQ4WHV3MkFZQ1dOaF9jNFJyeU1vQ2RsUnkxd1IwXzFPY01qUkFZaFRQY0xtSm54SE1yZUNSaDdJS2U5RGdFZTZLTnlSSWhNN1g?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-17T16:05+09:00",
+   "topic": "中国・台湾"
   }
  ],
  "status": {
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "「ドコモ障害 補償･値引せず 「障害は合計 28時間、連続24時間ではなく約款外、」"
+    "「画像 1/2｜5G SAをもう一度使ってもらうには？3度の通信障害でドコモが抱え」"
    ]
   },
   "japan": {
@@ -598,17 +602,31 @@
    ]
   },
   "world": {
-   "level": "red",
+   "level": "yellow",
    "reasons": [
-    "「ロシア、ウクライナでの核兵器使用巡り意識調査-大統領府が指示 (TBS CROS」などの報道"
+    "イラン・アメリカ：「攻撃」「封鎖」3件",
+    "北朝鮮：「攻撃」1件",
+    "ロシア：「攻撃」「ミサイル」4件",
+    "欧州・NATO：「攻撃」「侵攻」4件"
    ],
    "items": [
     {
-     "title": "ロシア、ウクライナでの核兵器使用巡り意識調査-大統領府が指示 (TBS CROSS DIG with Bloomberg)",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbU1fWTZEWHRNSHQtQXlXejlibW5DMmQ4ZkZYWFU4OUFtMHhvWW9SZndGaFk0dVNVOUpLd041WEQ5LXBfNjg5ZDd2X1NWUEQ1OVVSYlpSVzd0LTF6Z0VidC1oZ1RnSkJiM3FncnZ4VzRrdnVnX01KOUVrNkljNWNsYU5UMmtpVlVxMjNjWjJn?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-18T05:34+09:00",
-     "topic": "ロシア"
+     "title": "イランが米海上封鎖の打破を宣言―ホルムズ海峡で攻撃拡大、米艦船への先制作戦も警告",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByUFY5QnliNmc4elh1X1RyS0xkSkxvVHpkUWtBTFlZcC14LWR3bXZ5T19CVkxOT3UzbzlmcEptRUJwNzFqdDhnWktwVm9RdXhtYWg5TzdUMENzaWFFV1laNEhvRdIBaEFVX3lxTE4yM2pXQkFDa2ltSWRIWkZJZW5WY3hEWTgtZkZlMnJha3RkWE1yeURRVkV6YlM2MkF3TUoxc1JtUE05LXJDUTM3akpzOGJ6WHFfaHduUzhPOFI5bGZJVEVQb2R2QTR4MkJz?oc=5",
+     "source": "財経新聞",
+     "at": "2026-12-18T00:32+09:00"
+    },
+    {
+     "title": "北朝鮮のサイバー攻撃は「武力行使」か 国際法、日米は新規制に慎重",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZUTgyQ2s3SUN3MHNfV09RNzZGbm9kNTBXaWszTDdyR3FZa3BsNlVEWm42dlVUM3ZudXpzWmVuRlpPdTZocUdscnl1VUplV0E3UWFVZXZpT3otU0JQWmVaX19nWFhYZUp6b0J0Tg?oc=5",
+     "source": "日本経済新聞",
+     "at": "2026-12-18T05:00+09:00"
+    },
+    {
+     "title": "「ロシア最大級の火薬工場」にウクライナ軍の巨大ミサイルが直撃 すさまじい炎上の様子を捉えた映像が公開（1/2 ページ）",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yalJSMkxSVlZjRk04SFRqcllDVTBzU2dlOGkxNVZpaTg3S3dfS0JfNjluUkpTYm9ScnlMMUk5Q3BuTXZaMDViQldB?oc=5",
+     "source": "乗りものニュース",
+     "at": "2026-12-18T09:17+09:00"
     }
    ]
   }
