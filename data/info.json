@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:15+09:00",
+ "updated": "2026-12-18T19:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -107,12 +107,6 @@
      "at": "2026-12-18T08:05+09:00"
     },
     {
-     "title": "【独自】イラン、対米再攻撃辞さず ４５日内の港湾封鎖解除を要求",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54Rnh0WTByNlhzRi1LN3dVU05BRlpiRGNOUHpua0thTE1Od3l1Ymwwa09CcXRrRHNnNkZjemo1dU9oLTVlQ29FVXp2VWdGSnhXSE5NYjNFNGdvMHlQUFhwb0h0U0RSZ211TnZ1STZsa2dGYjA?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-18T06:51+09:00"
-    },
-    {
      "title": "デイブ・スミス氏：イラン戦争が共和党の中間選挙を葬り、その代償は2028年に請求される",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54RHhzMGZBZDdYWmlxMUxxZmdHTlNNNUJTY1I0bW8tZnFsa0dscXAzVmgwOWNPUzA2ZGZ3cDF0aEdSZ3lSQmJhYkVNYlpoTl9IazlZeVlNM0Y1Zw?oc=5",
      "source": "BigGo ファイナンス",
@@ -129,6 +123,12 @@
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByUFY5QnliNmc4elh1X1RyS0xkSkxvVHpkUWtBTFlZcC14LWR3bXZ5T19CVkxOT3UzbzlmcEptRUJwNzFqdDhnWktwVm9RdXhtYWg5TzdUMENzaWFFV1laNEhvRdIBaEFVX3lxTE4yM2pXQkFDa2ltSWRIWkZJZW5WY3hEWTgtZkZlMnJha3RkWE1yeURRVkV6YlM2MkF3TUoxc1JtUE05LXJDUTM3akpzOGJ6WHFfaHduUzhPOFI5bGZJVEVQb2R2QTR4MkJz?oc=5",
      "source": "財経新聞",
      "at": "2026-12-18T00:32+09:00"
+    },
+    {
+     "title": "原油先物が3%超上昇、イランがホルムズ海峡で攻撃強化―ブレントは88ドル台",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54RXJBZXR0V0lGRDgwUjh0a09XdElvZ1Y0T0lmODdBUVRNS18zX3JkSHB4aDl3TnYxUUw4enhwZVFYUnNKbFROWm45MjA4NmU0Q1hPa3JuT1VkREtjRnh2UHQ1Y9IBaEFVX3lxTFBLRE9QVl9MU2Vqcm9PZXpRcmxtb18zdktYaHhpOW0xMlozR0NBb1pHYzR4dk8xaEM2dzNucVhsUzRIRWtmQ3hib1VYM3dCS0MybF9OUWN6cm9WQWNYNU9oSFotdk1MLWND?oc=5",
+     "source": "財経新聞",
+     "at": "2026-12-17T23:20+09:00"
     }
    ]
   },
@@ -209,10 +209,10 @@
      "at": "2026-12-18T14:27+09:00"
     },
     {
-     "title": "北朝鮮が弾道ミサイル発射",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TaG5BYnoyRHRoZ1dTX3RMX2ppZW1yeC1EaXdTTDRxWDNjajdfVE1adVhOTU43VlNRckdCcjdtNjJZWmpjbGR4OG5TNG1kUGd1c0lHbzdONTl1VkQwTW5IV1BzVEd6bGlRVEdLQw?oc=5",
-     "source": "福井新聞社",
-     "at": "2026-12-18T10:43+09:00"
+     "title": "トランプ大統領が米朝対話に意欲 米財務省、北朝鮮国営企業幹部への制裁解除",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91OVRkeWhtWTdQclVJbGZDMVlTUjVyYlJFSm9OQUxGWlJxQXpocWxLcW51MFNGWU55eFItOV9Qa1NWR1BzVzNYTFlZUkpTUXN0am1hQXRfTGlwUTNYUXY2dDJqYTNPUQ?oc=5",
+     "source": "동아일보",
+     "at": "2026-12-18T08:58+09:00"
     }
    ]
   },
@@ -245,16 +245,16 @@
      "at": "2026-12-18T16:25+09:00"
     },
     {
+     "title": "住民の退避完了、支援物資も ロシア、ウクライナ局地停戦",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSkJoR0p0X0s0dWhvaEVMXzkyUTJtamExSEE5MUwzekptanZCZTZTUjQtWlhna1lfQ0N5S2R5S1FuZW5kVlhsN0JfQldvSF9odnUtN2xHNGJ5RDFza2pvUkRudkhXaFFwVW90Vk5scDBacFM5Y2Q4MU9ndkNzYjFlVmVVQXlWcnky?oc=5",
+     "source": "北海道新聞デジタル",
+     "at": "2026-12-18T13:54+09:00"
+    },
+    {
      "title": "ロシアの攻撃激化でキーウからの避難民増加 国際移住機関トップ",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82RDd6WkRRMUtGS3N1SEc1Z202ajZDUlV3QjJlYnVwX1BrVFpuQ1k4YU1yeWJzSUxpR2o4ek5iVnpZZnNXbkpVenoxYnUxU0R5MnfSAVRBVV95cUxObnRZR19mZm5nMG5wNDJIbE5LSWxPSWdIdTBkUVhJRVVyTG1STTJOQmttQTRzbnpvMmg4b0djc3drLTh3bjRJYjJTd21WTTRBS0lKSlI?oc=5",
      "source": "AFPBB News",
      "at": "2026-12-18T13:04+09:00"
-    },
-    {
-     "title": "ロシアはNATOの動きに先立ち、国境警備のために軍事力を強化",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDBEZHdwWFR5UG9WN2JhMW1FZG9CcG4xdzNBSHgzMGVNVUpTUDh5c2VMcWY3dHh1TFNaZ1FpNFk2VkpabTBLcjktakVGaVh0Q3ZnWWUyNTBqOWY0bnNBUHdDOHIxVlZCSTFoakRpTGFxTWtZWG96Z3c4bnZPVGhOeWhoZzFBY05TTFQtb2FNZkFObDBIOUIzRWVNQWo2Sld0d25kZ0ZHZlQwVDczZnYyMGExWG8?oc=5",
-     "source": "Laodong.vn",
-     "at": "2026-12-18T12:38+09:00"
     }
    ]
   },
@@ -346,15 +346,15 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLWdGb3pwVHpkNDVubzhwSUVPT0JRUWZvT21uQkhzZHEwZ05sMHhyTFFkYjI2SXlRLTVpVkxJZGlsRGNiWVhVekw0em5kNVJFWTRRMzBhUHZtUWNxNDZFdDFyTGtHYWpweE56bGpQaHYzVF9Fd3NmWXBwdVdIMXFLaUUtWXllNlE?oc=5",
    "source": "東京防災ホームページ",
    "at": "2026-12-18T13:59+09:00"
-  },
-  {
-   "title": "北朝鮮が弾道ミサイル発射",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TaG5BYnoyRHRoZ1dTX3RMX2ppZW1yeC1EaXdTTDRxWDNjajdfVE1adVhOTU43VlNRckdCcjdtNjJZWmpjbGR4OG5TNG1kUGd1c0lHbzdONTl1VkQwTW5IV1BzVEd6bGlRVEdLQw?oc=5",
-   "source": "福井新聞社",
-   "at": "2026-12-18T10:43+09:00"
   }
  ],
  "cyber": [
+  {
+   "title": "米司法省、緊急警報システムへのサイバー攻撃を認める",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNmRNWTF0WWl1dS1BRnlybXdfX2tGaWJUYW1tUmtaVmJ3VXRtY0JaMzlvMUo1bDktb1JFMi1yUUpOUms0N0VEelU5MXNZV1hpVktVQkVLV1lHdlNfQ05NcGRPQ3ZVRHZGMVNrXzcySWFmbVR2ZjBOb1FPY0Fpc2pyMjhZcTZZYnJ6SG5DRG45a2FrSGNsb2xHSXFLQ25GWDJZ?oc=5",
+   "source": "Pasquale Pillitteri",
+   "at": "2026-12-18T19:29+09:00"
+  },
   {
    "title": "エムスリー、海外子会社で不正アクセス 謝礼の振込先口座や疾患情報も漏洩の恐れ | 日刊薬業 - 医薬品産業の総合情報サイト",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1tNmJkaGJXSGlSQkhqUU96R1gzZ0I4OFpWZGdaM09nQU1MMTFNbF9pV2VsX1M2UzlOcVR0dFZYYnAwbEstdzhYbA?oc=5",
@@ -384,12 +384,6 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4eHNLSjVNTkpucWczd19TOE5lOXRWMTNERnkwaVFRTHQ1RUxhMnNpOHhIQjMtTzJIQV9rUTN4QlE4TkVxU3Zwc0RxY0w0QzlCcVdPajFHSXdnWEZQTlRlaGV0d29hbFljNWV5bg?oc=5",
    "source": "日本経済新聞",
    "at": "2026-12-18T18:36+09:00"
-  },
-  {
-   "title": "カナダ政府にサイバー攻撃 過去数週間、AI悪用か",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZGtrOUNqOUgteF8wS0lEanh4cnNPSVFiWjNiT19vMnZTUEJuY2xHLUFBaUxHd2pvTTQyOVQ4Y1ZmSXRaY21uRy05ajZtVl9WTGE3eHRRb2M3NmZQbzh3Z0pYZEl5MG9vUTFXbnY1WUwxMDJPT2llSW9Relpna05mdURGQUhPb2ZG?oc=5",
-   "source": "北海道新聞デジタル",
-   "at": "2026-12-18T18:35+09:00"
   },
   {
    "title": "四国ガス ポイントサービス委託会社に不正アクセス 顧客情報漏えいの可能性 愛媛県内3万8000人 ポイントサービス等利用停止【愛媛】（2026年12月18日掲載）｜南海放送NEWS NNN",
@@ -548,6 +542,13 @@
    "topic": "北朝鮮"
   },
   {
+   "title": "住民の退避完了、支援物資も ロシア、ウクライナ局地停戦",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSkJoR0p0X0s0dWhvaEVMXzkyUTJtamExSEE5MUwzekptanZCZTZTUjQtWlhna1lfQ0N5S2R5S1FuZW5kVlhsN0JfQldvSF9odnUtN2xHNGJ5RDFza2pvUkRudkhXaFFwVW90Vk5scDBacFM5Y2Q4MU9ndkNzYjFlVmVVQXlWcnky?oc=5",
+   "source": "北海道新聞デジタル",
+   "at": "2026-12-18T13:54+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "ロシアの攻撃激化でキーウからの避難民増加 国際移住機関トップ",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82RDd6WkRRMUtGS3N1SEc1Z202ajZDUlV3QjJlYnVwX1BrVFpuQ1k4YU1yeWJzSUxpR2o4ek5iVnpZZnNXbkpVenoxYnUxU0R5MnfSAVRBVV95cUxObnRZR19mZm5nMG5wNDJIbE5LSWxPSWdIdTBkUVhJRVVyTG1STTJOQmttQTRzbnpvMmg4b0djc3drLTh3bjRJYjJTd21WTTRBS0lKSlI?oc=5",
    "source": "AFPBB News",
@@ -566,7 +567,7 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDBEZHdwWFR5UG9WN2JhMW1FZG9CcG4xdzNBSHgzMGVNVUpTUDh5c2VMcWY3dHh1TFNaZ1FpNFk2VkpabTBLcjktakVGaVh0Q3ZnWWUyNTBqOWY0bnNBUHdDOHIxVlZCSTFoakRpTGFxTWtZWG96Z3c4bnZPVGhOeWhoZzFBY05TTFQtb2FNZkFObDBIOUIzRWVNQWo2Sld0d25kZ0ZHZlQwVDczZnYyMGExWG8?oc=5",
    "source": "Laodong.vn",
    "at": "2026-12-18T12:38+09:00",
-   "topic": "ロシア"
+   "topic": "欧州・NATO"
   },
   {
    "title": "台湾発言の引用「不正確」 米、中国の首脳会談発表",
@@ -581,13 +582,6 @@
    "source": "財経新聞",
    "at": "2026-12-18T12:01+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "韓国から台湾へ魚雷発射管の密輸疑惑報道、「自主建造の原則堅持」と台湾側",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVkRDNlhKU0E0OGtQWFZ0OEJIMVRmVWJnQmpkM0UtWHBWX1lVcmN4V2ZsdTBaYmp5NklXNGZwWXF6dWZqVHBUY2JTbGpYWkRkY1MwTGk1dkdqLU1mZ0JIQlExZmJGNDR1VjRVRWZNLS0wX2p0Mm9sc3dKQkotcU5sbU5PZGNtTTTSAYwBQVVfeXFMTmFkZjFwRTJOZjI5OEVQQnpOZXFPb1RrZUJBREZXaENFVnlKVFh1VEhUSTVfLUM2Ni1yNnNFNnhtQjl4UGt4TXRYVnBEYjA1Y3hNSC1VQ1VHR0hmZzZBX0NkNVlnX3FXYUZFbDBRMm4xYVRfVEVfSGwtOWhrNzdlZVpLVVVycUF3bk1hZDU?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-18T11:20+09:00",
-   "topic": "中国・台湾"
   }
  ],
  "status": {
@@ -598,16 +592,16 @@
    ]
   },
   "japan": {
-   "level": "yellow",
+   "level": "green",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射）"
+    "大きな地震やミサイルの報道なし"
    ]
   },
   "world": {
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「攻撃」「封鎖」4件",
-    "北朝鮮：「ミサイル」2件",
+    "北朝鮮：「ミサイル」1件",
     "ロシア：「攻撃」「ミサイル」4件",
     "欧州・NATO：「ミサイル」「破壊工作」3件"
    ],
