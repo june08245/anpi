@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-19T03:15+09:00",
- "errors": [],
+ "updated": "2026-12-19T03:30+09:00",
+ "errors": [
+  "osaka"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -95,12 +97,6 @@
    "label": "イラン・アメリカ",
    "items": [
     {
-     "title": "【米がイラン報復攻撃】サウジ参戦「新局面」に 中東で戦火拡大懸念",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QanBSbHE1ZmQ0dEZOXzhlUS1WaGdRd3U1X2xWYXB5M2o0WE5VeXlnQmpRY1lGcnZzVU5WRW84T24xQnhORXB3WTlKMjRaUFRBUGc?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-18T19:45+09:00"
-    },
-    {
      "title": "[写真]イラン、24時間でタンカー8隻以上を攻撃―開戦以降で最多、原油は4%高",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wcVpFSjBzekh3U1JaOEhSanpNQzU1NFZlU2cyNGZSVXc3WV9fU3hmb0FERzEzTnZhRHNNcG8xbUVxaFpXQnZ3VFh2bFMtUC1UZkFlYg?oc=5",
      "source": "財経新聞",
@@ -129,6 +125,12 @@
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByUFY5QnliNmc4elh1X1RyS0xkSkxvVHpkUWtBTFlZcC14LWR3bXZ5T19CVkxOT3UzbzlmcEptRUJwNzFqdDhnWktwVm9RdXhtYWg5TzdUMENzaWFFV1laNEhvRdIBaEFVX3lxTE4yM2pXQkFDa2ltSWRIWkZJZW5WY3hEWTgtZkZlMnJha3RkWE1yeURRVkV6YlM2MkF3TUoxc1JtUE05LXJDUTM3akpzOGJ6WHFfaHduUzhPOFI5bGZJVEVQb2R2QTR4MkJz?oc=5",
      "source": "財経新聞",
      "at": "2026-12-18T00:32+09:00"
+    },
+    {
+     "title": "原油先物が3%超上昇、イランがホルムズ海峡で攻撃強化―ブレントは88ドル台",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54RXJBZXR0V0lGRDgwUjh0a09XdElvZ1Y0T0lmODdBUVRNS18zX3JkSHB4aDl3TnYxUUw4enhwZVFYUnNKbFROWm45MjA4NmU0Q1hPa3JuT1VkREtjRnh2UHQ1Y9IBaEFVX3lxTFBLRE9QVl9MU2Vqcm9PZXpRcmxtb18zdktYaHhpOW0xMlozR0NBb1pHYzR4dk8xaEM2dzNucVhsUzRIRWtmQ3hib1VYM3dCS0MybF9OUWN6cm9WQWNYNU9oSFotdk1MLWND?oc=5",
+     "source": "財経新聞",
+     "at": "2026-12-17T23:20+09:00"
     }
    ]
   },
@@ -251,10 +253,10 @@
      "at": "2026-12-18T17:25+09:00"
     },
     {
-     "title": "ロシア、クリスマスなどに合わせた一時停戦を黒海にも適用へ…ウクライナ側も攻撃行わないこと条件 (読売新聞オンライン)",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUnFrR0xrRHB3Tk1zRlhSZWJ2VWZwYkhSdlg1aGJSQmhuU2RnNXVaQVJTbVF4M0JkVldRWFN0V3NqbGZ2WGRiSldaTnc5SDUyRkN3bWFBYjlTLWdlUkcxanBvVFlzbklObkIzdnRTZk5ENzBjbzRqQU42Ykp4S2JrYTcybGotZDZPNzRoczdR?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-18T16:26+09:00"
+     "title": "ロシア攻撃２４人死亡９０人負傷",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RWDJJWERHeDc2UW9IbExiclpUT09JcWdWOGdFd185RUg5Y3cyQUwxWkpEaDBNTjBLTkttSTNLN3RQTG9IdUlnbC1aQ2xzMy1VMnQ5aXZCQjJYNEZKY0xQMUpYNzJMZw?oc=5",
+     "source": "福井新聞社",
+     "at": "2026-12-18T17:09+09:00"
     }
    ]
   },
@@ -339,22 +341,41 @@
    "at": "2026-12-17T21:36+09:00"
   }
  ],
- "outage": [],
+ "outage": [
+  {
+   "title": "大阪府の停電情報",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iRTZJREIxVWNNU3V0N3ZKcTQ1RWZ4OUVkeHBYdFkySmEwc0UzOHhWSjZ5SXNCNzd3ejBJWGpOTVVJM3duYngwQ011Vi14R0ZZaGFLTHBFSFBFLUVCbkN4QlhweTE?oc=5",
+   "source": "ウェザーニュース",
+   "at": "2026-12-17T16:15+09:00"
+  }
+ ],
  "japan": [
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本海に数発、2日連続",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRG1rMUxSQ1FxZEJxQ1lHVmdObW1NUzl0OFVDWTR3Uk1wcGU0VlBENkNMZGZIV01LREhJQ1Y4LVp5S0t5OWtMUWpjQS1qMWc3cC1KcWZJWThzdHBGOGI5SWU1TDF4cWVoSWZhVmtLN1ZWWTIwOXJQaS1JOFduWmhoWTBneDl4Ni1v?oc=5",
+   "source": "北海道新聞デジタル",
+   "at": "2026-12-19T01:04+09:00"
+  },
   {
    "title": "令和8年度国民保護共同訓練の実施について",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLWdGb3pwVHpkNDVubzhwSUVPT0JRUWZvT21uQkhzZHEwZ05sMHhyTFFkYjI2SXlRLTVpVkxJZGlsRGNiWVhVekw0em5kNVJFWTRRMzBhUHZtUWNxNDZFdDFyTGtHYWpweE56bGpQaHYzVF9Fd3NmWXBwdVdIMXFLaUUtWXllNlE?oc=5",
    "source": "東京防災ホームページ",
    "at": "2026-12-18T13:59+09:00"
+  },
+  {
+   "title": "北朝鮮が弾道ミサイル発射",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TaG5BYnoyRHRoZ1dTX3RMX2ppZW1yeC1EaXdTTDRxWDNjajdfVE1adVhOTU43VlNRckdCcjdtNjJZWmpjbGR4OG5TNG1kUGd1c0lHbzdONTl1VkQwTW5IV1BzVEd6bGlRVEdLQw?oc=5",
+   "source": "福井新聞社",
+   "at": "2026-12-18T10:43+09:00"
+  },
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52ZGx4LTN5WHNQbWktbnQ0dkVZeUR2LUszLWV4eldfTzZjcXVCUlNicTB1WjE4RWlVNjN0WFM1MlRmVHdiTzBBTjh5dXJDQVA5R0MxQnQzY1dJNTRSbXg0?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-18T07:12+09:00"
   }
  ],
  "cyber": [
-  {
-   "title": "ファミマの印刷アプリに不正アクセス 36万5303件のサムネイル画像が漏えいのおそれ",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zY2JKbXB0TUU0QlVoM0ItbkFFcEs2R29yUklTMEpsTUpVZW9qMUxzZVJRMEctcWliZjVLdmp6V3ZMYWh4aEJldVR6MzFtb3BRT3Rv?oc=5",
-   "source": "ビジネス+IT",
-   "at": "2026-12-19T01:44+09:00"
-  },
   {
    "title": "不正アクセス対策として、どのような方法が効果的だと思いますか？",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBScmNlbVpPWkFEMFNGeDJEYUQ2WUpSSkp4X0tmQzJpY1R2X1pBLURuaF9HSEFHdVJnTTVOOUVNYUZrNUhETGpSMEtSQnk?oc=5",
@@ -396,6 +417,12 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44S2FmNV9INmo1RTFwT3otNkRoM2JZZU52c0lnMDZpNHM0RkQ2MjZtemZsQlUzM3ZuQWtkR2tFOUhZclo2WnFqZnp6Z2lsWFVkTHUzSFpHdHc5RmVtbFdr?oc=5",
    "source": "NHKニュース",
    "at": "2026-12-19T00:05+09:00"
+  },
+  {
+   "title": "国民サイトが不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJaEdBRkxBZDl2blVKd1ZWTWVhcUxxWF9GMG9ZTURTb2R3VWhLNWpFMVpGRmdsWHU5aUlXQ1pYcWo4MWJMNGNNcTM3RnhiTkZsVmtqZ1ViTDlhdVZrUm4tOVpXMExaQQ?oc=5",
+   "source": "福井新聞社",
+   "at": "2026-12-19T00:03+09:00"
   },
   {
    "title": "ファミマ印刷情報漏えいか",
@@ -528,13 +555,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "【米がイラン報復攻撃】サウジ参戦「新局面」に 中東で戦火拡大懸念",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QanBSbHE1ZmQ0dEZOXzhlUS1WaGdRd3U1X2xWYXB5M2o0WE5VeXlnQmpRY1lGcnZzVU5WRW84T24xQnhORXB3WTlKMjRaUFRBUGc?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-18T19:45+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
    "title": "安保３文書「原潜保有を企図」＝先制攻撃が本質―北朝鮮",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXc0ROYlN5aG1YdklCbzJaUm1WUTBBTngwYzNKalZfR1k2aVZfWlB5RjEwcDZ0SVRQVWdRLXVUZG1udmhYUDg2MnJSdXFSXzJWVXBLMA?oc=5",
    "source": "時事通信ニュース",
@@ -582,6 +602,13 @@
    "source": "NOVAIST",
    "at": "2026-12-18T18:10+09:00",
    "topic": "欧州・NATO"
+  },
+  {
+   "title": "ウクライナ南東部と北東部で民間施設に被害 ロシア軍の攻撃で子どもを含む住民が犠牲に",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlN1BBZ1hwbTViekpYMFllcmZiM3U3ekpFTGZ3eWotSmZDalpwZV93aVRLQmRYOEU1Qkt5MFAwYk01NDZXUUFqV183QkhDdVpWczV0eVVFMkZ2X0JEUHZmMTNSZE5qREst?oc=5",
+   "source": "NOVAIST",
+   "at": "2026-12-18T17:25+09:00",
+   "topic": "ロシア"
   }
  ],
  "status": {
@@ -594,23 +621,24 @@
   "japan": {
    "level": "yellow",
    "reasons": [
-    "北海道東方沖で震度5強（12/18 21:55）"
+    "北海道東方沖で震度5強（12/18 21:55）",
+    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本海に数発、2日連続）"
    ]
   },
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「報復」3件",
+    "イラン・アメリカ：「攻撃」2件",
     "北朝鮮：「攻撃」「ミサイル」3件",
     "ロシア：「攻撃」4件",
     "欧州・NATO：「ミサイル」「破壊工作」3件"
    ],
    "items": [
     {
-     "title": "【米がイラン報復攻撃】サウジ参戦「新局面」に 中東で戦火拡大懸念",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QanBSbHE1ZmQ0dEZOXzhlUS1WaGdRd3U1X2xWYXB5M2o0WE5VeXlnQmpRY1lGcnZzVU5WRW84T24xQnhORXB3WTlKMjRaUFRBUGc?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-18T19:45+09:00"
+     "title": "[写真]イラン、24時間でタンカー8隻以上を攻撃―開戦以降で最多、原油は4%高",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wcVpFSjBzekh3U1JaOEhSanpNQzU1NFZlU2cyNGZSVXc3WV9fU3hmb0FERzEzTnZhRHNNcG8xbUVxaFpXQnZ3VFh2bFMtUC1UZkFlYg?oc=5",
+     "source": "財経新聞",
+     "at": "2026-12-18T12:01+09:00"
     },
     {
      "title": "北朝鮮「日本を重要標的に」 長射程ミサイル配備で警告",
