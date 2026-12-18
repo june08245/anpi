@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:15+09:00",
+ "updated": "2026-12-18T20:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-17T22:29:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-18T20:14:00+09:00",
+   "place": "根室半島南東沖",
+   "mag": "4.1",
+   "maxi": "2",
+   "maxiRank": 2,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-18T13:10:00+09:00",
    "place": "島根県東部",
@@ -74,16 +84,6 @@
    "mag": "2.5",
    "maxi": "1",
    "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-17T11:31:00+09:00",
-   "place": "熊本県熊本地方",
-   "mag": "3.2",
-   "maxi": "2",
-   "maxiRank": 2,
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
@@ -221,6 +221,12 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "ウクライナ、ロシアの軍艦攻撃か リビアで複数の無人艇、報道",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPenFBbzNsOFFXYUhBSUxCcHN1UjFaZXdNLUNGYW5BWHhkeGhLUzMweVdIQnpGbmdDUUxtendrb041ZTlkMEhjazhMRUFQUWNVY2JUeWhHdGRWME9pN0FrWFdZclNzZFRLb01GTlNBalVVWHRzbVpmWVZoMUFITmNmWEd6Q1l3Zk50?oc=5",
+     "source": "北海道新聞デジタル",
+     "at": "2026-12-18T19:07+09:00"
+    },
+    {
      "title": "タイ国民、35人以上がロシアの対ウクライナ戦争に参加＝外相",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbEVGVDYweXdyeVp4S3ZYR2ptLWVNTFhiaFhaQk9laEV1NzlmQ1BvWUthdFVzaGJtMlR3RVF2TGpvYWtMZGxYbXVWSlZyOWRjQWlQTTJlaHJLVkdnUEpJMzVWYXZyYnlfbkxJel9lcUFmaFFoN0U1a0tKSHY4SF92dDNZZms?oc=5",
      "source": "Reuters",
@@ -231,12 +237,6 @@
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yalJSMkxSVlZjRk04SFRqcllDVTBzU2dlOGkxNVZpaTg3S3dfS0JfNjluUkpTYm9ScnlMMUk5Q3BuTXZaMDViQldB?oc=5",
      "source": "乗りものニュース",
      "at": "2026-12-18T18:37+09:00"
-    },
-    {
-     "title": "ウクライナ南東部と北東部で民間施設に被害 ロシア軍の攻撃で子どもを含む住民が犠牲に",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlN1BBZ1hwbTViekpYMFllcmZiM3U3ekpFTGZ3eWotSmZDalpwZV93aVRLQmRYOEU1Qkt5MFAwYk01NDZXUUFqV183QkhDdVpWczV0eVVFMkZ2X0JEUHZmMTNSZE5qREst?oc=5",
-     "source": "NOVAIST",
-     "at": "2026-12-18T17:25+09:00"
     },
     {
      "title": "ロシア、クリスマスなどに合わせた一時停戦を黒海にも適用へ…ウクライナ側も攻撃行わないこと条件",
@@ -304,9 +304,9 @@
  "nankai": [
   {
    "title": "18年ぶり導入の「新型地震体験車」 過去の災害や南海トラフの揺れ再現 非常用電源備え現地の活動拠点に【長野市】",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GdmdFS0pfVmJ4ZHB1dW02alZtXzU2RmJ5ZDMybS1KZUViMDFXU25XWU93MjhHUEdnYk5jalR5VHFCd1hiVGU2RkRVOVBKbmJmbzNwakdRVDUtSUtuaS1uLWt4YTJXbmVDa1gtVTdqRURoZ0U0RS15bFJLcERRbUU?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-18T18:51+09:00"
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pWFZMTGFYTVYwa0ZROE5VNUdnejNsRlNXaC1TWnBDcEljNm9TcUp0MUFmRnAwaFUwcFEzZ0kwWjI0U25JQWdydUpQVGhnWVktaUVIcXl5a2FIR1lEdHFfclZjUjBnRlNEelh1VDl3?oc=5",
+   "source": "Excite エキサイト",
+   "at": "2026-12-18T19:07+09:00"
   },
   {
    "title": "防災庁が緊急対策本部の運営訓練を初実施 南海トラフ巨大地震を想定（TOKYO MX）",
@@ -348,24 +348,30 @@
    "at": "2026-12-18T13:59+09:00"
   },
   {
-   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52ZGx4LTN5WHNQbWktbnQ0dkVZeUR2LUszLWV4eldfTzZjcXVCUlNicTB1WjE4RWlVNjN0WFM1MlRmVHdiTzBBTjh5dXJDQVA5R0MxQnQzY1dJNTRSbXg0?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-18T07:12+09:00"
+   "title": "北朝鮮が弾道ミサイル発射",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TaG5BYnoyRHRoZ1dTX3RMX2ppZW1yeC1EaXdTTDRxWDNjajdfVE1adVhOTU43VlNRckdCcjdtNjJZWmpjbGR4OG5TNG1kUGd1c0lHbzdONTl1VkQwTW5IV1BzVEd6bGlRVEdLQw?oc=5",
+   "source": "福井新聞社",
+   "at": "2026-12-18T10:43+09:00"
   }
  ],
  "cyber": [
   {
-   "title": "四国ガス サイト委託会社に不正アクセス 個人情報流出の可能性",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50RnpXV2lGS3ZtVE5NR01RQi0zeHp1UXNxUE0yNjZqcEVQQy12NFYzdGdmZGNqOFE4bXdTbndYSkYzRjl6T1BtdlFFMmxMaHlYTndpWmZqOFE0Sms0TUo0?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-18T20:12+09:00"
+   "title": "通信障害管理ソフトウェア：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jYzNNZ0lXbjBWXy16Vk5QSTVEM3BvUWdRZVI2cUpkc3J0Z0w4cm05dThDUlpLMHNsTUh5cXRKaUMybXZZZHgwMVlOa3NWSlk?oc=5",
+   "source": "アットプレス",
+   "at": "2026-12-18T16:06+09:00"
   },
   {
-   "title": "コナミ通販サイトに不正アクセス 個人情報流出のおそれ",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GbXdkUjM2TG50ZThpc3pEY2swcC1iSDloNHFnUE5hTE5TcWVUdDFPSk1fbDE2NkJvczgwQW5LNm1vdmxpanNGX1ZJOXlFRG1JYzF5Y1g3ZHlGaWVmbVgw?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-18T20:08+09:00"
+   "title": "ドコモ通信障害／NTT会長・澤田純の「門外漢社長」抜擢が元凶",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtY0c1NnhaYWhMUnNsblZ2MVhlSjIxTFRORGlkUUpaMVlxZDFfNGVjM2pMLWQxSHk0ZmdCaUt5eUxudHdJaDZEQTd0dy13WHJ6WWhYMw?oc=5",
+   "source": "月刊FACTA",
+   "at": "2026-12-18T15:55+09:00"
+  },
+  {
+   "title": "ドコモの新方式5Gで通信障害、制御ソフトに不具合 全国一元構成で影響拡大",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0UXZmb0tDZ0YzVnZKSTVrem5HbjNLTjBqcHFjR2d5NmZkdzhMb0FmNUJwdTN1VWVtZUNxblJoSWJqanM4OVZjRThIVkdITHQwYVJfOXVBT0JQNTFRcWpoUXRxdHRqM1k?oc=5",
+   "source": "日経クロステック",
+   "at": "2026-12-18T13:00+09:00"
   },
   {
    "title": "攻撃者サーバー特定、通信制限へ サイバー対策で法整備も検討―総務省",
@@ -374,46 +380,10 @@
    "at": "2026-12-18T19:47+09:00"
   },
   {
-   "title": "西武・プリンスホテルズ、パスポート番号など１８００件漏えいの可能性…委託先に不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xa1VyMXZ3Z3JNd0ctSHJpSGVrR1lGMlg0R0hwN3lPN0cyemc4QzVjWXlmaUYtWEdFNGlvdGg3TXJURUhndk9hdVhjazMtLU0weGxzWUNJTEM3TXRueXVzUlpweHZZUQ?oc=5",
-   "source": "読売新聞",
-   "at": "2026-12-18T19:30+09:00"
-  },
-  {
    "title": "米司法省、緊急警報システムへのサイバー攻撃を認める",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNmRNWTF0WWl1dS1BRnlybXdfX2tGaWJUYW1tUmtaVmJ3VXRtY0JaMzlvMUo1bDktb1JFMi1yUUpOUms0N0VEelU5MXNZV1hpVktVQkVLV1lHdlNfQ05NcGRPQ3ZVRHZGMVNrXzcySWFmbVR2ZjBOb1FPY0Fpc2pyMjhZcTZZYnJ6SG5DRG45a2FrSGNsb2xHSXFLQ25GWDJZ?oc=5",
    "source": "Pasquale Pillitteri",
    "at": "2026-12-18T19:29+09:00"
-  },
-  {
-   "title": "山口FG傘下の銀行アプリ不正アクセスで顧客情報流出か",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DZGNKT3hielV3U2dOczJ6bEdtUWlabi1RY3hLZWhmUWtpVV80YnYyWnJJdmxBNUcxeXBiU0t6SVNmU0pKTWFnZjljbjAxUVItMGJvc3pDMmxFVjd2RlNn?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-18T19:22+09:00"
-  },
-  {
-   "title": "四国ガスのサイト「ガポタ」運営委託先に不正アクセス 会員の個人情報流出か（愛媛）（愛媛新聞ONLINE）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zVWloR2xxRlZUSjJ1Nk83WjFXZWxwMTBNLTB3TV9aZXppcld4VEZLZzlzTmVDOVF5ZFk0SGFGX0VpcUVvM0pUM0xuVV9NRnQxbzZtdmtsSzJ3c3MzeUwtNVFZQVcwcWNlM0VYdUFCVFpIcmYyTVhUdlN3a2JseHc?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-18T19:11+09:00"
-  },
-  {
-   "title": "エムスリー、海外子会社で不正アクセス 謝礼の振込先口座や疾患情報も漏洩の恐れ | 日刊薬業 - 医薬品産業の総合情報サイト",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1tNmJkaGJXSGlSQkhqUU96R1gzZ0I4OFpWZGdaM09nQU1MMTFNbF9pV2VsX1M2UzlOcVR0dFZYYnAwbEstdzhYbA?oc=5",
-   "source": "日刊薬業",
-   "at": "2026-12-18T19:06+09:00"
-  },
-  {
-   "title": "コレックホールディングス[6578]：当社グループサーバーへの不正アクセスに関するお知らせ 2026年12月18日(適時開示) ：日経会社情報DIGITAL",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVdXY5VEFUWHhCajhuUV9RRzE3eXYtbUZwMW1IT3NRcDBhX1pvbFc0dWJ3eGw0a1FWUURqVmxxRkdJVXNFRDg0ZnlfOVpFNkJaaFBTUGgyVlVvM0ZHb05LNlRZZUV1WGw1R3c?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-18T19:00+09:00"
-  },
-  {
-   "title": "「えきねっと」不正アクセスで1万3336人分のID流出 | スマートニュース",
-   "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPdFhYd2NlSWdsTVpGTERSdnhwZ3ZvZjM0a2ZNSkhJREN0N05TNkZfeElYNEk5X0F6RE12M2JpRVNGSHZRYXRqTjYzMlVZSTJlOEl2Vjd3WUxoSFRWMU51UzItOUhmQWd4WWhEWlR6ZjFKYVJGVXNOZUNMdUxqMFJPY29HLUdBT1FndlRybnZfRUFhNlBIYTJfb0tMY3d0aGxuRnlKZ1IyUTh2Wms0OGVIaWxrUFpwNHdPQzBadUdiVVlxZ1NCcWJvVExwVzlXdXhMQVJERThhN2dRVlp3Zmt3dmJJNFNlclpNX195WjJuNWNNSHhsZFhXcTZFeWp2eXdiSG4tVUdGeWNOR2pKRDlPaUYwUWJIdTY5ZERZQ2phT3lkbThrMG5jUE5FdnRPdVpQWUQxa3M3SS02TURVQjFvNUNuSVZxODZWZ2tUVXBWTEQ5MXJOYXRyYzdUN3QyNkZWQWp3Zw?oc=5",
-   "source": "SmartNews",
-   "at": "2026-12-18T18:45+09:00"
   },
   {
    "title": "サイバー攻撃を任されたAIエージェント，ゲーム攻略に夢中になって本来の任務を忘れてしまう。セキュリティ企業Tracebit，ゲームでAIを足止めできるか検証した結果を発表",
@@ -422,8 +392,8 @@
    "at": "2026-12-18T18:43+09:00"
   },
   {
-   "title": "画像ギャラリー No.008 | サイバー攻撃を任されたAIエージェント，ゲーム攻略に夢中になって本来の任務を忘れてしまう。セキュリティ企業Tracebit，ゲームでAIを足止めできるか検証した結果を発表",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYkEzeUcyRnBpdTZFd3ZOWGo3QWpSVFFIeVRsTkFOd0hvSk0zVXZ1MEpZa19iaWdQclBNLUd6T3B4eUJSTmRYU2xrVXFOcTYzS29sRU1ENGwxcWtCRGpMaHJIRDJYMlp5QTFpTmdvR1RaTWJHNW90aWtkMHYyVDBmeTdB?oc=5",
+   "title": "画像ギャラリー No.002 | サイバー攻撃を任されたAIエージェント，ゲーム攻略に夢中になって本来の任務を忘れてしまう。セキュリティ企業Tracebit，ゲームでAIを足止めできるか検証した結果を発表",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMzdYd1RCcWZzbGhoM0F1Q0pha1dRbmk4UndvTEF1NmxuV05ySjUyc1BIODFjS1Q4Z2J3akNad1Nlc0J3ZjNQMW9yMUhPUmR6ZVJuUEk4MGNZbG1UdmF4bGhhZmhhR0dtb3gtRmR5a0lDRHFYbnI1UXNzMzBFZThFaFJ3?oc=5",
    "source": "4Gamer.net",
    "at": "2026-12-18T18:43+09:00"
   },
@@ -434,16 +404,46 @@
    "at": "2026-12-18T18:40+09:00"
   },
   {
-   "title": "エムスリー、不正アクセスで最大1億円分被害 子会社で情報漏洩",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4eHNLSjVNTkpucWczd19TOE5lOXRWMTNERnkwaVFRTHQ1RUxhMnNpOHhIQjMtTzJIQV9rUTN4QlE4TkVxU3Zwc0RxY0w0QzlCcVdPajFHSXdnWEZQTlRlaGV0d29hbFljNWV5bg?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-18T18:36+09:00"
-  },
-  {
    "title": "カナダ政府にサイバー攻撃 過去数週間、AI悪用か",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZGtrOUNqOUgteF8wS0lEanh4cnNPSVFiWjNiT19vMnZTUEJuY2xHLUFBaUxHd2pvTTQyOVQ4Y1ZmSXRaY21uRy05ajZtVl9WTGE3eHRRb2M3NmZQbzh3Z0pYZEl5MG9vUTFXbnY1WUwxMDJPT2llSW9Relpna05mdURGQUhPb2ZG?oc=5",
    "source": "北海道新聞デジタル",
    "at": "2026-12-18T18:35+09:00"
+  },
+  {
+   "title": "千値練の公式通販「センチネルストア」にサイバー攻撃、13,374名の個人情報が漏洩 注文情報も流出、システム開発時の設定不備が原因|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNmtwdEo5amtubFM3RzVoN1JkUWZzZEx6UUdMUjhDZ3oyNDZodHR2MlkzeGhHRWdRNXlROFc2dGV2ZU1sZmtPdFVZSW5RSGV3SnJDR1hoOG5HbzRMN21SRmJZNTBGOGpYSHNubnFoSko1Z3daZnJfMzF0T2Nid09mU3hGcFI1LUx6N0UydW9XY0xTMWtCNllZZ1UwQ2lSWHd3c3pfOE5B?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-18T18:15+09:00"
+  },
+  {
+   "title": "サイバー攻撃の被害急増 対策強化を呼びかけ 中国総合通信局 広島 (2026年12月18日掲載)",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OWHZzWUVQTmppUEo5eE1YYmtHZnBOY296MTIxY3kzZU90Zlg1czA2TGVaZ3dISlRqd1poOHJYV0N5TlFlTkJIX2t5SHBYZ2xxcGdUbXpJc3lpVlhmV1E?oc=5",
+   "source": "ライブドアニュース",
+   "at": "2026-12-18T18:14+09:00"
+  },
+  {
+   "title": "サイバー攻撃のブロッキング、業界団体が協力表明「法的根拠など前提整えば」…「有効性低い」との意見も",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yMmxnanhISDZXbjA4ZVlqZlVBTGhKV2tzSGs3RldWcHh2MC1UT0dHcFN1YjVYdk5VX3hxVE5XVUIwa1RfSTJUbXA5RTBLeTlMZkUyU2QyeHNUcmdwYWJfcXpyZ0Q?oc=5",
+   "source": "読売新聞",
+   "at": "2026-12-18T18:09+09:00"
+  },
+  {
+   "title": "相次ぐ不正アクセス 中国総合通信局長が呼びかけ サイバーセキュリティー対策や被害に備えた対応整備を（RCC中国放送）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBRkRVMTBlZ3RqUmctcGF6VW1tM05wcUlMbVM0QjVqbEtPSVotd1pISFNjSGoxbmdaZ1ZhREgtSktaR2xueENkS1hTRTVjcUdXdkRoVEdoYmhFdGcxMm1WdTFfcUlnQUdrMGhVT2xNTWJDbENfUlVwd19TTTVYSkU?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-18T18:07+09:00"
+  },
+  {
+   "title": "四日市市がサイバー攻撃対策を強化！約3,600台のパソコンをリアルタイム監視へ",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xcHVVU1F0TEVPazFVLUFDSVhxZDg4R1dLTGs3b212aE1NRE9vSFM0NmpoOUhhRjJES2w5YTE1SW94STU1Zmo5NV8yS0ZLbFppajA1djFMajFXX0pNTzhz?oc=5",
+   "source": "選挙ドットコム",
+   "at": "2026-12-18T17:54+09:00"
+  },
+  {
+   "title": "エムスリーの海外連結子会社にサイバー攻撃、個人情報が漏洩 最大1億円規模のギフトカード被害、口座情報や疾患情報も流出の恐れ|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY2JqVDdHOUttZF9EcEJEMWE4NTUyWklSQUpJNG01TG5JZGZpWkxFRWFtRlBteDFia0hTRVpGTFBoclBHWkd2UGJaSW9HQW1uTzZmQkpXWElhWDU5X1UxMG9Na0RsWHNJUm9ZQjZEcTNLc1Fwb2RGR2dhaVUzeGxWRzFhN2Q3Vm9uYXhpeVFJaHV0QkFVdlY3UVVCQzBWY1duMlJfcHhoVEtDRlNQRHJEUEwwbnpxSFdsLVpmY0dHaw?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-18T17:52+09:00"
   }
  ],
  "tokyo": [],
@@ -462,6 +462,13 @@
    "source": "Informat.ro",
    "at": "2026-12-18T19:31+09:00",
    "topic": "欧州・NATO"
+  },
+  {
+   "title": "ウクライナ、ロシアの軍艦攻撃か リビアで複数の無人艇、報道",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPenFBbzNsOFFXYUhBSUxCcHN1UjFaZXdNLUNGYW5BWHhkeGhLUzMweVdIQnpGbmdDUUxtendrb041ZTlkMEhjazhMRUFQUWNVY2JUeWhHdGRWME9pN0FrWFdZclNzZFRLb01GTlNBalVVWHRzbVpmWVZoMUFITmNmWEd6Q1l3Zk50?oc=5",
+   "source": "北海道新聞デジタル",
+   "at": "2026-12-18T19:07+09:00",
+   "topic": "ロシア"
   },
   {
    "title": "タイ国民、35人以上がロシアの対ウクライナ戦争に参加＝外相",
@@ -511,13 +518,6 @@
    "source": "北海道新聞デジタル",
    "at": "2026-12-18T17:33+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "ウクライナ南東部と北東部で民間施設に被害 ロシア軍の攻撃で子どもを含む住民が犠牲に",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlN1BBZ1hwbTViekpYMFllcmZiM3U3ekpFTGZ3eWotSmZDalpwZV93aVRLQmRYOEU1Qkt5MFAwYk01NDZXUUFqV183QkhDdVpWczV0eVVFMkZ2X0JEUHZmMTNSZE5qREst?oc=5",
-   "source": "NOVAIST",
-   "at": "2026-12-18T17:25+09:00",
-   "topic": "ロシア"
   },
   {
    "title": "ロシア、クリスマスなどに合わせた一時停戦を黒海にも適用へ…ウクライナ側も攻撃行わないこと条件",
@@ -592,15 +592,15 @@
  ],
  "status": {
   "osaka": {
-   "level": "green",
+   "level": "yellow",
    "reasons": [
-    "警報なし・大きな揺れや停電の報道なし"
+    "「ドコモ通信障害／NTT会長・澤田純の「門外漢社長」抜擢が元凶」"
    ]
   },
   "japan": {
    "level": "yellow",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か）"
+    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射）"
    ]
   },
   "world": {
@@ -625,10 +625,10 @@
      "at": "2026-12-18T19:32+09:00"
     },
     {
-     "title": "「ロシア最大級の火薬工場」にウクライナ軍の巨大ミサイルが直撃 すさまじい炎上の様子を捉えた映像が公開（1/2 ページ）",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yalJSMkxSVlZjRk04SFRqcllDVTBzU2dlOGkxNVZpaTg3S3dfS0JfNjluUkpTYm9ScnlMMUk5Q3BuTXZaMDViQldB?oc=5",
-     "source": "乗りものニュース",
-     "at": "2026-12-18T18:37+09:00"
+     "title": "ウクライナ、ロシアの軍艦攻撃か リビアで複数の無人艇、報道",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPenFBbzNsOFFXYUhBSUxCcHN1UjFaZXdNLUNGYW5BWHhkeGhLUzMweVdIQnpGbmdDUUxtendrb041ZTlkMEhjazhMRUFQUWNVY2JUeWhHdGRWME9pN0FrWFdZclNzZFRLb01GTlNBalVVWHRzbVpmWVZoMUFITmNmWEd6Q1l3Zk50?oc=5",
+     "source": "北海道新聞デジタル",
+     "at": "2026-12-18T19:07+09:00"
     }
    ]
   }
