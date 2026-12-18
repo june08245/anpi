@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-18T15:00+09:00",
- "errors": [],
+ "updated": "2026-12-18T15:15+09:00",
+ "errors": [
+  "outage"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -95,10 +97,22 @@
    "label": "イラン・アメリカ",
    "items": [
     {
+     "title": "[写真]イラン、24時間でタンカー8隻以上を攻撃―開戦以降で最多、原油は4%高",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wcVpFSjBzekh3U1JaOEhSanpNQzU1NFZlU2cyNGZSVXc3WV9fU3hmb0FERzEzTnZhRHNNcG8xbUVxaFpXQnZ3VFh2bFMtUC1UZkFlYg?oc=5",
+     "source": "財経新聞",
+     "at": "2026-12-18T12:01+09:00"
+    },
+    {
      "title": "ホルムズ海峡でタンカー2隻が触雷し炎上＝イラン革命防衛隊",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UVHV6Zm81S3FscFk5SWN2UTlLMWFuMGtlMlJSc3g0bzI1eEx6M2RjT1dZRFZUY2tjTXpwekhueGZhYXVHN1VvVWFmdGpvMXhmamN1dWQtUkF0b1BVNms2WlBKcjhQVUdyelo3T25pTEVvVXhxM2FGam1wUHdGTFU?oc=5",
      "source": "Reuters",
      "at": "2026-12-18T08:05+09:00"
+    },
+    {
+     "title": "【独自】イラン、対米再攻撃辞さず ４５日内の港湾封鎖解除を要求",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54Rnh0WTByNlhzRi1LN3dVU05BRlpiRGNOUHpua0thTE1Od3l1Ymwwa09CcXRrRHNnNkZjemo1dU9oLTVlQ29FVXp2VWdGSnhXSE5NYjNFNGdvMHlQUFhwb0h0U0RSZ211TnZ1STZsa2dGYjA?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-18T06:51+09:00"
     },
     {
      "title": "デイブ・スミス氏：イラン戦争が共和党の中間選挙を葬り、その代償は2028年に請求される",
@@ -113,22 +127,10 @@
      "at": "2026-12-18T04:20+09:00"
     },
     {
-     "title": "米中首脳会談 イラン情勢・AI安全対策を議論",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80aXFPRmRRNGxGcHdUdWRQOFdTc1FwVFhaVUFUWk14VUNyVVZLZDdVTjNKT1RfMzBzeHJldVlVbkIyWGlNdzdmY1Fkd2V4aGlRTWlzdHBOdHVuRDB3R0Rv?oc=5",
-     "source": "千葉テレビ放送株式会社",
-     "at": "2026-12-17T15:52+09:00"
-    },
-    {
-     "title": "「習主席はフアン氏を尊敬」トランプ氏が首脳会談の内容明かす 主題はイランと半導体 AI安全策「習氏やるなら私も」",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tYnRGRHYxU2FsbXp2T25vWlZwZ2pGdXBfVC1TOUxuY3RxNVQ4cjFUOWxXQmhTSjMyOFFHWDZ4MmVpbnBjeDZCUEktVWoxQkFsU1p6cTR0bi1xWVNRT0JmQU9udmxCRzhZYlNKdkx3?oc=5",
-     "source": "Excite エキサイト",
-     "at": "2026-12-17T12:20+09:00"
-    },
-    {
-     "title": "国防権限法案、イラン戦争制限で合意見えず＝米上院共和党トップ",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vXzFqTnIzaXNlQldrT0RmWUV3eHZIM1dLRUZ2MVl0QTNhWWwxOWVicjFxZU9EempWUEUzV29CUHVjVlYxUVduS0VUSE53SW5ScnA1d1dvZmtOLU9wcVZDb0Z5czBoc0I3eDMzNzgtWTg3VGpROXRvM3U0ZE1VWDQ?oc=5",
-     "source": "Reuters",
-     "at": "2026-12-17T09:33+09:00"
+     "title": "イランが米海上封鎖の打破を宣言―ホルムズ海峡で攻撃拡大、米艦船への先制作戦も警告",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByUFY5QnliNmc4elh1X1RyS0xkSkxvVHpkUWtBTFlZcC14LWR3bXZ5T19CVkxOT3UzbzlmcEptRUJwNzFqdDhnWktwVm9RdXhtYWg5TzdUMENzaWFFV1laNEhvRdIBaEFVX3lxTE4yM2pXQkFDa2ltSWRIWkZJZW5WY3hEWTgtZkZlMnJha3RkWE1yeURRVkV6YlM2MkF3TUoxc1JtUE05LXJDUTM3akpzOGJ6WHFfaHduUzhPOFI5bGZJVEVQb2R2QTR4MkJz?oc=5",
+     "source": "財経新聞",
+     "at": "2026-12-18T00:32+09:00"
     }
    ]
   },
@@ -179,6 +181,18 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "北朝鮮動画＞中国が安保理制裁違反 暗闇にまぎれ北朝鮮に車両約75台輸出 これが現場映像だ（アジアプレス・ネットワーク）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhVHJpUkF3XzBIaEZKNDlSVTExTHB4MFNIQkJtQnBEMlNkLTl3a2pEU0ZSQjN6YzluSWNOLU5uclR5S1M2Y0l3NVVqX2FTX3VjY2h1NzB6NlE1bW85aUMwYjRmUWJaUUZmdlVnYkdpM09scmhxX0l2SzM3OXhfQUk?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-18T14:27+09:00"
+    },
+    {
+     "title": "暗号資産巨額盗難、北朝鮮関与か 米大統領「調査中」、バイナンス | 全国のニュース",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXVFdXU2ZZMEpHS2U4MWJqbUNmRTAydXhGMFFnbEZyenlxNnEyV0htVnFKUS1qczRIQ1hmblNRbFBWVU5rTXA5QndGRWlQWTBBZmp5MXZZVS1mVTJ6NjhYaFlRYUtRdm9mOFVrNA?oc=5",
+     "source": "福井新聞社",
+     "at": "2026-12-18T09:42+09:00"
+    },
+    {
      "title": "トランプ大統領が米朝対話に意欲 米財務省、北朝鮮国営企業幹部への制裁解除",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91OVRkeWhtWTdQclVJbGZDMVlTUjVyYlJFSm9OQUxGWlJxQXpocWxLcW51MFNGWU55eFItOV9Qa1NWR1BzVzNYTFlZUkpTUXN0am1hQXRfTGlwUTNYUXY2dDJqYTNPUQ?oc=5",
      "source": "동아일보",
@@ -197,22 +211,10 @@
      "at": "2026-12-18T06:15+09:00"
     },
     {
-     "title": "米政府、制裁対象のブラックリストから北朝鮮国籍者を解除 初の事例か",
-     "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOcTl2Tm5aanJaU3NISHQzb0pOY1dTeF9ubXRhT3lOTWhQN1loTXRrVkVsdklibHdwZ09tMTJ3VWVHN0N5X0tNT1F3RWFKTGI3UDNwaUJVanZiVV9UUFlMUXBhOV9FTGVfMU9iOUhETXE5UnJKNDdoMG12QWx6YllWaFBBWWVHNGx3eGdTNS11MDVCU055TFNhdzVOcktTTl9PalBPUHlFaWRlMjdBMnpiQWRpVVZuSDRBcy1aQnQ1V0lEMEVwbFk0dkpRdE1Ra1U0dU4yS21qSENhS1RSSHZ0ZHM0T2lNRWpkUWJQWmdrcU1qNlEyTUhJdThRRkpxYzFBY2thVXFEbnhDcWd0Mmx3ZGlpVi1oR2Mxc0Y1Y04tajk2NWh0MFVMSlJRcmdJdDBCYS0ySmFtblZibVRGQXg0MmtFekE3TGtLbXFhYm1MQkUtTzA?oc=5",
-     "source": "NK News",
-     "at": "2026-12-18T05:23+09:00"
-    },
-    {
      "title": "北朝鮮のサイバー攻撃は「武力行使」か 国際法、日米は新規制に慎重",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZUTgyQ2s3SUN3MHNfV09RNzZGbm9kNTBXaWszTDdyR3FZa3BsNlVEWm42dlVUM3ZudXpzWmVuRlpPdTZocUdscnl1VUplV0E3UWFVZXZpT3otU0JQWmVaX19nWFhYZUp6b0J0Tg?oc=5",
      "source": "日本経済新聞",
      "at": "2026-12-18T05:00+09:00"
-    },
-    {
-     "title": "【27年の朝鮮半島情勢】北朝鮮は中ロとの関係強化をてこに軍事・経済・外交力を増強、日韓関係改善の真価が問われる年に",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA1SkRCVUVrdHFUWDBaZUF0UmpteU9MWDE1YmlRQXBoV21YdXQwTF9YZUo1M1JiTnNNSjhBb1lDOHNNX2p0cUF1dmxUTDA?oc=5",
-     "source": "ダイヤモンド・オンライン",
-     "at": "2026-12-18T04:45+09:00"
     }
    ]
   },
@@ -346,6 +348,12 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLWdGb3pwVHpkNDVubzhwSUVPT0JRUWZvT21uQkhzZHEwZ05sMHhyTFFkYjI2SXlRLTVpVkxJZGlsRGNiWVhVekw0em5kNVJFWTRRMzBhUHZtUWNxNDZFdDFyTGtHYWpweE56bGpQaHYzVF9Fd3NmWXBwdVdIMXFLaUUtWXllNlE?oc=5",
    "source": "東京防災ホームページ",
    "at": "2026-12-18T13:59+09:00"
+  },
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52ZGx4LTN5WHNQbWktbnQ0dkVZeUR2LUszLWV4eldfTzZjcXVCUlNicTB1WjE4RWlVNjN0WFM1MlRmVHdiTzBBTjh5dXJDQVA5R0MxQnQzY1dJNTRSbXg0?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-18T07:12+09:00"
   }
  ],
  "cyber": [
@@ -368,10 +376,28 @@
    "at": "2026-12-18T11:18+09:00"
   },
   {
+   "title": "外為どっとコムで再び不正アクセス、FX積立・CFDなど4サービスを一時停止中 対象口座の個人情報への影響を調査",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0FrWEhLTS1Jd3E5UUtDOGZtQ2oycGQzNHIyUmt6NE13bmJBY1FtdFd5U0w4STJvbXd2NU1kdzhhbXlZSHhHNWpJOFc5U0NRWmV2Q0x4WlhqNXNtUkw3dU5qalBWRFR1WVdrc3A0REtxU0xGZktGSWVSdzBpNlFocF9hNE1rVEN2TlhGTWt5VThqa2ZUVTFKb3dWblJOZ3hoQzVxemhTYkZqdw?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-18T15:06+09:00"
+  },
+  {
+   "title": "サバンネットで個人情報流出、APIキー窃取で不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TXzVzV09tSk9hcWQzZVAyUTJ0SERYSjVRbU1QbkNyX3Jpc2VoTzU0OGNVSG5BX2liQ3JhX1BXdENRS3dYZHhVZWxYR3YycUtJcHdOcmhIS2MzRGNSdWZVRzhNWUQzLVlpRVJfTVFTeDlSYkhrM2lyZUFR0gGOAUFVX3lxTE9PV3E0djFaa2N1dWxlenVEcW5SNkZfZnowMU45QmpCVUN2WXV5cVhCS1NkRFdzdUNwTWMzWVRTc001cW1qZkNaemx5RmxHX2dPUTNycDBIYkhoNFdkN19YYm9jM0hOQXliLVBsUHJsR0xrbndlYlI5UnpaNllubUEyVEo2d0tnX1Y5NFNPN1E?oc=5",
+   "source": "Chosunbiz",
+   "at": "2026-12-18T15:05+09:00"
+  },
+  {
    "title": "不正アクセス、年末年始の対策を",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA4ajY1Wk5lTmlrTXJPbVY3OVZCbUFOY3VoWDZxZURESzRxbTdaRnpFbEtJV0llNWNRT1VGTkFQQ2FHekRNWFdQTg?oc=5",
    "source": "日刊薬業",
    "at": "2026-12-18T14:52+09:00"
+  },
+  {
+   "title": "NTTドコモ 不正アクセスで情報流出した顧客に対し1000円分クオカードを送付へ（テレビ朝日系（ANN））",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMYktlcWhibFkwQWVxclVHYkR1MzIwV2tQS2VyNVRYQWRMM0lfRjdHX2xvWVk5WFh5S0JkMElUQmctNTB1V2FQYmIya1dFYlNmY0RHVnlQdy1ONWp1dWtRS3hZTXgyXzRvY2RVUGZnS2hmQmtMbTI0NHBUUjVQUlU?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-18T14:42+09:00"
   },
   {
    "title": "豪小売業界に広がるサイバー被害、共通の外部業者ヨットポに攻撃",
@@ -398,8 +424,8 @@
    "at": "2026-12-18T14:09+09:00"
   },
   {
-   "title": "年末年始は「サービスを止める」 相次ぐサイバー攻撃受け「計画停止」広がる（画像）（2/5枚目）",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wcXJFUldGcTdwSkZqQVdQLUJzdjh0LU1NV2xwYU5sS3M2TGEtYkhBMkV6QUVNZFZCd0N2WGZPNlhJNWpfY1U2cU1Ud2tfbVhJMW9vd2tyLThSbW1OX3ZnY2RDS2tBbjRldEVVLU4ybnM0dGtrZk5vOUdXa3U4Zw?oc=5",
+   "title": "年末年始は「サービスを止める」 相次ぐサイバー攻撃受け「計画停止」広がる（画像）（5/5枚目）",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CcXVSclRjVFlkV081czJwci1SRE1XNmRKV3ljZU05eEpJSjM0bU9YR3lGckpjUXQ3SXBUcFM4NGNFU0ZXMzJjQmdYNGZ5LVB6Rk44Qi1HY1F1NW41UF82azZKMDV2NEU5UXBQRlFzOHZaMmZYNm12UXhEbkFTZw?oc=5",
    "source": "ITmedia",
    "at": "2026-12-18T14:03+09:00"
   },
@@ -420,29 +446,18 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82Z0VaamhYck94S0NrcG83WGlRX0pJQWs2YUNtUVBHRHE1YjVZTDBlTXRESTRobkg2MDd6Y3pvSUVfclZpdTVNblJ4ZWZ2RGZiSVd5X0wzVnVSeW5hTm95M3FycUpKU2NHQ1BVUw?oc=5",
    "source": "日本経済新聞",
    "at": "2026-12-18T14:00+09:00"
-  },
-  {
-   "title": "2027年のAI・サイバーセキュリティ予測8選、SOC自動化や量子対策が焦点に",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JbnI0OE1tcmRTRWVySmViOEMyUU5LazdVWGFIa0VIVndhOHRQSWw2eGl0V2hqYnJJekZxQWlIQ0hGbWxWaVdmV2F5M3ZyZnZDRHFmOUx4Qnh0dmRMYm1sbzJTUEY4bWtY?oc=5",
-   "source": "マイナビニュース",
-   "at": "2026-12-18T14:00+09:00"
-  },
-  {
-   "title": "明光ネットワークジャパン[4668]：当社連結子会社における不正アクセスによる個人情報漏えいに関するお知らせ 2026年12月18日(適時開示) ：日経会社情報DIGITAL",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KcUxDUXpLM1pBaFZFU28zYll6UV8zUUhMNDNUNVJWcEh1Y19XNHRMNWJwMG01U0Y4RTF6ZFh4YnFXdnhxN1poZ0pYajBkRVc2eUdPOWZkdnBJaHJQUURSaWJMZ0JpMjJEOEE?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-18T14:00+09:00"
-  },
-  {
-   "title": "アプリ委託先のシステムに不正アクセス…山口銀行など3銀行の顧客情報が流出の可能性（ＫＲＹ山口放送）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yNm15T0FETmZEb2pTM2tPa2tWa3ZDWmwtNjd4SGl0eXp1ZXNIdGRXRmdfaWd2ZkU1MlR1a1drdk10VXdWbjN2M1ZPUHJDbTZTcW5qamtOUF9Gb1Q4cUZDV280ZEVzRlE2WkRpdjRzU2R4aWJpenBIbHFmQl9BVjg?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-18T13:55+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "北朝鮮動画＞中国が安保理制裁違反 暗闇にまぎれ北朝鮮に車両約75台輸出 これが現場映像だ（アジアプレス・ネットワーク）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhVHJpUkF3XzBIaEZKNDlSVTExTHB4MFNIQkJtQnBEMlNkLTl3a2pEU0ZSQjN6YzluSWNOLU5uclR5S1M2Y0l3NVVqX2FTX3VjY2h1NzB6NlE1bW85aUMwYjRmUWJaUUZmdlVnYkdpM09scmhxX0l2SzM3OXhfQUk?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-18T14:27+09:00",
+   "topic": "北朝鮮"
+  },
   {
    "title": "訂正-中国車載電池大手ＣＡＴＬ、「軍関連企業」指定巡り米政府を提訴",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWnVtRWpYN1c5WXVYY3UyMlJnVXQzNkUwMlFmMzE5VWlBY0VhSFB5UkFGbTlxMkV1T0ZpNVVqdzR3TEE0SF90U09VRmY5ZXVvMlZJeGlNLXB3NnNSWktiODVYblBsdnY3NVlCUndHS09wUzRrZ3ZtcWg0ZU1yUWhock5feGdIek0tTnNHcXhmdnBKdw?oc=5",
@@ -493,6 +508,13 @@
    "topic": "ロシア"
   },
   {
+   "title": "[写真]イラン、24時間でタンカー8隻以上を攻撃―開戦以降で最多、原油は4%高",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wcVpFSjBzekh3U1JaOEhSanpNQzU1NFZlU2cyNGZSVXc3WV9fU3hmb0FERzEzTnZhRHNNcG8xbUVxaFpXQnZ3VFh2bFMtUC1UZkFlYg?oc=5",
+   "source": "財経新聞",
+   "at": "2026-12-18T12:01+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
    "title": "韓国から台湾へ魚雷発射管の密輸疑惑報道、「自主建造の原則堅持」と台湾側",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVkRDNlhKU0E0OGtQWFZ0OEJIMVRmVWJnQmpkM0UtWHBWX1lVcmN4V2ZsdTBaYmp5NklXNGZwWXF6dWZqVHBUY2JTbGpYWkRkY1MwTGk1dkdqLU1mZ0JIQlExZmJGNDR1VjRVRWZNLS0wX2p0Mm9sc3dKQkotcU5sbU5PZGNtTTTSAYwBQVVfeXFMTmFkZjFwRTJOZjI5OEVQQnpOZXFPb1RrZUJBREZXaENFVnlKVFh1VEhUSTVfLUM2Ni1yNnNFNnhtQjl4UGt4TXRYVnBEYjA1Y3hNSC1VQ1VHR0hmZzZBX0NkNVlnX3FXYUZFbDBRMm4xYVRfVEVfSGwtOWhrNzdlZVpLVVVycUF3bk1hZDU?oc=5",
    "source": "ｄメニューニュース",
@@ -519,6 +541,13 @@
    "source": "Reuters",
    "at": "2026-12-18T11:08+09:00",
    "topic": "ロシア"
+  },
+  {
+   "title": "暗号資産巨額盗難、北朝鮮関与か 米大統領「調査中」、バイナンス | 全国のニュース",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXVFdXU2ZZMEpHS2U4MWJqbUNmRTAydXhGMFFnbEZyenlxNnEyV0htVnFKUS1qczRIQ1hmblNRbFBWVU5rTXA5QndGRWlQWTBBZmp5MXZZVS1mVTJ6NjhYaFlRYUtRdm9mOFVrNA?oc=5",
+   "source": "福井新聞社",
+   "at": "2026-12-18T09:42+09:00",
+   "topic": "北朝鮮"
   },
   {
    "title": "ロシアがNATO侵攻へ「地ならし」か…英仏首脳の「流出会話」を拡散する狙い（ニューズウィーク日本版）",
@@ -556,31 +585,10 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "トランプ氏「台湾ほとんど議論せず」、米中首脳会談、中国側発表と食い違い",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05UVNuR0lLZ0x1ajc1c0hpYTFvcDZXZFdSQjZPSGQ5dG9uNjdkSnNjaTNwQURQQUFydnpjRE9FYW5VemVsMURBUjFJbEp0dEVSbjFhZ08xNjM1RzJmaUh5TVFUSWhVWDllMjE3ZFhpcWlIWVJ4?oc=5",
-   "source": "世界日報DIGITAL",
-   "at": "2026-12-18T06:30+09:00",
-   "topic": "中国・台湾"
-  },
-  {
-   "title": "「お前がどこにいるか知っている」ウクライナから脅されたベラルーシ大統領、北朝鮮の軍事技術に食指（金賢） - エキスパート",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSko1cXhEeTBjaGFYdnZUdVNmTXYtTVNXZHRqOWpHVGF4czA4OFZtODM4R1hFYm4tX1BIUHlfLTY0Z1pRY1NydU1GUTVCa3AyZ2xuYmJWemZCemhoNktJQ3RqSE0xdnJUUWFuS3dFeVg2eUs4WFVXSW04ZEppVHBCQ0FpU1ZGb1FP?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-18T06:15+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "米政府、制裁対象のブラックリストから北朝鮮国籍者を解除 初の事例か",
-   "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOcTl2Tm5aanJaU3NISHQzb0pOY1dTeF9ubXRhT3lOTWhQN1loTXRrVkVsdklibHdwZ09tMTJ3VWVHN0N5X0tNT1F3RWFKTGI3UDNwaUJVanZiVV9UUFlMUXBhOV9FTGVfMU9iOUhETXE5UnJKNDdoMG12QWx6YllWaFBBWWVHNGx3eGdTNS11MDVCU055TFNhdzVOcktTTl9PalBPUHlFaWRlMjdBMnpiQWRpVVZuSDRBcy1aQnQ1V0lEMEVwbFk0dkpRdE1Ra1U0dU4yS21qSENhS1RSSHZ0ZHM0T2lNRWpkUWJQWmdrcU1qNlEyTUhJdThRRkpxYzFBY2thVXFEbnhDcWd0Mmx3ZGlpVi1oR2Mxc0Y1Y04tajk2NWh0MFVMSlJRcmdJdDBCYS0ySmFtblZibVRGQXg0MmtFekE3TGtLbXFhYm1MQkUtTzA?oc=5",
-   "source": "NK News",
-   "at": "2026-12-18T05:23+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "デイブ・スミス氏：イラン戦争が共和党の中間選挙を葬り、その代償は2028年に請求される",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54RHhzMGZBZDdYWmlxMUxxZmdHTlNNNUJTY1I0bW8tZnFsa0dscXAzVmgwOWNPUzA2ZGZ3cDF0aEdSZ3lSQmJhYkVNYlpoTl9IazlZeVlNM0Y1Zw?oc=5",
-   "source": "BigGo ファイナンス",
-   "at": "2026-12-18T05:08+09:00",
+   "title": "【独自】イラン、対米再攻撃辞さず ４５日内の港湾封鎖解除を要求",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54Rnh0WTByNlhzRi1LN3dVU05BRlpiRGNOUHpua0thTE1Od3l1Ymwwa09CcXRrRHNnNkZjemo1dU9oLTVlQ29FVXp2VWdGSnhXSE5NYjNFNGdvMHlQUFhwb0h0U0RSZ211TnZ1STZsa2dGYjA?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-18T06:51+09:00",
    "topic": "イラン・アメリカ"
   }
  ],
@@ -592,25 +600,25 @@
    ]
   },
   "japan": {
-   "level": "green",
+   "level": "yellow",
    "reasons": [
-    "大きな地震やミサイルの報道なし"
+    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か）"
    ]
   },
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」1件",
+    "イラン・アメリカ：「攻撃」「封鎖」4件",
     "北朝鮮：「攻撃」1件",
     "ロシア：「攻撃」「ミサイル」3件",
     "欧州・NATO：「侵攻」「破壊工作」2件"
    ],
    "items": [
     {
-     "title": "イスラエル新首相 22日にトランプ大統領と初会談へ イランへの攻撃再開をめぐる両首脳の判断が焦点",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XSE1oVHVqRk9rdUs5aURMaVhzaE1KZlUtNzF6N05zQ05mSmVjaVlnbFltRktVcVNQT2FzYUV0SkNDS0ZOT21BaER1ckYxY1E5SWhMX3JKaGxZalEwOXcxYlVEc2NOQWxIVEE2VXZ0Z1VuUGc?oc=5",
-     "source": "Excite エキサイト",
-     "at": "2026-12-18T04:20+09:00"
+     "title": "[写真]イラン、24時間でタンカー8隻以上を攻撃―開戦以降で最多、原油は4%高",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wcVpFSjBzekh3U1JaOEhSanpNQzU1NFZlU2cyNGZSVXc3WV9fU3hmb0FERzEzTnZhRHNNcG8xbUVxaFpXQnZ3VFh2bFMtUC1UZkFlYg?oc=5",
+     "source": "財経新聞",
+     "at": "2026-12-18T12:01+09:00"
     },
     {
      "title": "北朝鮮のサイバー攻撃は「武力行使」か 国際法、日米は新規制に慎重",
