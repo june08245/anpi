@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-19T02:30+09:00",
- "errors": [],
+ "updated": "2026-12-19T02:45+09:00",
+ "errors": [
+  "osaka"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -137,6 +139,12 @@
    "label": "中国・台湾",
    "items": [
     {
+     "title": "中国「専守防衛から著しく逸脱」と反発 日本側は中国の軍事動向に懸念示し反論 日本の安保3文書改定",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1admxBY2hmdENMWlVrdVVtb0dLcV9lVnhPbFlQd3d6TzZsRGFfeWNLZno2ZHVtQzNEaDVQTkVRaDFTX1pDY29ieEcxVTBtdw?oc=5",
+     "source": "FNNプライムオンライン",
+     "at": "2026-12-19T02:30+09:00"
+    },
+    {
      "title": "中国外務省「専守防衛の原則から著しく逸脱」新安保3文書の閣議決定受け日本側に抗議",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OZlNXMWp3R1pCVnFFSVJOOFJiYUpHRG9DdERJVHdFcFFtbHBmZUhFaDlTdDUzeWhac3p1RmpVWDFkRG5GNVdlWHM0XzZTVEJzYWNLYi1vRk1jbmFLeFI2c2dCbUg5bDJ1WUNmSHZR?oc=5",
      "source": "au Webポータル",
@@ -165,12 +173,6 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSk9Lb0x6X1FGSEE4Wmo2emVEYkswMEFOeHJmb3RnUnJ4eGdSN2xvQU9CcUFERzQ2bUVSazFvdVpsV0N2WGNBYkpqTUp4WXR3aUJrNjlkRGFXWjhGWkMzS1pIZ2xIQWZRcURORzFOVWx6bVpScUpCSWlRd1pNcDg4Y3h2ZWlNZlJpOWpwVk1R?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-18T18:56+09:00"
-    },
-    {
-     "title": "中国軍内部で異常事態 習近平氏の側近も失脚か 2027年台湾有事への警戒強まる : 社会生活まとめ",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1DTGFBd044ZWpEaHpKRXhYRWtrOC1NdW5LSFk2MUREQU5RenF3MWc1OGI2YnhjbHc3bjU4?oc=5",
-     "source": "Howl.Link",
-     "at": "2026-12-18T15:48+09:00"
     }
    ]
   },
@@ -178,6 +180,12 @@
    "key": "nk",
    "label": "北朝鮮",
    "items": [
+    {
+     "title": "北朝鮮「日本を重要標的に」 長射程ミサイル配備で警告",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSmtvcDg1Tk1BM3pOSzQzX1ZfRnNZN0ZGTW90eHhxY1pqWC10NVhBTVRqcWlJWVdvS0kwczBPTGJjYjNjQU1SUjBPNGdGTjdfTHUxTXJZOUsta2tkZnNJdWdHU1QybVJOdnpVRDd1QzVRbzJtU1dQT2VYSTRpVWNhdExSb29qeEdo?oc=5",
+     "source": "北海道新聞デジタル",
+     "at": "2026-12-19T02:02+09:00"
+    },
     {
      "title": "グテーレス氏「国際社会、核問題ではイランより北朝鮮に寛容」",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEozOUdQQ2hpeHVpVUJPQ09ldWlETVRmYWFSX1k5QVBlU3BMeS1FTkVPTGFIVHNGZExObENmY2djUk9Da1VZeTk4OTNKYlhZcVpidU5xdEFNMlRNSF9XWFk5YXcwVzBoUDVCOGJBS28yV2VOS0k5blJIZ2tGV1ZVelhsdTVTQVJI?oc=5",
@@ -207,12 +215,6 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSlAyN3VIUFZoZzhQVVN2Zkh0MF9lYmtzdHpwaUdwMS1NbmR4V0J0Z1R5TmF3dzkyb185eVpQVElMRjk1V1A4Vzk4dGYtR09iSlVhV0E1Q2wwS0gxRmc4VWJXMUpXV0VvWXlVT0dmRmNhSnFJSHBJUGx2alBSc3VraFcwZHZOdFk?oc=5",
      "source": "Reuters",
      "at": "2026-12-18T18:53+09:00"
-    },
-    {
-     "title": "北朝鮮「日本を重要標的に」 長射程ミサイル配備で警告",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUmhLX0thZFB0RUlVTFpuX1BUZXdXdmJfZ2E0SmtUNUFrOEo4N2dQeGtxRHdiVUNCcHVKUHg1VnRsLWwxOTBwTFQ0c2NFVEFyQ082MVVxZHhzNVFOLXRMQlJUa05CMHlMQUNnMHNpajVRYkQzSDVLSk1PdUNJNnVqRW1lTks3QktC?oc=5",
-     "source": "北海道新聞デジタル",
-     "at": "2026-12-18T17:33+09:00"
     }
    ]
   },
@@ -450,6 +452,20 @@
  "osaka": [],
  "world": [
   {
+   "title": "中国「専守防衛から著しく逸脱」と反発 日本側は中国の軍事動向に懸念示し反論 日本の安保3文書改定",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1admxBY2hmdENMWlVrdVVtb0dLcV9lVnhPbFlQd3d6TzZsRGFfeWNLZno2ZHVtQzNEaDVQTkVRaDFTX1pDY29ieEcxVTBtdw?oc=5",
+   "source": "FNNプライムオンライン",
+   "at": "2026-12-19T02:30+09:00",
+   "topic": "中国・台湾"
+  },
+  {
+   "title": "北朝鮮「日本を重要標的に」 長射程ミサイル配備で警告",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSmtvcDg1Tk1BM3pOSzQzX1ZfRnNZN0ZGTW90eHhxY1pqWC10NVhBTVRqcWlJWVdvS0kwczBPTGJjYjNjQU1SUjBPNGdGTjdfTHUxTXJZOUsta2tkZnNJdWdHU1QybVJOdnpVRDd1QzVRbzJtU1dQT2VYSTRpVWNhdExSb29qeEdo?oc=5",
+   "source": "北海道新聞デジタル",
+   "at": "2026-12-19T02:02+09:00",
+   "topic": "北朝鮮"
+  },
+  {
    "title": "中国外務省「専守防衛の原則から著しく逸脱」新安保3文書の閣議決定受け日本側に抗議",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OZlNXMWp3R1pCVnFFSVJOOFJiYUpHRG9DdERJVHdFcFFtbHBmZUhFaDlTdDUzeWhac3p1RmpVWDFkRG5GNVdlWHM0XzZTVEJzYWNLYi1vRk1jbmFLeFI2c2dCbUg5bDJ1WUNmSHZR?oc=5",
    "source": "au Webポータル",
@@ -574,20 +590,6 @@
    "source": "NOVAIST",
    "at": "2026-12-18T18:10+09:00",
    "topic": "欧州・NATO"
-  },
-  {
-   "title": "北朝鮮「日本を重要標的に」 長射程ミサイル配備で警告",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUmhLX0thZFB0RUlVTFpuX1BUZXdXdmJfZ2E0SmtUNUFrOEo4N2dQeGtxRHdiVUNCcHVKUHg1VnRsLWwxOTBwTFQ0c2NFVEFyQ082MVVxZHhzNVFOLXRMQlJUa05CMHlMQUNnMHNpajVRYkQzSDVLSk1PdUNJNnVqRW1lTks3QktC?oc=5",
-   "source": "北海道新聞デジタル",
-   "at": "2026-12-18T17:33+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "ウクライナ南東部と北東部で民間施設に被害 ロシア軍の攻撃で子どもを含む住民が犠牲に",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlN1BBZ1hwbTViekpYMFllcmZiM3U3ekpFTGZ3eWotSmZDalpwZV93aVRLQmRYOEU1Qkt5MFAwYk01NDZXUUFqV183QkhDdVpWczV0eVVFMkZ2X0JEUHZmMTNSZE5qREst?oc=5",
-   "source": "NOVAIST",
-   "at": "2026-12-18T17:25+09:00",
-   "topic": "ロシア"
   }
  ],
  "status": {
@@ -620,10 +622,10 @@
      "at": "2026-12-18T19:45+09:00"
     },
     {
-     "title": "安保３文書「原潜保有を企図」＝先制攻撃が本質―北朝鮮",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXc0ROYlN5aG1YdklCbzJaUm1WUTBBTngwYzNKalZfR1k2aVZfWlB5RjEwcDZ0SVRQVWdRLXVUZG1udmhYUDg2MnJSdXFSXzJWVXBLMA?oc=5",
-     "source": "時事通信ニュース",
-     "at": "2026-12-18T19:32+09:00"
+     "title": "北朝鮮「日本を重要標的に」 長射程ミサイル配備で警告",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSmtvcDg1Tk1BM3pOSzQzX1ZfRnNZN0ZGTW90eHhxY1pqWC10NVhBTVRqcWlJWVdvS0kwczBPTGJjYjNjQU1SUjBPNGdGTjdfTHUxTXJZOUsta2tkZnNJdWdHU1QybVJOdnpVRDd1QzVRbzJtU1dQT2VYSTRpVWNhdExSb29qeEdo?oc=5",
+     "source": "北海道新聞デジタル",
+     "at": "2026-12-19T02:02+09:00"
     },
     {
      "title": "ロシア攻撃24人死亡90人負傷 ウクライナ各地に無人機",
