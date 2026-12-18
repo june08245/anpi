@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:30+09:00",
+ "updated": "2026-12-19T08:33+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-17T22:29:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-19T08:27:00+09:00",
+   "place": "福井県嶺北",
+   "mag": "2.4",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-19T06:20:00+09:00",
    "place": "熊本県天草・芦北地方",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "顕著な地震の震源要素更新のお知らせ"
-  },
-  {
-   "at": "2026-12-18T21:50:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "mag": "2.8",
-   "maxi": "2",
-   "maxiRank": 2,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -94,6 +94,24 @@
    "key": "iran",
    "label": "イラン・アメリカ",
    "items": [
+    {
+     "title": "米エネ省長官「核合意不成立も」 対イラン、外交交渉停滞",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40dFVwdkpJcndfeFlrd3c0bk9pQjJDZzBtSUN4a2l3azRpWmZobzV2RTcxZzY4OGFqWC1SMUVwMjVxQXU4djR1Nm9hSnZWdkpSMjJiSHRQSG8?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-19T03:28+09:00"
+    },
+    {
+     "title": "【米がイラン報復攻撃】サウジ参戦「新局面」に 中東で戦火拡大懸念",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QanBSbHE1ZmQ0dEZOXzhlUS1WaGdRd3U1X2xWYXB5M2o0WE5VeXlnQmpRY1lGcnZzVU5WRW84T24xQnhORXB3WTlKMjRaUFRBUGc?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-18T19:45+09:00"
+    },
+    {
+     "title": "イラン作戦「持続不可能」 米軍幹部が長期化懸念か",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tS2syUVZ4M043QXRqYUV4MVJ4Y19DNG0ybm5zX2F3NTZ2bVMxVTdZY3hFYW5EMFhHWlFTam9LLWZXdjdrbHpndTVRZjFqcWNsSDFEQnp4MnhNS0YwMUp6OU45RHJpSU0?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-18T17:02+09:00"
+    },
     {
      "title": "[写真]イラン、24時間でタンカー8隻以上を攻撃―開戦以降で最多、原油は4%高",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wcVpFSjBzekh3U1JaOEhSanpNQzU1NFZlU2cyNGZSVXc3WV9fU3hmb0FERzEzTnZhRHNNcG8xbUVxaFpXQnZ3VFh2bFMtUC1UZkFlYg?oc=5",
@@ -111,24 +129,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UVHV6Zm81S3FscFk5SWN2UTlLMWFuMGtlMlJSc3g0bzI1eEx6M2RjT1dZRFZUY2tjTXpwekhueGZhYXVHN1VvVWFmdGpvMXhmamN1dWQtUkF0b1BVNms2WlBKcjhQVUdyelo3T25pTEVvVXhxM2FGam1wUHdGTFU?oc=5",
      "source": "Reuters",
      "at": "2026-12-18T08:05+09:00"
-    },
-    {
-     "title": "【独自】イラン、対米再攻撃辞さず ４５日内の港湾封鎖解除を要求",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54Rnh0WTByNlhzRi1LN3dVU05BRlpiRGNOUHpua0thTE1Od3l1Ymwwa09CcXRrRHNnNkZjemo1dU9oLTVlQ29FVXp2VWdGSnhXSE5NYjNFNGdvMHlQUFhwb0h0U0RSZ211TnZ1STZsa2dGYjA?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-18T06:51+09:00"
-    },
-    {
-     "title": "デイブ・スミス氏：イラン戦争が共和党の中間選挙を葬り、その代償は2028年に請求される",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54RHhzMGZBZDdYWmlxMUxxZmdHTlNNNUJTY1I0bW8tZnFsa0dscXAzVmgwOWNPUzA2ZGZ3cDF0aEdSZ3lSQmJhYkVNYlpoTl9IazlZeVlNM0Y1Zw?oc=5",
-     "source": "BigGo ファイナンス",
-     "at": "2026-12-18T05:08+09:00"
-    },
-    {
-     "title": "イスラエル新首相 22日にトランプ大統領と初会談へ　イランへの攻撃再開をめぐる両首脳の判断が焦点",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qdkRPR1dLWjVGZWJhSDYzZnFZY2ZtcWtXdk1QNDdGamFiUkctdF9oZms3c1VzTHl6RllEWHozWFYwaTJvS1lhMno2NmZscVpySTV3ODJMNDB0WkZyZHNTdVM3U21SMlBiZmNBQ0p30gFzQVVfeXFMTUs3UEpfSFlyclVIOFhhLW9FdnFsVXp5eVV1Nk82NlY1S1VsaGwwc1hvZDE3NlNjQ3JGTFgxM20wdE5LR1ZFMzNLNFlLSFJhM2ZIYUg1elNKS0tqWU1aell5cjdtT3YtVTZwVjh3SndtbHpBNA?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-18T04:17+09:00"
     }
    ]
   },
@@ -179,12 +179,6 @@
    "label": "北朝鮮",
    "items": [
     {
-     "title": "将軍様の「乱れた女性遍歴」 北朝鮮の権力闘争にも影響",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR0FlTmpOM1BweVdKODE2TmQtLVlFOEp5SU5HRHRKWGpjWnk1RERHa3l3Nkx0LUJVbEVvR0ZEbUFKZGMwOWw4SnlMM2Nkak9zZDlTRHdVaVp4ZnpjTG9DU2JNZGxPSjZzbkRSNG5COG9tRG1Sdmh6alFJY0VCWGNZadIBfEFVX3lxTE1rWVh4OVFpaVI3Mzh0RV9hNnpHU2ROZGRnbWRtYk1VcGF0dHEwakdGUU43Uks0ZHRBN3NyUmRGZ2xMWWdLcEtYeVplNkJ5TmxvNjA0dk9heE5KbmZ4b0R2S0s2ZXRVVmNNTG1UQ0lVcF96RU1UZnZFbVRtaFA?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-19T07:33+09:00"
-    },
-    {
      "title": "トランプ氏、2027年に金正恩氏と会談の可能性－在韓米軍撤退も示唆",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY2gyMzNYTTJ1V1d3UnZpVzBoWGtodUNRS2FmLWdPMGZmbTBCY0RNTU9vcEhyODk1Y0xwWVVsdnRpakN6NE1MdThfR2RFTXgzRTRtNUswbmhwOXdYeWNtWkFEYzNUSm5vNFFFcVloWDJ6a3A0LXg0ZEhGX3FSeTAtTVhfWi1LYlFQSUVJUkJn?oc=5",
      "source": "Bloomberg.com",
@@ -198,7 +192,7 @@
     },
     {
      "title": "トランプ大統領、来年に北朝鮮の金正恩氏と会談へ",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12Skx3X0gxbHN5TFVlZW1VblNuQ3JQbGlncjBHVEM5V1dsRlJrb0kwcUVtUDg2Z1VNVWxzV3hPanprb1FFSDJxSjF3U0dIWDMwdXc?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fc1QwaHpyMWdXc3pJeDcxZnBIRXhob282empZU0poT09xTTJZZjZYQWFwUWQwd0hNQjVZbXJLdXZJaWR1ZnhFZ2paQ0VOT0RzNEJJN3dpZUVVSUlITm9XdmZR?oc=5",
      "source": "株探",
      "at": "2026-12-19T06:59+09:00"
     },
@@ -209,10 +203,16 @@
      "at": "2026-12-19T06:09+09:00"
     },
     {
-     "title": "金正恩氏、海軍人材の育成指示 大学視察、現代戦に対応",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTFZyQjQ4SUZ2SVFpaWFoRE92ckh3cU94R1Z0NURvMEcweWZOV0dsTDdjWGlqaVdPZEZoWkozaDhXZUE1U01TNlUtc21hN1F4eC0tV0JaZ1RQcjVKUUdIV3B5ZXFPOWR3eVRYYjlhSThOVHFYaTdkR09rdV9VMjJqZFdObk11YnEz?oc=5",
-     "source": "北海道新聞デジタル",
-     "at": "2026-12-19T02:33+09:00"
+     "title": "将軍様の「乱れた女性遍歴」 北朝鮮の権力闘争にも影響",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oNzg3Q1F3VERTMEtkbUZtczBXNlg5MEwzUTNKZldaTVA0SU5KY1ZrVEhPcFo3QXFnaG8xU0ptVm9QX3ByMU1qNldmZEpybVFkSWxJVFlDWlFRVjFESzBz?oc=5",
+     "source": "千葉テレビ放送株式会社",
+     "at": "2026-12-19T05:57+09:00"
+    },
+    {
+     "title": "北朝鮮が短距離弾道弾発射 日本海に、ＥＥＺ外落下",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fcy1GSlh6cGFRSjVuYml1Y3ZBMWZJMGE3RU1ialBEWkd4QS1GRmR0TGlZU0RxaU1qZ3paT1c0MUlIS3JrRlpKWVdHUGR0V3AxaERQTHpXTEVEd1ZCcFBJMmVhSGJJa05rdlBXZEZaUldKZGdp?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-19T03:47+09:00"
     }
    ]
   },
@@ -239,22 +239,22 @@
      "at": "2026-12-19T05:18+09:00"
     },
     {
-     "title": "米特使がロシア入り 「戦争終結提案」協議へ",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IcTJFU3FHZ0V0TVZVNkFUTDVIem5wQnJQLV9vM2h6TW1EZ1ZwRzRjdVQzbGZ0SzhnNnRNX3lEU0VVVUtIdXc0ZDhOVlFRUWpQc1ByV3I5YzZtMFRUUHB4bkgzakpGUVhoSUxkN3RCSXlYTFA5OGk4ZV9iMUQ?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-19T05:15+09:00"
-    },
-    {
-     "title": "ロシアのデータ施設連日攻撃 ウクライナ、応酬激化",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55bWNxNmNxX1h2R0xVTGtWdkh5S2ZVVkpwN01DU0h6Ym91ZkpWWXJaSlZQbUlIemFrZ1RwdEhIWlQzVzNwRDZBMElFTDlHc053MlU3SEE3cmhIbFNDWno4WW53MA?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-19T04:31+09:00"
-    },
-    {
      "title": "ウクライナがクリミア橋を再び攻撃 ロシア発表、列車一時停止",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BVjhQRVJ6bE40V1h6ZklqMUVzcEJ6ajJHYkxQR3oxZ19iRllfb0tJMm5NUVFjY0NhV0IwWUh6NFozaE9OVXNUMU8wMmhWRjJsaHlHaVE4UHJoQTZrRnpIeFl4QTZPUlhyb1IxWA?oc=5",
      "source": "日本経済新聞",
      "at": "2026-12-19T03:31+09:00"
+    },
+    {
+     "title": "正面衝突でロシア高速無人機迎撃",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKY0RBWTVGQzVNOU9UNTU2SHVFSDVmamxDTFZkX0NXdXhXRWtPaHZVcUljTTc1c2F2eXBkUjg1VjhWREZrZXBKOEE0WFZYU1N2M3lhVTVZSlhwY3UyRmExdVo3c2xWQQ?oc=5",
+     "source": "福井新聞社",
+     "at": "2026-12-19T02:59+09:00"
+    },
+    {
+     "title": "米「エネルギー施設停戦で合意」 「ロシア違反」とウクライナ主張",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbnBXeWR0Sk5fSDdaSHUyT1hhQXU5bFFFc2hHYmpkbGRXcVlfaUtqOHpELVU2VW5wOC1YQ0Q3QVIycVpkcldqdnN5OEU4cTFyaTAxLXYyREJ0WVhfMy12QXpKYXppeW5ZczJDSmNXZ091eTQ3cHdQT1BkSDR4bVBqN2xsT2paT3hh?oc=5",
+     "source": "北海道新聞デジタル",
+     "at": "2026-12-19T02:21+09:00"
     }
    ]
   },
@@ -469,13 +469,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "将軍様の「乱れた女性遍歴」 北朝鮮の権力闘争にも影響",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR0FlTmpOM1BweVdKODE2TmQtLVlFOEp5SU5HRHRKWGpjWnk1RERHa3l3Nkx0LUJVbEVvR0ZEbUFKZGMwOWw4SnlMM2Nkak9zZDlTRHdVaVp4ZnpjTG9DU2JNZGxPSjZzbkRSNG5COG9tRG1Sdmh6alFJY0VCWGNZadIBfEFVX3lxTE1rWVh4OVFpaVI3Mzh0RV9hNnpHU2ROZGRnbWRtYk1VcGF0dHEwakdGUU43Uks0ZHRBN3NyUmRGZ2xMWWdLcEtYeVplNkJ5TmxvNjA0dk9heE5KbmZ4b0R2S0s2ZXRVVmNNTG1UQ0lVcF96RU1UZnZFbVRtaFA?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-19T07:33+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "トランプ氏、2027年に金正恩氏と会談の可能性－在韓米軍撤退も示唆",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY2gyMzNYTTJ1V1d3UnZpVzBoWGtodUNRS2FmLWdPMGZmbTBCY0RNTU9vcEhyODk1Y0xwWVVsdnRpakN6NE1MdThfR2RFTXgzRTRtNUswbmhwOXdYeWNtWkFEYzNUSm5vNFFFcVloWDJ6a3A0LXg0ZEhGX3FSeTAtTVhfWi1LYlFQSUVJUkJn?oc=5",
    "source": "Bloomberg.com",
@@ -498,7 +491,7 @@
   },
   {
    "title": "トランプ大統領、来年に北朝鮮の金正恩氏と会談へ",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12Skx3X0gxbHN5TFVlZW1VblNuQ3JQbGlncjBHVEM5V1dsRlJrb0kwcUVtUDg2Z1VNVWxzV3hPanprb1FFSDJxSjF3U0dIWDMwdXc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fc1QwaHpyMWdXc3pJeDcxZnBIRXhob282empZU0poT09xTTJZZjZYQWFwUWQwd0hNQjVZbXJLdXZJaWR1ZnhFZ2paQ0VOT0RzNEJJN3dpZUVVSUlITm9XdmZR?oc=5",
    "source": "株探",
    "at": "2026-12-19T06:59+09:00",
    "topic": "北朝鮮"
@@ -518,24 +511,17 @@
    "topic": "北朝鮮"
   },
   {
+   "title": "将軍様の「乱れた女性遍歴」 北朝鮮の権力闘争にも影響",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oNzg3Q1F3VERTMEtkbUZtczBXNlg5MEwzUTNKZldaTVA0SU5KY1ZrVEhPcFo3QXFnaG8xU0ptVm9QX3ByMU1qNldmZEpybVFkSWxJVFlDWlFRVjFESzBz?oc=5",
+   "source": "千葉テレビ放送株式会社",
+   "at": "2026-12-19T05:57+09:00",
+   "topic": "北朝鮮"
+  },
+  {
    "title": "プーチン大統領 ロシア軍兵士定員を増加 ことし5回目",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15ZGQtNXJRbHlQSU1HLW14Z0FKUXFJRVYtR0k3VXM4Zy1lSGpoYm85VEQxMTFWbTRCQlc3SkhRdW1QY1FSMEVIX2J3cjVwN3YwSFo0N2dpaDAyYnZhSkMw?oc=5",
    "source": "NHKニュース",
    "at": "2026-12-19T05:18+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "米特使がロシア入り 「戦争終結提案」協議へ",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IcTJFU3FHZ0V0TVZVNkFUTDVIem5wQnJQLV9vM2h6TW1EZ1ZwRzRjdVQzbGZ0SzhnNnRNX3lEU0VVVUtIdXc0ZDhOVlFRUWpQc1ByV3I5YzZtMFRUUHB4bkgzakpGUVhoSUxkN3RCSXlYTFA5OGk4ZV9iMUQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-19T05:15+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "ロシアのデータ施設連日攻撃 ウクライナ、応酬激化",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55bWNxNmNxX1h2R0xVTGtWdkh5S2ZVVkpwN01DU0h6Ym91ZkpWWXJaSlZQbUlIemFrZ1RwdEhIWlQzVzNwRDZBMElFTDlHc053MlU3SEE3cmhIbFNDWno4WW53MA?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-19T04:31+09:00",
    "topic": "ロシア"
   },
   {
@@ -553,6 +539,13 @@
    "topic": "中国・台湾"
   },
   {
+   "title": "北朝鮮が短距離弾道弾発射 日本海に、ＥＥＺ外落下",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fcy1GSlh6cGFRSjVuYml1Y3ZBMWZJMGE3RU1ialBEWkd4QS1GRmR0TGlZU0RxaU1qZ3paT1c0MUlIS3JrRlpKWVdHUGR0V3AxaERQTHpXTEVEd1ZCcFBJMmVhSGJJa05rdlBXZEZaUldKZGdp?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-19T03:47+09:00",
+   "topic": "北朝鮮"
+  },
+  {
    "title": "ウクライナがクリミア橋を再び攻撃 ロシア発表、列車一時停止",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BVjhQRVJ6bE40V1h6ZklqMUVzcEJ6ajJHYkxQR3oxZ19iRllfb0tJMm5NUVFjY0NhV0IwWUh6NFozaE9OVXNUMU8wMmhWRjJsaHlHaVE4UHJoQTZrRnpIeFl4QTZPUlhyb1IxWA?oc=5",
    "source": "日本経済新聞",
@@ -560,11 +553,25 @@
    "topic": "ロシア"
   },
   {
-   "title": "金正恩氏、海軍人材の育成指示 大学視察、現代戦に対応",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTFZyQjQ4SUZ2SVFpaWFoRE92ckh3cU94R1Z0NURvMEcweWZOV0dsTDdjWGlqaVdPZEZoWkozaDhXZUE1U01TNlUtc21hN1F4eC0tV0JaZ1RQcjVKUUdIV3B5ZXFPOWR3eVRYYjlhSThOVHFYaTdkR09rdV9VMjJqZFdObk11YnEz?oc=5",
+   "title": "米エネ省長官「核合意不成立も」 対イラン、外交交渉停滞",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40dFVwdkpJcndfeFlrd3c0bk9pQjJDZzBtSUN4a2l3azRpWmZobzV2RTcxZzY4OGFqWC1SMUVwMjVxQXU4djR1Nm9hSnZWdkpSMjJiSHRQSG8?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-19T03:28+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "正面衝突でロシア高速無人機迎撃",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKY0RBWTVGQzVNOU9UNTU2SHVFSDVmamxDTFZkX0NXdXhXRWtPaHZVcUljTTc1c2F2eXBkUjg1VjhWREZrZXBKOEE0WFZYU1N2M3lhVTVZSlhwY3UyRmExdVo3c2xWQQ?oc=5",
+   "source": "福井新聞社",
+   "at": "2026-12-19T02:59+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "米「エネルギー施設停戦で合意」 「ロシア違反」とウクライナ主張",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbnBXeWR0Sk5fSDdaSHUyT1hhQXU5bFFFc2hHYmpkbGRXcVlfaUtqOHpELVU2VW5wOC1YQ0Q3QVIycVpkcldqdnN5OEU4cTFyaTAxLXYyREJ0WVhfMy12QXpKYXppeW5ZczJDSmNXZ091eTQ3cHdQT1BkSDR4bVBqN2xsT2paT3hh?oc=5",
    "source": "北海道新聞デジタル",
-   "at": "2026-12-19T02:33+09:00",
-   "topic": "北朝鮮"
+   "at": "2026-12-19T02:21+09:00",
+   "topic": "ロシア"
   },
   {
    "title": "中国外務省「専守防衛の原則から著しく逸脱」新安保3文書の閣議決定受け日本側に抗議",
@@ -593,13 +600,6 @@
    "source": "東京新聞",
    "at": "2026-12-18T20:46+09:00",
    "topic": "中国・台湾"
-  },
-  {
-   "title": "ソリン・グリンデアヌ氏、ロシアがルーマニアで破壊工作の試みを指揮したと警告",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbGxJZUNtdXVpRDVHSS0wVWNNUjFpMGpac3Z0dmtYclIyUGhudk1IeGNZMHNHSXlvY0tuVGRQekpWMWxCVHh3bWVPcWVPd2lBSTN6RjFta3phQUZaMW1RMlV3cGxJN1JfODhGS01uR2FMSXRWRGVjQ0hGLWpDUjhEREl5MldGZlhLbld4SURLaExNM3drem9QVw?oc=5",
-   "source": "Informat.ro",
-   "at": "2026-12-18T19:31+09:00",
-   "topic": "欧州・NATO"
   }
  ],
  "status": {
@@ -619,16 +619,16 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」1件",
-    "ロシア：「攻撃」「封鎖」3件",
+    "イラン・アメリカ：「攻撃」「報復」2件",
+    "ロシア：「攻撃」「封鎖」2件",
     "欧州・NATO：「ミサイル」「封鎖」5件"
    ],
    "items": [
     {
-     "title": "[写真]イラン、24時間でタンカー8隻以上を攻撃―開戦以降で最多、原油は4%高",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wcVpFSjBzekh3U1JaOEhSanpNQzU1NFZlU2cyNGZSVXc3WV9fU3hmb0FERzEzTnZhRHNNcG8xbUVxaFpXQnZ3VFh2bFMtUC1UZkFlYg?oc=5",
-     "source": "財経新聞",
-     "at": "2026-12-18T12:01+09:00"
+     "title": "【米がイラン報復攻撃】サウジ参戦「新局面」に 中東で戦火拡大懸念",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QanBSbHE1ZmQ0dEZOXzhlUS1WaGdRd3U1X2xWYXB5M2o0WE5VeXlnQmpRY1lGcnZzVU5WRW84T24xQnhORXB3WTlKMjRaUFRBUGc?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-18T19:45+09:00"
     },
     {
      "title": "「NATOがロシア西端封鎖検討」ゲラシモフ参謀総長が警戒　各国駐在武官に語る",
