@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:00+09:00",
+ "updated": "2026-12-18T13:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-17T22:29:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-18T13:10:00+09:00",
+   "place": "島根県東部",
+   "mag": "3.0",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-18T12:40:00+09:00",
    "place": "熊本県天草・芦北地方",
@@ -74,16 +84,6 @@
    "mag": "3.2",
    "maxi": "2",
    "maxiRank": 2,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-17T06:36:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "mag": "3.2",
-   "maxi": "1",
-   "maxiRank": 1,
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
@@ -209,10 +209,10 @@
      "at": "2026-12-18T04:45+09:00"
     },
     {
-     "title": "北朝鮮、軍事境界線近くに「異例」自走砲を配備 砲身は韓国側へ",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ack5veFVzWjdnNWVHdVdFR1AzOFlMTk9aS2psZmFySzVkdF84SGlhMFZQWFVGbGw0MXQyRW92MjMzZ2V4UkxDTVk4Q3MwaVBNM3lLNEtvc0lVNDlxZVE?oc=5",
-     "source": "毎日新聞",
-     "at": "2026-12-18T02:00+09:00"
+     "title": "【写真・画像】金正恩氏、初の国賓訪中へ 習主席と首脳会談、対米協議か | | 全国のニュース",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wV005Sm9KTEdIajFTWmowSkp3NFE0OVplbWhhbk9SWjNQM0FWbG1zRHQzV1BYVjItaDBFeTlranBFcFpLV3dGNlVlZE1FaFA4NWxmbjNmazdQQ0ViWnBsTjFuV2I?oc=5",
+     "source": "佐賀新聞",
+     "at": "2026-12-18T03:08+09:00"
     }
    ]
   },
@@ -220,6 +220,12 @@
    "key": "russia",
    "label": "ロシア",
    "items": [
+    {
+     "title": "ロシアの攻撃激化でキーウからの避難民増加 国際移住機関トップ",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82RDd6WkRRMUtGS3N1SEc1Z202ajZDUlV3QjJlYnVwX1BrVFpuQ1k4YU1yeWJzSUxpR2o4ek5iVnpZZnNXbkpVenoxYnUxU0R5MnfSAVRBVV95cUxObnRZR19mZm5nMG5wNDJIbE5LSWxPSWdIdTBkUVhJRVVyTG1STTJOQmttQTRzbnpvMmg4b0djc3drLTh3bjRJYjJTd21WTTRBS0lKSlI?oc=5",
+     "source": "AFPBB News",
+     "at": "2026-12-18T13:04+09:00"
+    },
     {
      "title": "ロシアはNATOの動きに先立ち、国境警備のために軍事力を強化",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDBEZHdwWFR5UG9WN2JhMW1FZG9CcG4xdzNBSHgzMGVNVUpTUDh5c2VMcWY3dHh1TFNaZ1FpNFk2VkpabTBLcjktakVGaVh0Q3ZnWWUyNTBqOWY0bnNBUHdDOHIxVlZCSTFoakRpTGFxTWtZWG96Z3c4bnZPVGhOeWhoZzFBY05TTFQtb2FNZkFObDBIOUIzRWVNQWo2Sld0d25kZ0ZHZlQwVDczZnYyMGExWG8?oc=5",
@@ -249,12 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03TnRLb0RaUFQwbUpFa25pcFMtV3o4S0ZOVFdqQ3h4VF92cDZDMkt2N0xVQk5ZeV9ELXFVT2dnOGlLNUxxNU5renBNWjRpN0dFMEtuZ0JlT2dQb21wWVFJVG5FbHJCMmlCOWNINzV0alZDNkJoVUtPdDN5b3lTaTg?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-18T09:09+09:00"
-    },
-    {
-     "title": "ロシアのプーチン大統領 - ロシア、対NATO部隊増強へ 加盟国拡大で「脅威」 - 写真・画像(1/1)",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RNldNOWRLejRWcGl3ZDFEaGpIekJ2OERqMmJTMkJMcWhjMkRPd3ZMYzZtNU82WjR2VTJibzZ4ZVVqU29JYmVUTm52d3VYVWdfNnR3NFU4NA?oc=5",
-     "source": "西日本新聞me",
-     "at": "2026-12-18T08:43+09:00"
     }
    ]
   },
@@ -262,6 +262,12 @@
    "key": "europe",
    "label": "欧州・NATO",
    "items": [
+    {
+     "title": "SNSデマから｢闇バイト放火｣まで…世界で広がるハイブリッド戦の脅威に日本が台湾や欧州から学ぶ4つの備え",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vTklVQnRfdUdTZWR0dG5Vdl9EQWtjLUEtaXNqYVVSZklnTEpFd1dnbHVSU0I1bnRZVFZmZWF3bEdhMnBuM2NMbVRlTzhfVTFPVTNDZTRTVGhJbVhndWl5VXcwM28xdUxwbnNaNFpWeHI?oc=5",
+     "source": "Infoseek",
+     "at": "2026-12-18T13:00+09:00"
+    },
     {
      "title": "ロシアはNATOの動きに先立ち、国境警備のために軍事力を強化",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDBEZHdwWFR5UG9WN2JhMW1FZG9CcG4xdzNBSHgzMGVNVUpTUDh5c2VMcWY3dHh1TFNaZ1FpNFk2VkpabTBLcjktakVGaVh0Q3ZnWWUyNTBqOWY0bnNBUHdDOHIxVlZCSTFoakRpTGFxTWtZWG96Z3c4bnZPVGhOeWhoZzFBY05TTFQtb2FNZkFObDBIOUIzRWVNQWo2Sld0d25kZ0ZHZlQwVDczZnYyMGExWG8?oc=5",
@@ -291,12 +297,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03TnRLb0RaUFQwbUpFa25pcFMtV3o4S0ZOVFdqQ3h4VF92cDZDMkt2N0xVQk5ZeV9ELXFVT2dnOGlLNUxxNU5renBNWjRpN0dFMEtuZ0JlT2dQb21wWVFJVG5FbHJCMmlCOWNINzV0alZDNkJoVUtPdDN5b3lTaTg?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-18T09:09+09:00"
-    },
-    {
-     "title": "ロシアのプーチン大統領 - ロシア、対NATO部隊増強へ 加盟国拡大で「脅威」 - 写真・画像(1/1)",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RNldNOWRLejRWcGl3ZDFEaGpIekJ2OERqMmJTMkJMcWhjMkRPd3ZMYzZtNU82WjR2VTJibzZ4ZVVqU29JYmVUTm52d3VYVWdfNnR3NFU4NA?oc=5",
-     "source": "西日本新聞me",
-     "at": "2026-12-18T08:43+09:00"
     }
    ]
   }
@@ -327,16 +327,16 @@
    "at": "2026-12-17T21:36+09:00"
   },
   {
+   "title": "【南海トラフ巨大地震】防災庁が発足後初の訓練 大阪と東京をオンラインで結び対応を確認",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95VXlWLVBBeE53VEJScV9EWTNwanB6ZVQ3U1U2UHFob0tPUllHSXVkTWw3c21oSjdWaFZVY0FzWjFHeTVZS1FxTk5IQQ?oc=5",
+   "source": "TVer",
+   "at": "2026-12-17T21:27+09:00"
+  },
+  {
    "title": "南海トラフ地震が発生したら… 名古屋大学病院で災害対応訓練 状況把握やトリアージを実施 医療物資を運ぶロボットも登場",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PRTNfUEhaZ1F3Q3JLcy1zNUZQT3NLX3dSTktOX20tZmdUVUtrczdicXFuWWJnNVRPSUpTc2JfT3NyYkNycC1uTkp5TFNybmFaWlJubUZnb0RMT1JH?oc=5",
    "source": "TBS NEWS DIG",
    "at": "2026-12-17T21:12+09:00"
-  },
-  {
-   "title": "【南海トラフ巨大地震】防災庁が発足後初の訓練 大阪と東京をオンラインで結び対応を確認",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSX0hfRU9mUTJLVUhCVmJGQm5LOGhEWmhsdVVfNFFWdER1aWRkUHZSd2djNjMzVjhQX0N4MFd0dGpFa1AtYWgzTjkxRlRnREpscFJEelc4cDBEOWw5cnhFSkhTT1RkdWUzb0luMkFB?oc=5",
-   "source": "Excite エキサイト",
-   "at": "2026-12-17T18:47+09:00"
   }
  ],
  "outage": [
@@ -347,7 +347,14 @@
    "at": "2026-12-16T18:50+09:00"
   }
  ],
- "japan": [],
+ "japan": [
+  {
+   "title": "北朝鮮が弾道ミサイル発射",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TaG5BYnoyRHRoZ1dTX3RMX2ppZW1yeC1EaXdTTDRxWDNjajdfVE1adVhOTU43VlNRckdCcjdtNjJZWmpjbGR4OG5TNG1kUGd1c0lHbzdONTl1VkQwTW5IV1BzVEd6bGlRVEdLQw?oc=5",
+   "source": "福井新聞社",
+   "at": "2026-12-18T10:43+09:00"
+  }
+ ],
  "cyber": [
   {
    "title": "豪NAB、オンライン銀行サービスの障害解消－サイバー攻撃ではない",
@@ -372,6 +379,24 @@
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeGNiUW05NTIzVlg0MUJFSDhReVE2NnFQTi1wazJwNzN4SVNpajJvYV9HOFZ6T0czOEtTeVhrQzdTakExN3dXbEpsRm5sS2JxQl8zSzFlUmdrdDZNOUVjaEg1V2VoSFB0czBQSWhmR29iWG1sTndCcnlTcUZ0RGxxQWNNYUE5TVFDVnN1alhMSkdVVXFTRl85NXgxTHJDNEZJb1FndFRNWVo?oc=5",
    "source": "携帯総合研究所",
    "at": "2026-12-18T09:13+09:00"
+  },
+  {
+   "title": "ドスパラがYotpo経由の不正アクセスでメールアドレス90万件超の漏えいのおそれ",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XMTk2NTB5MHp2RDVIZzRSdDJTMTdneXBveVIyYkdSWER2aG5HTGNLWGN1YVhYWXh2Y0xacXVFUHk1N0VFLXoyb1pCQVVQSWp2MFE?oc=5",
+   "source": "サイバーセキュリティ.com",
+   "at": "2026-12-18T13:06+09:00"
+  },
+  {
+   "title": "NTT西日本の証明書発行サービスが不正アクセスを受け9大学の約12万人分が漏えい",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VZGRCVWU2VnhFaXdEZHo5TENTUEpPd2pNU2ZESW45bm4xR0FYcmhBelk0aXYya3duaHQyakhnTkdQbVAyZHN4aXBreVJkMXAwMkE?oc=5",
+   "source": "サイバーセキュリティ.com",
+   "at": "2026-12-18T13:05+09:00"
+  },
+  {
+   "title": "米メットライフにサイバー攻撃、団体保険ポータルで情報漏洩を公表 米国の保険・年金業界で相次ぐインシデント",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZG44OXgzQmttWi01a25QUEJxTlRkalI0cmcxRnRUT25reUZ6alpiTFhEa0VrdENiQUJoUHlVakhZZzdDT0dKLUpEM096ZWRfS01ibzV4SFlpRlA4bS1mcmFVSDJLSTd6d2RtMmtjTzlCOWdoOWpZakJMY1hGVmVhTmFvSTJGN3IwbEZMZE50SlN2V1o5cXhjY1c3a2NvQ2Jr?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-18T13:00+09:00"
   },
   {
    "title": "高度化するAI技術悪用で自治体へのサイバー攻撃に危機感　全国知事会が国に支援要請　「穴があってはいけない」",
@@ -410,12 +435,6 @@
    "at": "2026-12-18T11:56+09:00"
   },
   {
-   "title": "防犯グッズ通販「ボディーガード」にサイバー攻撃、634名のクレジットカード情報漏洩の恐れ セキュリティコードも対象、公表まで132日|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlJUTFpsZjZKNDcydTJxRGVidVJQN2h2ek9Jb25XVlJ6UnZIX3ppZFdBcllkekxveEtzb0ZIYmtzN2pfTGF5QWlVOUQyOHJoTHJYeUZqRUZLenpHbDkzWjFqT1RBQnhzRFU4Tm9oUWtIS3R3ZHppbHFZMzgyMGZHMGl3bUlpQnZLTzJONUhnQmVSSHBZWHhoQWotNFVrZHc?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-18T11:50+09:00"
-  },
-  {
    "title": "４市１町のデジタル地域通貨、不正アクセスで１３日から使えず…利用再開は未定「関係自治体と協議して判断する」",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92NzN2d1pvRkJCZXpDU2IyVXN4NHhTWjl5V0pod0dNcDRxMFBpdk5BblRDQUF0TDNaajVjZTl0VUtQN3g2R3FySzNrRlZ1Nkh4d0lIcEdpLXJmUUtwcHFQVUVTeTk1amgzLTRqMTJoUW93bGFTNzJMNVZFQURaS2s?oc=5",
    "source": "Yahoo!ニュース",
@@ -426,23 +445,25 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GTzFLTHRKc1NHUDJpUWJjSzZYTy1KQlhNc3R6WXpkMHNocWJXcml0MmllTEdYNzJLRlptMGpQdjFoOTZkdllmaVU3RUh3UHhvX1JGWDNPYUdvZnpZZkxKMDF6cS1VQUtEcXAxWQ?oc=5",
    "source": "日本経済新聞",
    "at": "2026-12-18T11:30+09:00"
-  },
-  {
-   "title": "【オーストラリア】サイバー攻撃、経済界がコロナ禍並み対応要求（NNA）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lWHc2M0NnazZ0UXhOOGdBd0xnbVhDYXlxZ1BYOGhQdkJsUFJaM2pMNy1yYVJrY1hYU1p1R1NWSERiNWZ4aVM0YkNOUjFzWmQ3d0F0R2xJcGtXMkw1aWZiSGJwTlZyRkhVNmYtSDR4SGRVYXNsc3JJZVpUOFk4TUU?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-18T11:30+09:00"
-  },
-  {
-   "title": "ドコモ、不正アクセスで流出の顧客情報巡り見舞金 対象20万人にクオカード1000円分",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QWHNaY0M1enB0R3RDWkhOZER5U1RDV3Y1YUJhRm16d0NpVjk4UWFjVlFWeXYxZHI3ai12enBRT3NOb0FaOURpWXJSTjg4bm1SbGNfbVBLOHJ2MERDdFdNQTJNeWZ3TGRiSXhsQTBQUzB1UFJi?oc=5",
-   "source": "BigGo ファイナンス",
-   "at": "2026-12-18T11:26+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "ロシアの攻撃激化でキーウからの避難民増加 国際移住機関トップ",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82RDd6WkRRMUtGS3N1SEc1Z202ajZDUlV3QjJlYnVwX1BrVFpuQ1k4YU1yeWJzSUxpR2o4ek5iVnpZZnNXbkpVenoxYnUxU0R5MnfSAVRBVV95cUxObnRZR19mZm5nMG5wNDJIbE5LSWxPSWdIdTBkUVhJRVVyTG1STTJOQmttQTRzbnpvMmg4b0djc3drLTh3bjRJYjJTd21WTTRBS0lKSlI?oc=5",
+   "source": "AFPBB News",
+   "at": "2026-12-18T13:04+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "SNSデマから｢闇バイト放火｣まで…世界で広がるハイブリッド戦の脅威に日本が台湾や欧州から学ぶ4つの備え",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vTklVQnRfdUdTZWR0dG5Vdl9EQWtjLUEtaXNqYVVSZklnTEpFd1dnbHVSU0I1bnRZVFZmZWF3bEdhMnBuM2NMbVRlTzhfVTFPVTNDZTRTVGhJbVhndWl5VXcwM28xdUxwbnNaNFpWeHI?oc=5",
+   "source": "Infoseek",
+   "at": "2026-12-18T13:00+09:00",
+   "topic": "欧州・NATO"
+  },
   {
    "title": "ロシアはNATOの動きに先立ち、国境警備のために軍事力を強化",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDBEZHdwWFR5UG9WN2JhMW1FZG9CcG4xdzNBSHgzMGVNVUpTUDh5c2VMcWY3dHh1TFNaZ1FpNFk2VkpabTBLcjktakVGaVh0Q3ZnWWUyNTBqOWY0bnNBUHdDOHIxVlZCSTFoakRpTGFxTWtZWG96Z3c4bnZPVGhOeWhoZzFBY05TTFQtb2FNZkFObDBIOUIzRWVNQWo2Sld0d25kZ0ZHZlQwVDczZnYyMGExWG8?oc=5",
@@ -521,13 +542,6 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "ロシアのプーチン大統領 - ロシア、対NATO部隊増強へ 加盟国拡大で「脅威」 - 写真・画像(1/1)",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RNldNOWRLejRWcGl3ZDFEaGpIekJ2OERqMmJTMkJMcWhjMkRPd3ZMYzZtNU82WjR2VTJibzZ4ZVVqU29JYmVUTm52d3VYVWdfNnR3NFU4NA?oc=5",
-   "source": "西日本新聞me",
-   "at": "2026-12-18T08:43+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "ベラルーシ大統領、北朝鮮に軍事技術の共有望む…金正恩総書記を「原則を重んじ、教育水準の高い人物」と評価",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwOVlLeG1lRkllS2JpNzc1YXVSYUlwSXE2bm1jU3lpQjhUaUoxTUF5cHhzVzVCbnEyVU9vOWc4U1l5WV84bnJueUVGN0dvM2lSRGfSAVRBVV95cUxOcHZiLUluYy1fV2NUZFJHMUltSHI4QWJBNGVZcHg0bVhXU0RkeUdyb2twQVlESldpa3JqMzVlTEdGQkVZRTUtdXJfUFFyTjRPRmkxLW4?oc=5",
    "source": "AFPBB News",
@@ -575,13 +589,6 @@
    "source": "ダイヤモンド・オンライン",
    "at": "2026-12-18T04:45+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "イスラエル新首相 22日にトランプ大統領と初会談へ イランへの攻撃再開をめぐる両首脳の判断が焦点",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XSE1oVHVqRk9rdUs5aURMaVhzaE1KZlUtNzF6N05zQ05mSmVjaVlnbFltRktVcVNQT2FzYUV0SkNDS0ZOT21BaER1ckYxY1E5SWhMX3JKaGxZalEwOXcxYlVEc2NOQWxIVEE2VXZ0Z1VuUGc?oc=5",
-   "source": "Excite エキサイト",
-   "at": "2026-12-18T04:20+09:00",
-   "topic": "イラン・アメリカ"
   }
  ],
  "status": {
@@ -592,9 +599,9 @@
    ]
   },
   "japan": {
-   "level": "green",
+   "level": "yellow",
    "reasons": [
-    "大きな地震やミサイルの報道なし"
+    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射）"
    ]
   },
   "world": {
@@ -602,7 +609,7 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」「封鎖」2件",
     "北朝鮮：「攻撃」1件",
-    "ロシア：「ミサイル」「侵攻」3件",
+    "ロシア：「攻撃」「ミサイル」4件",
     "欧州・NATO：「侵攻」「破壊工作」2件"
    ],
    "items": [
@@ -619,10 +626,10 @@
      "at": "2026-12-18T05:00+09:00"
     },
     {
-     "title": "「ロシア最大級の火薬工場」にウクライナ軍の巨大ミサイルが直撃 すさまじい炎上の様子を捉えた映像が公開（1/2 ページ）",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yalJSMkxSVlZjRk04SFRqcllDVTBzU2dlOGkxNVZpaTg3S3dfS0JfNjluUkpTYm9ScnlMMUk5Q3BuTXZaMDViQldB?oc=5",
-     "source": "乗りものニュース",
-     "at": "2026-12-18T12:37+09:00"
+     "title": "ロシアの攻撃激化でキーウからの避難民増加 国際移住機関トップ",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82RDd6WkRRMUtGS3N1SEc1Z202ajZDUlV3QjJlYnVwX1BrVFpuQ1k4YU1yeWJzSUxpR2o4ek5iVnpZZnNXbkpVenoxYnUxU0R5MnfSAVRBVV95cUxObnRZR19mZm5nMG5wNDJIbE5LSWxPSWdIdTBkUVhJRVVyTG1STTJOQmttQTRzbnpvMmg4b0djc3drLTh3bjRJYjJTd21WTTRBS0lKSlI?oc=5",
+     "source": "AFPBB News",
+     "at": "2026-12-18T13:04+09:00"
     }
    ]
   }
