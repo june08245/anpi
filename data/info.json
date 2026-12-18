@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:45+09:00",
+ "updated": "2026-12-18T22:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,36 @@
   "reported": "2026-12-17T22:29:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-18T21:55:00+09:00",
+   "place": "北海道東方沖",
+   "mag": "7.2",
+   "maxi": "5強",
+   "maxiRank": 6,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源に関する情報"
+  },
+  {
+   "at": "2026-12-18T21:50:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "mag": "2.8",
+   "maxi": "2",
+   "maxiRank": 2,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
+  {
+   "at": "2026-12-18T21:42:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "mag": "2.3",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-18T20:14:00+09:00",
    "place": "根室半島南東沖",
@@ -54,36 +84,6 @@
    "mag": "2.8",
    "maxi": "2",
    "maxiRank": 2,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-17T14:46:00+09:00",
-   "place": "茨城県北部",
-   "mag": "3.6",
-   "maxi": "2",
-   "maxiRank": 2,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-17T14:35:00+09:00",
-   "place": "日高地方中部",
-   "mag": "3.0",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-17T14:08:00+09:00",
-   "place": "静岡県西部",
-   "mag": "2.5",
-   "maxi": "1",
-   "maxiRank": 1,
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
@@ -149,10 +149,10 @@
      "at": "2026-12-18T20:37+09:00"
     },
     {
-     "title": "中国、安保関連3文書に反発 中央テレビ「日本の右翼勢力が『再軍事化』全面推進」と非難",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZmI2RkI2cE9lbHdqeWhQTGRSQTZPaDducWpfeHVqeXJHTUhqUU53MTFzZWxZa1FjWEF3ZWUtOFRYRlRFZ2lxLTJxd3V2SzlzOEQxeFNVVWxDcUtzcDhoYW8tQkRHT2szQWlfRWVxeGY1WHB3YXZsY3BaNWYyMVMxV2M3MkFLcTZqZFNLTjJlaTJLVmZ4T3NhUFVBVjJ0bmxLamNoQTYySjhXXzdWTnJyZA?oc=5",
-     "source": "産経ニュース",
-     "at": "2026-12-18T18:49+09:00"
+     "title": "中国、安保関連3文書に反発 中央テレビ「日本の右翼勢力が『再軍事化』全面推進」と非難（産経新聞）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44dS1vb2p2dEpvaV9wUmJnR1hWdDVIM0FfMUpSTlJhNjFsdlMzbHhoVWtNQ2dhZF9YQmNpamhmMmtMYjlEa3llM2FZQTZqSER4dEN6cUVCRHU5RFNGRVp4T1dIRHI5RVFjSDZqVk5RMUk5ekllMGx0ZU1CbGN3S0U?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-18T18:56+09:00"
     },
     {
      "title": "中国軍内部で異常事態 習近平氏の側近も失脚か 2027年台湾有事への警戒強まる : 社会生活まとめ",
@@ -179,6 +179,12 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "北朝鮮、日本は原子力潜水艦の保有で「戦争国家」への移行を進めていると主張",
+     "link": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNOEQyTHBrN2dqVmRvQmlmWXhhbWtpR096czdJVVBvUkduRl9uVTBfRm16eFRfN2IzVHJvMVZYbWFxZWdHTlhtcVZacnBSbjYzc1JsOGZsUUZybXV4bGFTS0VsVmN2bDVSQ2NydkpoMXdETG9mS3hrdzdCQ0YwZXZSRWZ4ak9xTHV1YlJYcjhWVENlOEgtZm5NMGxCTjVLLUtKa2RwZ2QyZHNaMDlJLVE5SWRlRG1BT2sweUw0ejItdEJ4bTRwWU5RUVBEYTVKLUw1bTRUTlBZRFVEWlpBWjg5MkRIRi1WMGNkQ0RpYWhFTWtvdzdpb1dkZmQ5czV4REdFTi1fLU94N2tuTzJIQzN1b2VyRXV4S3V2Z0RLNXNYUXM5YVg4aUg0U0c0QU83SnlkZnBrRk9KaU94RUdFQ2ZEVVpOSzVJV2x1bDhmQ0txWWpadTJnM3BJV0h4T0ZieGhBWDdta2N0VFU2RUdkVGpzSVRfbko0S1NjTzhzXzF0UkUxdERtekRNSENkZS1EZ0NoNENxVkpFbjhaR1lITzd6bHYtU0ZqdVFhNVpjWnFqU3RnMkxOX3BkanotcWNyY2dVQWtRa2dJTWZZaXVRbkN1dy1KS3lEMWdScWZn?oc=5",
+     "source": "アラブニュース",
+     "at": "2026-12-18T20:22+09:00"
+    },
+    {
      "title": "安保３文書「原潜保有を企図」＝先制攻撃が本質―北朝鮮",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXc0ROYlN5aG1YdklCbzJaUm1WUTBBTngwYzNKalZfR1k2aVZfWlB5RjEwcDZ0SVRQVWdRLXVUZG1udmhYUDg2MnJSdXFSXzJWVXBLMA?oc=5",
      "source": "時事通信ニュース",
@@ -197,22 +203,16 @@
      "at": "2026-12-18T17:33+09:00"
     },
     {
-     "title": "「国際社会の核をめぐる二重基準…北朝鮮により寛容」",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6R0xzWW9xMTRYNEVlVVl1Zk1pR1ZjVER4Y1Y3djJzdFN3WWtXdmVTbGVmc1U4RENCZ21ZSnVQX0V4c29YU2JDNm14T2RwSWc?oc=5",
-     "source": "매일경제",
-     "at": "2026-12-18T17:20+09:00"
-    },
-    {
-     "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yaVhhRnZpSWdiUTlYRlMwQ1JGcUpwcnN4MkEzVlJIRTBxbkVVNWtYN2VlMlROWGN5UnNpOTN1RUpjUDVJdVFnNEdZVkFzZGZpMnFKMjQxYmxTcjQ4RWQyVGlJdGNZeXc?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-18T16:57+09:00"
-    },
-    {
      "title": "中朝首脳、伝統的友好確認 金正恩氏、初の国賓訪中",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTTdsZERWRUp6cVNZVXdzVzlQb1NCRHdXS2dsUFhLRW8zTHlnMVY4QjRDU3FVU1pNdFk3NjIwbk1iWlNWNWtMQ19OSGRKdkp4UzR4ZmFuSVZLLWtORkkzbV9RLW9KWE41cTJJdGdlZ000YW9ta29oUWlhajlkNEJIVllwSHJhdG5C?oc=5",
      "source": "北海道新聞デジタル",
      "at": "2026-12-18T16:16+09:00"
+    },
+    {
+     "title": "ロングニュース＜北朝鮮動画＞中国が安保理制裁違反！ 暗闇にまぎれ北朝鮮に車両約75台輸出 これが現場映像だ",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qdjA5d0dWeHljNUk5RGNyUkxOSlNJWktaTXlLOERFQi0tMW5rcmh2Xzl0V0hCcjZQSWhKLXh6bkhNcnFJSzBqNlBCVkM4d2ZJOGFFVW0xWU5UZG40a2VPX3RtcTVjT2dNbU1BZkFkaUVORWFFS2VUUFpmUmZ5dw?oc=5",
+     "source": "アジアプレス・インターナショナル",
+     "at": "2026-12-18T16:09+09:00"
     }
    ]
   },
@@ -220,6 +220,12 @@
    "key": "russia",
    "label": "ロシア",
    "items": [
+    {
+     "title": "「ロシア最大級の火薬工場」にウクライナ軍の巨大ミサイルが直撃 すさまじい炎上の様子を捉えた映像が公開（1/2 ページ）",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yalJSMkxSVlZjRk04SFRqcllDVTBzU2dlOGkxNVZpaTg3S3dfS0JfNjluUkpTYm9ScnlMMUk5Q3BuTXZaMDViQldB?oc=5",
+     "source": "乗りものニュース",
+     "at": "2026-12-18T21:18+09:00"
+    },
     {
      "title": "ロシア軍「南部州都に2キロ」 ウクライナ軍は否定",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWE1RzJvVU1jWXJpMUg2bk5KdHVUT1RCbzJMOXVvcnNTSm1WRkMyRkM4YnJzSGZTblY0elNreWY1QTZnQlRNVnhXeHNkOVBnSkctVmUwemYzcE8wRzdYakRXVFpQNUwwbVpDZzcxbk9NNXVIRFhnOXRSWjFGVm53X2tFVUhKX1dz?oc=5",
@@ -237,12 +243,6 @@
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbEVGVDYweXdyeVp4S3ZYR2ptLWVNTFhiaFhaQk9laEV1NzlmQ1BvWUthdFVzaGJtMlR3RVF2TGpvYWtMZGxYbXVWSlZyOWRjQWlQTTJlaHJLVkdnUEpJMzVWYXZyYnlfbkxJel9lcUFmaFFoN0U1a0tKSHY4SF92dDNZZms?oc=5",
      "source": "Reuters",
      "at": "2026-12-18T19:03+09:00"
-    },
-    {
-     "title": "「ロシア最大級の火薬工場」にウクライナ軍の巨大ミサイルが直撃 すさまじい炎上の様子を捉えた映像が公開（1/2 ページ）",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yalJSMkxSVlZjRk04SFRqcllDVTBzU2dlOGkxNVZpaTg3S3dfS0JfNjluUkpTYm9ScnlMMUk5Q3BuTXZaMDViQldB?oc=5",
-     "source": "乗りものニュース",
-     "at": "2026-12-18T18:37+09:00"
     },
     {
      "title": "ウクライナ南東部と北東部で民間施設に被害 ロシア軍の攻撃で子どもを含む住民が犠牲に",
@@ -362,10 +362,10 @@
    "at": "2026-12-18T19:37+09:00"
   },
   {
-   "title": "「ベネフィット・ステーション」に不正アクセス 金券コード漏えいで不正利用も",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MNjliN2UwRnpjV2ZtRGNpNWM1ZjcwX3BPQ2Z3YVdqNTdDSEh6aXd5WVdBN0MtLUhXcDlRZ1lJcWVsRUFFU1VHZ19ZaDRQR1BqSmo0Q1REN0FsNkpqMWx1T3VrYUtjYjNnejQtcjJhRlctUQ?oc=5",
-   "source": "テレ朝NEWS",
-   "at": "2026-12-18T21:36+09:00"
+   "title": "サイバー攻撃の「踏み台」防止へ　総務省、対策強化案取りまとめ",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMG5QNnEtRVpLMHo0cnp1UHFSZjg5YXNwclRRZVZMT1FJQ0xiZDI2cGNqNHdxZjBPY3ZHeFBZQVN4bzVUS0R6bnhtdHk3ektEdVppZVNlaFpzNVk3c0VxSF9JemlkZHE2NmNXWmswZHJocThjT0JIcm10blg2bWJCeTZwUXZNRjc2a0VtX0pSMDhEa2PSAZgBQVVfeXFMUE5XZm1kbnpuZ2taNXVEeU1uelNMb2hPTmdGenpVR2NhYXdaT0ZyOV9nS19lQnlaVlplY0NSR1NiVHpEX0MzVW15amVidkppMlN2WWpVcUFYcDk4cmg1eTF3bFg4VTFZTGhBNGJuUzdNTzBnTUs5Z3Vza1pWZllKcG96dGR0T1ZyZkVCejhZT0FHM1M0cktQMUw?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-18T21:46+09:00"
   },
   {
    "title": "不正アクセス急増で「自衛策」 パスワード手帳が人気、重要書類の紙保存",
@@ -380,9 +380,9 @@
    "at": "2026-12-18T21:27+09:00"
   },
   {
-   "title": "電子ギフト券1億円分も被害か 医療サイト子会社に不正アクセス（テレビ朝日系（ANN））",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sa1JmR05tclhvb0ExcjFscGdfSXR6Nmx3RnFla3FkNDV1YW9GcXMzU2R4N3dNVHBCVkpSbF9DemEyUDVQMGhkNEM3TzhpNFVXQ3pfNnhoTW9kQ0NyMnVvNGtFSjJqeVJnUkhtTl9rdGxmYUpWMVl5S3hsZGNYam8?oc=5",
-   "source": "Yahoo!ニュース",
+   "title": "電子ギフト券1億円分も被害か 医療サイト子会社に不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvYS1lbkQzeHpmS0JFWFFQZTJqZWNmSHI2cERnNGNWN3FPVXFPTE94d0hMWDhXMUNpVWQzQVFBSmFzclp4RzNMY2ptMFRjcmpqZTRZRVNoajRuQ21ock5teTlwOHV3clk3M1hDR2RCaUZfQQ?oc=5",
+   "source": "テレ朝NEWS",
    "at": "2026-12-18T21:05+09:00"
   },
   {
@@ -416,6 +416,12 @@
    "at": "2026-12-18T20:22+09:00"
   },
   {
+   "title": "サイバー攻撃「継続業務の事前策定が重要」 北海道対策協が総会",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNUJHNm5iLUt1dWZnZThXb3RoNzIzMjFiNTFxbE45THlIX1NPalZGeTFvcER3b084Vm9hNl96WENiUWpfV3lLNzNrM0FsOEttcjdXX3J5UGFqdlNMX1p2RGhVZDRvSWtMRzFqWURwc1lacUVIRHJIMGlZUFJtazFVSlEyMExLRFQy?oc=5",
+   "source": "北海道新聞デジタル",
+   "at": "2026-12-18T20:13+09:00"
+  },
+  {
    "title": "四国ガス サイト委託会社に不正アクセス 個人情報流出の可能性",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50RnpXV2lGS3ZtVE5NR01RQi0zeHp1UXNxUE0yNjZqcEVQQy12NFYzdGdmZGNqOFE4bXdTbndYSkYzRjl6T1BtdlFFMmxMaHlYTndpWmZqOFE0Sms0TUo0?oc=5",
    "source": "NHKニュース",
@@ -438,17 +444,18 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IbkFyOUZ2NmZuMXp6R2dXMG5HSDlEQkJBaUQwN1dNLTdyMU5rOVNJSmFQYlBfRlhDQzFKUGZnTjRMUW5zVGFQZmFoM1FucWhnSERUMGRsQ0laVXRXQTZkZkpLWHg1VUpJWXhnY2JudVpzaW5vX21PNkVjOFBLbXc?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-18T19:31+09:00"
-  },
-  {
-   "title": "山口FG傘下の銀行アプリ不正アクセスで顧客情報流出か",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DZGNKT3hielV3U2dOczJ6bEdtUWlabi1RY3hLZWhmUWtpVV80YnYyWnJJdmxBNUcxeXBiU0t6SVNmU0pKTWFnZjljbjAxUVItMGJvc3pDMmxFVjd2RlNn?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-18T19:22+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "「ロシア最大級の火薬工場」にウクライナ軍の巨大ミサイルが直撃 すさまじい炎上の様子を捉えた映像が公開（1/2 ページ）",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yalJSMkxSVlZjRk04SFRqcllDVTBzU2dlOGkxNVZpaTg3S3dfS0JfNjluUkpTYm9ScnlMMUk5Q3BuTXZaMDViQldB?oc=5",
+   "source": "乗りものニュース",
+   "at": "2026-12-18T21:18+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "安保3文書改定に中国高官がけん制「国際社会は今後の行動を注視」 メディアは「再軍事化の加速」と評価",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8tYVZVcmt0MnQtQm40WnNKTS1yQkNFeTgxTXFPVHdHWm9kSG5pTUlWMll4OVpzVFJMa21halh3Qlc2OEtRZWd4MUE2NUdhbGtzS2lB?oc=5",
@@ -462,6 +469,13 @@
    "source": "時事ドットコム",
    "at": "2026-12-18T20:37+09:00",
    "topic": "中国・台湾"
+  },
+  {
+   "title": "北朝鮮、日本は原子力潜水艦の保有で「戦争国家」への移行を進めていると主張",
+   "link": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNOEQyTHBrN2dqVmRvQmlmWXhhbWtpR096czdJVVBvUkduRl9uVTBfRm16eFRfN2IzVHJvMVZYbWFxZWdHTlhtcVZacnBSbjYzc1JsOGZsUUZybXV4bGFTS0VsVmN2bDVSQ2NydkpoMXdETG9mS3hrdzdCQ0YwZXZSRWZ4ak9xTHV1YlJYcjhWVENlOEgtZm5NMGxCTjVLLUtKa2RwZ2QyZHNaMDlJLVE5SWRlRG1BT2sweUw0ejItdEJ4bTRwWU5RUVBEYTVKLUw1bTRUTlBZRFVEWlpBWjg5MkRIRi1WMGNkQ0RpYWhFTWtvdzdpb1dkZmQ5czV4REdFTi1fLU94N2tuTzJIQzN1b2VyRXV4S3V2Z0RLNXNYUXM5YVg4aUg0U0c0QU83SnlkZnBrRk9KaU94RUdFQ2ZEVVpOSzVJV2x1bDhmQ0txWWpadTJnM3BJV0h4T0ZieGhBWDdta2N0VFU2RUdkVGpzSVRfbko0S1NjTzhzXzF0UkUxdERtekRNSENkZS1EZ0NoNENxVkpFbjhaR1lITzd6bHYtU0ZqdVFhNVpjWnFqU3RnMkxOX3BkanotcWNyY2dVQWtRa2dJTWZZaXVRbkN1dy1KS3lEMWdScWZn?oc=5",
+   "source": "アラブニュース",
+   "at": "2026-12-18T20:22+09:00",
+   "topic": "北朝鮮"
   },
   {
    "title": "ロシア軍「南部州都に2キロ」 ウクライナ軍は否定",
@@ -499,25 +513,18 @@
    "topic": "ロシア"
   },
   {
+   "title": "中国、安保関連3文書に反発 中央テレビ「日本の右翼勢力が『再軍事化』全面推進」と非難（産経新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44dS1vb2p2dEpvaV9wUmJnR1hWdDVIM0FfMUpSTlJhNjFsdlMzbHhoVWtNQ2dhZF9YQmNpamhmMmtMYjlEa3llM2FZQTZqSER4dEN6cUVCRHU5RFNGRVp4T1dIRHI5RVFjSDZqVk5RMUk5ekllMGx0ZU1CbGN3S0U?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-18T18:56+09:00",
+   "topic": "中国・台湾"
+  },
+  {
    "title": "日本は「戦争国家」化、北朝鮮 安保3文書批判",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSlAyN3VIUFZoZzhQVVN2Zkh0MF9lYmtzdHpwaUdwMS1NbmR4V0J0Z1R5TmF3dzkyb185eVpQVElMRjk1V1A4Vzk4dGYtR09iSlVhV0E1Q2wwS0gxRmc4VWJXMUpXV0VvWXlVT0dmRmNhSnFJSHBJUGx2alBSc3VraFcwZHZOdFk?oc=5",
    "source": "Reuters",
    "at": "2026-12-18T18:53+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "中国、安保関連3文書に反発 中央テレビ「日本の右翼勢力が『再軍事化』全面推進」と非難",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZmI2RkI2cE9lbHdqeWhQTGRSQTZPaDducWpfeHVqeXJHTUhqUU53MTFzZWxZa1FjWEF3ZWUtOFRYRlRFZ2lxLTJxd3V2SzlzOEQxeFNVVWxDcUtzcDhoYW8tQkRHT2szQWlfRWVxeGY1WHB3YXZsY3BaNWYyMVMxV2M3MkFLcTZqZFNLTjJlaTJLVmZ4T3NhUFVBVjJ0bmxLamNoQTYySjhXXzdWTnJyZA?oc=5",
-   "source": "産経ニュース",
-   "at": "2026-12-18T18:49+09:00",
-   "topic": "中国・台湾"
-  },
-  {
-   "title": "「ロシア最大級の火薬工場」にウクライナ軍の巨大ミサイルが直撃 すさまじい炎上の様子を捉えた映像が公開（1/2 ページ）",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yalJSMkxSVlZjRk04SFRqcllDVTBzU2dlOGkxNVZpaTg3S3dfS0JfNjluUkpTYm9ScnlMMUk5Q3BuTXZaMDViQldB?oc=5",
-   "source": "乗りものニュース",
-   "at": "2026-12-18T18:37+09:00",
-   "topic": "ロシア"
   },
   {
    "title": "アレクサンドル・ルカシェンコ氏、ベラルーシまたはロシアへの侵略があった場合、オレシュニクミサイルを発射するとNATOを威嚇",
@@ -548,20 +555,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "「国際社会の核をめぐる二重基準…北朝鮮により寛容」",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6R0xzWW9xMTRYNEVlVVl1Zk1pR1ZjVER4Y1Y3djJzdFN3WWtXdmVTbGVmc1U4RENCZ21ZSnVQX0V4c29YU2JDNm14T2RwSWc?oc=5",
-   "source": "매일경제",
-   "at": "2026-12-18T17:20+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yaVhhRnZpSWdiUTlYRlMwQ1JGcUpwcnN4MkEzVlJIRTBxbkVVNWtYN2VlMlROWGN5UnNpOTN1RUpjUDVJdVFnNEdZVkFzZGZpMnFKMjQxYmxTcjQ4RWQyVGlJdGNZeXc?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-18T16:57+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "ロシア、クリスマスなどに合わせた一時停戦を黒海にも適用へ…ウクライナ側も攻撃行わないこと条件",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXT1drY1FaVFBad2R3dS1teTZ1MGdCa09IVUpyRmgyWVB3VkdldUVPSnVVZGpIcU9OWW9FYjV2R2FKNmdUYjlMVnRnTG1NQWtHeW1tcWRxU3BjMnRqT1RhbjZ3?oc=5",
    "source": "読売新聞",
@@ -573,6 +566,13 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTTdsZERWRUp6cVNZVXdzVzlQb1NCRHdXS2dsUFhLRW8zTHlnMVY4QjRDU3FVU1pNdFk3NjIwbk1iWlNWNWtMQ19OSGRKdkp4UzR4ZmFuSVZLLWtORkkzbV9RLW9KWE41cTJJdGdlZ000YW9ta29oUWlhajlkNEJIVllwSHJhdG5C?oc=5",
    "source": "北海道新聞デジタル",
    "at": "2026-12-18T16:16+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "ロングニュース＜北朝鮮動画＞中国が安保理制裁違反！ 暗闇にまぎれ北朝鮮に車両約75台輸出 これが現場映像だ",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qdjA5d0dWeHljNUk5RGNyUkxOSlNJWktaTXlLOERFQi0tMW5rcmh2Xzl0V0hCcjZQSWhKLXh6bkhNcnFJSzBqNlBCVkM4d2ZJOGFFVW0xWU5UZG40a2VPX3RtcTVjT2dNbU1BZkFkaUVORWFFS2VUUFpmUmZ5dw?oc=5",
+   "source": "アジアプレス・インターナショナル",
+   "at": "2026-12-18T16:09+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -600,6 +600,7 @@
   "japan": {
    "level": "yellow",
    "reasons": [
+    "北海道東方沖で震度5強（12/18 21:55）",
     "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か）"
    ]
   },
@@ -607,7 +608,7 @@
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「攻撃」「封鎖」4件",
-    "北朝鮮：「攻撃」「ミサイル」3件",
+    "北朝鮮：「攻撃」「ミサイル」2件",
     "ロシア：「攻撃」「ミサイル」4件",
     "欧州・NATO：「ミサイル」「破壊工作」3件"
    ],
@@ -625,10 +626,10 @@
      "at": "2026-12-18T19:32+09:00"
     },
     {
-     "title": "ウクライナ、ロシアの軍艦攻撃か リビアで複数の無人艇、報道",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPenFBbzNsOFFXYUhBSUxCcHN1UjFaZXdNLUNGYW5BWHhkeGhLUzMweVdIQnpGbmdDUUxtendrb041ZTlkMEhjazhMRUFQUWNVY2JUeWhHdGRWME9pN0FrWFdZclNzZFRLb01GTlNBalVVWHRzbVpmWVZoMUFITmNmWEd6Q1l3Zk50?oc=5",
-     "source": "北海道新聞デジタル",
-     "at": "2026-12-18T19:07+09:00"
+     "title": "「ロシア最大級の火薬工場」にウクライナ軍の巨大ミサイルが直撃 すさまじい炎上の様子を捉えた映像が公開（1/2 ページ）",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yalJSMkxSVlZjRk04SFRqcllDVTBzU2dlOGkxNVZpaTg3S3dfS0JfNjluUkpTYm9ScnlMMUk5Q3BuTXZaMDViQldB?oc=5",
+     "source": "乗りものニュース",
+     "at": "2026-12-18T21:18+09:00"
     }
    ]
   }
