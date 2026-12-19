@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-20T04:45+09:00",
- "errors": [],
+ "updated": "2026-12-20T05:00+09:00",
+ "errors": [
+  "osaka"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -101,16 +103,10 @@
      "at": "2026-12-19T20:12+09:00"
     },
     {
-     "title": "米軍が拿捕したイラン船、中国との接点が浮上",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GU3RNeERlZ2I3YjhtZ0dweEZaUXE0NUg0ajFXeEg2TEZVcUtySENjSUZRY0ZNYm85WVV3cHVBMXdZcHBqdHFwbjhVeE9xWEswd2FWYmxrS1h3VEFqLUdLVFk4a1A4ZlNH?oc=5",
-     "source": "ニューズウィーク日本版",
-     "at": "2026-12-19T16:28+09:00"
-    },
-    {
-     "title": "対イラン大規模攻撃否定的 バンス氏、海峡の緊張巡り",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xa1RrdkttdHJXYTZ1Q0Y4dmlxOWwxc09UZlNNd2pGcnJQQ3ROeFNiS3ZJRHpPbGFobGhnLTJ0cTlfV0ZxZzhmY0tpZmhLOWRCUXc2d0pIMjI4WDNGR0pSdnRLNEdMUQ?oc=5",
+     "title": "米、インフラ攻撃でイランに圧力 橋破壊１０３人死傷か、応酬激化",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT3p6V1F5TW5OQ2xjNVBSaEJEWmU0N003eFdXSzNBM0JsX3JQR2hMN0ttdnRiU1E2djdzemt2eEpRRm5zQWlCS2FHd0w3TnJyZzFsRDNCY1lIcXl5akNXN1FIMzlYanZLc1U2RGJiYVVpNnJudEMyMEhfeTBwN3NxRzdoelU?oc=5",
      "source": "山陽新聞",
-     "at": "2026-12-19T14:17+09:00"
+     "at": "2026-12-19T13:20+09:00"
     },
     {
      "title": "米がイランに報復、応酬再燃か ヨルダン基地への奇襲に対し攻撃",
@@ -119,16 +115,22 @@
      "at": "2026-12-19T12:41+09:00"
     },
     {
+     "title": "【独自】イラン、対米再攻撃辞さず ４５日内の港湾封鎖解除を要求",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvYnk2Y0hKYnExc3BFeWFKTk8zRlhZbmFZNkZBRTNlYWtTeDBFUXppUF9TaE9tc3NrMy1wSUozNk9DWkNXZE9MMEJuMWtnSm9tS25oSkRvNk41Zw?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-19T11:12+09:00"
+    },
+    {
      "title": "イラン石油製品貿易で制裁 米政府がトルコやパキスタンの8団体など、経済圧力強化",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzUUxjMWxBbG53NzVKNUZtSzlvQjg4VFhwVnFpVl9aeU04bnZMb2ZOV2ZzWWtkbXFySXE1V2pQUWZmWC0tcnBwbExKRW1acUxrUmhCRTRVVEpoYVl4WHNEV3VDeFROZUIzeUxfVVhyVHVEazBrRVE?oc=5",
      "source": "産経ニュース",
      "at": "2026-12-19T10:39+09:00"
     },
     {
-     "title": "米、イラン関連12社に新制裁 タンカー9隻は指定解除、中東緊迫で日本の原油調達にも影響懸念",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkZkE1akN6SW5rOGtJdERxeFNrWGN2Q05GcWdMdWVXaGFuQktRVWpxOGVKSDB2VnFVZWF0d0lqRHprM282SFBZWjVDcFItRExNaGRoRU5YWXhtcENRRTZJVzdQRW0yTHhh0gFuQVVfeXFMUHU1Zm5ZbzZzR3dha0x0bFA4NktNVkMzRVc0VFJUWmRPTjZHOW5sYVVqZ3I5N0RrOThpTTVDRk5lQ3U2RFpYX2xBTlhNYlU1djNpcDY2VHZPbThySWNDVzFzSGt4bGtHUEVYUTJBTFE?oc=5",
-     "source": "Infoseek",
-     "at": "2026-12-19T07:00+09:00"
+     "title": "対イラン大規模攻撃否定的 バンス氏、海峡の緊張巡り",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CdXc3U1lJNGgtdGRPTGRfTFZfbjNxSTNybzhuc2FTRjVRM3k1U0xYdzVrdWhLUUZWY0k4NTNzeUV6UERVWnp6YXZNMVhXUHBVNzhucHZ1VUFYa205NlIzUVFNa0RvRUFYbUFFdTZKcXZvb0U?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-19T09:15+09:00"
     }
    ]
   },
@@ -209,10 +211,10 @@
      "at": "2026-12-19T16:21+09:00"
     },
     {
-     "title": "【写真・画像】北朝鮮「日本を重要標的に」 長射程ミサイル配備で警告 | | 全国のニュース",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tZmtqQzltS19UYjFWQXhESjRPYjR5OTRlT2M1TFNyX1Q4OXhmNXRCY0xxMWo1VnRvcVlzeFB2LW5CeVlXLTZSX3U1eGdpRl9USVlxQUdBZEVucjNvZDgwNmotaXE?oc=5",
-     "source": "佐賀新聞",
-     "at": "2026-12-19T13:41+09:00"
+     "title": "北朝鮮 党の重要会議始まる 核戦力強化など協議",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92WXBqeU5NRkpNSHdoSjBkaWhIQXYyZjNoQmZPRDlMOHlVZ1pSSGN4Z3JnWHMtTW03dVR5ODBBcXhNYjBXaDNoZTlSYTROVzBiQ0stMWVWR2psNGtCNE9R?oc=5",
+     "source": "NHKニュース",
+     "at": "2026-12-19T12:06+09:00"
     }
    ]
   },
@@ -233,6 +235,12 @@
      "at": "2026-12-20T03:03+09:00"
     },
     {
+     "title": "【写真・画像】ウクライナ、ロシアの軍艦攻撃か リビアで複数の無人艇、報道 | | 全国のニュース",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuVWlHaTBDWGFZd1ZJR0xGX25TcGdVWVh2ZzZ2MHBFeFNYU2wyVEZmd2NueDItMlk1dzd2ZlJRMGdjdjVGbkhCS1hGNy05R2tVeXBMQzRkS3otb2dxeGhDRWd2bUs?oc=5",
+     "source": "佐賀新聞",
+     "at": "2026-12-19T22:30+09:00"
+    },
+    {
      "title": "ロシアは、ウクライナが黒海の穀物回廊を軍事物資の輸送に利用していると非難",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUnRXa29KbmZ3VTRabEF6bWVBLTFHb3NaZl91Zm9MYVlBcUl0c3paYmpnZTI1Q1V2Z0xiaFJ4TEd6TE1YWFRsQ2dVN1pzWHE4S2dDajV3cDRnWHhDU0VWaFZNQnc2NHEtYnluaTlQVTlwcFkzM0swejJoRnluX1VveHpkQm5LYmFGMk1NeklKLWhUSWhJVnhZRlMtV0NPTy1IclVQQzdnWnl0c1Rv?oc=5",
      "source": "Informat.ro",
@@ -249,12 +257,6 @@
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMEpwQ0oxWnhGTENXYS1BcGFOczhESi1KcU85YnFhZHk2dVNFYU1QWnJ5YzhuNmRYNk1tV1BHakRFSVlvcTN6bkMzRlUya3R3RndpUHhxbFplT3FyazN2eFpsTC1wWWZQOGNkRmVvM0kxWFM4c1hHVnhmRW02c2RKay1wNm1oZThYVi1WUThydWJuUkw5YkRDMkY0QlplQdIBowFBVV95cUxOX2g0TGV5ekcyYXJXS0F5dkw0XzBYdUxlakVEMko1WFNkZFd5ckFQaTFEQzlVZzBQb1JfNDRVZThqZWVQVFNSLWtOX1NsWEdCQy1ZV05UZUw4anltMjBjbmhxTGNxaXhkSEZKdWlCSWpoaG1heE9ndFIxLXhkSG51bnQwV0hsdVh5MEsyek41ZFhCcVk0SGh3SkZVS1ZEYmxDQk9F?oc=5",
      "source": "ｄメニューニュース",
      "at": "2026-12-19T17:00+09:00"
-    },
-    {
-     "title": "ウクライナ、ロシア軍艦「撃沈」 リビア沖地中海、無人艇で",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2l6aFRfbnVCT2E1MEJneU5WTkx2UVdOQjljS3BNczIzeFZKRmhmdTJCNVlYeTFNMDV1SlRFUnR4Sm4zNEZhemZBaVJxLVk2ZjlyUEg4RTA5OU1vRHhqM0JqNHgwdkZucG54bjk5QVI2R0ZzQ0VaVHZHTzdSVFZ2MlJXdlFBb1Zy?oc=5",
-     "source": "北海道新聞デジタル",
-     "at": "2026-12-19T16:09+09:00"
     }
    ]
   },
@@ -342,10 +344,10 @@
  "outage": [],
  "japan": [
   {
-   "title": "【写真・画像】北朝鮮が弾道ミサイル発射 日本海に数発、２日連続 | | 全国のニュース",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02ZlN5MnN6Z0t2M3J1ZmJuUVVxN2ZLalhIbnJUdEdiTzdNVVJqUHRyVnRPc0JzNkswUmRjeFZvb1puTm1vZXVHdFVMZVNtOVFoQThrekFoSkxHUFdWdVNQa054c2c?oc=5",
-   "source": "佐賀新聞",
-   "at": "2026-12-19T10:30+09:00"
+   "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VeV9SVHRGMnlzSW1Eb29ETGc3VXZKaDFDZVhod0dNaVlsUVNyYkNmOVZZcGR2ZzA1OGozS0pBOE9jM2RCamhvLTFsU1dHT2lHOVE?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-19T09:36+09:00"
   }
  ],
  "cyber": [
@@ -378,6 +380,18 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SQURVQ0xoLTBzdDctSHlONkxqX2dmdVc0UVpoTHdQR09SMkZQWEdsZkNaYzRrT3BGZGhKM0FnaXVJMDNOaUhFS1FyMHgzbVF4UFdJaFFJYVpZZ28?oc=5",
    "source": "河北新報オンライン",
    "at": "2026-12-19T17:35+09:00"
+  },
+  {
+   "title": "【写真・画像】ドコモ、全国で通信障害 高速サービス通話しづらく | | 全国のニュース",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zRnJ3cDRFeWFTckhIZ2tzUHFJNmYyU1ZHWVd2dTZVd1RHTTFvU29LYVBlcExJSVIxLUVnUURjYmxMYVo4ajc5RnBFZGR0TUpCNzZldEJqUWFlTUtobDVOamoxczU?oc=5",
+   "source": "佐賀新聞",
+   "at": "2026-12-19T14:22+09:00"
+  },
+  {
+   "title": "金融行政この1年、サイバー対策が急務に 8年ぶり大型組織改編",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VOGtYOVlhMFhUN1hlMWdEZksweWNBcFpsLVd0ZWZQYjBYeEpzeFRzcFM1MExFMTdHSDB1M2RuY3dNWnFlYk1zM2todkh0clpJTDZKNVln?oc=5",
+   "source": "ニッキンONLINE",
+   "at": "2026-12-20T04:50+09:00"
   },
   {
    "title": "サイバー攻撃、実態解明へ 警察庁長官「捜査を推進」 | 全国のニュース",
@@ -426,18 +440,6 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOGJ5MGhuMHhaTlhXQ3hBZVRCU0NSdGthcGtpaVlwemhCRl9JWEhkdzdVSzMwY1ZueGk0YzBUU044M2R6bTBPWmlveEhQWmJiQk1fenBkU2VldElITm5kV3J1SGRCRTJoblhsVUs0bnRPQUpqVWoxV3ZUemI0T1p1dGM3SWJpODBMVHBLVGVnRlNGcnFlYWJkYUtwRWhrSU9vR2c?oc=5",
    "source": "Moomoo",
    "at": "2026-12-19T19:59+09:00"
-  },
-  {
-   "title": "【藤沢市】大型ごみ予約システムのチャットボットで不正アクセス、個人情報漏えいの可能性",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92UEw4NkN4ZzR2d0dyMnFWU09CcWtXVi1EOENHOEFybjktUTVfdlBiclZDeDcxRUM0UWtUMjBhczBESy1pcjZNdTFCc3k3VWhHUnBIZ20xTW5SZ3RUOVJLZ05LdW04dERISnVYcTVxdG4?oc=5",
-   "source": "湘南人",
-   "at": "2026-12-19T19:57+09:00"
-  },
-  {
-   "title": "ドンキ「majica」に不正アクセス、顧客情報約75万件流出 クレカ番号547件も",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3UVl1UEd2NFYtRU9uakk1aDhoZlRNVzBBWklkTmtPZHp4QWJXUWxaUHVWU2ZUeWJsV3pCSXZLQWFBNmtKMG1GQnBLMTMyOWd6akgycUZXbV9zOXgxWFIw?oc=5",
-   "source": "千葉テレビ放送株式会社",
-   "at": "2026-12-19T19:42+09:00"
   }
  ],
  "tokyo": [],
@@ -498,6 +500,13 @@
    "source": "財経新聞",
    "at": "2026-12-19T23:14+09:00",
    "topic": "欧州・NATO"
+  },
+  {
+   "title": "【写真・画像】ウクライナ、ロシアの軍艦攻撃か リビアで複数の無人艇、報道 | | 全国のニュース",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuVWlHaTBDWGFZd1ZJR0xGX25TcGdVWVh2ZzZ2MHBFeFNYU2wyVEZmd2NueDItMlk1dzd2ZlJRMGdjdjVGbkhCS1hGNy05R2tVeXBMQzRkS3otb2dxeGhDRWd2bUs?oc=5",
+   "source": "佐賀新聞",
+   "at": "2026-12-19T22:30+09:00",
+   "topic": "ロシア"
   },
   {
    "title": "ロシアは、ウクライナが黒海の穀物回廊を軍事物資の輸送に利用していると非難",
@@ -563,13 +572,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "米軍が拿捕したイラン船、中国との接点が浮上",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GU3RNeERlZ2I3YjhtZ0dweEZaUXE0NUg0ajFXeEg2TEZVcUtySENjSUZRY0ZNYm85WVV3cHVBMXdZcHBqdHFwbjhVeE9xWEswd2FWYmxrS1h3VEFqLUdLVFk4a1A4ZlNH?oc=5",
-   "source": "ニューズウィーク日本版",
-   "at": "2026-12-19T16:28+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
    "title": "最新鋭軍事兵器に子どもくぎ付け 中国航空宇宙ショー、愛国教育",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNQ3U3U0xINW5Va2htcDIyQ3NnVXZKNV9mX0FpeVhOTG1CYjc5eG1ZUE9Nc3o2b2RvV0hqNHVaOWgyM09wekVBSFkwNldKRWlKQS1KZ3NR?oc=5",
    "source": "西日本新聞me",
@@ -594,35 +596,34 @@
   "japan": {
    "level": "yellow",
    "reasons": [
-    "弾道ミサイルの報道（【写真・画像】北朝鮮が弾道ミサイル発射 日本海に数発、２日連）"
+    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本海に数発、２日連続）"
    ]
   },
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「報復」2件",
-    "北朝鮮：「ミサイル」1件",
-    "ロシア：「攻撃」1件",
+    "イラン・アメリカ：「攻撃」「報復」4件",
+    "ロシア：「攻撃」2件",
     "欧州・NATO：「攻撃」「封鎖」4件"
    ],
    "items": [
     {
-     "title": "対イラン大規模攻撃否定的 バンス氏、海峡の緊張巡り",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xa1RrdkttdHJXYTZ1Q0Y4dmlxOWwxc09UZlNNd2pGcnJQQ3ROeFNiS3ZJRHpPbGFobGhnLTJ0cTlfV0ZxZzhmY0tpZmhLOWRCUXc2d0pIMjI4WDNGR0pSdnRLNEdMUQ?oc=5",
+     "title": "米、インフラ攻撃でイランに圧力 橋破壊１０３人死傷か、応酬激化",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT3p6V1F5TW5OQ2xjNVBSaEJEWmU0N003eFdXSzNBM0JsX3JQR2hMN0ttdnRiU1E2djdzemt2eEpRRm5zQWlCS2FHd0w3TnJyZzFsRDNCY1lIcXl5akNXN1FIMzlYanZLc1U2RGJiYVVpNnJudEMyMEhfeTBwN3NxRzdoelU?oc=5",
      "source": "山陽新聞",
-     "at": "2026-12-19T14:17+09:00"
+     "at": "2026-12-19T13:20+09:00"
     },
     {
-     "title": "【写真・画像】北朝鮮「日本を重要標的に」 長射程ミサイル配備で警告 | | 全国のニュース",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tZmtqQzltS19UYjFWQXhESjRPYjR5OTRlT2M1TFNyX1Q4OXhmNXRCY0xxMWo1VnRvcVlzeFB2LW5CeVlXLTZSX3U1eGdpRl9USVlxQUdBZEVucjNvZDgwNmotaXE?oc=5",
+     "title": "【写真・画像】ウクライナ、ロシアの軍艦攻撃か リビアで複数の無人艇、報道 | | 全国のニュース",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuVWlHaTBDWGFZd1ZJR0xGX25TcGdVWVh2ZzZ2MHBFeFNYU2wyVEZmd2NueDItMlk1dzd2ZlJRMGdjdjVGbkhCS1hGNy05R2tVeXBMQzRkS3otb2dxeGhDRWd2bUs?oc=5",
      "source": "佐賀新聞",
-     "at": "2026-12-19T13:41+09:00"
+     "at": "2026-12-19T22:30+09:00"
     },
     {
-     "title": "ロシア軍が学校攻撃、31人死亡 ウクライナ南部、50人不明",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0c4VVZ2SjFXMlpLU3pwWm1EUU0yeVd4VGVGc3V3d2g2eHhoWFp3eFpFdVRUeURJYUJKeHdpd21xbkpVa3l3VkRHQTF6ekFMR0ZEYktMd2JCaDJNcnZBR0xVVnVvT2dhbFRuZDQ4WDhJZGVnTUxfeXF3Z0VlSXM3U0Q2Q2dETVFQ?oc=5",
-     "source": "北海道新聞デジタル",
-     "at": "2026-12-19T17:39+09:00"
+     "title": "NATOは、黒海の商船に対する攻撃を受け、ルーマニアへの支援を継続すると発表した",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVR3UWdScTl5ZGh5OWtSOEtPOUhGYWduaHQ3OEZDektObjMydjdXQUlqdWpXOURtOG9XYl9FaUJpVDl1bWxYc2tadk5uazI3UTh6TFZ4bDJnRGRMMlJTcy0xRUVxWmhreUFQU2ZYeTJRSy13M0hOSUF2ZFlJaGNzUzNhQmdNc3hQcU5BMWRfZnR3QVpFYl9yZDc3V0dmajhZb2xzQTJ2QlhNUEtsNHY3T0hUNF9kUUpR?oc=5",
+     "source": "Informat.ro",
+     "at": "2026-12-20T00:02+09:00"
     }
    ]
   }
