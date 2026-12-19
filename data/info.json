@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T02:00+09:00",
+ "updated": "2026-12-20T02:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -113,12 +113,6 @@
      "at": "2026-12-19T14:17+09:00"
     },
     {
-     "title": "米がイランに報復、応酬再燃か ヨルダン基地への奇襲に対し攻撃",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfNzBDVE5ENGRnc1Rwb3NwZXlWNHNkWm1POVI0dmZKVi1ObTkzZkRzNmNxUXBTcmQ2ZXpSbVRrTjRmSXgwZkQ0SkZGRnVvNFY2UFNOUDhSQXNsdFd2LWRQM0NIMTFQYUk5SGdza05fODlUNjgzZmZGM2tSZTg?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-19T12:41+09:00"
-    },
-    {
      "title": "【独自】イラン、対米再攻撃辞さず ４５日内の港湾封鎖解除を要求",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvYnk2Y0hKYnExc3BFeWFKTk8zRlhZbmFZNkZBRTNlYWtTeDBFUXppUF9TaE9tc3NrMy1wSUozNk9DWkNXZE9MMEJuMWtnSm9tS25oSkRvNk41Zw?oc=5",
      "source": "山陽新聞",
@@ -129,6 +123,12 @@
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzUUxjMWxBbG53NzVKNUZtSzlvQjg4VFhwVnFpVl9aeU04bnZMb2ZOV2ZzWWtkbXFySXE1V2pQUWZmWC0tcnBwbExKRW1acUxrUmhCRTRVVEpoYVl4WHNEV3VDeFROZUIzeUxfVVhyVHVEazBrRVE?oc=5",
      "source": "産経ニュース",
      "at": "2026-12-19T10:39+09:00"
+    },
+    {
+     "title": "米、イラン関連12社に新制裁 タンカー9隻は指定解除、中東緊迫で日本の原油調達にも影響懸念",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkZkE1akN6SW5rOGtJdERxeFNrWGN2Q05GcWdMdWVXaGFuQktRVWpxOGVKSDB2VnFVZWF0d0lqRHprM282SFBZWjVDcFItRExNaGRoRU5YWXhtcENRRTZJVzdQRW0yTHhh0gFuQVVfeXFMUHU1Zm5ZbzZzR3dha0x0bFA4NktNVkMzRVc0VFJUWmRPTjZHOW5sYVVqZ3I5N0RrOThpTTVDRk5lQ3U2RFpYX2xBTlhNYlU1djNpcDY2VHZPbThySWNDVzFzSGt4bGtHUEVYUTJBTFE?oc=5",
+     "source": "Infoseek",
+     "at": "2026-12-19T07:00+09:00"
     }
    ]
   },
@@ -204,9 +204,9 @@
     },
     {
      "title": "北朝鮮、党重要会議始まる 対米、核開発方針が焦点",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TWTVhUnBXZklkOU8xS1RyZ1BZUU5fc2RTUGh4aFJybFdiRU8wMi14TFJxOTU2MDV2aEk2RC13ZU5fOWE3V1ctSHJWOHNWMlBCR3hOaVhrbFhOZ1BZb2QzR0xlWlRCLTg?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-19T12:48+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMXgzS29VZG1BVktEaDltZHBnMmVOWTNpRXZzVG9ETkc1QjRrV2w1eS1tMDhVOWFVcjAzanVTRXRWVmxLbmR4djlwQXNfdVB1bjhwSmJXOC1tY0lfdGtWU3QxTDd6bVVwck5Cd2ZUTzhaYTFacFNFVW1pQkVZblJINWNBd3dkcFRB?oc=5",
+     "source": "北海道新聞デジタル",
+     "at": "2026-12-19T16:21+09:00"
     },
     {
      "title": "北朝鮮 党の重要会議始まる 核戦力強化など協議",
@@ -263,6 +263,18 @@
    "label": "欧州・NATO",
    "items": [
     {
+     "title": "ドイツ産業連盟DIVQSec、段階的なハイブリッドPQCとQKD展開を提唱する提言書を発表",
+     "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQbkRZSGZqSWd6RXFLZE5zMEY3RlFUSEpWVGdpVng3bmo3V25xZWFDdGxqejhjTWluemZmQ3VWVk1ySUlzZzNwT09KdTR4Zy1WclFsNXotS2hPQjdXUkM2djBuc1AyVE03Vi1wU3hTeTRmVnhWZ0x6cTBMX0hLd1VKcEhzdjhfQ1EtV0Rvd0R2OEJDaXlNVjVtakItMV96T3lUSy1aUk9FaDk1VFBUMkNJVHZDaUx4UUFlei1RY2JlU0FMc2hqVk8tWmFKT29iaF9iQTA0NlRxZ2l1Q3ppQ0EtZTZlbE92dkFzYWRVdFVJZFZaQ21pRi1OQlU5emc4M2UwaFBIdURELTUtdmstNmEtclFwNVlzMHYtbXIwUGJZZmlZanhSTEpXZlppa2E0emp2el9kQjkxTDBjc0tEdnZQSEp1X0cxUHJJNjI1ZVlYeTh4RWc3OFNKbXNNcEtrQQ?oc=5",
+     "source": "QUANTUM BUSINESS MAG",
+     "at": "2026-12-20T02:12+09:00"
+    },
+    {
+     "title": "｢戦争防ぐため防衛投資を｣ NATO前事務総長、ハイブリッド戦争に警鐘",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1RW1kU2lqR3FUSExnWU54ZFlHUzNoLVI1TmVaYkl1REx1a25QMXZEZm9OdzBjdU9EQ0VuZHBqVlhqalpBQ0xGeFJHRDFQSVg1Uy1zamsxWDBTWmZLQWk0SVNVNXNldkRKcFJDSQ?oc=5",
+     "source": "日本経済新聞",
+     "at": "2026-12-20T02:00+09:00"
+    },
+    {
      "title": "NATOは、黒海の商船に対する攻撃を受け、ルーマニアへの支援を継続すると発表した",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVR3UWdScTl5ZGh5OWtSOEtPOUhGYWduaHQ3OEZDektObjMydjdXQUlqdWpXOURtOG9XYl9FaUJpVDl1bWxYc2tadk5uazI3UTh6TFZ4bDJnRGRMMlJTcy0xRUVxWmhreUFQU2ZYeTJRSy13M0hOSUF2ZFlJaGNzUzNhQmdNc3hQcU5BMWRfZnR3QVpFYl9yZDc3V0dmajhZb2xzQTJ2QlhNUEtsNHY3T0hUNF9kUUpR?oc=5",
      "source": "Informat.ro",
@@ -285,18 +297,6 @@
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBiYk9tRnFhUG9udFNZWHBiYXdZLUh2d3NQUURLTkR2VWR0RHdhUi0zbmlrRzVTWThNYkZWV1hheFAyMm5BMk1fV0c1bzZ0TnJqbjdzSE1EY1RycmR1WU51dTNIUDFnS2NKTXVWd011Vk0tSVRZ0gGIAUFVX3lxTFB1S1laZjcwcWhoMjdmM0NTN21jdlN2aTJXMmxIZ2lLMUotRTBNSmhlVEF6MUZZdkg4TkZtZFBBUGxENlZ0S1pQZjd0NURZdlhvOU1GRWIzdWJLZ0pXMnJuMHEzRG55azhaX3BfXzlQMjlCVk5OcENTZzVvbU9idllqaTdUVFA1eDM?oc=5",
      "source": "イザ！",
      "at": "2026-12-19T07:39+09:00"
-    },
-    {
-     "title": "欧州の対ロシア防衛、勝敗を左右する航空戦力と侵攻を抑止する地上戦力",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iWDhuQzcxNUxhRWxyWkFBUTh6Q1p5UFlvOWpzQmcya0dsLXpkX2REMW5RUy13WGd2OUFUY3QyNGJQN0k1SmtPWExxczM2eEVuVF9lY3ZMM2RHQ2UyM2hfamo5TXpnTFZhQ2ZCM0F1czBtd1prZVBTcWFZR2Y?oc=5",
-     "source": "Meta-Defense",
-     "at": "2026-12-19T00:56+09:00"
-    },
-    {
-     "title": "ソリン・グリンデアヌ氏、ロシアがルーマニアで破壊工作の試みを指揮したと警告",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbGxJZUNtdXVpRDVHSS0wVWNNUjFpMGpac3Z0dmtYclIyUGhudk1IeGNZMHNHSXlvY0tuVGRQekpWMWxCVHh3bWVPcWVPd2lBSTN6RjFta3phQUZaMW1RMlV3cGxJN1JfODhGS01uR2FMSXRWRGVjQ0hGLWpDUjhEREl5MldGZlhLbld4SURLaExNM3drem9QVw?oc=5",
-     "source": "Informat.ro",
-     "at": "2026-12-18T19:31+09:00"
     }
    ]
   }
@@ -340,7 +340,14 @@
   }
  ],
  "outage": [],
- "japan": [],
+ "japan": [
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VeV9SVHRGMnlzSW1Eb29ETGc3VXZKaDFDZVhod0dNaVlsUVNyYkNmOVZZcGR2ZzA1OGozS0pBOE9jM2RCamhvLTFsU1dHT2lHOVE?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-19T09:36+09:00"
+  }
+ ],
  "cyber": [
   {
    "title": "【ほの暮しの庭】アップデート・不具合情報まとめ",
@@ -385,16 +392,16 @@
    "at": "2026-12-20T00:50+09:00"
   },
   {
-   "title": "109シネマズ、不正アクセスの影響で8・9日を全劇場休館 約170万件の個人情報漏えいの可能性 10日以降のチケット販売も見合わせ",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3cU9xLWhuTVl4SHhnUkFfRG1wamlBRS1WbHNtUW1mbi1BZnNMY2x6SFp6aGdyZmF5c2MyNXFUeFhuS3pQVWoyVUpGN0xZRTN1cVRQcW5pODIwWElXQjNEazFmNkRVdw?oc=5",
-   "source": "福井新聞社",
-   "at": "2026-12-20T00:35+09:00"
-  },
-  {
    "title": "サイバー攻撃「災害同様に対策」",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YSjZSZUttTjVSQXpLM1ZtZ2hIbC1JWXF5Z3JCLWgyTUpmMUpZRy05VU5hQU0xUDFaamJsenJnLXBhdkhFODVhNy1McTBsTXpJVkpybnVJM0kzQXlYZWJpYmtCa0NRQQ?oc=5",
    "source": "福井新聞社",
    "at": "2026-12-20T00:25+09:00"
+  },
+  {
+   "title": "109シネマズ、不正アクセスの影響で8・9日を全劇場休館 約170万件の個人情報漏えいの可能性 10日以降のチケット販売も見合わせ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YYTZQYnUxRExkOTZYNUExOWtBSHlyMm5NSU1vVGdXUUQ2cjJYUURzWElVNGY4Y1QyX2hDZTh4VnR3Ql9oeUk5RklRdmczcm5GNTlHNktsNVJFRXpmUWgxM2w1cTFCRnBpLWNSWQ?oc=5",
+   "source": "福井新聞社",
+   "at": "2026-12-19T23:22+09:00"
   },
   {
    "title": "2026年12月のサイバー攻撃、確認されたことと未確認のこと",
@@ -436,6 +443,20 @@
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "ドイツ産業連盟DIVQSec、段階的なハイブリッドPQCとQKD展開を提唱する提言書を発表",
+   "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQbkRZSGZqSWd6RXFLZE5zMEY3RlFUSEpWVGdpVng3bmo3V25xZWFDdGxqejhjTWluemZmQ3VWVk1ySUlzZzNwT09KdTR4Zy1WclFsNXotS2hPQjdXUkM2djBuc1AyVE03Vi1wU3hTeTRmVnhWZ0x6cTBMX0hLd1VKcEhzdjhfQ1EtV0Rvd0R2OEJDaXlNVjVtakItMV96T3lUSy1aUk9FaDk1VFBUMkNJVHZDaUx4UUFlei1RY2JlU0FMc2hqVk8tWmFKT29iaF9iQTA0NlRxZ2l1Q3ppQ0EtZTZlbE92dkFzYWRVdFVJZFZaQ21pRi1OQlU5emc4M2UwaFBIdURELTUtdmstNmEtclFwNVlzMHYtbXIwUGJZZmlZanhSTEpXZlppa2E0emp2el9kQjkxTDBjc0tEdnZQSEp1X0cxUHJJNjI1ZVlYeTh4RWc3OFNKbXNNcEtrQQ?oc=5",
+   "source": "QUANTUM BUSINESS MAG",
+   "at": "2026-12-20T02:12+09:00",
+   "topic": "欧州・NATO"
+  },
+  {
+   "title": "｢戦争防ぐため防衛投資を｣ NATO前事務総長、ハイブリッド戦争に警鐘",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1RW1kU2lqR3FUSExnWU54ZFlHUzNoLVI1TmVaYkl1REx1a25QMXZEZm9OdzBjdU9EQ0VuZHBqVlhqalpBQ0xGeFJHRDFQSVg1Uy1zamsxWDBTWmZLQWk0SVNVNXNldkRKcFJDSQ?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-20T02:00+09:00",
+   "topic": "欧州・NATO"
+  },
   {
    "title": "トランプ大統領、北朝鮮の金正恩総書記との会談は「来年」に実現する可能性があると発言",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9acXBhcEl6Y2ZURkJBRk9yeHVyMjRXbklvOEZaWUltUUNPUjg0RzdmZ1ZZOGxaMkJuWnlIb21LVW5jV1VHOE9qVWdkMlM0ejl2YXc0NlluekFTWjQ?oc=5",
@@ -549,32 +570,18 @@
    "topic": "中国・台湾"
   },
   {
+   "title": "北朝鮮、党重要会議始まる 対米、核開発方針が焦点",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMXgzS29VZG1BVktEaDltZHBnMmVOWTNpRXZzVG9ETkc1QjRrV2w1eS1tMDhVOWFVcjAzanVTRXRWVmxLbmR4djlwQXNfdVB1bjhwSmJXOC1tY0lfdGtWU3QxTDd6bVVwck5Cd2ZUTzhaYTFacFNFVW1pQkVZblJINWNBd3dkcFRB?oc=5",
+   "source": "北海道新聞デジタル",
+   "at": "2026-12-19T16:21+09:00",
+   "topic": "北朝鮮"
+  },
+  {
    "title": "ウクライナ、ロシア軍艦「撃沈」 リビア沖地中海、無人艇で",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2l6aFRfbnVCT2E1MEJneU5WTkx2UVdOQjljS3BNczIzeFZKRmhmdTJCNVlYeTFNMDV1SlRFUnR4Sm4zNEZhemZBaVJxLVk2ZjlyUEg4RTA5OU1vRHhqM0JqNHgwdkZucG54bjk5QVI2R0ZzQ0VaVHZHTzdSVFZ2MlJXdlFBb1Zy?oc=5",
    "source": "北海道新聞デジタル",
    "at": "2026-12-19T16:09+09:00",
    "topic": "ロシア"
-  },
-  {
-   "title": "ロシア軍はポーランドとの国境付近で、ウクライナのエネルギーインフラを攻撃した",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVklGOGdvYmE0Zl94TGt6czJXZlN6REdURy1xSGljZFNmTW1tYUthbkZna08tOEl3a0JUOFAtam16TTJIREdqbEtkUFRrSWZUaTdxM2J2dG1fVGZuWFh0NF9zT2pYYjNZWXkzaFVmWXVvd0wyaEpjZmhJNDFUV0F4X2FwdXRIRU1QNkgtY1RBQWROamhPelRGY0M5OHdNM3htYXJQbGc4TU1JUlF5cXhwSUdxWnlfeFYyT3h3?oc=5",
-   "source": "Informat.ro",
-   "at": "2026-12-19T14:24+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "対イラン大規模攻撃否定的 バンス氏、海峡の緊張巡り",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xa1RrdkttdHJXYTZ1Q0Y4dmlxOWwxc09UZlNNd2pGcnJQQ3ROeFNiS3ZJRHpPbGFobGhnLTJ0cTlfV0ZxZzhmY0tpZmhLOWRCUXc2d0pIMjI4WDNGR0pSdnRLNEdMUQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-19T14:17+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "北朝鮮、党重要会議始まる 対米、核開発方針が焦点",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TWTVhUnBXZklkOU8xS1RyZ1BZUU5fc2RTUGh4aFJybFdiRU8wMi14TFJxOTU2MDV2aEk2RC13ZU5fOWE3V1ctSHJWOHNWMlBCR3hOaVhrbFhOZ1BZb2QzR0xlWlRCLTg?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-19T12:48+09:00",
-   "topic": "北朝鮮"
   }
  ],
  "status": {
@@ -585,15 +592,15 @@
    ]
   },
   "japan": {
-   "level": "green",
+   "level": "yellow",
    "reasons": [
-    "大きな地震やミサイルの報道なし"
+    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本海に数発、２日連続）"
    ]
   },
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「報復」3件",
+    "イラン・アメリカ：「攻撃」「封鎖」2件",
     "ロシア：「攻撃」2件",
     "欧州・NATO：「攻撃」「封鎖」4件"
    ],
