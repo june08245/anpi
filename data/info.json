@@ -1,9 +1,6 @@
 {
- "updated": "2026-12-20T00:00+09:00",
- "errors": [
-  "nankai",
-  "osaka"
- ],
+ "updated": "2026-12-20T00:15+09:00",
+ "errors": [],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -110,16 +107,16 @@
      "at": "2026-12-19T13:20+09:00"
     },
     {
-     "title": "【独自】イラン、対米再攻撃辞さず ４５日内の港湾封鎖解除を要求",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvYnk2Y0hKYnExc3BFeWFKTk8zRlhZbmFZNkZBRTNlYWtTeDBFUXppUF9TaE9tc3NrMy1wSUozNk9DWkNXZE9MMEJuMWtnSm9tS25oSkRvNk41Zw?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-19T11:12+09:00"
-    },
-    {
      "title": "イラン石油製品貿易で制裁 米政府がトルコやパキスタンの8団体など、経済圧力強化",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzUUxjMWxBbG53NzVKNUZtSzlvQjg4VFhwVnFpVl9aeU04bnZMb2ZOV2ZzWWtkbXFySXE1V2pQUWZmWC0tcnBwbExKRW1acUxrUmhCRTRVVEpoYVl4WHNEV3VDeFROZUIzeUxfVVhyVHVEazBrRVE?oc=5",
      "source": "産経ニュース",
      "at": "2026-12-19T10:39+09:00"
+    },
+    {
+     "title": "【独自】イラン、対米再攻撃辞さず ４５日内の港湾封鎖解除を要求",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Ja1dLWHZ1S0dyWW00U2JXdTBXUG1feFNpcnZUMVpETmhYeVpra2hLWHozek5WQW5Ha1dPT21oai1MaEhtY0J1QTl1NmlJVGM1eVY3LUltSUxYaW8?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-19T10:06+09:00"
     },
     {
      "title": "対イラン大規模攻撃否定的 バンス氏、海峡の緊張巡り",
@@ -266,8 +263,20 @@
    "label": "欧州・NATO",
    "items": [
     {
+     "title": "NATOは、黒海の商船に対する攻撃を受け、ルーマニアへの支援を継続すると発表した",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVR3UWdScTl5ZGh5OWtSOEtPOUhGYWduaHQ3OEZDektObjMydjdXQUlqdWpXOURtOG9XYl9FaUJpVDl1bWxYc2tadk5uazI3UTh6TFZ4bDJnRGRMMlJTcy0xRUVxWmhreUFQU2ZYeTJRSy13M0hOSUF2ZFlJaGNzUzNhQmdNc3hQcU5BMWRfZnR3QVpFYl9yZDc3V0dmajhZb2xzQTJ2QlhNUEtsNHY3T0hUNF9kUUpR?oc=5",
+     "source": "Informat.ro",
+     "at": "2026-12-20T00:02+09:00"
+    },
+    {
      "title": "エストニア国防相「ロシアはNATO攻撃の準備を開始」―仏フィガロ紙に警告",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZSkU5Y3k3d1kwekJNQVZycEZoSlhSYWtnUWV1djl4OWtac2xEMlRvdkQwa0hmVFoxak9ULUdQeXdZaEstWU9QY3FvclNpcjYwMEtLQW5tR05PVHJvSFdvLWFaRdIBaEFVX3lxTFByejFBWjdFR29FNFhhajlPQWlGYWNSNThuZl9WdzRQdGxnSU85cjBnYm1vZV85TTVpakRhcGhiNU50c29fa0tWbFZYb3hzZXMwd3ZKZERzbUhrV2Q2a1A5blk5RkFKV2pZ?oc=5",
+     "source": "財経新聞",
+     "at": "2026-12-19T23:14+09:00"
+    },
+    {
+     "title": "[写真]エストニア国防相「ロシアはNATO攻撃の準備を開始」―仏フィガロ紙に警告",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VU1dCOVJ6WnNrbjF4U3RBNFNxNWx4dWxkaF9EdElrRW1Nc0pfY1NMNlBmSjJIN3UzcldNS2FtZ3J1T0dxMDJtV1ZtVFdqSnBWblhtRA?oc=5",
      "source": "財経新聞",
      "at": "2026-12-19T23:14+09:00"
     },
@@ -288,18 +297,6 @@
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbGxJZUNtdXVpRDVHSS0wVWNNUjFpMGpac3Z0dmtYclIyUGhudk1IeGNZMHNHSXlvY0tuVGRQekpWMWxCVHh3bWVPcWVPd2lBSTN6RjFta3phQUZaMW1RMlV3cGxJN1JfODhGS01uR2FMSXRWRGVjQ0hGLWpDUjhEREl5MldGZlhLbld4SURLaExNM3drem9QVw?oc=5",
      "source": "Informat.ro",
      "at": "2026-12-18T19:31+09:00"
-    },
-    {
-     "title": "アレクサンドル・ルカシェンコ氏、ベラルーシまたはロシアへの侵略があった場合、オレシュニクミサイルを発射するとNATOを威嚇",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSVJmRzBQU1hhRUtmSzRpS20wSjJtc0ZDM250aW1HNmV0MzM4YlgwS2otWmtOblBSOVU5WjZMMUVySFhRWUpMWlRfQUc2N2ptREFQcHZkcmtpdEo2SFpmQ2MwdnlWWGdoS2FNaTd4bVhTaUV0WTFmMGNnb2lyYjNvcFkyaFVDNW9haDJnT09nTnU2bGJ2MU9iZ3k5Uy1hbkc4Sks4NVlBTWVKa2w0RERVUHNNY19kZw?oc=5",
-     "source": "Informat.ro",
-     "at": "2026-12-18T18:22+09:00"
-    },
-    {
-     "title": "ルーマニア、ロシアが関与したとされる複数の破壊工作を阻止 防衛産業やエネルギー施設が標的に",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6anpWMWhPM0RVS3NHVEdEcHJ4cURrX0oxTUhRM3l6RVNNMFVDaEtxbHY2MGlOdFhWODJmYm9haTFHNkFpVHFzeVFpbDNUbDFhejctYmUzQUNqejdNYlpTb0JlWVRFRUVsUllj?oc=5",
-     "source": "NOVAIST",
-     "at": "2026-12-18T18:10+09:00"
     }
    ]
   }
@@ -352,6 +349,12 @@
   }
  ],
  "cyber": [
+  {
+   "title": "ConoHa WINGの障害・停止騒動を振り返って 管理画面に入れない時にやったことと今の本音",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBOQkVLX0paekphbENsMDdrckF5c1FlTWZlLU1HV2VIandIMm1FXzRsRXZYQ1p4aVEybW1v?oc=5",
+   "source": "Howl.link",
+   "at": "2026-12-19T22:42+09:00"
+  },
   {
    "title": "NTTドコモ通信障害、ハイブリッドクラウドは機能しなかったのか 石川温のスマホ業界新聞Vol.688",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDFKV2tHdkR1RGRwMlUxOUNweDI2ZlJzZ1dnT0lMdFl4U1hDWnBRVnlvWThNRkFEQ1pRS0k5UEd3STBxVzI5eFNwTWxzRDVsM0FIYnlmWlkxX1F4ci1qYXVrTkFmbGF2U0FLa2ZEa2lua1pJMnhWSzJONWt6RElLMkhIMlI0Qkp5?oc=5",
@@ -435,17 +438,18 @@
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VcGZMSjZBZk9adFpDYl91SlVJY3Z6blgxTktMZU9WaDBSYnVRaXBvM2VHXzBqU0RKczEyaXJNM04zRmkzRDdLeWNMMGlIcXRhTzFsb3dqcw?oc=5",
    "source": "KDDI",
    "at": "2026-12-19T18:13+09:00"
-  },
-  {
-   "title": "岡山市の菓子メーカーでサーバーに不正アクセス オンラインでの受注できず商品の出荷が停止【岡山】",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xQ2VIdFlvM0cxelVxY3EyMDBBRTdubExaZ2JRdl81b1VDNWw4SGJ3eVlRRnBBd0drY0R5LU9nVmoxYjZSSXpobGxzMThCdw?oc=5",
-   "source": "FNNプライムオンライン",
-   "at": "2026-12-19T18:00+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "NATOは、黒海の商船に対する攻撃を受け、ルーマニアへの支援を継続すると発表した",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVR3UWdScTl5ZGh5OWtSOEtPOUhGYWduaHQ3OEZDektObjMydjdXQUlqdWpXOURtOG9XYl9FaUJpVDl1bWxYc2tadk5uazI3UTh6TFZ4bDJnRGRMMlJTcy0xRUVxWmhreUFQU2ZYeTJRSy13M0hOSUF2ZFlJaGNzUzNhQmdNc3hQcU5BMWRfZnR3QVpFYl9yZDc3V0dmajhZb2xzQTJ2QlhNUEtsNHY3T0hUNF9kUUpR?oc=5",
+   "source": "Informat.ro",
+   "at": "2026-12-20T00:02+09:00",
+   "topic": "欧州・NATO"
+  },
   {
    "title": "ロシア軍「1か月で航空機9機も喪失」なぜこれほど被害が相次いだのか？ 英国防省が分析（1/2 ページ）",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBWZVRHaFVQQWdYcnFSeUprM2dhX1VTQnFQWTlvT0hqUG0tYUxCVk1uQXBLNlhlM0k3MEdmTGdSLXFjYXFkaS1oaU9n?oc=5",
@@ -456,6 +460,13 @@
   {
    "title": "エストニア国防相「ロシアはNATO攻撃の準備を開始」―仏フィガロ紙に警告",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZSkU5Y3k3d1kwekJNQVZycEZoSlhSYWtnUWV1djl4OWtac2xEMlRvdkQwa0hmVFoxak9ULUdQeXdZaEstWU9QY3FvclNpcjYwMEtLQW5tR05PVHJvSFdvLWFaRdIBaEFVX3lxTFByejFBWjdFR29FNFhhajlPQWlGYWNSNThuZl9WdzRQdGxnSU85cjBnYm1vZV85TTVpakRhcGhiNU50c29fa0tWbFZYb3hzZXMwd3ZKZERzbUhrV2Q2a1A5blk5RkFKV2pZ?oc=5",
+   "source": "財経新聞",
+   "at": "2026-12-19T23:14+09:00",
+   "topic": "欧州・NATO"
+  },
+  {
+   "title": "[写真]エストニア国防相「ロシアはNATO攻撃の準備を開始」―仏フィガロ紙に警告",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VU1dCOVJ6WnNrbjF4U3RBNFNxNWx4dWxkaF9EdElrRW1Nc0pfY1NMNlBmSjJIN3UzcldNS2FtZ3J1T0dxMDJtV1ZtVFdqSnBWblhtRA?oc=5",
    "source": "財経新聞",
    "at": "2026-12-19T23:14+09:00",
    "topic": "欧州・NATO"
@@ -571,20 +582,6 @@
    "source": "毎日新聞",
    "at": "2026-12-19T11:19+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "【独自】イラン、対米再攻撃辞さず ４５日内の港湾封鎖解除を要求",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvYnk2Y0hKYnExc3BFeWFKTk8zRlhZbmFZNkZBRTNlYWtTeDBFUXppUF9TaE9tc3NrMy1wSUozNk9DWkNXZE9MMEJuMWtnSm9tS25oSkRvNk41Zw?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-19T11:12+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "朝鮮労働党中央委員会の拡大総会。北朝鮮の金正恩党総書記が出席した（前列中央）＝18日、平壌（朝鮮中央通信＝共同） - 北朝鮮、党重要会議始まる 対米、核開発方針が焦点 - 写真・画像(1/1)",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41QWc5cUYycTc1Q2xKdW9lUlYtNTFfNWhmeXBUYThrUDNhVHdTYmljbzRFNnBSQ1JQcnExbUxCTUtuS3h0U2xqUlhGYUtMd3M5R2xCZTI1dw?oc=5",
-   "source": "西日本新聞me",
-   "at": "2026-12-19T11:10+09:00",
-   "topic": "北朝鮮"
   }
  ],
  "status": {
@@ -605,7 +602,7 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」「封鎖」3件",
     "ロシア：「攻撃」1件",
-    "欧州・NATO：「攻撃」「封鎖」3件"
+    "欧州・NATO：「攻撃」「封鎖」5件"
    ],
    "items": [
     {
@@ -621,10 +618,10 @@
      "at": "2026-12-19T17:39+09:00"
     },
     {
-     "title": "エストニア国防相「ロシアはNATO攻撃の準備を開始」―仏フィガロ紙に警告",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZSkU5Y3k3d1kwekJNQVZycEZoSlhSYWtnUWV1djl4OWtac2xEMlRvdkQwa0hmVFoxak9ULUdQeXdZaEstWU9QY3FvclNpcjYwMEtLQW5tR05PVHJvSFdvLWFaRdIBaEFVX3lxTFByejFBWjdFR29FNFhhajlPQWlGYWNSNThuZl9WdzRQdGxnSU85cjBnYm1vZV85TTVpakRhcGhiNU50c29fa0tWbFZYb3hzZXMwd3ZKZERzbUhrV2Q2a1A5blk5RkFKV2pZ?oc=5",
-     "source": "財経新聞",
-     "at": "2026-12-19T23:14+09:00"
+     "title": "NATOは、黒海の商船に対する攻撃を受け、ルーマニアへの支援を継続すると発表した",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVR3UWdScTl5ZGh5OWtSOEtPOUhGYWduaHQ3OEZDektObjMydjdXQUlqdWpXOURtOG9XYl9FaUJpVDl1bWxYc2tadk5uazI3UTh6TFZ4bDJnRGRMMlJTcy0xRUVxWmhreUFQU2ZYeTJRSy13M0hOSUF2ZFlJaGNzUzNhQmdNc3hQcU5BMWRfZnR3QVpFYl9yZDc3V0dmajhZb2xzQTJ2QlhNUEtsNHY3T0hUNF9kUUpR?oc=5",
+     "source": "Informat.ro",
+     "at": "2026-12-20T00:02+09:00"
     }
    ]
   }
