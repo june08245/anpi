@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:15+09:00",
+ "updated": "2026-12-20T01:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -191,28 +191,28 @@
      "at": "2026-12-19T18:55+09:00"
     },
     {
-     "title": "北朝鮮の労働者派遣を議論 国連で制裁監視チーム",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVUpCLXRRUm5SVk1XZHQyQkgzSHNuTUJZbTNKTXBId3ZUTlQ4V0pjdUI1QnZCZl9mNTFHcmthd3c1MGdZV0l3bm9HaVg0eXlQa2Z3M1k4OElPUk95NEdWWjR0bkM3VE0wRFExVXJTWUZObXFRYThJQkxNRG5lWHpCdHpJRHBxMDQw?oc=5",
-     "source": "北海道新聞デジタル",
-     "at": "2026-12-19T18:10+09:00"
-    },
-    {
      "title": "「国際社会の核をめぐる二重基準、イランより北朝鮮にとりわけ寛容」…国連事務総長、退任前の最後の言葉",
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0OFJ1S1MyX0htS09ZTGJVMUVSUm5CS1BCMVJJYmNidmp2Rl80YzJnX19KVmxENmFTSU92d1FyUnZKNl9feGR2MEcyamtmNjA?oc=5",
      "source": "매일경제",
      "at": "2026-12-19T17:53+09:00"
     },
     {
-     "title": "【写真・画像】北朝鮮「日本を重要標的に」 長射程ミサイル配備で警告 | | 全国のニュース",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tZmtqQzltS19UYjFWQXhESjRPYjR5OTRlT2M1TFNyX1Q4OXhmNXRCY0xxMWo1VnRvcVlzeFB2LW5CeVlXLTZSX3U1eGdpRl9USVlxQUdBZEVucjNvZDgwNmotaXE?oc=5",
-     "source": "佐賀新聞",
-     "at": "2026-12-19T13:41+09:00"
-    },
-    {
      "title": "北朝鮮、党重要会議始まる 対米、核開発方針が焦点",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TWTVhUnBXZklkOU8xS1RyZ1BZUU5fc2RTUGh4aFJybFdiRU8wMi14TFJxOTU2MDV2aEk2RC13ZU5fOWE3V1ctSHJWOHNWMlBCR3hOaVhrbFhOZ1BZb2QzR0xlWlRCLTg?oc=5",
      "source": "山陽新聞",
      "at": "2026-12-19T12:48+09:00"
+    },
+    {
+     "title": "北朝鮮 党の重要会議始まる 核戦力強化など協議",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92WXBqeU5NRkpNSHdoSjBkaWhIQXYyZjNoQmZPRDlMOHlVZ1pSSGN4Z3JnWHMtTW03dVR5ODBBcXhNYjBXaDNoZTlSYTROVzBiQ0stMWVWR2psNGtCNE9R?oc=5",
+     "source": "NHKニュース",
+     "at": "2026-12-19T12:06+09:00"
+    },
+    {
+     "title": "北朝鮮、サイバー攻撃で外貨獲得 １７億円相当、ＩＴ技術者標的に",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mdlJqT2FvZml5MmFyaUROU0RobjVvZ2hBZEJsWkkxbzlHZy1GUU5kUVdta2pLR2V3S2VlNlI4dGJKNGtpcE0zVERhZk1ZdDNQRnQ1MjN0V3NyUQ?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-19T11:39+09:00"
     }
    ]
   },
@@ -340,7 +340,14 @@
   }
  ],
  "outage": [],
- "japan": [],
+ "japan": [
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VeV9SVHRGMnlzSW1Eb29ETGc3VXZKaDFDZVhod0dNaVlsUVNyYkNmOVZZcGR2ZzA1OGozS0pBOE9jM2RCamhvLTFsU1dHT2lHOVE?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-19T09:36+09:00"
+  }
+ ],
  "cyber": [
   {
    "title": "【ほの暮しの庭】アップデート・不具合情報まとめ",
@@ -500,13 +507,6 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "北朝鮮の労働者派遣を議論 国連で制裁監視チーム",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVUpCLXRRUm5SVk1XZHQyQkgzSHNuTUJZbTNKTXBId3ZUTlQ4V0pjdUI1QnZCZl9mNTFHcmthd3c1MGdZV0l3bm9HaVg0eXlQa2Z3M1k4OElPUk95NEdWWjR0bkM3VE0wRFExVXJTWUZObXFRYThJQkxNRG5lWHpCdHpJRHBxMDQw?oc=5",
-   "source": "北海道新聞デジタル",
-   "at": "2026-12-19T18:10+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "「国際社会の核をめぐる二重基準、イランより北朝鮮にとりわけ寛容」…国連事務総長、退任前の最後の言葉",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0OFJ1S1MyX0htS09ZTGJVMUVSUm5CS1BCMVJJYmNidmp2Rl80YzJnX19KVmxENmFTSU92d1FyUnZKNl9feGR2MEcyamtmNjA?oc=5",
    "source": "매일경제",
@@ -570,11 +570,18 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "【写真・画像】北朝鮮「日本を重要標的に」 長射程ミサイル配備で警告 | | 全国のニュース",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tZmtqQzltS19UYjFWQXhESjRPYjR5OTRlT2M1TFNyX1Q4OXhmNXRCY0xxMWo1VnRvcVlzeFB2LW5CeVlXLTZSX3U1eGdpRl9USVlxQUdBZEVucjNvZDgwNmotaXE?oc=5",
-   "source": "佐賀新聞",
-   "at": "2026-12-19T13:41+09:00",
+   "title": "北朝鮮、党重要会議始まる 対米、核開発方針が焦点",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TWTVhUnBXZklkOU8xS1RyZ1BZUU5fc2RTUGh4aFJybFdiRU8wMi14TFJxOTU2MDV2aEk2RC13ZU5fOWE3V1ctSHJWOHNWMlBCR3hOaVhrbFhOZ1BZb2QzR0xlWlRCLTg?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-19T12:48+09:00",
    "topic": "北朝鮮"
+  },
+  {
+   "title": "「平和を脅かす」中国が日本側に抗議 新たな安保3文書の閣議決定うけ ロシアは「日本の軍事化は明らか」 アメリカ政府当局者は「取り組みを支持」",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iQko0SVQzbjl6RjlkaE8zWENMUmg2X3llbk9ZQjRaOEs4TWRZWi1Qc2JlVXRuOFpPRlhiY2VMa3p1X1I0OXB5cXBPREJyZXlNb0JMSlpJb2dvWmpkWWZ5RlFlODd1aEhEa2xLcmhKWnA4MVhB?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-19T12:08+09:00",
+   "topic": "中国・台湾"
   }
  ],
  "status": {
@@ -585,16 +592,16 @@
    ]
   },
   "japan": {
-   "level": "green",
+   "level": "yellow",
    "reasons": [
-    "大きな地震やミサイルの報道なし"
+    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本海に数発、２日連続）"
    ]
   },
   "world": {
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「攻撃」1件",
-    "北朝鮮：「ミサイル」1件",
+    "北朝鮮：「攻撃」1件",
     "ロシア：「攻撃」2件",
     "欧州・NATO：「攻撃」「封鎖」4件"
    ],
@@ -606,10 +613,10 @@
      "at": "2026-12-19T14:17+09:00"
     },
     {
-     "title": "【写真・画像】北朝鮮「日本を重要標的に」 長射程ミサイル配備で警告 | | 全国のニュース",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tZmtqQzltS19UYjFWQXhESjRPYjR5OTRlT2M1TFNyX1Q4OXhmNXRCY0xxMWo1VnRvcVlzeFB2LW5CeVlXLTZSX3U1eGdpRl9USVlxQUdBZEVucjNvZDgwNmotaXE?oc=5",
-     "source": "佐賀新聞",
-     "at": "2026-12-19T13:41+09:00"
+     "title": "北朝鮮、サイバー攻撃で外貨獲得 １７億円相当、ＩＴ技術者標的に",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mdlJqT2FvZml5MmFyaUROU0RobjVvZ2hBZEJsWkkxbzlHZy1GUU5kUVdta2pLR2V3S2VlNlI4dGJKNGtpcE0zVERhZk1ZdDNQRnQ1MjN0V3NyUQ?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-19T11:39+09:00"
     },
     {
      "title": "ロシア軍が学校攻撃、31人死亡 ウクライナ南部、50人不明",
