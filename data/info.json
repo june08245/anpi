@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:30+09:00",
+ "updated": "2026-12-20T06:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-17T22:29:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-20T06:30:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "mag": "2.4",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-20T01:50:00+09:00",
    "place": "群馬県北部",
@@ -72,16 +82,6 @@
    "at": "2026-12-19T08:27:00+09:00",
    "place": "福井県嶺北",
    "mag": "2.4",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-19T06:20:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "mag": "2.5",
    "maxi": "1",
    "maxiRank": 1,
    "osaka": "",
@@ -185,12 +185,6 @@
      "at": "2026-12-20T00:19+09:00"
     },
     {
-     "title": "金正恩氏、初の国賓訪中へ 習主席と首脳会談、対米協議か",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDlleEYtSmpoRXpTRmJTTnI1NjR2UFJ3cC1wbjFHVjVNMUw1WWNGeGVvVFlJVHJOWS1rQkFxSHMtOWMxUzNyRmRZLWpEWWZQWTNHNHUzbzg0NzRaNXVaYkstQzZoNzlMQ3VpdzJQcE1fc0s2ejJoNkxDRW4zek5lMWhYZmM3TTlu?oc=5",
-     "source": "北海道新聞デジタル",
-     "at": "2026-12-19T18:55+09:00"
-    },
-    {
      "title": "北朝鮮の労働者派遣を議論 国連で制裁監視チーム",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVUpCLXRRUm5SVk1XZHQyQkgzSHNuTUJZbTNKTXBId3ZUTlQ4V0pjdUI1QnZCZl9mNTFHcmthd3c1MGdZV0l3bm9HaVg0eXlQa2Z3M1k4OElPUk95NEdWWjR0bkM3VE0wRFExVXJTWUZObXFRYThJQkxNRG5lWHpCdHpJRHBxMDQw?oc=5",
      "source": "北海道新聞デジタル",
@@ -213,6 +207,12 @@
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tZmtqQzltS19UYjFWQXhESjRPYjR5OTRlT2M1TFNyX1Q4OXhmNXRCY0xxMWo1VnRvcVlzeFB2LW5CeVlXLTZSX3U1eGdpRl9USVlxQUdBZEVucjNvZDgwNmotaXE?oc=5",
      "source": "佐賀新聞",
      "at": "2026-12-19T13:41+09:00"
+    },
+    {
+     "title": "北朝鮮 党の重要会議始まる 核戦力強化など協議",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92WXBqeU5NRkpNSHdoSjBkaWhIQXYyZjNoQmZPRDlMOHlVZ1pSSGN4Z3JnWHMtTW03dVR5ODBBcXhNYjBXaDNoZTlSYTROVzBiQ0stMWVWR2psNGtCNE9R?oc=5",
+     "source": "NHKニュース",
+     "at": "2026-12-19T12:06+09:00"
     }
    ]
   },
@@ -342,13 +342,19 @@
  "outage": [],
  "japan": [
   {
-   "title": "【写真・画像】北朝鮮が弾道ミサイル発射 日本海に数発、２日連続 | | 全国のニュース",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02ZlN5MnN6Z0t2M3J1ZmJuUVVxN2ZLalhIbnJUdEdiTzdNVVJqUHRyVnRPc0JzNkswUmRjeFZvb1puTm1vZXVHdFVMZVNtOVFoQThrekFoSkxHUFdWdVNQa054c2c?oc=5",
-   "source": "佐賀新聞",
-   "at": "2026-12-19T10:30+09:00"
+   "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VeV9SVHRGMnlzSW1Eb29ETGc3VXZKaDFDZVhod0dNaVlsUVNyYkNmOVZZcGR2ZzA1OGozS0pBOE9jM2RCamhvLTFsU1dHT2lHOVE?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-19T09:36+09:00"
   }
  ],
  "cyber": [
+  {
+   "title": "【ほの暮しの庭】アップデート・不具合情報まとめ",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yQlMzZVdsUk1zaFNIbGxySVRMVEpKMjk5VVRoaVdFR3VQS0J0ODZfVjhtOGt5dVp4Z3FMZ1ZkSHNzbzhNcldRbjZnMzh5b0V2MGc?oc=5",
+   "source": "AppMedia",
+   "at": "2026-12-19T23:06+09:00"
+  },
   {
    "title": "ConoHa WINGの障害・停止騒動を振り返って 管理画面に入れない時にやったことと今の本音",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBOQkVLX0paekphbENsMDdrckF5c1FlTWZlLU1HV2VIandIMm1FXzRsRXZYQ1p4aVEybW1v?oc=5",
@@ -372,6 +378,12 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SQURVQ0xoLTBzdDctSHlONkxqX2dmdVc0UVpoTHdQR09SMkZQWEdsZkNaYzRrT3BGZGhKM0FnaXVJMDNOaUhFS1FyMHgzbVF4UFdJaFFJYVpZZ28?oc=5",
    "source": "河北新報オンライン",
    "at": "2026-12-19T17:35+09:00"
+  },
+  {
+   "title": "【写真・画像】ドコモ、全国で通信障害 高速サービス通話しづらく | | 全国のニュース",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zRnJ3cDRFeWFTckhIZ2tzUHFJNmYyU1ZHWVd2dTZVd1RHTTFvU29LYVBlcExJSVIxLUVnUURjYmxMYVo4ajc5RnBFZGR0TUpCNzZldEJqUWFlTUtobDVOamoxczU?oc=5",
+   "source": "佐賀新聞",
+   "at": "2026-12-19T14:22+09:00"
   },
   {
    "title": "サイバー攻撃「敵の手口」ゲームで学ぶ 金沢工業大が開発、犯罪組織側と企業側に分かれ守る意識向上",
@@ -426,18 +438,6 @@
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSmliNEFuVzhOZEJDdHFHejVZQzg3cHhGTTFvRHRJUllCQkFqN0lRMTVLcnFyLXNreVVnQ1ZQamM3bDNLZV84d0VmSkpCTXBtSlNDVUpLZWJQUUV3dE9keVpZVFdLTjVhblZRVGtRQ1hkVnRRTWM2ejZxSTd5Q05oSTEzSlhqUjlxMUE?oc=5",
    "source": "Pasquale Pillitteri",
    "at": "2026-12-19T22:29+09:00"
-  },
-  {
-   "title": "ドンキの電子マネーに不正アクセス 約75万件の顧客情報漏えい パスポート番号や銀行口座番号も（2026年12月19日掲載）",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aTS1rWFJndDVPM2hRSnVwV0plRFA1Rk1STkgwRlptRGlublhOb3VhTkwwc0IteUFxeVZ4TkdudkluUFZBNGlQRXdVQkQtSG10TURnZjBEUnF5TjBJM1B5c2V3T3ptVTVzUWhGR2owUlV2RnJTV0FENzlnczQ?oc=5",
-   "source": "日テレNEWS NNN",
-   "at": "2026-12-19T20:26+09:00"
-  },
-  {
-   "title": "ドンキ電子マネーmajicaに不正アクセス 約75万件の顧客情報漏えい (2026年12月19日掲載)",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wdlBJX3JwLVIyUjM5aTZtQ3FfNUlaMEpvYTFMWDFNbWpNNEFvazlkbzF0QkRPTklPdUpjVVFhNVFlVm1fNm83azVJY0kybGJuQ3NVMzUteEJsUXQwV0E?oc=5",
-   "source": "ライブドアニュース",
-   "at": "2026-12-19T20:26+09:00"
   }
  ],
  "tokyo": [],
@@ -556,13 +556,6 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "金正恩氏、初の国賓訪中へ 習主席と首脳会談、対米協議か",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDlleEYtSmpoRXpTRmJTTnI1NjR2UFJ3cC1wbjFHVjVNMUw1WWNGeGVvVFlJVHJOWS1rQkFxSHMtOWMxUzNyRmRZLWpEWWZQWTNHNHUzbzg0NzRaNXVaYkstQzZoNzlMQ3VpdzJQcE1fc0s2ejJoNkxDRW4zek5lMWhYZmM3TTlu?oc=5",
-   "source": "北海道新聞デジタル",
-   "at": "2026-12-19T18:55+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "北朝鮮の労働者派遣を議論 国連で制裁監視チーム",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVUpCLXRRUm5SVk1XZHQyQkgzSHNuTUJZbTNKTXBId3ZUTlQ4V0pjdUI1QnZCZl9mNTFHcmthd3c1MGdZV0l3bm9HaVg0eXlQa2Z3M1k4OElPUk95NEdWWjR0bkM3VE0wRFExVXJTWUZObXFRYThJQkxNRG5lWHpCdHpJRHBxMDQw?oc=5",
    "source": "北海道新聞デジタル",
@@ -582,6 +575,13 @@
    "source": "ニューズウィーク日本版",
    "at": "2026-12-19T16:28+09:00",
    "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "最新鋭軍事兵器に子どもくぎ付け 中国航空宇宙ショー、愛国教育",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNQ3U3U0xINW5Va2htcDIyQ3NnVXZKNV9mX0FpeVhOTG1CYjc5eG1ZUE9Nc3o2b2RvV0hqNHVaOWgyM09wekVBSFkwNldKRWlKQS1KZ3NR?oc=5",
+   "source": "西日本新聞me",
+   "at": "2026-12-19T16:22+09:00",
+   "topic": "中国・台湾"
   }
  ],
  "status": {
@@ -594,7 +594,7 @@
   "japan": {
    "level": "yellow",
    "reasons": [
-    "弾道ミサイルの報道（【写真・画像】北朝鮮が弾道ミサイル発射 日本海に数発、２日連）"
+    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本海に数発、２日連続）"
    ]
   },
   "world": {
