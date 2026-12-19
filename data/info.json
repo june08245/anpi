@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:15+09:00",
+ "updated": "2026-12-19T12:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-17T22:29:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-19T12:12:00+09:00",
+   "place": "駿河湾",
+   "mag": "3.7",
+   "maxi": "2",
+   "maxiRank": 2,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-19T11:16:00+09:00",
    "place": "福井県嶺北",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-18T22:34:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "mag": "2.4",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -107,28 +107,28 @@
      "at": "2026-12-19T07:00+09:00"
     },
     {
+     "title": "米エネ省長官「核合意不成立も」 対イラン、外交交渉停滞",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40dFVwdkpJcndfeFlrd3c0bk9pQjJDZzBtSUN4a2l3azRpWmZobzV2RTcxZzY4OGFqWC1SMUVwMjVxQXU4djR1Nm9hSnZWdkpSMjJiSHRQSG8?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-19T03:28+09:00"
+    },
+    {
      "title": "【米がイラン報復攻撃】サウジ参戦「新局面」に 中東で戦火拡大懸念",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QanBSbHE1ZmQ0dEZOXzhlUS1WaGdRd3U1X2xWYXB5M2o0WE5VeXlnQmpRY1lGcnZzVU5WRW84T24xQnhORXB3WTlKMjRaUFRBUGc?oc=5",
      "source": "山陽新聞",
      "at": "2026-12-18T19:45+09:00"
     },
     {
+     "title": "イラン作戦「持続不可能」 米軍幹部が長期化懸念か",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tS2syUVZ4M043QXRqYUV4MVJ4Y19DNG0ybm5zX2F3NTZ2bVMxVTdZY3hFYW5EMFhHWlFTam9LLWZXdjdrbHpndTVRZjFqcWNsSDFEQnp4MnhNS0YwMUp6OU45RHJpSU0?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-18T17:02+09:00"
+    },
+    {
      "title": "[写真]イラン、24時間でタンカー8隻以上を攻撃―開戦以降で最多、原油は4%高",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wcVpFSjBzekh3U1JaOEhSanpNQzU1NFZlU2cyNGZSVXc3WV9fU3hmb0FERzEzTnZhRHNNcG8xbUVxaFpXQnZ3VFh2bFMtUC1UZkFlYg?oc=5",
      "source": "財経新聞",
      "at": "2026-12-18T12:01+09:00"
-    },
-    {
-     "title": "対イラン戦闘再開「可能性低い」 米大統領、中間選大敗が影響か",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zSHhqaEdxZG9PNFRZZ20yODUyZUZtaHQ3SUc2UFRQU3F5QWFUMHJhZG9xTFJPV2pxeVZ3MFgxZ2JjWTlTSm95X0JtMW1mbF91V2QwVnREUVgwb1VkMVFXYndlWQ?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-18T10:01+09:00"
-    },
-    {
-     "title": "ホルムズ海峡でタンカー2隻が触雷し炎上＝イラン革命防衛隊",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UVHV6Zm81S3FscFk5SWN2UTlLMWFuMGtlMlJSc3g0bzI1eEx6M2RjT1dZRFZUY2tjTXpwekhueGZhYXVHN1VvVWFmdGpvMXhmamN1dWQtUkF0b1BVNms2WlBKcjhQVUdyelo3T25pTEVvVXhxM2FGam1wUHdGTFU?oc=5",
-     "source": "Reuters",
-     "at": "2026-12-18T08:05+09:00"
     }
    ]
   },
@@ -245,16 +245,16 @@
      "at": "2026-12-19T09:28+09:00"
     },
     {
-     "title": "ロシアとの和平交渉再開を協議か 米特使と電話会談",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FNUpkVnk3TmRjRXdXVmg0ckstQmxOMGh0b0lMaXRwb1RKaE5OZ2J3Nl9hVTlvOUpGS2JlcGRyZ25xeEt3czdBNWRLZUh1Q2tNcnYwNVRqTkE4TE1G?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-19T09:27+09:00"
-    },
-    {
      "title": "正面衝突でロシア高速無人機迎撃 ウクライナ、AI技術で初成功",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa18wTFpmTnZYUk9GcmRxT2t2NFZNTjBPdEdpei02VVU2RnZrRFlleE8weUQ5cTJlT0ZMb1haUzFOcjhGMTVnX3Z2V2tOLWM0OGVodzc3SUZRcTYzY1VIbTNOTW44eWRxa0M3Qi1tR3FvQmtUa1VwdE90djNhUEg4LTVITFZhUWt4?oc=5",
      "source": "北海道新聞デジタル",
      "at": "2026-12-19T09:02+09:00"
+    },
+    {
+     "title": "ロシア軍兵士、ウクライナで50万人近く死亡－新データでさらに増加 フォトギャラリー | TBS CROSS DIG with Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkZkM4dHhyMTIybnlST3NhNjVHclpWMkliRmpTb3I1T0NBOU1VQnNhYUJGZER3MzE2OF8xeWlRV0Y1MjhfNzM1c09WSWtVbkRCbG9tRjAtR2tGUW90WDhFQ3FpblFycFdyZUtiejdibWNRdGZZRFhCNzU2OFo?oc=5",
+     "source": "TBS NEWS DIG",
+     "at": "2026-12-19T09:00+09:00"
     }
    ]
   },
@@ -356,9 +356,9 @@
  ],
  "cyber": [
   {
-   "title": "山形市立病院済生館のアクセス障害 ホームページの運用再開 外部サーバーへの不正アクセス確認で（YBC山形放送）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EX0FpbDVaODBQSTA1WnBiWnhEeFd5bWFLZXoxb01yLUFJWTJtOU1lR0UwcEctLWowdzBQbWs0NE13THRzb0dmQ09haG9yVE5lR1FEbzFxMjFhZ2FrMnd2MHBWUzdSbWs2SVh0MkR4amszbnJzTkdwNS1BeHNwdGc?oc=5",
-   "source": "Yahoo!ニュース",
+   "title": "山形市立病院済生館のアクセス障害 ホームページの運用再開 外部サーバーへの不正アクセス確認で",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbWJrWmc5SzRMeGJ2WHJVdWdXZVdKZEx4NlhpUnhCcFJKNlE4RmFIWElQRmc2Q2tLM2lla0dlNV9QLVZmam9ZYl9xN3VVNkU1S1FWRm5EeG1CTHFzZE5NYlljTFpEdmo4dWdBSGNxZmxkelZSdV90NDlBd0pHX1RhakFkbF90TG8?oc=5",
+   "source": "日テレNEWS NNN",
    "at": "2026-12-19T10:56+09:00"
   },
   {
@@ -380,16 +380,34 @@
    "at": "2026-12-19T01:28+09:00"
   },
   {
-   "title": "1Password、不正アクセスの根本原因を公表 リクルーター装う人物の課題で私物PC感染（ビジネス＋IT）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qTEV0ei1iWENxRkJEcDBjazFWUkpiNTJfVmFzR2EwX0lZTkx3Vng3MFRoeTlFVXgzTmMzU0M4TVFCXzRsYS0yRTNTeW9pQWV2TEdqam4za1A3UVo1Z29LSzF1YU9zdTV0TDNZRDJ3THhuQUZJZzhLRHB5WUtKMEE?oc=5",
+   "title": "マイナポイント事務局に不正アクセス 個人情報約5.8万件が漏えい 問い合わせた人の名前や電話番号など 暗証番号は含まれず",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kdGE1aV9CQmhhU1lwaDJNaC1RekRBU25sTGU4bVFyczhkVTZaeHM3bnkxNURSYmFrY1JSWWhURlNTNnZGNHhTS0FTT1hOcEczdERGcm9QZw?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-19T12:17+09:00"
+  },
+  {
+   "title": "サイバー攻撃の復旧なら「36協定は関係ない」？ 非常時の残業ルール・労働基準法33条の線引き",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYW5TSUpLSzJBeDJzUU5CSUNieEJTV0VncVBjRzBfbWxBWHAwTTJ0ZWk2b3dRMUtBU1JiZVdZUVB2N01jMTJJWHhPb3lhb2hucGtNSFplZ1BiQ2p3TEsyNF9rRGNTa25oMkxVR3JaY3ZId3ZqSWk0dGc3V3ZIdHgtUHdzMGlTa2l2?oc=5",
    "source": "Yahoo!ニュース",
-   "at": "2026-12-19T12:00+09:00"
+   "at": "2026-12-19T12:14+09:00"
+  },
+  {
+   "title": "1Password、不正アクセスの根本原因を公表 リクルーター装う人物の課題で私物PC感染",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FQUJfS1NzNUExaEZ1N1FkMkVrYWtqd2FCV3ZiZGh5bzZENkFLYzlNNEdVV0VxcFRkWTFPdDJRNTJrR2hoSV96aDZLVWlLNU41YV9J?oc=5",
+   "source": "ビジネス+IT",
+   "at": "2026-12-19T11:46+09:00"
   },
   {
    "title": "「能動的サイバー防御」法改正を見据え有識者会議で議論開始へ",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jbkdGSjBwQW1VMHNDUDluWnRzNG5PeEtBUGZYYW1mbWtDTXMxVS1RYWg3NkZBR19xdUdLemhUYUNTbXZHY1B1a2o2NE5RU0NxM2FFaC1yUHdCRWRtNkln?oc=5",
    "source": "NHKニュース",
    "at": "2026-12-19T11:38+09:00"
+  },
+  {
+   "title": "国税庁ＨＰに不正アクセスで停止",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zSjBwSy12blhjVHpOelZtclktbXRrMldVejI4SGVEN1JIYXJBYnVqRjh1NG11cTB4MnQyT19NWmVrNzliUG5GaExvWUd4RDVMZ1RkbXJEWWJMWEVhNVFVR1Vzdks0OWZxaVVydg?oc=5",
+   "source": "福井新聞社",
+   "at": "2026-12-19T11:13+09:00"
   },
   {
    "title": "藤沢のごみ予約システムに不正アクセス 氏名など個人情報漏えいの可能性",
@@ -426,24 +444,6 @@
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5IWHItdGdzOHRBcWlvMHhDdXY2M1lJRVZOTEYyMFV6WTY0UEhDWUtiMHlZY1JxdnhteWtIZGp3VGxuZFFUMjNaZzhqYS1FUXl4MU5F?oc=5",
    "source": "ビジネス+IT",
    "at": "2026-12-19T09:45+09:00"
-  },
-  {
-   "title": "1日に約1,165万回、1秒あたり約135回のサイバー攻撃を検知 〜9月に攻撃が急増、SQLインジェクションは7月の約1.8倍に〜 国内で相次ぐ不正アクセスでは、AIエージェントによる攻撃の可能性も",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZG96VkhqMzVIUWxhMEdieXBITUxwa09wRkp5Y0N3a0JKbjhvUHlrZWNiOUtSRWphOXd5aE9DU2FQSDN6YjNGSm91cW85Ni1pQm9Ha2tGbW5SYlJ4djh6UWNhbkxab3dVaGpncmRLZnFGV3lvNy1ianloaHFFZGtwbVltREF3allH?oc=5",
-   "source": "北海道新聞デジタル",
-   "at": "2026-12-19T09:04+09:00"
-  },
-  {
-   "title": "アルディアン、大規模サイバー攻撃を確認 ハッカーが500GB窃取を主張し1,000万ドル（約16億円）の身代金要求",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zbC1QamN5TVdnTWhCa2dWczFyVW1COWp6QnlpSkVIcVMxc2VOT05UWXB5S1o3RGFEUTh1Zkw4TWppSld0SksxdS05bkZYSW9JVXg5ekJubWI2TEhrN1NqYkE0U3czYTdfdTNaeDRzVFBwZXJt?oc=5",
-   "source": "BigGo ファイナンス",
-   "at": "2026-12-19T08:55+09:00"
-  },
-  {
-   "title": "AIサイバー攻撃、銀行口座の凍結リスク 各国中銀が警戒を強める",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoaVB2aUhTQVZjY3BTYllMZExwY0pGc2FZX1pVdFhpenBQQlZmVFloLXJTeGxmUjdHZUEyeFl0ZHNWNG11a2dZTHk0UTNWVm5TUFh3V1F0OVNDZWVkUlAyLWNBcnVHUVlKXzNZdXladUMtV1E1?oc=5",
-   "source": "BigGo ファイナンス",
-   "at": "2026-12-19T08:35+09:00"
   }
  ],
  "tokyo": [],
@@ -548,17 +548,17 @@
    "topic": "ロシア"
   },
   {
-   "title": "ロシアとの和平交渉再開を協議か 米特使と電話会談",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FNUpkVnk3TmRjRXdXVmg0ckstQmxOMGh0b0lMaXRwb1RKaE5OZ2J3Nl9hVTlvOUpGS2JlcGRyZ25xeEt3czdBNWRLZUh1Q2tNcnYwNVRqTkE4TE1G?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-19T09:27+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "正面衝突でロシア高速無人機迎撃 ウクライナ、AI技術で初成功",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa18wTFpmTnZYUk9GcmRxT2t2NFZNTjBPdEdpei02VVU2RnZrRFlleE8weUQ5cTJlT0ZMb1haUzFOcjhGMTVnX3Z2V2tOLWM0OGVodzc3SUZRcTYzY1VIbTNOTW44eWRxa0M3Qi1tR3FvQmtUa1VwdE90djNhUEg4LTVITFZhUWt4?oc=5",
    "source": "北海道新聞デジタル",
    "at": "2026-12-19T09:02+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "ロシア軍兵士、ウクライナで50万人近く死亡－新データでさらに増加 フォトギャラリー | TBS CROSS DIG with Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkZkM4dHhyMTIybnlST3NhNjVHclpWMkliRmpTb3I1T0NBOU1VQnNhYUJGZER3MzE2OF8xeWlRV0Y1MjhfNzM1c09WSWtVbkRCbG9tRjAtR2tGUW90WDhFQ3FpblFycFdyZUtiejdibWNRdGZZRFhCNzU2OFo?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-19T09:00+09:00",
    "topic": "ロシア"
   },
   {
