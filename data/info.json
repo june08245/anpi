@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-20T06:59+09:00",
- "errors": [],
+ "updated": "2026-12-20T07:00+09:00",
+ "errors": [
+  "osaka"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -113,10 +115,10 @@
      "at": "2026-12-19T14:17+09:00"
     },
     {
-     "title": "米、インフラ攻撃でイランに圧力 橋破壊１０３人死傷か、応酬激化",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT3p6V1F5TW5OQ2xjNVBSaEJEWmU0N003eFdXSzNBM0JsX3JQR2hMN0ttdnRiU1E2djdzemt2eEpRRm5zQWlCS2FHd0w3TnJyZzFsRDNCY1lIcXl5akNXN1FIMzlYanZLc1U2RGJiYVVpNnJudEMyMEhfeTBwN3NxRzdoelU?oc=5",
+     "title": "米がイランに報復、応酬再燃か ヨルダン基地への奇襲に対し攻撃",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfNzBDVE5ENGRnc1Rwb3NwZXlWNHNkWm1POVI0dmZKVi1ObTkzZkRzNmNxUXBTcmQ2ZXpSbVRrTjRmSXgwZkQ0SkZGRnVvNFY2UFNOUDhSQXNsdFd2LWRQM0NIMTFQYUk5SGdza05fODlUNjgzZmZGM2tSZTg?oc=5",
      "source": "山陽新聞",
-     "at": "2026-12-19T13:20+09:00"
+     "at": "2026-12-19T12:41+09:00"
     },
     {
      "title": "【独自】イラン、対米再攻撃辞さず ４５日内の港湾封鎖解除を要求",
@@ -342,10 +344,10 @@
  "outage": [],
  "japan": [
   {
-   "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VeV9SVHRGMnlzSW1Eb29ETGc3VXZKaDFDZVhod0dNaVlsUVNyYkNmOVZZcGR2ZzA1OGozS0pBOE9jM2RCamhvLTFsU1dHT2lHOVE?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-19T09:36+09:00"
+   "title": "【写真・画像】北朝鮮が弾道ミサイル発射 日本海に数発、２日連続 | | 全国のニュース",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02ZlN5MnN6Z0t2M3J1ZmJuUVVxN2ZLalhIbnJUdEdiTzdNVVJqUHRyVnRPc0JzNkswUmRjeFZvb1puTm1vZXVHdFVMZVNtOVFoQThrekFoSkxHUFdWdVNQa054c2c?oc=5",
+   "source": "佐賀新聞",
+   "at": "2026-12-19T10:30+09:00"
   }
  ],
  "cyber": [
@@ -594,13 +596,13 @@
   "japan": {
    "level": "yellow",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本海に数発、２日連続）"
+    "弾道ミサイルの報道（【写真・画像】北朝鮮が弾道ミサイル発射 日本海に数発、２日連）"
    ]
   },
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「封鎖」3件",
+    "イラン・アメリカ：「攻撃」「報復」3件",
     "北朝鮮：「ミサイル」1件",
     "ロシア：「攻撃」1件",
     "欧州・NATO：「攻撃」「破壊工作」4件"
