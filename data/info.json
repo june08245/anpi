@@ -95,12 +95,6 @@
    "label": "イラン・アメリカ",
    "items": [
     {
-     "title": "米がイランに報復、応酬再燃か ヨルダン基地への奇襲に対し攻撃",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfNzBDVE5ENGRnc1Rwb3NwZXlWNHNkWm1POVI0dmZKVi1ObTkzZkRzNmNxUXBTcmQ2ZXpSbVRrTjRmSXgwZkQ0SkZGRnVvNFY2UFNOUDhSQXNsdFd2LWRQM0NIMTFQYUk5SGdza05fODlUNjgzZmZGM2tSZTg?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-19T12:41+09:00"
-    },
-    {
      "title": "イラン石油製品貿易で制裁 米政府がトルコやパキスタンの8団体など、経済圧力強化",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzUUxjMWxBbG53NzVKNUZtSzlvQjg4VFhwVnFpVl9aeU04bnZMb2ZOV2ZzWWtkbXFySXE1V2pQUWZmWC0tcnBwbExKRW1acUxrUmhCRTRVVEpoYVl4WHNEV3VDeFROZUIzeUxfVVhyVHVEazBrRVE?oc=5",
      "source": "産経ニュース",
@@ -129,6 +123,12 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tS2syUVZ4M043QXRqYUV4MVJ4Y19DNG0ybm5zX2F3NTZ2bVMxVTdZY3hFYW5EMFhHWlFTam9LLWZXdjdrbHpndTVRZjFqcWNsSDFEQnp4MnhNS0YwMUp6OU45RHJpSU0?oc=5",
      "source": "山陽新聞",
      "at": "2026-12-18T17:02+09:00"
+    },
+    {
+     "title": "対イラン戦闘再開「可能性低い」 米大統領、中間選大敗が影響か",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zSHhqaEdxZG9PNFRZZ20yODUyZUZtaHQ3SUc2UFRQU3F5QWFUMHJhZG9xTFJPV2pxeVZ3MFgxZ2JjWTlTSm95X0JtMW1mbF91V2QwVnREUVgwb1VkMVFXYndlWQ?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-18T10:01+09:00"
     }
    ]
   },
@@ -342,10 +342,10 @@
  "outage": [],
  "japan": [
   {
-   "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VeV9SVHRGMnlzSW1Eb29ETGc3VXZKaDFDZVhod0dNaVlsUVNyYkNmOVZZcGR2ZzA1OGozS0pBOE9jM2RCamhvLTFsU1dHT2lHOVE?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-19T09:36+09:00"
+   "title": "北朝鮮が弾道ミサイル発射 日本海に数発、2日連続",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRG1rMUxSQ1FxZEJxQ1lHVmdObW1NUzl0OFVDWTR3Uk1wcGU0VlBENkNMZGZIV01LREhJQ1Y4LVp5S0t5OWtMUWpjQS1qMWc3cC1KcWZJWThzdHBGOGI5SWU1TDF4cWVoSWZhVmtLN1ZWWTIwOXJQaS1JOFduWmhoWTBneDl4Ni1v?oc=5",
+   "source": "北海道新聞デジタル",
+   "at": "2026-12-19T01:04+09:00"
   }
  ],
  "cyber": [
@@ -422,6 +422,12 @@
    "at": "2026-12-19T15:28+09:00"
   },
   {
+   "title": "[写真]米国務省、一部システムを停止―NASAや司法省に続きサイバー攻撃の疑い",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXQVhHbGVFRnNYb3k0YlF5T05GUVk3TGVlZy1VUlpNTDZGVTRHaEJ4NWhQX2FZdk45elBwa0FRdFlCeElfZl9DcXVnajMxYnAtVnJZeg?oc=5",
+   "source": "財経新聞",
+   "at": "2026-12-19T15:28+09:00"
+  },
+  {
    "title": "2027年にサイバー攻撃が人類を滅ぼす？",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNajBmM1VHM0lGMXZMUk1zNU5VdU16NW5xblhDbXY2bDBYdUx4Q1hVWFpCVG9hYVJDNGZpMXhwOHNKSURaR2FUVm5BZmcwRXlFaGQtS2o4STZXVUhZT3VHSWFFVFhya2VTWkJHbFpWZEdBMl92RzV4bEpiVGZGMW5UWTNWb0JrZGNjNEZ4UENqWWt1WG1UY0lhSlRR?oc=5",
    "source": "Moomoo",
@@ -432,12 +438,6 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWWdIclA4ejFGbllrbzliLXZTR0ZjRU5jYTUtS0pmZnhNYmhaZWhtMlVIaHFjTmR5YzdhRV9hTjVrTjR2R0JqS2xyQldGd1JJUmppbURGRkR3bGtpOFk5d0tLWXUzSmhUZDIweURHYjAwYkRDTlRxUHpFVVdSaUYzRmxmQWtzY3Bo?oc=5",
    "source": "北海道新聞デジタル",
    "at": "2026-12-19T14:20+09:00"
-  },
-  {
-   "title": "ファミマのプリントアプリに不正アクセス 印刷情報36万件、漏洩か [情報漏洩・個人情報流出の最新ニュース]",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02LUx6UWVtbG50UHY5UzUtY0Y0M0dfeGdSVXhpMTRoaS1ic0VyMmtpZ24zbjB6cFoxN1UtdEhEWHlEOWhUSnY4clN5Vzk1TEEtOUVjZXhCUVVDblRLRTEtX0pydGJ5UW8?oc=5",
-   "source": "朝日新聞",
-   "at": "2026-12-19T14:15+09:00"
   }
  ],
  "tokyo": [],
@@ -463,13 +463,6 @@
    "source": "Informat.ro",
    "at": "2026-12-19T14:24+09:00",
    "topic": "ロシア"
-  },
-  {
-   "title": "米がイランに報復、応酬再燃か ヨルダン基地への奇襲に対し攻撃",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfNzBDVE5ENGRnc1Rwb3NwZXlWNHNkWm1POVI0dmZKVi1ObTkzZkRzNmNxUXBTcmQ2ZXpSbVRrTjRmSXgwZkQ0SkZGRnVvNFY2UFNOUDhSQXNsdFd2LWRQM0NIMTFQYUk5SGdza05fODlUNjgzZmZGM2tSZTg?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-19T12:41+09:00",
-   "topic": "イラン・アメリカ"
   },
   {
    "title": "トランプ大統領が来年の米朝首脳会談に意欲 金正恩総書記と「非常に良好な関係」 韓国には在韓米軍撤退の可能性示唆し圧力",
@@ -582,6 +575,13 @@
    "source": "山陽新聞",
    "at": "2026-12-19T09:15+09:00",
    "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "「NATOがロシア西端封鎖検討」ゲラシモフ参謀総長が警戒 各国駐在武官に語る（写真・画像 1/1）",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZk9OSlQzMEU2WXRDN2M4bVBNQTNibFRFeXlWWndTdGVRaHQzTW9tTVVtZm03UlpNaU1RZ25VcVdYdkpiUlR3WmNGRnlaMk9sQVJkNGhOcUtTOTNZOHRXU0tHbFFhdk9iM1FHazhFRjF0R3BYcUw1NEVBM3FkSXpGU2lzaEV2elVTS2sxR1RjZWx3LXV4YUdZT1dFS0pkVGV6eFE?oc=5",
+   "source": "産経ニュース",
+   "at": "2026-12-19T07:39+09:00",
+   "topic": "欧州・NATO"
   }
  ],
  "status": {
@@ -594,22 +594,22 @@
   "japan": {
    "level": "yellow",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本海に数発、２日連続）"
+    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本海に数発、2日連続）"
    ]
   },
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「報復」3件",
+    "イラン・アメリカ：「攻撃」「報復」2件",
     "ロシア：「攻撃」「侵攻」3件",
     "欧州・NATO：「ミサイル」「封鎖」5件"
    ],
    "items": [
     {
-     "title": "米がイランに報復、応酬再燃か ヨルダン基地への奇襲に対し攻撃",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfNzBDVE5ENGRnc1Rwb3NwZXlWNHNkWm1POVI0dmZKVi1ObTkzZkRzNmNxUXBTcmQ2ZXpSbVRrTjRmSXgwZkQ0SkZGRnVvNFY2UFNOUDhSQXNsdFd2LWRQM0NIMTFQYUk5SGdza05fODlUNjgzZmZGM2tSZTg?oc=5",
+     "title": "対イラン大規模攻撃否定的 バンス氏、海峡の緊張巡り",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CdXc3U1lJNGgtdGRPTGRfTFZfbjNxSTNybzhuc2FTRjVRM3k1U0xYdzVrdWhLUUZWY0k4NTNzeUV6UERVWnp6YXZNMVhXUHBVNzhucHZ1VUFYa205NlIzUVFNa0RvRUFYbUFFdTZKcXZvb0U?oc=5",
      "source": "山陽新聞",
-     "at": "2026-12-19T12:41+09:00"
+     "at": "2026-12-19T09:15+09:00"
     },
     {
      "title": "ロシア軍はポーランドとの国境付近で、ウクライナのエネルギーインフラを攻撃した",
