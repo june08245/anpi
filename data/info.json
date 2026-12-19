@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:45+09:00",
+ "updated": "2026-12-20T06:59+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -113,10 +113,10 @@
      "at": "2026-12-19T14:17+09:00"
     },
     {
-     "title": "米がイランに報復、応酬再燃か ヨルダン基地への奇襲に対し攻撃",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfNzBDVE5ENGRnc1Rwb3NwZXlWNHNkWm1POVI0dmZKVi1ObTkzZkRzNmNxUXBTcmQ2ZXpSbVRrTjRmSXgwZkQ0SkZGRnVvNFY2UFNOUDhSQXNsdFd2LWRQM0NIMTFQYUk5SGdza05fODlUNjgzZmZGM2tSZTg?oc=5",
+     "title": "米、インフラ攻撃でイランに圧力 橋破壊１０３人死傷か、応酬激化",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT3p6V1F5TW5OQ2xjNVBSaEJEWmU0N003eFdXSzNBM0JsX3JQR2hMN0ttdnRiU1E2djdzemt2eEpRRm5zQWlCS2FHd0w3TnJyZzFsRDNCY1lIcXl5akNXN1FIMzlYanZLc1U2RGJiYVVpNnJudEMyMEhfeTBwN3NxRzdoelU?oc=5",
      "source": "山陽新聞",
-     "at": "2026-12-19T12:41+09:00"
+     "at": "2026-12-19T13:20+09:00"
     },
     {
      "title": "【独自】イラン、対米再攻撃辞さず ４５日内の港湾封鎖解除を要求",
@@ -380,12 +380,6 @@
    "at": "2026-12-19T17:35+09:00"
   },
   {
-   "title": "【写真・画像】ドコモ、全国で通信障害 高速サービス通話しづらく | | 全国のニュース",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zRnJ3cDRFeWFTckhIZ2tzUHFJNmYyU1ZHWVd2dTZVd1RHTTFvU29LYVBlcExJSVIxLUVnUURjYmxMYVo4ajc5RnBFZGR0TUpCNzZldEJqUWFlTUtobDVOamoxczU?oc=5",
-   "source": "佐賀新聞",
-   "at": "2026-12-19T14:22+09:00"
-  },
-  {
    "title": "サイバー攻撃「敵の手口」ゲームで学ぶ 金沢工業大が開発、犯罪組織側と企業側に分かれ守る意識向上",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GLUsyc2VLYlp4S3lVbnBTc1JLZ3BkRGowM3dudXpMSEltNkFveGthUzFZdUdNajhPbTdwblJRbnJ3dC0zUmtFOTBSSDUtbkRhcms3bA?oc=5",
    "source": "中日新聞Web",
@@ -438,6 +432,12 @@
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSmliNEFuVzhOZEJDdHFHejVZQzg3cHhGTTFvRHRJUllCQkFqN0lRMTVLcnFyLXNreVVnQ1ZQamM3bDNLZV84d0VmSkpCTXBtSlNDVUpLZWJQUUV3dE9keVpZVFdLTjVhblZRVGtRQ1hkVnRRTWM2ejZxSTd5Q05oSTEzSlhqUjlxMUE?oc=5",
    "source": "Pasquale Pillitteri",
    "at": "2026-12-19T22:29+09:00"
+  },
+  {
+   "title": "ドンキの電子マネーに不正アクセス 約75万件の顧客情報漏えい パスポート番号や銀行口座番号も（2026年12月19日掲載）",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aTS1rWFJndDVPM2hRSnVwV0plRFA1Rk1STkgwRlptRGlublhOb3VhTkwwc0IteUFxeVZ4TkdudkluUFZBNGlQRXdVQkQtSG10TURnZjBEUnF5TjBJM1B5c2V3T3ptVTVzUWhGR2owUlV2RnJTV0FENzlnczQ?oc=5",
+   "source": "日テレNEWS NNN",
+   "at": "2026-12-19T20:26+09:00"
   }
  ],
  "tokyo": [],
@@ -600,7 +600,7 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「報復」3件",
+    "イラン・アメリカ：「攻撃」「封鎖」3件",
     "北朝鮮：「ミサイル」1件",
     "ロシア：「攻撃」1件",
     "欧州・NATO：「攻撃」「破壊工作」4件"
