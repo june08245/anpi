@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:45+09:00",
+ "updated": "2026-12-19T13:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-17T22:29:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-19T12:43:00+09:00",
+   "place": "福井県嶺北",
+   "mag": "2.7",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-19T12:12:00+09:00",
    "place": "駿河湾",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-19T00:12:00+09:00",
-   "place": "青森県東方沖",
-   "mag": "3.6",
-   "maxi": "2",
-   "maxiRank": 2,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -101,22 +101,16 @@
      "at": "2026-12-19T10:39+09:00"
     },
     {
-     "title": "米エネ省長官「核合意不成立も」 対イラン、外交交渉停滞",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40dFVwdkpJcndfeFlrd3c0bk9pQjJDZzBtSUN4a2l3azRpWmZobzV2RTcxZzY4OGFqWC1SMUVwMjVxQXU4djR1Nm9hSnZWdkpSMjJiSHRQSG8?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-19T03:28+09:00"
+     "title": "米、イラン関連12社に新制裁 タンカー9隻は指定解除、中東緊迫で日本の原油調達にも影響懸念",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkZkE1akN6SW5rOGtJdERxeFNrWGN2Q05GcWdMdWVXaGFuQktRVWpxOGVKSDB2VnFVZWF0d0lqRHprM282SFBZWjVDcFItRExNaGRoRU5YWXhtcENRRTZJVzdQRW0yTHhh0gFuQVVfeXFMUHU1Zm5ZbzZzR3dha0x0bFA4NktNVkMzRVc0VFJUWmRPTjZHOW5sYVVqZ3I5N0RrOThpTTVDRk5lQ3U2RFpYX2xBTlhNYlU1djNpcDY2VHZPbThySWNDVzFzSGt4bGtHUEVYUTJBTFE?oc=5",
+     "source": "Infoseek",
+     "at": "2026-12-19T07:00+09:00"
     },
     {
      "title": "【米がイラン報復攻撃】サウジ参戦「新局面」に 中東で戦火拡大懸念",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QanBSbHE1ZmQ0dEZOXzhlUS1WaGdRd3U1X2xWYXB5M2o0WE5VeXlnQmpRY1lGcnZzVU5WRW84T24xQnhORXB3WTlKMjRaUFRBUGc?oc=5",
      "source": "山陽新聞",
      "at": "2026-12-18T19:45+09:00"
-    },
-    {
-     "title": "イラン作戦「持続不可能」 米軍幹部が長期化懸念か",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tS2syUVZ4M043QXRqYUV4MVJ4Y19DNG0ybm5zX2F3NTZ2bVMxVTdZY3hFYW5EMFhHWlFTam9LLWZXdjdrbHpndTVRZjFqcWNsSDFEQnp4MnhNS0YwMUp6OU45RHJpSU0?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-18T17:02+09:00"
     },
     {
      "title": "[写真]イラン、24時間でタンカー8隻以上を攻撃―開戦以降で最多、原油は4%高",
@@ -129,6 +123,12 @@
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zSHhqaEdxZG9PNFRZZ20yODUyZUZtaHQ3SUc2UFRQU3F5QWFUMHJhZG9xTFJPV2pxeVZ3MFgxZ2JjWTlTSm95X0JtMW1mbF91V2QwVnREUVgwb1VkMVFXYndlWQ?oc=5",
      "source": "山陽新聞",
      "at": "2026-12-18T10:01+09:00"
+    },
+    {
+     "title": "ホルムズ海峡でタンカー2隻が触雷し炎上＝イラン革命防衛隊",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UVHV6Zm81S3FscFk5SWN2UTlLMWFuMGtlMlJSc3g0bzI1eEx6M2RjT1dZRFZUY2tjTXpwekhueGZhYXVHN1VvVWFmdGpvMXhmamN1dWQtUkF0b1BVNms2WlBKcjhQVUdyelo3T25pTEVvVXhxM2FGam1wUHdGTFU?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-18T08:05+09:00"
     }
    ]
   },
@@ -179,6 +179,12 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "トランプ大統領が来年の米朝首脳会談に意欲 金正恩総書記と「非常に良好な関係」 韓国には在韓米軍撤退の可能性示唆し圧力",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XS2drMlJVUkVqY3FhNjV3NXd5aWVPMHdCazB2MGVlZkFleXpsUGhJZWZzZFNIY2JyclJySGhBNXZzNkhwZDRzcU1LS3AtVWpzRUIxbFJYdDI2RF9iclZjVzVLTjVmcXJOcDBYaW81YXBtNnE3aHYyZmp4VEQ0MEU?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-19T12:35+09:00"
+    },
+    {
      "title": "北朝鮮 党の重要会議始まる 核戦力強化など協議",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92WXBqeU5NRkpNSHdoSjBkaWhIQXYyZjNoQmZPRDlMOHlVZ1pSSGN4Z3JnWHMtTW03dVR5ODBBcXhNYjBXaDNoZTlSYTROVzBiQ0stMWVWR2psNGtCNE9R?oc=5",
      "source": "NHKニュース",
@@ -207,12 +213,6 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM0tqYVRBSmQxb3NaVFhSTzNMUEhjYUNNWlBnSy1LeU95NnRvdnpfUUNNSVp1dEVoYndlZ0t1bW9YT0lOeUNham5Oajg4djZJN1Y4eWY1TVBYMmdtTTZLdTVLRlRZNXQxcUdPNDBGcnYtR2xleGUtRERRVTRSb1h2T3BrYWxyVTZzZlE1OGR3?oc=5",
      "source": "조선일보",
      "at": "2026-12-19T11:01+09:00"
-    },
-    {
-     "title": "朝鮮労働党中央委員会の拡大総会。北朝鮮の金正恩党総書記が出席した（前列中央）＝18日、平壌（朝鮮中央通信＝共同） - 北朝鮮、党重要会議始まる 対米、核開発方針が焦点 - 写真・画像(1/1)",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41QWc5cUYycTc1Q2xKdW9lUlYtNTFfNWhmeXBUYThrUDNhVHdTYmljbzRFNnBSQ1JQcnExbUxCTUtuS3h0U2xqUlhGYUtMd3M5R2xCZTI1dw?oc=5",
-     "source": "西日本新聞me",
-     "at": "2026-12-19T11:00+09:00"
     }
    ]
   },
@@ -221,10 +221,16 @@
    "label": "ロシア",
    "items": [
     {
-     "title": "ウクライナがクリミア半島とロシアをつなぐ橋を攻撃、ロシア当局が発表（BBC News）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UWFlnVWx6d1ZndW40M3loUVNYQnh0ODRXRllxdHVVZUQtVnZHcWlEWmczUXp0dnRFVG5GV2Z3VnJNRnd1NFl0dG5LLW5PSDh4eHpyZ2llQ3ZuR3Uxd0VPMjRodmJORzdhbWRYSXVmY3VLbHBJdWY0TUNBSnUwWWc?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-19T11:58+09:00"
+     "title": "＜フォーカス＞ウクライナ侵攻１年 続く資源高、企業に重く 木材 ロシア禁輸 調達費５割増",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc1VIcXlLcTl0b0xqTkR0TF9yYzRQdlZZa2V0TW85X0tqRlJkekc4SzI5QnFvMVN5TWVHZ0R5MkQzYWFEa0lnUnUtRWFjQlZLdTQ5aURMMzd5TWxGbDFQc3BwN0V2dG1hRkJtZWhDVnJ4Skc4T2FGSVJIX0RqQVFDOWpEcUU5dlJs?oc=5",
+     "source": "北海道新聞デジタル",
+     "at": "2026-12-19T12:18+09:00"
+    },
+    {
+     "title": "ウクライナがクリミア半島とロシアをつなぐ橋を攻撃、ロシア当局が発表",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54eDgxaWdhNUhxamdzY0tSWFFMc09BUXhuT0czZW42VXpVbk9TUW5xVnVzSjJHTldhVVdoSmptLWt4UnNnRFhlMlRxUkhXWEJ0NTZJdzJfZDYxTlk3SmpRUNIBZkFVX3lxTE9hYmROcFBtQ2Ruek1ZNDhxaXBEZ3hCeHlGbGhlQkE5TTFHMnVjMnZmRWExeXdQbTNnSjhxVk9PbE1NN3ladFVKcFpZaVZ0LTZRbG9BY2R3WGluNXdEMjBNRzR2cUF1dw?oc=5",
+     "source": "BBC",
+     "at": "2026-12-19T11:59+09:00"
     },
     {
      "title": "ロシア軍「1か月で航空機9機も喪失」なぜこれほど被害が相次いだのか？ 英国防省が分析（1/2 ページ）",
@@ -249,12 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FNUpkVnk3TmRjRXdXVmg0ckstQmxOMGh0b0lMaXRwb1RKaE5OZ2J3Nl9hVTlvOUpGS2JlcGRyZ25xeEt3czdBNWRLZUh1Q2tNcnYwNVRqTkE4TE1G?oc=5",
      "source": "山陽新聞",
      "at": "2026-12-19T09:27+09:00"
-    },
-    {
-     "title": "正面衝突でロシア高速無人機迎撃 ウクライナ、AI技術で初成功",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa18wTFpmTnZYUk9GcmRxT2t2NFZNTjBPdEdpei02VVU2RnZrRFlleE8weUQ5cTJlT0ZMb1haUzFOcjhGMTVnX3Z2V2tOLWM0OGVodzc3SUZRcTYzY1VIbTNOTW44eWRxa0M3Qi1tR3FvQmtUa1VwdE90djNhUEg4LTVITFZhUWt4?oc=5",
-     "source": "北海道新聞デジタル",
-     "at": "2026-12-19T09:02+09:00"
     }
    ]
   },
@@ -374,6 +374,12 @@
    "at": "2026-12-19T05:00+09:00"
   },
   {
+   "title": "【ほの暮しの庭】アップデート・不具合情報まとめ",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yQlMzZVdsUk1zaFNIbGxySVRMVEpKMjk5VVRoaVdFR3VQS0J0ODZfVjhtOGt5dVp4Z3FMZ1ZkSHNzbzhNcldRbjZnMzh5b0V2MGc?oc=5",
+   "source": "AppMedia",
+   "at": "2026-12-19T01:28+09:00"
+  },
+  {
    "title": "マイナポイント事務局に不正アクセス、個人情報6万5000件超が流出 管理者権限を不正取得",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16U1FFWnhQUzdSWERXWTNGYUZKYTFlUGpNekxSWmdoVERaV0xKQ2tNR1ZxNmFUNWNEQjUxT0t5b2piUzVaM0xQZ2hwWXh3ZFVZZE1za2tsNTd6amlLT3dnWEZRdnFuVkFTQ2F1SnJNSlR4UnJF?oc=5",
    "source": "BigGo ファイナンス",
@@ -384,6 +390,12 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYW5TSUpLSzJBeDJzUU5CSUNieEJTV0VncVBjRzBfbWxBWHAwTTJ0ZWk2b3dRMUtBU1JiZVdZUVB2N01jMTJJWHhPb3lhb2hucGtNSFplZ1BiQ2p3TEsyNF9rRGNTa25oMkxVR3JaY3ZId3ZqSWk0dGc3V3ZIdHgtUHdzMGlTa2l2?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-19T12:14+09:00"
+  },
+  {
+   "title": "上越市の放課後児童クラブ連絡用アプリで保護者4842人の個人情報漏えい 「Gakken ID」の不正アクセスで",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzNS1mZmZfV0Q4Y21CZzl1bmFVTTJLYllTSDhYdXpYM2d0Rlh6eWV0blE4YkNyUUJITG5rVVB4amdFTzZGTXpnalJUQnpzajI2U3FETw?oc=5",
+   "source": "上越タウンジャーナル",
+   "at": "2026-12-19T12:02+09:00"
   },
   {
    "title": "1Password、不正アクセスの根本原因を公表 リクルーター装う人物の課題で私物PC感染",
@@ -405,7 +417,7 @@
   },
   {
    "title": "カバヤ食品のサーバーに不正アクセス 商品の出荷などに影響 情報流出の有無は確認中 岡山市（KSB瀬戸内海放送）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rTVByQ29kX2xacE1iSzlWV29YQzBZTFpFXy1TeHc0TzRtSXA0M0xxcFVMM3RMT0FzZFVSOVQwdGVGYjd4TUNkb2FYcFlfRS05RFdVTExrSEthMDkxcUtJNWlzQlZ5UWhzQjQyd3hqQmZWeFdEQmF6S1BPYXRIb1k?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSmIyLTNPVHFIWWZUYjJsV21faFRNeVFNdlJMM25NdE1sMzNXMjV0blIyZ3kzTFdMMldoOXFLTUFNaDVmMFFGaDBvSk13Q01xTk9sWFZueHFFQWF1aEpIYW8zRm83b3FOaWpFekFsNFp3Ujltck1XZFJ0UGd4ZG4wVkdzX0c3VC1rZnJYZ1pB?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-19T11:09+09:00"
   },
@@ -432,23 +444,25 @@
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5IWHItdGdzOHRBcWlvMHhDdXY2M1lJRVZOTEYyMFV6WTY0UEhDWUtiMHlZY1JxdnhteWtIZGp3VGxuZFFUMjNaZzhqYS1FUXl4MU5F?oc=5",
    "source": "ビジネス+IT",
    "at": "2026-12-19T09:45+09:00"
-  },
-  {
-   "title": "1日に約1,165万回、1秒あたり約135回のサイバー攻撃を検知 〜9月に攻撃が急増、SQLインジェクションは7月の約1.8倍に〜 国内で相次ぐ不正アクセスでは、AIエージェントによる攻撃の可能性も",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZG96VkhqMzVIUWxhMEdieXBITUxwa09wRkp5Y0N3a0JKbjhvUHlrZWNiOUtSRWphOXd5aE9DU2FQSDN6YjNGSm91cW85Ni1pQm9Ha2tGbW5SYlJ4djh6UWNhbkxab3dVaGpncmRLZnFGV3lvNy1ianloaHFFZGtwbVltREF3allH?oc=5",
-   "source": "北海道新聞デジタル",
-   "at": "2026-12-19T09:04+09:00"
-  },
-  {
-   "title": "アルディアン、大規模サイバー攻撃を確認 ハッカーが500GB窃取を主張し1,000万ドル（約16億円）の身代金要求",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zbC1QamN5TVdnTWhCa2dWczFyVW1COWp6QnlpSkVIcVMxc2VOT05UWXB5S1o3RGFEUTh1Zkw4TWppSld0SksxdS05bkZYSW9JVXg5ekJubWI2TEhrN1NqYkE0U3czYTdfdTNaeDRzVFBwZXJt?oc=5",
-   "source": "BigGo ファイナンス",
-   "at": "2026-12-19T08:55+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "トランプ大統領が来年の米朝首脳会談に意欲 金正恩総書記と「非常に良好な関係」 韓国には在韓米軍撤退の可能性示唆し圧力",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XS2drMlJVUkVqY3FhNjV3NXd5aWVPMHdCazB2MGVlZkFleXpsUGhJZWZzZFNIY2JyclJySGhBNXZzNkhwZDRzcU1LS3AtVWpzRUIxbFJYdDI2RF9iclZjVzVLTjVmcXJOcDBYaW81YXBtNnE3aHYyZmp4VEQ0MEU?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-19T12:35+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "＜フォーカス＞ウクライナ侵攻１年 続く資源高、企業に重く 木材 ロシア禁輸 調達費５割増",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc1VIcXlLcTl0b0xqTkR0TF9yYzRQdlZZa2V0TW85X0tqRlJkekc4SzI5QnFvMVN5TWVHZ0R5MkQzYWFEa0lnUnUtRWFjQlZLdTQ5aURMMzd5TWxGbDFQc3BwN0V2dG1hRkJtZWhDVnJ4Skc4T2FGSVJIX0RqQVFDOWpEcUU5dlJs?oc=5",
+   "source": "北海道新聞デジタル",
+   "at": "2026-12-19T12:18+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "「平和を脅かす」中国が日本側に抗議 新たな安保3文書の閣議決定うけ ロシアは「日本の軍事化は明らか」 アメリカ政府当局者は「取り組みを支持」（TBS NEWS DIG Powered by JNN）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RblpHNG15MFpaQTdTZXc4MDZNNWUwMWdRdVdnMThXd3JrUmVBbExXcHVwYUE2SkliU0EzVzFvaEhRR1VJRGpKWmlaVUJfYW56RmhWWVY4TzdGZzZNRHduOEY4UkRXT1NxNUpnbWhscUZKR3FFMy1xS083Z3VFaG8?oc=5",
@@ -464,10 +478,10 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "ウクライナがクリミア半島とロシアをつなぐ橋を攻撃、ロシア当局が発表（BBC News）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UWFlnVWx6d1ZndW40M3loUVNYQnh0ODRXRllxdHVVZUQtVnZHcWlEWmczUXp0dnRFVG5GV2Z3VnJNRnd1NFl0dG5LLW5PSDh4eHpyZ2llQ3ZuR3Uxd0VPMjRodmJORzdhbWRYSXVmY3VLbHBJdWY0TUNBSnUwWWc?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-19T11:58+09:00",
+   "title": "ウクライナがクリミア半島とロシアをつなぐ橋を攻撃、ロシア当局が発表",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54eDgxaWdhNUhxamdzY0tSWFFMc09BUXhuT0czZW42VXpVbk9TUW5xVnVzSjJHTldhVVdoSmptLWt4UnNnRFhlMlRxUkhXWEJ0NTZJdzJfZDYxTlk3SmpRUNIBZkFVX3lxTE9hYmROcFBtQ2Ruek1ZNDhxaXBEZ3hCeHlGbGhlQkE5TTFHMnVjMnZmRWExeXdQbTNnSjhxVk9PbE1NN3ladFVKcFpZaVZ0LTZRbG9BY2R3WGluNXdEMjBNRzR2cUF1dw?oc=5",
+   "source": "BBC",
+   "at": "2026-12-19T11:59+09:00",
    "topic": "ロシア"
   },
   {
@@ -503,13 +517,6 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM0tqYVRBSmQxb3NaVFhSTzNMUEhjYUNNWlBnSy1LeU95NnRvdnpfUUNNSVp1dEVoYndlZ0t1bW9YT0lOeUNham5Oajg4djZJN1Y4eWY1TVBYMmdtTTZLdTVLRlRZNXQxcUdPNDBGcnYtR2xleGUtRERRVTRSb1h2T3BrYWxyVTZzZlE1OGR3?oc=5",
    "source": "조선일보",
    "at": "2026-12-19T11:01+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "朝鮮労働党中央委員会の拡大総会。北朝鮮の金正恩党総書記が出席した（前列中央）＝18日、平壌（朝鮮中央通信＝共同） - 北朝鮮、党重要会議始まる 対米、核開発方針が焦点 - 写真・画像(1/1)",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41QWc5cUYycTc1Q2xKdW9lUlYtNTFfNWhmeXBUYThrUDNhVHdTYmljbzRFNnBSQ1JQcnExbUxCTUtuS3h0U2xqUlhGYUtMd3M5R2xCZTI1dw?oc=5",
-   "source": "西日本新聞me",
-   "at": "2026-12-19T11:00+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -555,18 +562,18 @@
    "topic": "ロシア"
   },
   {
-   "title": "正面衝突でロシア高速無人機迎撃 ウクライナ、AI技術で初成功",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa18wTFpmTnZYUk9GcmRxT2t2NFZNTjBPdEdpei02VVU2RnZrRFlleE8weUQ5cTJlT0ZMb1haUzFOcjhGMTVnX3Z2V2tOLWM0OGVodzc3SUZRcTYzY1VIbTNOTW44eWRxa0M3Qi1tR3FvQmtUa1VwdE90djNhUEg4LTVITFZhUWt4?oc=5",
-   "source": "北海道新聞デジタル",
-   "at": "2026-12-19T09:02+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "「NATOがロシア西端封鎖検討」ゲラシモフ参謀総長が警戒 各国駐在武官に語る（写真・画像 1/1）",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZk9OSlQzMEU2WXRDN2M4bVBNQTNibFRFeXlWWndTdGVRaHQzTW9tTVVtZm03UlpNaU1RZ25VcVdYdkpiUlR3WmNGRnlaMk9sQVJkNGhOcUtTOTNZOHRXU0tHbFFhdk9iM1FHazhFRjF0R3BYcUw1NEVBM3FkSXpGU2lzaEV2elVTS2sxR1RjZWx3LXV4YUdZT1dFS0pkVGV6eFE?oc=5",
    "source": "産経ニュース",
    "at": "2026-12-19T07:39+09:00",
    "topic": "欧州・NATO"
+  },
+  {
+   "title": "米、イラン関連12社に新制裁 タンカー9隻は指定解除、中東緊迫で日本の原油調達にも影響懸念",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkZkE1akN6SW5rOGtJdERxeFNrWGN2Q05GcWdMdWVXaGFuQktRVWpxOGVKSDB2VnFVZWF0d0lqRHprM282SFBZWjVDcFItRExNaGRoRU5YWXhtcENRRTZJVzdQRW0yTHhh0gFuQVVfeXFMUHU1Zm5ZbzZzR3dha0x0bFA4NktNVkMzRVc0VFJUWmRPTjZHOW5sYVVqZ3I5N0RrOThpTTVDRk5lQ3U2RFpYX2xBTlhNYlU1djNpcDY2VHZPbThySWNDVzFzSGt4bGtHUEVYUTJBTFE?oc=5",
+   "source": "Infoseek",
+   "at": "2026-12-19T07:00+09:00",
+   "topic": "イラン・アメリカ"
   },
   {
    "title": "中国、安保３文書改定に抗議 「再軍事化阻止」",
@@ -580,13 +587,6 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTWlWR1RUTmV6QzFrM1FPSHEtZHBzUnlSS2JvX09IcTdwZjNBRFN4U2NnMGx4NDcxcVZYYjdKUlN3Mk0zbGdwQktub3piajNRNmNnRzFETE44cndXVTI5RmcwN0RKaEtLSWdLeHhBS3E0LUpHQmdLZ3pFenN2MVpmcno4ZDFYMXpsTURCR2tB?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-19T03:53+09:00",
-   "topic": "中国・台湾"
-  },
-  {
-   "title": "フィリピンと米国、台湾・バシー海峡近くの戦略的空港を強化へ",
-   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQVm50S1RKNDdZS2VzVGdVTWxNSVdfbTNPZkJlMVpuNi1lX1NUN0h1VUxYbUYyN3ZMc0lzcEdQVzg4R3c3dHhTMzZLbThxOEw4MUhPQlJCeFVPWU1VeHRtcFBOcXhKbjBTTHVNR3RUUFAyNzVrX1hxa0E3eUxzcW5WdFVNMHNVaGVydVBZWmZqSFRHX0FKSDI4czRrbUNzRHR0WDRNRkFwT0gtdlp2VzlhRERUTnZFTnhlcDRUSkhxZXhPWVZTdHIycHhOZmFzb1Q3a1hDdVFCdW9IbjFEd0JIQWpwbUpsUEJGMVl3VWlsUVJ4QVdEc19PNmZhdUdsQnliTmkzZnd6ZHZJWTJCSXBZanFnNkZwTjBlN0lENXpjbEl5aEVHNmxSTnlZR1JZangyTzg3S0R4ZVNLeWdnTDRMQ0Q3N3hmU1NWanBRbmFuOThFREFFZWQ2Zg?oc=5",
-   "source": "Indo-Pacific Defense",
-   "at": "2026-12-19T03:49+09:00",
    "topic": "中国・台湾"
   }
  ],
@@ -607,7 +607,7 @@
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「攻撃」「報復」1件",
-    "ロシア：「攻撃」1件",
+    "ロシア：「攻撃」「侵攻」2件",
     "欧州・NATO：「ミサイル」「封鎖」5件"
    ],
    "items": [
@@ -618,10 +618,10 @@
      "at": "2026-12-18T19:45+09:00"
     },
     {
-     "title": "ウクライナがクリミア半島とロシアをつなぐ橋を攻撃、ロシア当局が発表（BBC News）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UWFlnVWx6d1ZndW40M3loUVNYQnh0ODRXRllxdHVVZUQtVnZHcWlEWmczUXp0dnRFVG5GV2Z3VnJNRnd1NFl0dG5LLW5PSDh4eHpyZ2llQ3ZuR3Uxd0VPMjRodmJORzdhbWRYSXVmY3VLbHBJdWY0TUNBSnUwWWc?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-19T11:58+09:00"
+     "title": "＜フォーカス＞ウクライナ侵攻１年 続く資源高、企業に重く 木材 ロシア禁輸 調達費５割増",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc1VIcXlLcTl0b0xqTkR0TF9yYzRQdlZZa2V0TW85X0tqRlJkekc4SzI5QnFvMVN5TWVHZ0R5MkQzYWFEa0lnUnUtRWFjQlZLdTQ5aURMMzd5TWxGbDFQc3BwN0V2dG1hRkJtZWhDVnJ4Skc4T2FGSVJIX0RqQVFDOWpEcUU5dlJs?oc=5",
+     "source": "北海道新聞デジタル",
+     "at": "2026-12-19T12:18+09:00"
     },
     {
      "title": "「NATOがロシア西端封鎖検討」ゲラシモフ参謀総長が警戒 各国駐在武官に語る（写真・画像 1/1）",
