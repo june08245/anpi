@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:46+09:00",
+ "updated": "2026-12-20T10:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -119,16 +119,16 @@
      "at": "2026-12-19T13:20+09:00"
     },
     {
-     "title": "米がイランに報復、応酬再燃か ヨルダン基地への奇襲に対し攻撃",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfNzBDVE5ENGRnc1Rwb3NwZXlWNHNkWm1POVI0dmZKVi1ObTkzZkRzNmNxUXBTcmQ2ZXpSbVRrTjRmSXgwZkQ0SkZGRnVvNFY2UFNOUDhSQXNsdFd2LWRQM0NIMTFQYUk5SGdza05fODlUNjgzZmZGM2tSZTg?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-19T12:41+09:00"
-    },
-    {
      "title": "【独自】イラン、対米再攻撃辞さず ４５日内の港湾封鎖解除を要求",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvYnk2Y0hKYnExc3BFeWFKTk8zRlhZbmFZNkZBRTNlYWtTeDBFUXppUF9TaE9tc3NrMy1wSUozNk9DWkNXZE9MMEJuMWtnSm9tS25oSkRvNk41Zw?oc=5",
      "source": "山陽新聞",
      "at": "2026-12-19T11:12+09:00"
+    },
+    {
+     "title": "イラン石油製品貿易で制裁 米政府がトルコやパキスタンの8団体など、経済圧力強化",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzUUxjMWxBbG53NzVKNUZtSzlvQjg4VFhwVnFpVl9aeU04bnZMb2ZOV2ZzWWtkbXFySXE1V2pQUWZmWC0tcnBwbExKRW1acUxrUmhCRTRVVEpoYVl4WHNEV3VDeFROZUIzeUxfVVhyVHVEazBrRVE?oc=5",
+     "source": "産経ニュース",
+     "at": "2026-12-19T10:39+09:00"
     }
    ]
   },
@@ -177,7 +177,44 @@
   {
    "key": "nk",
    "label": "北朝鮮",
-   "items": []
+   "items": [
+    {
+     "title": "金正恩氏、党総会で27年政策方針演説 対米・核開発など言及は不明",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1adW85TkJmcFNEV1dJaW50T0RNUWU1VmlGNTlINzdrbmZtczVQSGk5YWJQelMtbHlRWE15dnM2Q0VXbC1QOWxpNWxIaU8zak15azd3bUlLcHJxZ2FEYTZjcW9pc3N2WUlMcWNIUQ?oc=5",
+     "source": "日本経済新聞",
+     "at": "2026-12-20T09:41+09:00"
+    },
+    {
+     "title": "【金正恩氏訪中】中朝接近、長期共闘へ 核黙認に日韓懸念",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rRXhfWTIzVXo4d1RuSmlDZnhScmFIWDRWdGtqSDdrZndHMHFXbWR1VEktR3pDTmdtTXVhUDlRNktQRVdveUhRSWswQ1JUNVVyamY2MU9iLTA5SjEtZ1k5NDFsNDlZX28?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-20T07:06+09:00"
+    },
+    {
+     "title": "北朝鮮、韓国へ攻撃手段増強検討 金与正氏「警告射撃に対抗」主張 | 全国のニュース",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvODNuWWJZZlFUTUs5bjhvWWpOLWdTSzVXZEhUd28xWmZGT1JSYkViSnk3MnB0dGZpOHRZSENUbXBFemJJTDRpc3FIc0o3aXFDNGpOcUQ1clBHem9wNU01QVpzOG13TFg4MnpGRw?oc=5",
+     "source": "福井新聞社",
+     "at": "2026-12-20T06:02+09:00"
+    },
+    {
+     "title": "トランプ大統領、北朝鮮の金正恩総書記との会談は「来年」に実現する可能性があると発言",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9acXBhcEl6Y2ZURkJBRk9yeHVyMjRXbklvOEZaWUltUUNPUjg0RzdmZ1ZZOGxaMkJuWnlIb21LVW5jV1VHOE9qVWdkMlM0ejl2YXc0NlluekFTWjQ?oc=5",
+     "source": "TRT 日本語",
+     "at": "2026-12-20T00:19+09:00"
+    },
+    {
+     "title": "北朝鮮の労働者派遣を議論 国連で制裁監視チーム",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVUpCLXRRUm5SVk1XZHQyQkgzSHNuTUJZbTNKTXBId3ZUTlQ4V0pjdUI1QnZCZl9mNTFHcmthd3c1MGdZV0l3bm9HaVg0eXlQa2Z3M1k4OElPUk95NEdWWjR0bkM3VE0wRFExVXJTWUZObXFRYThJQkxNRG5lWHpCdHpJRHBxMDQw?oc=5",
+     "source": "北海道新聞デジタル",
+     "at": "2026-12-19T18:10+09:00"
+    },
+    {
+     "title": "「国際社会の核をめぐる二重基準、イランより北朝鮮にとりわけ寛容」…国連事務総長、退任前の最後の言葉",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0OFJ1S1MyX0htS09ZTGJVMUVSUm5CS1BCMVJJYmNidmp2Rl80YzJnX19KVmxENmFTSU92d1FyUnZKNl9feGR2MEcyamtmNjA?oc=5",
+     "source": "매일경제",
+     "at": "2026-12-19T17:53+09:00"
+    }
+   ]
   },
   {
    "key": "russia",
@@ -190,16 +227,22 @@
      "at": "2026-12-20T09:05+09:00"
     },
     {
+     "title": "ロシア軍「南部州都に２キロ」",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMWWt1UXVGN2JUUThpN05iZ0hqNkd0ajhHRzJKNTFWSVNMS2pNbTRqNkxfMEJMMEdNU0lubkQteHA1ZjA4SGg2Q2I1cEs3LUtsSVNHbVZlZVZ3WVphSGdvZW9Ib05LZw?oc=5",
+     "source": "福井新聞社",
+     "at": "2026-12-20T08:41+09:00"
+    },
+    {
      "title": "海外就職のはずがロシア軍兵士に 貧しさを食い物にする偽求人と戦場送りの恐るべき実態の全容とは",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nT0phMjNvVGh0bFZkdVFkNlJkTkR4SWtoNXd5T2c1eDhmV05xcXRXV2p5WXI2TnN3eTltcmN2Yld5RkROeXh6WmVOS0pwZldheFpkdjdfZDVNb0VJbVZmTmx2eWtEUUY2cTc3ag?oc=5",
      "source": "Excite エキサイト",
      "at": "2026-12-20T08:00+09:00"
     },
     {
-     "title": "ロシア軍「南部州都に２キロ」",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91ZzE5RVVyWU45TGFyb1BIbTVpY0ZhaWFQcnMteW53OERyX2RwdndFTnFNdWRPcVpSYWZiQmxTX2NZZDBwd2dKUlVQMndqS0VCMVlXRVRFWVZRekdtUi1UdnRRY3o2aHlkN0lyaw?oc=5",
-     "source": "福井新聞社",
-     "at": "2026-12-20T07:37+09:00"
+     "title": "バルト海攻撃に沿岸国懸念 ウクライナ、ロシア船を標的",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0EzVGlIcjlRRE4wZTJBTXRyaFFITkdFWEFVTDN4d19pUWo4SmlLLTlfLXBQaG0xd2djdEUySWNUQ0tCRjVEZXVnVFJQQ1R5MFhEQ0xEU0Jvem4tYTdaNU1aQlJXN2N5WGhYTTFjT2xSclVWRlFlRGdGRi02OXhWYkhSVjVjSlhP?oc=5",
+     "source": "北海道新聞デジタル",
+     "at": "2026-12-20T07:57+09:00"
     },
     {
      "title": "米、ロシア破壊工作と分析 セルビア工場爆発巡り報道",
@@ -212,12 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TZjNFNlYwbEUwV3NhQTFFdGxvU3FJU3gtdEtOZTFfaldVZ3pkLVlMREpkd0ZJbWNHMWM2UF9vUW4wVW1KNC0tWlI4SFFjUG85VUpva1BwLS1MRVNKX2VHM0pGUFo2ZDMzQWEyS2tKSWhZTW1kZUE?oc=5",
      "source": "産経ニュース",
      "at": "2026-12-20T05:51+09:00"
-    },
-    {
-     "title": "出稼ぎタイ人、ロシア軍に 「だまされた」ウクライナ戦場へ 相次ぐ、死亡・行方不明",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2OU9VU2Y0akhTR0ZQWlVmZ1JRckI2WU15STJuZUFUSHFHdzY0cmhGSjd3aWVGN3ZmU09aYmRWUjZCZzRZLXRsSENpajVONHE3NzFRSDZjOFlEYUt2?oc=5",
-     "source": "朝日新聞",
-     "at": "2026-12-20T05:00+09:00"
     }
    ]
   },
@@ -273,9 +310,9 @@
   },
   {
    "title": "【写真・画像】南海トラフ、特段変化なし 愛知震度５強「影響せず」 | | 全国のニュース",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JdW1GNTQ2SUpoTlVEaGNZMmJYNVJZY0ljb0ExYXg0UDFtNE01eHoxbUpGa3BrcUJrOWU4V2lRZU11eEJrTXBZcVFLZEpBYlgwOFIxZkJuU1JGUGpmUkE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hS2RjUGVheHBYSmdyVGhPaDd5Yi1haFFmendUOVNnSHBRZXJPSXZZZFVweVFFa25sbWxiXzFYSnQ3N2VBb1IybkN5czZ6bHdEYUhJSHBqaVliY0dpX2g0c0pabGo?oc=5",
    "source": "佐賀新聞",
-   "at": "2026-12-20T00:18+09:00"
+   "at": "2026-12-19T22:22+09:00"
   },
   {
    "title": "「２８歳学芸員」災害教訓つなぐ情熱、各地のいきいき百歳体操に出向き高齢者の証言収集…南海トラフに何度も翻弄された高知で「命を守る」決意（読売新聞オンライン）",
@@ -337,6 +374,12 @@
    "at": "2026-12-19T21:48+09:00"
   },
   {
+   "title": "NTTドコモ 相次いだ通信障害 ソフトのバグや作業ミスと発表「信頼を取り戻していきたい」",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XbkhZU3piX2p5dkNGZzhfX25TRVhCZXF5SjYyMG1rVkpYYkRDbFpTME5oeDdpQ3g1Q2NrYklhdy11QlBIdVFiYjlYT2dhZnVYVHcybHhscmZDUjBIWkE?oc=5",
+   "source": "テレ東BIZ",
+   "at": "2026-12-19T20:48+09:00"
+  },
+  {
    "title": "NTTドコモ通信障害、ハイブリッドクラウドは機能しなかったのか 石川温のスマホ業界新聞Vol.688",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDFKV2tHdkR1RGRwMlUxOUNweDI2ZlJzZ1dnT0lMdFl4U1hDWnBRVnlvWThNRkFEQ1pRS0k5UEd3STBxVzI5eFNwTWxzRDVsM0FIYnlmWlkxX1F4ci1qYXVrTkFmbGF2U0FLa2ZEa2lua1pJMnhWSzJONWt6RElLMkhIMlI0Qkp5?oc=5",
    "source": "Yahoo!ニュース",
@@ -367,22 +410,22 @@
    "at": "2026-12-20T09:02+09:00"
   },
   {
-   "title": "『GTA6』歴史的大ヒットとSwitch 2値上げ、相次ぐサイバー攻撃…明暗くっきり分かれた「2026年ゲーム界」7大ニュースを振り返る（SPA!）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GcTAyLXE1TGJKZXEydkxXOEtUSU1xMVhVQ19pWlhBUEJTNG9KQmI0STB6UlUtajZFT1hfM1ZSQTk2djI4VlVIRGNRTS14cGZWU1BRaFo1U0owZVFZalRWa29fS1VVbjMteTVuUjV5Vmx0YXg0Y3RsMHlJYjBhUlk?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-20T08:52+09:00"
-  },
-  {
-   "title": "カナダ政府にサイバー攻撃",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HRy10MWdkeVdHSk5KaHEwOXlhWlMzYTBhS0lyVk5zY1A4UDJ4NGlTTk5oeE5fUTdhQmVoblgzdUxKc2t5cEhCVXFGQmUxWUFXcTZLYnozSWhJYTJWRzBWVUMzb3ZtVWJ1dVdrag?oc=5",
-   "source": "福井新聞社",
-   "at": "2026-12-20T08:34+09:00"
+   "title": "『GTA6』歴史的大ヒットとSwitch 2値上げ、相次ぐサイバー攻撃…明暗くっきり分かれた「2026年ゲーム界」7大ニュースを振り返る",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxelV0cllBZmwtcS1kb2hEdHdVaFFYWW1ZT1Z1YlBkWkFVRGJDMFNUNUVVQmJLOUdGLWxybDRPY0hkSTNzRUUxMVZtd2tvTy0yMDFHMjRDVWZFNWFJM1ZlNGR6T3F4MVZD?oc=5",
+   "source": "Infoseek",
+   "at": "2026-12-20T08:53+09:00"
   },
   {
    "title": "クラウドサービス サイバー攻撃の標的に【ニュースのワード】",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0M3FNc3dZcHlWTTlFY0YzUWs2SjdXUU16NFA3aGZiY2w1STcxUG5DTEtpX3RVSFFtYk1mMWx2bHJsQjcwU0lqZVZ1X3prQQ?oc=5",
    "source": "静岡新聞DIGITAL",
    "at": "2026-12-20T08:11+09:00"
+  },
+  {
+   "title": "情報セキュリティーに関する十大脅威 - 【サイバー攻撃】個人情報、闇サイトで売買 「攻撃前提にした対策を」 - 写真・画像(1/1)",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4wNHRDbkxoclo4cFctb0JpaERldVp6OVJ0enNQSnViVTVaVko4TDRrNkhPbDZZUWlzWHJuRGFEMnhwZ1BYcVhkQjRWdW5HU3ZFVm1XbVo3QQ?oc=5",
+   "source": "西日本新聞me",
+   "at": "2026-12-20T07:32+09:00"
   },
   {
    "title": "サイバー攻撃「敵の手口」ゲームで学ぶ 金沢工業大が開発、犯罪組織側と企業側に分かれ守る意識向上",
@@ -395,17 +438,18 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5seHBUakU5elR2VEJFVGp5ak15Vjd2NWtSSEw0aVEyQUdRT1NXNkxJaG9oZFYtQzhiY0VxSHA2LUI2aWpTQWUzZWxDR3M4cG51OFVOU2NoVlZYWkp3WlEtdEFDZjVXWUx0RUw5QVZMeFE4c2E1dy14RXZ3YXJXRkk?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-20T05:02+09:00"
-  },
-  {
-   "title": "2026年に起きた\"静かな革命\"､多発するサイバー攻撃の一方で人類が手にした｢AIとの共同成果｣が経済構造を一変させる",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84OV8xdF8yTW5tOVc2WkkyNWwyb3p5T1c0eTB1WjRSZkx0WEcyMVVybEkyaU9ocFFKX3Y3a054d1ZvQ1FSdnpCbWtENXZJckFOTGF6Z3BtT2N1QjQ?oc=5",
-   "source": "東洋経済オンライン",
-   "at": "2026-12-20T05:00+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "金正恩氏、党総会で27年政策方針演説 対米・核開発など言及は不明",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1adW85TkJmcFNEV1dJaW50T0RNUWU1VmlGNTlINzdrbmZtczVQSGk5YWJQelMtbHlRWE15dnM2Q0VXbC1QOWxpNWxIaU8zak15azd3bUlLcHJxZ2FEYTZjcW9pc3N2WUlMcWNIUQ?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-20T09:41+09:00",
+   "topic": "北朝鮮"
+  },
   {
    "title": "セルビアの爆薬工場の爆発 「ロシア軍の諜報機関が関与」とアメリカ情報機関が分析報道",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4dG5IN2VzTkdNLWN3ME1EY1dyWVFNZzZKTHFtekRjM1BkUi1ZMndvTUYxblprTHcwOWJYUXgwYUdDYlhVRDBfR3g1MTFpMnFVRkx1Wl9KZVkwTDE2UHRCNkRnMXY3QVQ4M21sRU53?oc=5",
@@ -421,6 +465,13 @@
    "topic": "中国・台湾"
   },
   {
+   "title": "ロシア軍「南部州都に２キロ」",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMWWt1UXVGN2JUUThpN05iZ0hqNkd0ajhHRzJKNTFWSVNMS2pNbTRqNkxfMEJMMEdNU0lubkQteHA1ZjA4SGg2Q2I1cEs3LUtsSVNHbVZlZVZ3WVphSGdvZW9Ib05LZw?oc=5",
+   "source": "福井新聞社",
+   "at": "2026-12-20T08:41+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "海外就職のはずがロシア軍兵士に 貧しさを食い物にする偽求人と戦場送りの恐るべき実態の全容とは",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nT0phMjNvVGh0bFZkdVFkNlJkTkR4SWtoNXd5T2c1eDhmV05xcXRXV2p5WXI2TnN3eTltcmN2Yld5RkROeXh6WmVOS0pwZldheFpkdjdfZDVNb0VJbVZmTmx2eWtEUUY2cTc3ag?oc=5",
    "source": "Excite エキサイト",
@@ -428,11 +479,18 @@
    "topic": "ロシア"
   },
   {
-   "title": "ロシア軍「南部州都に２キロ」",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91ZzE5RVVyWU45TGFyb1BIbTVpY0ZhaWFQcnMteW53OERyX2RwdndFTnFNdWRPcVpSYWZiQmxTX2NZZDBwd2dKUlVQMndqS0VCMVlXRVRFWVZRekdtUi1UdnRRY3o2aHlkN0lyaw?oc=5",
-   "source": "福井新聞社",
-   "at": "2026-12-20T07:37+09:00",
+   "title": "バルト海攻撃に沿岸国懸念 ウクライナ、ロシア船を標的",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0EzVGlIcjlRRE4wZTJBTXRyaFFITkdFWEFVTDN4d19pUWo4SmlLLTlfLXBQaG0xd2djdEUySWNUQ0tCRjVEZXVnVFJQQ1R5MFhEQ0xEU0Jvem4tYTdaNU1aQlJXN2N5WGhYTTFjT2xSclVWRlFlRGdGRi02OXhWYkhSVjVjSlhP?oc=5",
+   "source": "北海道新聞デジタル",
+   "at": "2026-12-20T07:57+09:00",
    "topic": "ロシア"
+  },
+  {
+   "title": "【金正恩氏訪中】中朝接近、長期共闘へ 核黙認に日韓懸念",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rRXhfWTIzVXo4d1RuSmlDZnhScmFIWDRWdGtqSDdrZndHMHFXbWR1VEktR3pDTmdtTXVhUDlRNktQRVdveUhRSWswQ1JUNVVyamY2MU9iLTA5SjEtZ1k5NDFsNDlZX28?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-20T07:06+09:00",
+   "topic": "北朝鮮"
   },
   {
    "title": "米、ロシア破壊工作と分析 セルビア工場爆発巡り報道",
@@ -440,6 +498,13 @@
    "source": "中日新聞Web",
    "at": "2026-12-20T07:04+09:00",
    "topic": "ロシア"
+  },
+  {
+   "title": "北朝鮮、韓国へ攻撃手段増強検討 金与正氏「警告射撃に対抗」主張 | 全国のニュース",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvODNuWWJZZlFUTUs5bjhvWWpOLWdTSzVXZEhUd28xWmZGT1JSYkViSnk3MnB0dGZpOHRZSENUbXBFemJJTDRpc3FIc0o3aXFDNGpOcUQ1clBHem9wNU01QVpzOG13TFg4MnpGRw?oc=5",
+   "source": "福井新聞社",
+   "at": "2026-12-20T06:02+09:00",
+   "topic": "北朝鮮"
   },
   {
    "title": "ロシア南部最大級のイルスキー製油所を攻撃 ウクライナ軍 火災が発生",
@@ -456,13 +521,6 @@
    "topic": "欧州・NATO"
   },
   {
-   "title": "出稼ぎタイ人、ロシア軍に 「だまされた」ウクライナ戦場へ 相次ぐ、死亡・行方不明",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2OU9VU2Y0akhTR0ZQWlVmZ1JRckI2WU15STJuZUFUSHFHdzY0cmhGSjd3aWVGN3ZmU09aYmRWUjZCZzRZLXRsSENpajVONHE3NzFRSDZjOFlEYUt2?oc=5",
-   "source": "朝日新聞",
-   "at": "2026-12-20T05:00+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "ドイツ産業連盟DIVQSec、段階的なハイブリッドPQCとQKD展開を提唱する提言書を発表",
    "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQbkRZSGZqSWd6RXFLZE5zMEY3RlFUSEpWVGdpVng3bmo3V25xZWFDdGxqejhjTWluemZmQ3VWVk1ySUlzZzNwT09KdTR4Zy1WclFsNXotS2hPQjdXUkM2djBuc1AyVE03Vi1wU3hTeTRmVnhWZ0x6cTBMX0hLd1VKcEhzdjhfQ1EtV0Rvd0R2OEJDaXlNVjVtakItMV96T3lUSy1aUk9FaDk1VFBUMkNJVHZDaUx4UUFlei1RY2JlU0FMc2hqVk8tWmFKT29iaF9iQTA0NlRxZ2l1Q3ppQ0EtZTZlbE92dkFzYWRVdFVJZFZaQ21pRi1OQlU5emc4M2UwaFBIdURELTUtdmstNmEtclFwNVlzMHYtbXIwUGJZZmlZanhSTEpXZlppa2E0emp2el9kQjkxTDBjc0tEdnZQSEp1X0cxUHJJNjI1ZVlYeTh4RWc3OFNKbXNNcEtrQQ?oc=5",
    "source": "QUANTUM BUSINESS MAG",
@@ -475,6 +533,13 @@
    "source": "日本経済新聞",
    "at": "2026-12-20T02:00+09:00",
    "topic": "欧州・NATO"
+  },
+  {
+   "title": "トランプ大統領、北朝鮮の金正恩総書記との会談は「来年」に実現する可能性があると発言",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9acXBhcEl6Y2ZURkJBRk9yeHVyMjRXbklvOEZaWUltUUNPUjg0RzdmZ1ZZOGxaMkJuWnlIb21LVW5jV1VHOE9qVWdkMlM0ejl2YXc0NlluekFTWjQ?oc=5",
+   "source": "TRT 日本語",
+   "at": "2026-12-20T00:19+09:00",
+   "topic": "北朝鮮"
   },
   {
    "title": "NATOは、黒海の商船に対する攻撃を受け、ルーマニアへの支援を継続すると発表した",
@@ -517,41 +582,13 @@
    "source": "東京新聞",
    "at": "2026-12-19T19:03+09:00",
    "topic": "中国・台湾"
-  },
-  {
-   "title": "米軍が拿捕したイラン船、中国との接点が浮上",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GU3RNeERlZ2I3YjhtZ0dweEZaUXE0NUg0ajFXeEg2TEZVcUtySENjSUZRY0ZNYm85WVV3cHVBMXdZcHBqdHFwbjhVeE9xWEswd2FWYmxrS1h3VEFqLUdLVFk4a1A4ZlNH?oc=5",
-   "source": "ニューズウィーク日本版",
-   "at": "2026-12-19T16:28+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "最新鋭軍事兵器に子どもくぎ付け 中国航空宇宙ショー、愛国教育",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNQ3U3U0xINW5Va2htcDIyQ3NnVXZKNV9mX0FpeVhOTG1CYjc5eG1ZUE9Nc3o2b2RvV0hqNHVaOWgyM09wekVBSFkwNldKRWlKQS1KZ3NR?oc=5",
-   "source": "西日本新聞me",
-   "at": "2026-12-19T16:22+09:00",
-   "topic": "中国・台湾"
-  },
-  {
-   "title": "対イラン大規模攻撃否定的 バンス氏、海峡の緊張巡り",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xa1RrdkttdHJXYTZ1Q0Y4dmlxOWwxc09UZlNNd2pGcnJQQ3ROeFNiS3ZJRHpPbGFobGhnLTJ0cTlfV0ZxZzhmY0tpZmhLOWRCUXc2d0pIMjI4WDNGR0pSdnRLNEdMUQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-19T14:17+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "米、インフラ攻撃でイランに圧力 橋破壊１０３人死傷か、応酬激化",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT3p6V1F5TW5OQ2xjNVBSaEJEWmU0N003eFdXSzNBM0JsX3JQR2hMN0ttdnRiU1E2djdzemt2eEpRRm5zQWlCS2FHd0w3TnJyZzFsRDNCY1lIcXl5akNXN1FIMzlYanZLc1U2RGJiYVVpNnJudEMyMEhfeTBwN3NxRzdoelU?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-19T13:20+09:00",
-   "topic": "イラン・アメリカ"
   }
  ],
  "status": {
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "「NTTドコモ通信障害、ハイブリッドクラウドは機能しなかったのか 石川温のスマホ業」"
+    "「NTTドコモ 相次いだ通信障害 ソフトのバグや作業ミスと発表「信頼を取り戻してい」"
    ]
   },
   "japan": {
@@ -563,8 +600,9 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「報復」4件",
-    "ロシア：「攻撃」「破壊工作」2件",
+    "イラン・アメリカ：「攻撃」「封鎖」3件",
+    "北朝鮮：「攻撃」1件",
+    "ロシア：「攻撃」「破壊工作」3件",
     "欧州・NATO：「攻撃」「破壊工作」4件"
    ],
    "items": [
@@ -575,16 +613,16 @@
      "at": "2026-12-19T14:17+09:00"
     },
     {
-     "title": "米、ロシア破壊工作と分析 セルビア工場爆発巡り報道",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OSkNDX0kwNUdFZC1wTFdyTmgtVzZlNm11LU5PVjViaUdLUW1tSF9pRFowUnVDVmhISlA1bndxcEpySWt3eXpDcF9PTjFsS2w0THp4Ynp0YmdOWGdDS1lab0d3?oc=5",
-     "source": "中日新聞Web",
-     "at": "2026-12-20T07:04+09:00"
+     "title": "北朝鮮、韓国へ攻撃手段増強検討 金与正氏「警告射撃に対抗」主張 | 全国のニュース",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvODNuWWJZZlFUTUs5bjhvWWpOLWdTSzVXZEhUd28xWmZGT1JSYkViSnk3MnB0dGZpOHRZSENUbXBFemJJTDRpc3FIc0o3aXFDNGpOcUQ1clBHem9wNU01QVpzOG13TFg4MnpGRw?oc=5",
+     "source": "福井新聞社",
+     "at": "2026-12-20T06:02+09:00"
     },
     {
-     "title": "ヨーロッパは、破壊工作や、モスクワがNATO加盟国の連帯を試すのではないかという懸念を背景に、ロシアとの対決のリスクを警告（The Guardian）",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQWNyTmdKYmNZM3gyYUM5Und0QVBTNVo3ekpraUwyREV4NXRKeGp0T0dVbk5GeGg4RHBTTXdvdXZEeGl5YTIyeEJrSDlwaWwwZ2NLRWZYTEljNldZb09fRVdhM252cmhLQ09sZHZCT2ZvaVN4X0t4bW80LUt1a0lMU2tjbGRjOVdQbHM5TFphWU9FX2FCU2pDdDkyUXJXeExIeDlodXdKSQ?oc=5",
-     "source": "Informat.ro",
-     "at": "2026-12-20T05:39+09:00"
+     "title": "バルト海攻撃に沿岸国懸念 ウクライナ、ロシア船を標的",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0EzVGlIcjlRRE4wZTJBTXRyaFFITkdFWEFVTDN4d19pUWo4SmlLLTlfLXBQaG0xd2djdEUySWNUQ0tCRjVEZXVnVFJQQ1R5MFhEQ0xEU0Jvem4tYTdaNU1aQlJXN2N5WGhYTTFjT2xSclVWRlFlRGdGRi02OXhWYkhSVjVjSlhP?oc=5",
+     "source": "北海道新聞デジタル",
+     "at": "2026-12-20T07:57+09:00"
     }
    ]
   }
