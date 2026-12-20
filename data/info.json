@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:45+09:00",
+ "updated": "2026-12-21T03:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-17T22:29:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-21T02:51:00+09:00",
+   "place": "宮城県北部",
+   "mag": "2.9",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-20T16:19:00+09:00",
    "place": "岐阜県飛騨地方",
@@ -74,16 +84,6 @@
    "mag": "3.7",
    "maxi": "2",
    "maxiRank": 2,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-19T11:16:00+09:00",
-   "place": "福井県嶺北",
-   "mag": "4.0",
-   "maxi": "3",
-   "maxiRank": 3,
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
@@ -221,16 +221,16 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "セルビアの工場で大規模爆発 ロシア軍が関与か",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mTDBXcjcwZ05LdkdYYnlhN0VkOGhtYTdkekIxNjJ5aEh2QS1vcWFoVEdUWTBOMVB2bklIc3M2V2thYnphSkVITVUwYnFJWTZxOU9Galcxd2RvWWM?oc=5",
+     "source": "ABEMA",
+     "at": "2026-12-21T00:48+09:00"
+    },
+    {
      "title": "教皇レオ14世はロシアとウクライナの停戦を尊重するよう求め、停戦が平和への道を開くことを期待している",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUpzTndaSXg0bUNaUktrM19GbExRbFJabGc0OW5JUGFWczB5eFdRZDRFNkQ2Y1VSYnBYTXN5RlM2VTZBdjRnX3RwT0NKWWxIdDhObE9lZjNCSGRPQUFFbE9sNXVlQkJzY3hYLTQ2NndZemxsX0Z3MzFtT1ZpMzF3bTg3QkNLOV9OR1l0cENlUmF6U0NYWFhTRVJVRWl1OGhWZ1R6UkJpUXk3elFW?oc=5",
      "source": "Informat.ro",
      "at": "2026-12-21T00:45+09:00"
-    },
-    {
-     "title": "セルビアの工場で大規模爆発 ロシア軍が関与か 【アベマ厳選】注目の最新&独自ニュースをチェック! | 厳選",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLXoydWJSWDVfUHhwSHdXUjhGWDJrYmRMTDhjSDFQTmh6dHpxMlNESnJic05yWEpublBoTWhOeVE4UUpDU1cyWmdXTHlvMV9ZV093UEFndVdGZ0xLY3AwR19RT29mRktkdEptRnpXVzk5Y3BMal9heC1HS0dobVYwUVVuanA2cnNpaW1CQ3hrSG1EWmRrUmZZSUtkalhxS1FFZ0dEY0VlMGRZYUppamR6aTY5WUNRa2tIbXJSdi1oeXpXUXJaVWpZekl2TGxyZ203WmtOYm5XN1FvWG5NSkYtaXdNSWFHZzQ1?oc=5",
-     "source": "ABEMA",
-     "at": "2026-12-21T00:19+09:00"
     },
     {
      "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月20日の動き）",
@@ -347,7 +347,14 @@
    "at": "2026-12-19T15:52+09:00"
   }
  ],
- "japan": [],
+ "japan": [
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxRXhtQ0JvZFJLZFJrOEgyWWRKMW05OHZwT3RkbGpMSnFDVGxKWU51QlVYOS1MZmNMQUNQZk1oVkRTQ29FbzctaFVIZl84SkM3Y3RkdmU0dnZNSGNRYl9KTl9wYl9iQkpwNUw2aUZZMA?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-20T13:09+09:00"
+  }
+ ],
  "cyber": [
   {
    "title": "いわき市役所 窓口でのマイナ関連手続きを一時停止 住民基本台帳ネットワークでシステム障害（2026年12月20日掲載）",
@@ -451,17 +458,17 @@
    "topic": "イラン・アメリカ"
   },
   {
+   "title": "セルビアの工場で大規模爆発 ロシア軍が関与か",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mTDBXcjcwZ05LdkdYYnlhN0VkOGhtYTdkekIxNjJ5aEh2QS1vcWFoVEdUWTBOMVB2bklIc3M2V2thYnphSkVITVUwYnFJWTZxOU9Galcxd2RvWWM?oc=5",
+   "source": "ABEMA",
+   "at": "2026-12-21T00:48+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "教皇レオ14世はロシアとウクライナの停戦を尊重するよう求め、停戦が平和への道を開くことを期待している",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUpzTndaSXg0bUNaUktrM19GbExRbFJabGc0OW5JUGFWczB5eFdRZDRFNkQ2Y1VSYnBYTXN5RlM2VTZBdjRnX3RwT0NKWWxIdDhObE9lZjNCSGRPQUFFbE9sNXVlQkJzY3hYLTQ2NndZemxsX0Z3MzFtT1ZpMzF3bTg3QkNLOV9OR1l0cENlUmF6U0NYWFhTRVJVRWl1OGhWZ1R6UkJpUXk3elFW?oc=5",
    "source": "Informat.ro",
    "at": "2026-12-21T00:45+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "セルビアの工場で大規模爆発 ロシア軍が関与か 【アベマ厳選】注目の最新&独自ニュースをチェック! | 厳選",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLXoydWJSWDVfUHhwSHdXUjhGWDJrYmRMTDhjSDFQTmh6dHpxMlNESnJic05yWEpublBoTWhOeVE4UUpDU1cyWmdXTHlvMV9ZV093UEFndVdGZ0xLY3AwR19RT29mRktkdEptRnpXVzk5Y3BMal9heC1HS0dobVYwUVVuanA2cnNpaW1CQ3hrSG1EWmRrUmZZSUtkalhxS1FFZ0dEY0VlMGRZYUppamR6aTY5WUNRa2tIbXJSdi1oeXpXUXJaVWpZekl2TGxyZ203WmtOYm5XN1FvWG5NSkYtaXdNSWFHZzQ1?oc=5",
-   "source": "ABEMA",
-   "at": "2026-12-21T00:19+09:00",
    "topic": "ロシア"
   },
   {
@@ -592,9 +599,9 @@
    ]
   },
   "japan": {
-   "level": "green",
+   "level": "yellow",
    "reasons": [
-    "大きな地震やミサイルの報道なし"
+    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本海に数発、２日連続）"
    ]
   },
   "world": {
