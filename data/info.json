@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:30+09:00",
+ "updated": "2026-12-20T22:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -107,16 +107,16 @@
      "at": "2026-12-20T19:53+09:00"
     },
     {
-     "title": "対イラン大規模攻撃否定的 バンス氏、海峡の緊張巡り",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VYjlXdS1vYmtLTjdmSnpBLTdPelZYTHdJcjhnMnZOdV9CaVllNUxCcWFZNWQ2REVQcnQtcVd4THppSTQ5TENYelU3eDFHWkRGSWJ0VDZBSTgySnBz?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-20T14:37+09:00"
-    },
-    {
      "title": "国際十大ニュース 2026年1位は「米イスラエルがイラン攻撃」",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zZGEzS0pRc0hLaGZvV1VYZ1VHT0JpWmZHRlJrQTN2dW94SlhUY05pZVI2QnNGN2ZXZ2RXamt1Y29aa0hkS3I4UTRKWG8yU0s5WlVNaW04akJwbnRnTHc?oc=5",
      "source": "沖縄タイムス社",
      "at": "2026-12-20T12:30+09:00"
+    },
+    {
+     "title": "米国、２日連続でイラン攻撃 トランプ氏、停戦交渉遅れ批判",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vT0twSmVKaDVFTVRpTTJ1N0hZNnBoTllPTmJlTGthc2cxTU9TQ2FmVFkzSnNxMC1lUFVrTy15TkgtVGpRUldvNkxkM3ZkVzNlLU5VUGdwSEJnMFFCOUktdFRYUm8?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-20T11:28+09:00"
     },
     {
      "title": "1機数百ドルのドローン、日常を戦場に イランやウクライナで報復連鎖",
@@ -221,6 +221,12 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月20日の動き）",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzSVpGSjc1c21QVk9aeEhfakJGNE45VFhuSGlQWTdLVjJwY1VsaGtROEdCd2d2M3JMX29SbjkyNV8wSlF1VGpfTnUybzZYb250T2lSR2RtYkQtWUFRdVJV?oc=5",
+     "source": "NHKニュース",
+     "at": "2026-12-20T22:30+09:00"
+    },
+    {
      "title": "ルーマニア沖船舶攻撃はロシアが戦争を終結したがっていないことの証拠＝シビハ宇外相",
      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTTdURnFSWVVGRXB3MXNYT251dUV6YnU3dS1Jc05CZUJDbHFhLUtoOV9vTzgxYzZuQVJZc2hiVXJNRTR2N2hIYUV4TkhDbjVCRWtmM3JaQkJza3ZKdW5TLTVaeWNlU0J6eGlVNTdhNnJvZEg0WFptS21yUVBFX3lhVjViY3JlM3QzUndGRXExRFhWSENJd3hQWjFlZnFrZkFWSDFGQW9lRkJKR0VWa1ktVE5MSkkzQ0RoeFZrcHRaZEIwNFd4WFY4WEI2YjR2Z2x4WmFzeklfc0JWeXZwM0FvbXJFOHdkN0ZuN1VzazAyMVk5ME9jYTdFcEZB0gH_AUFVX3lxTE9nSGdDY0YydWl0Q1JwMEl5R3U4OXZnT2xqejg4T3FadWtSZ3ZuTjBSSUF6dklkMG84WEdsVENPOGctR2I2dnlmdmdkSmVOQVhjMG95WnBvTFpmZ0E0ZW1CVHB4SFlqd2MteDhwbFZQRTgweHNrakZMUURNTmtxTmpxTjB3UllHNzRxaUtvQ3NlV1YwYUh3Z0t3dHRZZDBndHp4SzJrQmxHM0VlVlVfM3pNVGc4RmlMNkdIeEJScnFwXy1Hd3NFQXhZVkRJeGllRkVWWlRWYjFzNzRNdEdtUG5hbnA0Z0tGeDF5dzhadm95ZE5HYWhNZ2ZfNDltS1RVZw?oc=5",
      "source": "ウクルインフォルム通信",
@@ -249,12 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONjZUTVlUVzhuU0hYQ1NvakNDSUVLN3FBdnBnV1lmTDdrWkxKUFRyNk5wMmZMM2ZKcHlsWUdGdzdXX2lUVWFrOUdvVGo4LXhOWmJGTF9tRTdKUE5lcEEydnVZYVMxSmp1Nm05YVhlRUFZU0J4SmRsMi1BR2Qwb241NGtNX3owVV9kWGtBSk5JTWRxOWRQOHZFdG9BU3U2akc1aTZ5bnNscmNHbGhfQ2tqWjhkc2hLTkE1Rm9ENWxpR2NrVi1UYU5TS01waUdaanVMUU55T3pIOGswYmvSAeABQVVfeXFMTUo5dzYxOTI0OVZHbk0xaHh6Tk9yaTZKeTYyVnJCeVFKdHdocDZfN21ZZ2NnX3pFdFBtMWFZQnRKZkxNYlRDd1JPUlllVTJLZXZzT0VlY25xOHhidVRXc01kOE5GNkVEajBzQnhoVzF5YnJsMHNXckM2M3phb3BvVXlpLTJzNUdVazc2aEJwaHRJX3FwZUsxYlJKd1ZNd3pvTGJNVUEzd05pUlVHcjRLb2hTQUhDVURSTmhZUGJadzJZYWZEb2pLbGcxSmZUdDU5V0o1RHJhY01VbTN4dGQyTlc?oc=5",
      "source": "ウクルインフォルム通信",
      "at": "2026-12-20T18:44+09:00"
-    },
-    {
-     "title": "ウクライナ南部ザポリッジャでロシア軍の攻撃により死者４名、負傷者６５名",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdWw4VzB2elhwRllGcnFuajhwUUY1RFBTRUpRUGZxOTh4QlNlLXhSTmhDZGRaNXYzMkpQUUJDeE1ibzRvWUJfdUljX2VsT3lnLVlYeDZ6Q21KV1JOZHFwQ2dTVWNQTHd5LVZvelBkaVNVR3dsYklKWkV4REp0Y3MxQTYtVmRvMVlhSURBVUdfSE83bTI3QnlWLUVHT3RCekFsSmtRYVpMUUYxMlNnWWN5bW5UTFpKMG5IZGFWeDFTTzlHcHVWZ1ZKb9IBzgFBVV95cUxQejBxMWI0clE0NVA4ankzUkRZZEJTN2dYdDJRb2dxWHAzdEF3YVA3Sy0wcERtNXhESHh4WUhmeUc4YzB6T1FlSDBsakRGLVBDV25haFJjZkNnRElia3dMYkJySU1saXFZWEVQbXZ2dkZCZktYaGR6a0MtbW90eHRSeWZzTlFSWGZqbWpIVmhyS3NBM29pRDlVajhscnJwc1hXODNOTHIwX3lnSjg4NXpVR1RSNU9tUURuRGZESnJsM042dUNCRzJiUlhURE9rUQ?oc=5",
-     "source": "ウクルインフォルム通信",
-     "at": "2026-12-20T18:18+09:00"
     }
    ]
   },
@@ -275,12 +275,6 @@
      "at": "2026-12-20T11:46+09:00"
     },
     {
-     "title": "【欧州へのハイブリッド攻撃】無人機や偽情報、背後にロ ＮＡＴＯ足並み乱す狙いも",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yMnh0OHgxWmVXVGFHNUFPYjJlY0pzcEdZTFJsbEgwY09DcTZLb1BxVVd1UjVSRW9zRkotbGZaQzlGR1hoa0xDRFJGZ3Y0WHVDT2phZUlCR2hxMHR0MTlTbWd3aTRvVkhRam5YemZyS2VEOXl0N2l3?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-20T08:30+09:00"
-    },
-    {
      "title": "ヨーロッパは、破壊工作や、モスクワがNATO加盟国の連帯を試すのではないかという懸念を背景に、ロシアとの対決のリスクを警告（The Guardian）",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQWNyTmdKYmNZM3gyYUM5Und0QVBTNVo3ekpraUwyREV4NXRKeGp0T0dVbk5GeGg4RHBTTXdvdXZEeGl5YTIyeEJrSDlwaWwwZ2NLRWZYTEljNldZb09fRVdhM252cmhLQ09sZHZCT2ZvaVN4X0t4bW80LUt1a0lMU2tjbGRjOVdQbHM5TFphWU9FX2FCU2pDdDkyUXJXeExIeDlodXdKSQ?oc=5",
      "source": "Informat.ro",
@@ -297,6 +291,12 @@
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1RW1kU2lqR3FUSExnWU54ZFlHUzNoLVI1TmVaYkl1REx1a25QMXZEZm9OdzBjdU9EQ0VuZHBqVlhqalpBQ0xGeFJHRDFQSVg1Uy1zamsxWDBTWmZLQWk0SVNVNXNldkRKcFJDSQ?oc=5",
      "source": "日本経済新聞",
      "at": "2026-12-20T02:00+09:00"
+    },
+    {
+     "title": "NATOは、黒海の商船に対する攻撃を受け、ルーマニアへの支援を継続すると発表した",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVR3UWdScTl5ZGh5OWtSOEtPOUhGYWduaHQ3OEZDektObjMydjdXQUlqdWpXOURtOG9XYl9FaUJpVDl1bWxYc2tadk5uazI3UTh6TFZ4bDJnRGRMMlJTcy0xRUVxWmhreUFQU2ZYeTJRSy13M0hOSUF2ZFlJaGNzUzNhQmdNc3hQcU5BMWRfZnR3QVpFYl9yZDc3V0dmajhZb2xzQTJ2QlhNUEtsNHY3T0hUNF9kUUpR?oc=5",
+     "source": "Informat.ro",
+     "at": "2026-12-20T00:02+09:00"
     }
    ]
   }
@@ -347,14 +347,7 @@
    "at": "2026-12-19T15:52+09:00"
   }
  ],
- "japan": [
-  {
-   "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxRXhtQ0JvZFJLZFJrOEgyWWRKMW05OHZwT3RkbGpMSnFDVGxKWU51QlVYOS1MZmNMQUNQZk1oVkRTQ29FbzctaFVIZl84SkM3Y3RkdmU0dnZNSGNRYl9KTl9wYl9iQkpwNUw2aUZZMA?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-20T13:09+09:00"
-  }
- ],
+ "japan": [],
  "cyber": [
   {
    "title": "いわき市役所 窓口でのマイナ関連手続きを一時停止 住民基本台帳ネットワークでシステム障害（2026年12月20日掲載）",
@@ -369,22 +362,16 @@
    "at": "2026-12-20T14:48+09:00"
   },
   {
-   "title": "西日本128信金でシステム障害 決済、ATM利用できず",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWVFFYzdzY0RLMzVlU3JGVmw1a0RZRUZ5N3JKd2xuUlFCUHZuQ1lfZlpYUDdEQzNCdHhyQzFleHFmQkdkOWp1Y1JDc2xXRlhVZnlmQWlfMXMxaGN1YW9OX29FLVZlZ2dOcDVZb0duaTZ2cFVDN1V1eG1oWlZHc1c0eUZkNkd4TnZ5?oc=5",
-   "source": "北海道新聞デジタル",
-   "at": "2026-12-20T14:20+09:00"
+   "title": "エンに不正アクセス、15年前の求職者情報も流出か 検証や開発に使ったデータが残存",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IWEZjMmtSUTlXcnJQU3NUcm54Ty1nVnltR1ZGUUo3aHZBOXVkNEtxeWp1TnFzS3Z5aHNKYkp2dDc0QVpkQUNleWg4NWpJOHVkeEJDYmdjLTVPUXJlMjFN?oc=5",
+   "source": "千葉テレビ放送株式会社",
+   "at": "2026-12-20T21:57+09:00"
   },
   {
    "title": "インプレスグループで不正アクセス、『リットーミュージック会員』に情報漏えいのおそれ",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FdjE0WHVQeGlQT3lFdmVQdDlsTU1WQWNOY2RJT2p3NnhkS1BRTDZxSmYzd2RJUG11V2Q0SlVYQW12Q3BhVEZyVW9ZRzViazZmbXNxMkc5TFBpOTg0a3o4cmV5QnVLbVBLZ3c?oc=5",
    "source": "AppBank",
    "at": "2026-12-20T21:50+09:00"
-  },
-  {
-   "title": "エンに不正アクセス、15年前の求職者情報も流出か 検証や開発に使ったデータが残存",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NMl9EdzlNOXRRZ0w4UmpXTVB1dlYzVjFjeUZiSFZ1b1h4RXgwY2MzOG4wLWVlZ1RpNHpYeV9WWHl0WW42UklaelZZVFZpWXFZQ2c?oc=5",
-   "source": "CNET Japan",
-   "at": "2026-12-20T21:40+09:00"
   },
   {
    "title": "ZIPAIR、外部チャット不正アクセスで顧客情報9万7000件が流出 5言語の窓口を停止",
@@ -445,11 +432,24 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51dU56N21Md3Uwejl5UEpZMVZDVzRXOW0zQVljbTBzOXViSFMwc0NkLUs4REFiQXpaRE9rN0p1S2lMOURsMDFRZmFDNmt5Zk80QzdTVHEzcDB4YmllZW14RlRzSVVNUnNsN2Foeg?oc=5",
    "source": "日本経済新聞",
    "at": "2026-12-20T20:13+09:00"
+  },
+  {
+   "title": "インプレスHD、会員サーバへの不正アクセスで3サイト停止 住所や購入履歴が流出の恐れ",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nVFhsTU1jTnZJNU45OV9DVGZWN1Jmd1NleV9NM24zZWhIMW5pbUtuZVdOeDJjcm81WW9iS2dXbjlfbmpOMU00RkRXX1E4N0RkNVdTVVM0UkFzNTNlV3dSWEhmMGo5eXNEX0l3ak5HU2w0U040?oc=5",
+   "source": "BigGo ファイナンス",
+   "at": "2026-12-20T20:05+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月20日の動き）",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzSVpGSjc1c21QVk9aeEhfakJGNE45VFhuSGlQWTdLVjJwY1VsaGtROEdCd2d2M3JMX29SbjkyNV8wSlF1VGpfTnUybzZYb250T2lSR2RtYkQtWUFRdVJV?oc=5",
+   "source": "NHKニュース",
+   "at": "2026-12-20T22:30+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "日本が軍備増強を表明すると…米国は「歓迎」、中国は「猛反発」",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UaFZ5bFZha19RTW4xWVp6eHMyUGxhTGZSbk9ZcWVKNE9CcTItLTJxUS1OZERJV1Nrc0Z3NkZjT3JQbWE4bVdjal9Ea3J0Rjg?oc=5",
@@ -507,13 +507,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "ウクライナ南部ザポリッジャでロシア軍の攻撃により死者４名、負傷者６５名",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdWw4VzB2elhwRllGcnFuajhwUUY1RFBTRUpRUGZxOTh4QlNlLXhSTmhDZGRaNXYzMkpQUUJDeE1ibzRvWUJfdUljX2VsT3lnLVlYeDZ6Q21KV1JOZHFwQ2dTVWNQTHd5LVZvelBkaVNVR3dsYklKWkV4REp0Y3MxQTYtVmRvMVlhSURBVUdfSE83bTI3QnlWLUVHT3RCekFsSmtRYVpMUUYxMlNnWWN5bW5UTFpKMG5IZGFWeDFTTzlHcHVWZ1ZKb9IBzgFBVV95cUxQejBxMWI0clE0NVA4ankzUkRZZEJTN2dYdDJRb2dxWHAzdEF3YVA3Sy0wcERtNXhESHh4WUhmeUc4YzB6T1FlSDBsakRGLVBDV25haFJjZkNnRElia3dMYkJySU1saXFZWEVQbXZ2dkZCZktYaGR6a0MtbW90eHRSeWZzTlFSWGZqbWpIVmhyS3NBM29pRDlVajhscnJwc1hXODNOTHIwX3lnSjg4NXpVR1RSNU9tUURuRGZESnJsM042dUNCRzJiUlhURE9rUQ?oc=5",
-   "source": "ウクルインフォルム通信",
-   "at": "2026-12-20T18:18+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "日本の軍事力増強の具体例、中国の「台湾方面」への影響とは―香港誌",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yNHc3YWhkbGt1LVNmMTFJV0dBZlM5WVFPS1hQVVN4RjRmcGduZVZfVURXeS1xb0FBaU5CZ3U4NlIyLVVYem5tVHQwTHg4b3BZSU5DUjlWV0dUYjZDS2c?oc=5",
    "source": "Record China",
@@ -526,13 +519,6 @@
    "source": "Yahoo!ニュース",
    "at": "2026-12-20T16:35+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "対イラン大規模攻撃否定的 バンス氏、海峡の緊張巡り",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VYjlXdS1vYmtLTjdmSnpBLTdPelZYTHdJcjhnMnZOdV9CaVllNUxCcWFZNWQ2REVQcnQtcVd4THppSTQ5TENYelU3eDFHWkRGSWJ0VDZBSTgySnBz?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-20T14:37+09:00",
-   "topic": "イラン・アメリカ"
   },
   {
    "title": "北朝鮮の軍事技術がNATO最前線に 金正恩がベラルーシとの条約批准",
@@ -570,6 +556,13 @@
    "topic": "欧州・NATO"
   },
   {
+   "title": "米国、２日連続でイラン攻撃 トランプ氏、停戦交渉遅れ批判",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vT0twSmVKaDVFTVRpTTJ1N0hZNnBoTllPTmJlTGthc2cxTU9TQ2FmVFkzSnNxMC1lUFVrTy15TkgtVGpRUldvNkxkM3ZkVzNlLU5VUGdwSEJnMFFCOUktdFRYUm8?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-20T11:28+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
    "title": "1機数百ドルのドローン、日常を戦場に イランやウクライナで報復連鎖",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SRkFid1J4bVU1enZJMmlHQzJRLWhIRTVtV3pzTUc4M0N1aERtRzUzb25ScE5qSzV5VXg1RlNaUWUyZWlld1ZyX28yQUkzUFp2NkczVFRhc1VrYU40X0gtSGFQaWJkN2xUY0VFSQ?oc=5",
    "source": "日本経済新聞",
@@ -593,15 +586,15 @@
  ],
  "status": {
   "osaka": {
-   "level": "yellow",
+   "level": "green",
    "reasons": [
-    "「西日本128信金でシステム障害 決済、ATM利用できず」"
+    "警報なし・大きな揺れや停電の報道なし"
    ]
   },
   "japan": {
-   "level": "yellow",
+   "level": "green",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本海に数発、２日連続）"
+    "大きな地震やミサイルの報道なし"
    ]
   },
   "world": {
@@ -614,10 +607,10 @@
    ],
    "items": [
     {
-     "title": "対イラン大規模攻撃否定的 バンス氏、海峡の緊張巡り",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VYjlXdS1vYmtLTjdmSnpBLTdPelZYTHdJcjhnMnZOdV9CaVllNUxCcWFZNWQ2REVQcnQtcVd4THppSTQ5TENYelU3eDFHWkRGSWJ0VDZBSTgySnBz?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-20T14:37+09:00"
+     "title": "国際十大ニュース 2026年1位は「米イスラエルがイラン攻撃」",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zZGEzS0pRc0hLaGZvV1VYZ1VHT0JpWmZHRlJrQTN2dW94SlhUY05pZVI2QnNGN2ZXZ2RXamt1Y29aa0hkS3I4UTRKWG8yU0s5WlVNaW04akJwbnRnTHc?oc=5",
+     "source": "沖縄タイムス社",
+     "at": "2026-12-20T12:30+09:00"
     },
     {
      "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
@@ -626,10 +619,10 @@
      "at": "2026-12-20T13:09+09:00"
     },
     {
-     "title": "ルーマニア沖船舶攻撃はロシアが戦争を終結したがっていないことの証拠＝シビハ宇外相",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTTdURnFSWVVGRXB3MXNYT251dUV6YnU3dS1Jc05CZUJDbHFhLUtoOV9vTzgxYzZuQVJZc2hiVXJNRTR2N2hIYUV4TkhDbjVCRWtmM3JaQkJza3ZKdW5TLTVaeWNlU0J6eGlVNTdhNnJvZEg0WFptS21yUVBFX3lhVjViY3JlM3QzUndGRXExRFhWSENJd3hQWjFlZnFrZkFWSDFGQW9lRkJKR0VWa1ktVE5MSkkzQ0RoeFZrcHRaZEIwNFd4WFY4WEI2YjR2Z2x4WmFzeklfc0JWeXZwM0FvbXJFOHdkN0ZuN1VzazAyMVk5ME9jYTdFcEZB0gH_AUFVX3lxTE9nSGdDY0YydWl0Q1JwMEl5R3U4OXZnT2xqejg4T3FadWtSZ3ZuTjBSSUF6dklkMG84WEdsVENPOGctR2I2dnlmdmdkSmVOQVhjMG95WnBvTFpmZ0E0ZW1CVHB4SFlqd2MteDhwbFZQRTgweHNrakZMUURNTmtxTmpxTjB3UllHNzRxaUtvQ3NlV1YwYUh3Z0t3dHRZZDBndHp4SzJrQmxHM0VlVlVfM3pNVGc4RmlMNkdIeEJScnFwXy1Hd3NFQXhZVkRJeGllRkVWWlRWYjFzNzRNdEdtUG5hbnA0Z0tGeDF5dzhadm95ZE5HYWhNZ2ZfNDltS1RVZw?oc=5",
-     "source": "ウクルインフォルム通信",
-     "at": "2026-12-20T20:21+09:00"
+     "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月20日の動き）",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzSVpGSjc1c21QVk9aeEhfakJGNE45VFhuSGlQWTdLVjJwY1VsaGtROEdCd2d2M3JMX29SbjkyNV8wSlF1VGpfTnUybzZYb250T2lSR2RtYkQtWUFRdVJV?oc=5",
+     "source": "NHKニュース",
+     "at": "2026-12-20T22:30+09:00"
     }
    ]
   }
