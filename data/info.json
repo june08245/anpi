@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:00+09:00",
+ "updated": "2026-12-20T13:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -119,16 +119,16 @@
      "at": "2026-12-19T14:17+09:00"
     },
     {
+     "title": "米、インフラ攻撃でイランに圧力 橋破壊１０３人死傷か、応酬激化",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT3p6V1F5TW5OQ2xjNVBSaEJEWmU0N003eFdXSzNBM0JsX3JQR2hMN0ttdnRiU1E2djdzemt2eEpRRm5zQWlCS2FHd0w3TnJyZzFsRDNCY1lIcXl5akNXN1FIMzlYanZLc1U2RGJiYVVpNnJudEMyMEhfeTBwN3NxRzdoelU?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-19T13:20+09:00"
+    },
+    {
      "title": "米国、イラン石油制裁でインド企業2社と幹部3人を制裁対象に 7カ国にまたがる取り締まり",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83eUhnNlpmQWNxb2FZTkVFY21OamluVms0SlhscVNtb1FKQzFRazdjT1VkQUxOVHlRaUVvUnZnSlRfYTdONWVJZFYzMlcxRnpXaGFtdFU4d2pTNkhlRFE0al84RzMtUHFURzQ5WnJzWUc1Uzd1?oc=5",
      "source": "BigGo ファイナンス",
      "at": "2026-12-19T12:55+09:00"
-    },
-    {
-     "title": "米がイランに報復、応酬再燃か ヨルダン基地への奇襲に対し攻撃",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfNzBDVE5ENGRnc1Rwb3NwZXlWNHNkWm1POVI0dmZKVi1ObTkzZkRzNmNxUXBTcmQ2ZXpSbVRrTjRmSXgwZkQ0SkZGRnVvNFY2UFNOUDhSQXNsdFd2LWRQM0NIMTFQYUk5SGdza05fODlUNjgzZmZGM2tSZTg?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-19T12:41+09:00"
     }
    ]
   },
@@ -385,6 +385,12 @@
    "at": "2026-12-19T20:48+09:00"
   },
   {
+   "title": "オーストラリア内務省がサイバー攻撃被害、全国的な攻撃が激化",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pSV9ZeW8zdHBBTFAxSThsdjFXQlJqR2NKMTYxemg3QU9OWXlDekE1UHZDZ3JmZVVOM1p4S3dyUVdJb281SnJDcnBKWnBmU04xdm1KdHZhOWdyQVAzU2VvcnRMMERRSzlDaGc?oc=5",
+   "source": "Investing.com - FX",
+   "at": "2026-12-20T12:56+09:00"
+  },
+  {
    "title": "ドンキ運営のPPIH majica不正アクセスで74万件流出 (2026年12月20日掲載)",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzSjhCcEJhWldBQ2tYZllXMVN6ZHFMZjVCQVNHdk5zSlF2QXlEQTB2VFEzcEtnQWg3WUN0YlZja0dMRm1keV9RbXRaWjc3Q0I4MkpFU0FKaURsajN5bFE?oc=5",
    "source": "ライブドアニュース",
@@ -425,12 +431,6 @@
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDSXJVeVUyRUh4NXdaang3UmZjTEtOdXJSOXRBSmVqRHVLWWdwbXVzcDVyLWJWVUNGWVkzRGU5XzRDdG9QTC1qUk0xWmlBOXY2UHpibjhzalBWZ1A3VDFOa2ZjRVJJMTNTWG5yRlZHZS1STnBIbGhIN0c3ZUREQQ?oc=5",
    "source": "Reuters",
    "at": "2026-12-20T10:57+09:00"
-  },
-  {
-   "title": "韓国、12月前半の大企業サイバー攻撃届出が68件…前年同期の9.7倍、被害企業は最少31社",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50ZmNzRUtSNHZ2b2RTWHRxTkduQkN5cnhoakcyQWw3ZjZhekFiaVdTM3A1eUVjaFVsWmtHcUJ2MTJxbG00NUNNeXZ3Zk9TcWlNQlU4Z0lRbWxzbWwwZDZCdUVtN3BEZldteS11cUpveGlBYlZV?oc=5",
-   "source": "BigGo ファイナンス",
-   "at": "2026-12-20T10:55+09:00"
   }
  ],
  "tokyo": [],
@@ -593,7 +593,7 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「報復」2件",
+    "イラン・アメリカ：「攻撃」「報復」3件",
     "北朝鮮：「攻撃」1件",
     "ロシア：「攻撃」「破壊工作」3件",
     "欧州・NATO：「攻撃」「破壊工作」4件"
