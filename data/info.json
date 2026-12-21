@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-21T15:45+09:00",
- "errors": [],
+ "updated": "2026-12-21T16:01+09:00",
+ "errors": [
+  "outage"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -8,6 +10,16 @@
   "reported": "2026-12-17T22:29:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-21T15:54:00+09:00",
+   "place": "千葉県東方沖",
+   "mag": "4.3",
+   "maxi": "3",
+   "maxiRank": 3,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-21T12:46:00+09:00",
    "place": "長野県南部",
@@ -77,16 +89,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-20T01:48:00+09:00",
-   "place": "岩手県沖",
-   "mag": "3.2",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -95,40 +97,40 @@
    "label": "イラン・アメリカ",
    "items": [
     {
-     "title": "対イラン大規模攻撃否定的 バンス氏、海峡の緊張巡り",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LTDZTd0ZEZTA3STlvUjdKRWhqbUQ2QmQ4ejVKRWF5Z0VPdVhWVWNHNlVMZXFNejFMMVFFandxZFVCdzdJWGhsMDZjRmhTWHNOQUdzTzI3TEtkelVL?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-21T11:55+09:00"
-    },
-    {
-     "title": "原油先物上昇、イランやフーシ派の攻撃巡る懸念続く",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CRThIMG9PYVEwemdOWjJWVEhHVWlOeEprY203ZXViYmpTLTIwRE4tS0g3QXk5YnZqY0R4RzU0QmozY2F6anY3N0tPYmdncUpVV2QxZE56NnJ6LXAwNkZjRzIxQ2s3OXRBTWk4MmF4bWNNY0JPQ3puMUxMREVCdFE?oc=5",
-     "source": "Reuters",
-     "at": "2026-12-21T10:51+09:00"
-    },
-    {
      "title": "原油上昇、イランが中東でタンカー攻撃拡大－ブレント90ドル超",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HMWxodmh6WEt6bnlUTlVobUVDVFY1TlpsMnh4ZTdvYWxCTlJiSDJJUGxjVGl6X3RoZXFwQ2lUUDJlNWJNdFFlUVA5LXhCUGZnTzhVRGhxS2VVbkxCaWh6WmM0V3ZXdzN3VDlnNHVYZG5QWlV6?oc=5",
      "source": "TBS NEWS DIG",
      "at": "2026-12-21T10:43+09:00"
     },
     {
-     "title": "中東の海運が緊迫！イランが攻撃を激化させ、ブレント原油は90ドルを突破",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX05Zb1dUU3ZIWGlwSVJHemRHX1RxOVZUNi05eU00TmRLdE1YQVpXei11X05pVkZpdnlJZXZsUTR1SUtld29OUWxLQXctYy1BdlMtYktDMm82UWZVSjZ2VlBtdWZEcjhaaFFoUlRvRHZ2UU42cDBnd3hVWGdoMDNjd1J5amhSMmhGTGo5T2FwQ3dhNUlOZDE5Q3FCeGJOOElUcWgxWnVad09ISExoUHlCTk9OX2lybUk?oc=5",
-     "source": "Moomoo",
-     "at": "2026-12-21T10:14+09:00"
-    },
-    {
-     "title": "イランで乗用車爆発テロで捜査弾道ミサイル研究・開発拠点の街で科学者が標的か",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44em03WThiZXYxTVcyYmFOYVFYSlFCWEh1bjRuRnVQS2k3WFFWZFFLTU9mbXBuc2dZRWhVUnZ1ekhRZ1ZjX09tZHJfRXJPUWs3NXBZQ3lEMjNPVWxDcUlCWHNSV0VtODQ?oc=5",
-     "source": "ABCテレビ",
-     "at": "2026-12-21T09:56+09:00"
-    },
-    {
      "title": "イラン戦争の「終わり」が見えてきた、クーパー司令官とラトクリフCIA長官が握る終戦のカギ",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51Q1FCS0NnQU1RNHYtZDc4T1BubXhCX1VKdVBncHJrRmFRVlN1cmRTZHBqdS1uQXBDUzRBMzByNkdvZlVtclFrRC13ZjRkb21lQmdUWkFR?oc=5",
      "source": "JBpress",
      "at": "2026-12-21T06:00+09:00"
+    },
+    {
+     "title": "米国もマネしたイランの「格安自爆ドローン」韓国も導入へ！ 最新鋭戦闘機メーカーが独自の機体を初公開",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vakZUdkZHR1JZX3JvazZ2aVZ4dGN4Tm0xM254NEhtRHVaU0VtcTJGYnJiemluUHByaFpac1lwVTBDQ0lzZ2NmclBn?oc=5",
+     "source": "乗りものニュース",
+     "at": "2026-12-20T20:12+09:00"
+    },
+    {
+     "title": "イランの軍事警告から世界の思想家らの自白まで；「米の対イラン戦争の目的は未成就」",
+     "link": "https://news.google.com/rss/articles/CBMikgRBVV95cUxQSWRsQTdrbVFJTEZLY2phQTVIMFBMbWo2UlhmNWdDcjhzaVo1c3pTSldTWUthb1I1NWZLYlVJZUVia2FmYjVjSTJOaU9qbnRUbFFPbm02UG5YaEozQ2hIWWdCMnU5R1QtbHA5aXJ6N2xET2s0R1JVYnpYekIxd2pkWkZfblhTbEhKWDZ3eUZPZERXY1JRN1ZjTU9QY2pFVXQxdDZHSjdVTEduRVFIVHVNNnI5ZGFNMTNBVTgzWnpTbGZLUmg2T0ItU0JBd1lmODZBZ0FKbkJ5UmZodHNYZ3NFNnVCa3RXRFRRWkhkVVRmZlVYN2pIdnVJcm9WaTNhQkw3bUZzNTFaTjF0ekY5WFN6dzB2RzVMcjBlcFRvWjRLamJTVUxmX1FnSUlsMFJFYkFiaDJkUWZrQkx6UHdrOGhwM1hjWEplY202VEo4b3pQdDFtbGJuNkxlS3lGSjdCb1VYdENPVE5CWTgyMjVkSXhBdXpuZGlVTmZtZ1FvMm9jTzk0WEJTcDJVRzdfOXFRQ0xsZGJqd1M1S0diVlJraVNRcm8zTElsYlF4NmlBcWFHandrWWROdmNpQXBSbndyQ3l0R21WU1pKRVlGRGNXSDYyQmxLbFAxcXRWRUJzd2kxMXVMOXh3SEk0R0VHU3hZamtERm9vXzVzTFBuU21LLXlqWFZwR1dXbXJLc1NRdklmMWYtQQ?oc=5",
+     "source": "Pars Today",
+     "at": "2026-12-20T19:53+09:00"
+    },
+    {
+     "title": "対イラン大規模攻撃否定的 バンス氏、海峡の緊張巡り",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VYjlXdS1vYmtLTjdmSnpBLTdPelZYTHdJcjhnMnZOdV9CaVllNUxCcWFZNWQ2REVQcnQtcVd4THppSTQ5TENYelU3eDFHWkRGSWJ0VDZBSTgySnBz?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-20T14:37+09:00"
+    },
+    {
+     "title": "米中央軍、攻撃停止を進言か 対イラン「効果は限定的」",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZSTNNWC11U1dodzBQSTZWQUxlSU13RFFTb0hPcUhSbEZVZjUzMlcxNnQtNGhfX1dWOTMzYllUX19jakNJeDZsMVpIZ0Q2WThPOGhWMExjcDVqZGp5ek40?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-20T13:37+09:00"
     }
    ]
   },
@@ -227,34 +229,34 @@
      "at": "2026-12-21T15:33+09:00"
     },
     {
-     "title": "クリミア大橋にウクライナが相次ぐ攻撃、鉄道交通も停止に…ロシアの重要補給ルートを狙った攻撃の映像",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SRXU2NGJhUElSaVNyVzQ1SFY0Q0ZLWDU4TkZfV0Q3Vy1xMXp0ZWk1Y0VWRkVBNTZnY1NDTHhGVFFITXRoaG5icEtETUVhWE81OEJSV1l5aWdQQlZMRW1j?oc=5",
-     "source": "ニューズウィーク日本版",
-     "at": "2026-12-21T15:07+09:00"
-    },
-    {
-     "title": "『建設の仕事』と聞いたのに軍入隊…ロシア、東南アジア・アフリカで募兵詐欺",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2I5S01GaUstSE1fbTdnUmw4Y3BpdTdDMG5YcWtMVmY5YVZleDNwbm1aRWVWRXZjMHNWclhDQUZVNFZfMkNncGhJM2E4VnplMEZ0TExzWlA5cmJka1Y0SEZOeks3RXJCR1BYa3pDalJZZHk4bE1id2t0SlRuY1dYOTVSdGFXMnZu?oc=5",
-     "source": "조선일보",
-     "at": "2026-12-21T14:50+09:00"
-    },
-    {
-     "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月21日の動き）",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41VHR0M2tUVEtoLUJNelhBYW41a1BYdDJGUFNvV05acTdHaTZhM2tZbTNja2JnUWFNQXdpQ3BCQ01VQlYwYnpNRllZcldfdk1rdFFlbWYtOHdjQzZmeGpv?oc=5",
-     "source": "NHKニュース",
-     "at": "2026-12-21T13:52+09:00"
-    },
-    {
      "title": "ロシア軍を支える重要工場に「大打撃」か 攻撃を受けた施設の衛星画像が公開 ミサイル250発の生産に影響も（1/2 ページ）",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1icm1adWJRWlNGMnFfa01WR2lTMzRmLXVqd3RXb3BuYlJvdUFMWS02OVNnYTlyY0FJSkhWY3M0YkE2Z1M5OWxxQUxn?oc=5",
      "source": "乗りものニュース",
-     "at": "2026-12-21T12:37+09:00"
+     "at": "2026-12-21T15:17+09:00"
     },
     {
-     "title": "レオ14世、ロシアとウクライナのクリスマス停戦合意を歓迎",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNk5ySlhjcmdwbHBlN3lHckdINGIyRzF5Z3pUQV8wcUIzNnk3SXJtXzhKdzB5WTRMb01JU2J6LXpHUnBZT0FucEdFN0gzRlY4WGZ3UjNzeHNaNGp1aFFaVVRPYk9VZEVRTEFtNkU1MDRqYTU4OVAwaWJpQVlPSV9Cdm9pNmRBRGVUc3l1blF4R1BtVWpOSmhmOWI4M2NiUmg1?oc=5",
-     "source": "Vatican News",
-     "at": "2026-12-21T11:54+09:00"
+     "title": "ウクライナ軍 クリミア橋を攻撃 ロシア軍の重要な物資輸送路",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VTnpSU2ZXMTNnWmZpdl9mbXl5YVIzU2txRjRjWENrWkZCb1BmS2M5WDRreU9rNDFTaGJLS3l4c0Fzd0xCTXN3Y0xudVA0dEp0NTBJVUV4a2U3Tlpzdkxv?oc=5",
+     "source": "テレ東BIZ",
+     "at": "2026-12-21T11:13+09:00"
+    },
+    {
+     "title": "【写真】ロシアの軍服を着た父親の写真を手にするタイ人女性",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95Z0tXZEFsV2JfQVBiQjRuWm9HNzdNTWdYdFJaVVVwNHc5eHpZQ283M0s2enBtN0NrOE5hU0NzczluNHVFUmpiemVPcGh2UFlNa3d2dGloRQ?oc=5",
+     "source": "中央日報",
+     "at": "2026-12-21T07:37+09:00"
+    },
+    {
+     "title": "「月給2500ドル、建設現場の仕事」と言われたのに…ロシア軍に戦場へ送り込まれた東南アジアの人々（中央日報日本語版）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jWkFQaF9feG1zc01RT3Z3Z0pGaUJoWmYxb1Z6QVJsR3E3Sl9IdEttSWVLNTB3d1JyeG1OSHQtQnBuSzdWOGF5YlB4MGVyaHNvZEJIZGVyS2Iyd2Q4ajY4dUg0TmNKcm9rc2hSM1JHRnBoRG1SWmJZaHVzeTNXbnM?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-21T07:33+09:00"
+    },
+    {
+     "title": "ロシア軍兵士、ウクライナで50万人近く死亡－新データでさらに増加 フォトギャラリー | TBS CROSS DIG with Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkZkM4dHhyMTIybnlST3NhNjVHclpWMkliRmpTb3I1T0NBOU1VQnNhYUJGZER3MzE2OF8xeWlRV0Y1MjhfNzM1c09WSWtVbkRCbG9tRjAtR2tGUW90WDhFQ3FpblFycFdyZUtiejdibWNRdGZZRFhCNzU2OFo?oc=5",
+     "source": "TBS NEWS DIG",
+     "at": "2026-12-21T04:50+09:00"
     }
    ]
   },
@@ -262,12 +264,6 @@
    "key": "europe",
    "label": "欧州・NATO",
    "items": [
-    {
-     "title": "黒海の商船3隻攻撃、ロシアの関与と断定＝ルーマニア大統領",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZG1HR3V2aXNWTllHVnJKYkV1aTdnWEtqbzZneHZKWjBwczJTX2MyTVA1dE1OM1A4OWxNaHFzRjFMSnVqR1ROdFU1QmlZa1RaTW9KTUJKSmJwaDhua1gwOHpGRDh5TkVoZG5GSV9FLWs4ejBGOF9nOFVoWUFqTmRKaXRjUzNWdw?oc=5",
-     "source": "Reuters",
-     "at": "2026-12-21T09:25+09:00"
-    },
     {
      "title": "北朝鮮の軍事技術がNATO最前線に 金正恩がベラルーシとの条約批准",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJbVJUeFJRRldvU25Lbms5VVhQY29MYmx0ZXlxOVVYYjZqWFhaQ3h4dU1sRXNwbHdJa1k1Sm12UW9Da0tWMnktQ2prNGlrT04xelhJMkpYc2JiWjUyc25sOU1OSGV2dlFqOUoxQkhR?oc=5",
@@ -297,6 +293,12 @@
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQWNyTmdKYmNZM3gyYUM5Und0QVBTNVo3ekpraUwyREV4NXRKeGp0T0dVbk5GeGg4RHBTTXdvdXZEeGl5YTIyeEJrSDlwaWwwZ2NLRWZYTEljNldZb09fRVdhM252cmhLQ09sZHZCT2ZvaVN4X0t4bW80LUt1a0lMU2tjbGRjOVdQbHM5TFphWU9FX2FCU2pDdDkyUXJXeExIeDlodXdKSQ?oc=5",
      "source": "Informat.ro",
      "at": "2026-12-20T05:39+09:00"
+    },
+    {
+     "title": "ドイツ産業連盟DIVQSec、段階的なハイブリッドPQCとQKD展開を提唱する提言書を発表",
+     "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQbkRZSGZqSWd6RXFLZE5zMEY3RlFUSEpWVGdpVng3bmo3V25xZWFDdGxqejhjTWluemZmQ3VWVk1ySUlzZzNwT09KdTR4Zy1WclFsNXotS2hPQjdXUkM2djBuc1AyVE03Vi1wU3hTeTRmVnhWZ0x6cTBMX0hLd1VKcEhzdjhfQ1EtV0Rvd0R2OEJDaXlNVjVtakItMV96T3lUSy1aUk9FaDk1VFBUMkNJVHZDaUx4UUFlei1RY2JlU0FMc2hqVk8tWmFKT29iaF9iQTA0NlRxZ2l1Q3ppQ0EtZTZlbE92dkFzYWRVdFVJZFZaQ21pRi1OQlU5emc4M2UwaFBIdURELTUtdmstNmEtclFwNVlzMHYtbXIwUGJZZmlZanhSTEpXZlppa2E0emp2el9kQjkxTDBjc0tEdnZQSEp1X0cxUHJJNjI1ZVlYeTh4RWc3OFNKbXNNcEtrQQ?oc=5",
+     "source": "QUANTUM BUSINESS MAG",
+     "at": "2026-12-20T02:12+09:00"
     }
    ]
   }
@@ -347,20 +349,25 @@
    "at": "2026-12-19T15:52+09:00"
   }
  ],
- "japan": [
-  {
-   "title": "イランで乗用車爆発 テロで捜査 弾道ミサイル研究・開発拠点の街で科学者が標的か",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XTlBpOGdOaEEzM3VYNE5MY3JqY2thaTNiQUowdWdXbFRUdFYwNXRPbWdOVndGYVFYQWJEX0t3WEQ0VEYzV0dmOGZ6Y3ZjR3NsVklqOENBamstb29tN3ktLUNNLUhEb3FqQzZYYVgzUEU2ZmV4Wkc5aVdn?oc=5",
-   "source": "テレ朝NEWS",
-   "at": "2026-12-21T04:25+09:00"
-  }
- ],
+ "japan": [],
  "cyber": [
   {
-   "title": "佐野正弘のケータイ業界情報局 第192回 NTTドコモが3度の通信障害を発生させた「5G SA」、被害は小さいのになぜ重要なのか",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GekM3MVVCdGRfYWM4RE82azM3WERYb2R1ejNqUEpjRmdwRVRBM0xxSG01TjFpMkxRSG14TnVNNndpbFA0UnEySDJGczV1Z3RQYkxTVUJFTGIyVUxyTXM3aEtYT2hOeWNuX2xVR2FB?oc=5",
-   "source": "au Webポータル",
+   "title": "NTTドコモが3度の通信障害を発生させた「5G SA」、被害は小さいのになぜ重要なのか",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yZWtFR1F1emIwd2M1TjhHNm80TFBpNXRCTmNLTy1abGhqVXA2VVNQYllqYk9KQzNiTGFFaHJTdmk4aDY1bDFNUEFNUWhsdXhGUWtNd2Q3MEpNNGUw?oc=5",
+   "source": "マイナビニュース",
    "at": "2026-12-21T14:49+09:00"
+  },
+  {
+   "title": "インプレスホールディングスに不正アクセス、3会員サイト停止 ハッシュ化パスワードや購入履歴が漏洩した恐れ",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTHNiNGdRYkRLM0k1UF9UWTFwZVBXVWlpNFhTMl8xcDN1Y1dHZ0FSSTFEdV9oZndROGxmQlhWaXpBd3VCbkhPQWwxR0liaTZERnRaWnl3Z2ZfYzhzS3FralhJNjFCNDcyQkRUNmVfRUl6UnNfNnhncjQ3SEwwdzZfdzBwczNTT0FUWXFJYnpqSk1RSkJjdUVpclUtU1EwaUh1Rzc4T3VUNA?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-21T15:47+09:00"
+  },
+  {
+   "title": "ノジマ、モバイル会員情報が最大約1,848万件漏えい 社内のデータ分析用システムに不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50NG9OQ1lsY1gwcklhSnlscXNWNVgySVpHUWxsX1ZETUdmQlljbWcycVpqSFlfTjJtcmg0c0FJa2xQZHBQa3VfWDZ4dW1Yd3lvMzZrem9OVnBWNDA?oc=5",
+   "source": "NOVAIST",
+   "at": "2026-12-21T15:41+09:00"
   },
   {
    "title": "インプレス、不正アクセスでGANREF会員情報も漏えいのおそれ 電話番号や生年月が対象に",
@@ -373,12 +380,6 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MSFlaa2RzSGlLbXdqWUpVOW9iX2hjVUlrcUFYRW1EZmRPQXZURUxPWmFhUFFZcFJqWVFSLWNKd0hLTmd2VG53b2Q4STl0ckUtODltRXV0ejN4VzduUUxfLUhPcklENWZCNHZCV3VPMVN4Q2wyYjRxUjRtQ0hycUU?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-21T15:35+09:00"
-  },
-  {
-   "title": "豪内務省、サイバー攻撃でオンライン窓口の一部を停止 影響を受けたサービスに代替手段を用意",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nSVQ2TDNYamIyNmhBVjJKUzA4Qjl1Q2dsMVJBUW0zR3FjZmtHdkxUcnQwNGp3dEd2ckxodERNUGVSSUVoUmNCVzlKWElXMXFlVHgxbFhNWXRlbU1JdnR3ZzFnTQ?oc=5",
-   "source": "NOVAIST",
-   "at": "2026-12-21T15:25+09:00"
   },
   {
    "title": "AOKI・ORIHICA通販に不正アクセス2件 店頭注文の顧客情報が漏えい",
@@ -423,12 +424,6 @@
    "at": "2026-12-21T15:14+09:00"
   },
   {
-   "title": "インフォネット「infoCMS」へのサイバー攻撃、全面復旧は2027年2月末までの見通し|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTzhfdjZUZDZYZGxCVVF6czVkdW9udFpsbmZPS29FTFpJcHNrVEtJYWRuRWN1SUNWa0NkZnFwbzJnT2dPQTlJT3hORUtsS3VvSVZxZU9yMWdUanZCdTByU2hRRWRCUjhWckpLaHZGX2ZFNXNFcEhLeTZ5VXdtRHRrSnFEX2VXTzJHOG1tLW1LM1pqZ25rZURMaHo5YzlkTGlHaTA3X2ZVbXJqSGJ5UEVONmxqZw?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-21T15:13+09:00"
-  },
-  {
    "title": "現代車証券に不正アクセス、顧客1万9000人の情報流出",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaTl1dVllZWpkZS1NQmF5bC1icTd0MmNkdTZNMmQ0WWthb2FsdUdqaVVyUG5MX3Z5UGpUSzVXcVpmWXpEdDJqaTJ4YnhWUG5mR3ZyWDJNOHlwVVNiMmxqTExXNWFqd0JlTWlnZWxQcnFtcnBiRzE3N0dhSWlJZktYV9IBlAFBVV95cUxONEpTVXBtY3I3VkdESEg1a1dGRHBKZG01aWhzU2JiTGdNTlp1UlM0UlI5ekU4em1rVjhyLTNJUjRBR2ctSTNtd1Y5d1lmMk00VUc0UldOUGxHYlFRcjBwNVhKakZSNEVlYXhldk9JTXFueFJTOHVIZkYyTEZRaVhPTHRTdnZwX1VTWDRQSzRBckFVV3hv?oc=5",
    "source": "Chosunbiz",
@@ -458,10 +453,10 @@
    "topic": "ロシア"
   },
   {
-   "title": "クリミア大橋にウクライナが相次ぐ攻撃、鉄道交通も停止に…ロシアの重要補給ルートを狙った攻撃の映像",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SRXU2NGJhUElSaVNyVzQ1SFY0Q0ZLWDU4TkZfV0Q3Vy1xMXp0ZWk1Y0VWRkVBNTZnY1NDTHhGVFFITXRoaG5icEtETUVhWE81OEJSV1l5aWdQQlZMRW1j?oc=5",
-   "source": "ニューズウィーク日本版",
-   "at": "2026-12-21T15:07+09:00",
+   "title": "ロシア軍を支える重要工場に「大打撃」か 攻撃を受けた施設の衛星画像が公開 ミサイル250発の生産に影響も（1/2 ページ）",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1icm1adWJRWlNGMnFfa01WR2lTMzRmLXVqd3RXb3BuYlJvdUFMWS02OVNnYTlyY0FJSkhWY3M0YkE2Z1M5OWxxQUxn?oc=5",
+   "source": "乗りものニュース",
+   "at": "2026-12-21T15:17+09:00",
    "topic": "ロシア"
   },
   {
@@ -470,27 +465,6 @@
    "source": "東京報道新聞",
    "at": "2026-12-21T15:01+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "『建設の仕事』と聞いたのに軍入隊…ロシア、東南アジア・アフリカで募兵詐欺",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2I5S01GaUstSE1fbTdnUmw4Y3BpdTdDMG5YcWtMVmY5YVZleDNwbm1aRWVWRXZjMHNWclhDQUZVNFZfMkNncGhJM2E4VnplMEZ0TExzWlA5cmJka1Y0SEZOeks3RXJCR1BYa3pDalJZZHk4bE1id2t0SlRuY1dYOTVSdGFXMnZu?oc=5",
-   "source": "조선일보",
-   "at": "2026-12-21T14:50+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月21日の動き）",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41VHR0M2tUVEtoLUJNelhBYW41a1BYdDJGUFNvV05acTdHaTZhM2tZbTNja2JnUWFNQXdpQ3BCQ01VQlYwYnpNRllZcldfdk1rdFFlbWYtOHdjQzZmeGpv?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-21T13:52+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "ロシア軍を支える重要工場に「大打撃」か 攻撃を受けた施設の衛星画像が公開 ミサイル250発の生産に影響も（1/2 ページ）",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1icm1adWJRWlNGMnFfa01WR2lTMzRmLXVqd3RXb3BuYlJvdUFMWS02OVNnYTlyY0FJSkhWY3M0YkE2Z1M5OWxxQUxn?oc=5",
-   "source": "乗りものニュース",
-   "at": "2026-12-21T12:37+09:00",
-   "topic": "ロシア"
   },
   {
    "title": "北朝鮮、非核化だけでなく「核軍縮」交渉にも応じない可能性…韓国専門家、2027年も米朝関係膠着と予測",
@@ -507,25 +481,11 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "対イラン大規模攻撃否定的 バンス氏、海峡の緊張巡り",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LTDZTd0ZEZTA3STlvUjdKRWhqbUQ2QmQ4ejVKRWF5Z0VPdVhWVWNHNlVMZXFNejFMMVFFandxZFVCdzdJWGhsMDZjRmhTWHNOQUdzTzI3TEtkelVL?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-21T11:55+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "レオ14世、ロシアとウクライナのクリスマス停戦合意を歓迎",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNk5ySlhjcmdwbHBlN3lHckdINGIyRzF5Z3pUQV8wcUIzNnk3SXJtXzhKdzB5WTRMb01JU2J6LXpHUnBZT0FucEdFN0gzRlY4WGZ3UjNzeHNaNGp1aFFaVVRPYk9VZEVRTEFtNkU1MDRqYTU4OVAwaWJpQVlPSV9Cdm9pNmRBRGVUc3l1blF4R1BtVWpOSmhmOWI4M2NiUmg1?oc=5",
-   "source": "Vatican News",
-   "at": "2026-12-21T11:54+09:00",
+   "title": "ウクライナ軍 クリミア橋を攻撃 ロシア軍の重要な物資輸送路",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VTnpSU2ZXMTNnWmZpdl9mbXl5YVIzU2txRjRjWENrWkZCb1BmS2M5WDRreU9rNDFTaGJLS3l4c0Fzd0xCTXN3Y0xudVA0dEp0NTBJVUV4a2U3Tlpzdkxv?oc=5",
+   "source": "テレ東BIZ",
+   "at": "2026-12-21T11:13+09:00",
    "topic": "ロシア"
-  },
-  {
-   "title": "原油先物上昇、イランやフーシ派の攻撃巡る懸念続く",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CRThIMG9PYVEwemdOWjJWVEhHVWlOeEprY203ZXViYmpTLTIwRE4tS0g3QXk5YnZqY0R4RzU0QmozY2F6anY3N0tPYmdncUpVV2QxZE56NnJ6LXAwNkZjRzIxQ2s3OXRBTWk4MmF4bWNNY0JPQ3puMUxMREVCdFE?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-21T10:51+09:00",
-   "topic": "イラン・アメリカ"
   },
   {
    "title": "原油上昇、イランが中東でタンカー攻撃拡大－ブレント90ドル超",
@@ -533,27 +493,6 @@
    "source": "TBS NEWS DIG",
    "at": "2026-12-21T10:43+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "中東の海運が緊迫！イランが攻撃を激化させ、ブレント原油は90ドルを突破",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX05Zb1dUU3ZIWGlwSVJHemRHX1RxOVZUNi05eU00TmRLdE1YQVpXei11X05pVkZpdnlJZXZsUTR1SUtld29OUWxLQXctYy1BdlMtYktDMm82UWZVSjZ2VlBtdWZEcjhaaFFoUlRvRHZ2UU42cDBnd3hVWGdoMDNjd1J5amhSMmhGTGo5T2FwQ3dhNUlOZDE5Q3FCeGJOOElUcWgxWnVad09ISExoUHlCTk9OX2lybUk?oc=5",
-   "source": "Moomoo",
-   "at": "2026-12-21T10:14+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "イランで乗用車爆発テロで捜査弾道ミサイル研究・開発拠点の街で科学者が標的か",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44em03WThiZXYxTVcyYmFOYVFYSlFCWEh1bjRuRnVQS2k3WFFWZFFLTU9mbXBuc2dZRWhVUnZ1ekhRZ1ZjX09tZHJfRXJPUWs3NXBZQ3lEMjNPVWxDcUlCWHNSV0VtODQ?oc=5",
-   "source": "ABCテレビ",
-   "at": "2026-12-21T09:56+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "黒海の商船3隻攻撃、ロシアの関与と断定＝ルーマニア大統領",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZG1HR3V2aXNWTllHVnJKYkV1aTdnWEtqbzZneHZKWjBwczJTX2MyTVA1dE1OM1A4OWxNaHFzRjFMSnVqR1ROdFU1QmlZa1RaTW9KTUJKSmJwaDhua1gwOHpGRDh5TkVoZG5GSV9FLWs4ejBGOF9nOFVoWUFqTmRKaXRjUzNWdw?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-21T09:25+09:00",
-   "topic": "欧州・NATO"
   },
   {
    "title": "暗号資産の盗難、過去最悪の100億ドル超 うち北朝鮮系の攻撃が8割を占める",
@@ -568,6 +507,20 @@
    "source": "Yahoo!ニュース",
    "at": "2026-12-21T07:46+09:00",
    "topic": "北朝鮮"
+  },
+  {
+   "title": "【写真】ロシアの軍服を着た父親の写真を手にするタイ人女性",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95Z0tXZEFsV2JfQVBiQjRuWm9HNzdNTWdYdFJaVVVwNHc5eHpZQ283M0s2enBtN0NrOE5hU0NzczluNHVFUmpiemVPcGh2UFlNa3d2dGloRQ?oc=5",
+   "source": "中央日報",
+   "at": "2026-12-21T07:37+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "「月給2500ドル、建設現場の仕事」と言われたのに…ロシア軍に戦場へ送り込まれた東南アジアの人々（中央日報日本語版）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jWkFQaF9feG1zc01RT3Z3Z0pGaUJoWmYxb1Z6QVJsR3E3Sl9IdEttSWVLNTB3d1JyeG1OSHQtQnBuSzdWOGF5YlB4MGVyaHNvZEJIZGVyS2Iyd2Q4ajY4dUg0TmNKcm9rc2hSM1JHRnBoRG1SWmJZaHVzeTNXbnM?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-21T07:33+09:00",
+   "topic": "ロシア"
   },
   {
    "title": "警察庁、ＩＴ２社に感謝状 北朝鮮サイバー攻撃受け",
@@ -589,13 +542,55 @@
    "source": "JBpress",
    "at": "2026-12-21T06:00+09:00",
    "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "ロシア軍兵士、ウクライナで50万人近く死亡－新データでさらに増加 フォトギャラリー | TBS CROSS DIG with Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkZkM4dHhyMTIybnlST3NhNjVHclpWMkliRmpTb3I1T0NBOU1VQnNhYUJGZER3MzE2OF8xeWlRV0Y1MjhfNzM1c09WSWtVbkRCbG9tRjAtR2tGUW90WDhFQ3FpblFycFdyZUtiejdibWNRdGZZRFhCNzU2OFo?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-21T04:50+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "日本が軍備増強を表明すると…米国は「歓迎」、中国は「猛反発」",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UaFZ5bFZha19RTW4xWVp6eHMyUGxhTGZSbk9ZcWVKNE9CcTItLTJxUS1OZERJV1Nrc0Z3NkZjT3JQbWE4bVdjal9Ea3J0Rjg?oc=5",
+   "source": "매일경제",
+   "at": "2026-12-20T21:49+09:00",
+   "topic": "中国・台湾"
+  },
+  {
+   "title": "米国もマネしたイランの「格安自爆ドローン」韓国も導入へ！ 最新鋭戦闘機メーカーが独自の機体を初公開",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vakZUdkZHR1JZX3JvazZ2aVZ4dGN4Tm0xM254NEhtRHVaU0VtcTJGYnJiemluUHByaFpac1lwVTBDQ0lzZ2NmclBn?oc=5",
+   "source": "乗りものニュース",
+   "at": "2026-12-20T20:12+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "イランの軍事警告から世界の思想家らの自白まで；「米の対イラン戦争の目的は未成就」",
+   "link": "https://news.google.com/rss/articles/CBMikgRBVV95cUxQSWRsQTdrbVFJTEZLY2phQTVIMFBMbWo2UlhmNWdDcjhzaVo1c3pTSldTWUthb1I1NWZLYlVJZUVia2FmYjVjSTJOaU9qbnRUbFFPbm02UG5YaEozQ2hIWWdCMnU5R1QtbHA5aXJ6N2xET2s0R1JVYnpYekIxd2pkWkZfblhTbEhKWDZ3eUZPZERXY1JRN1ZjTU9QY2pFVXQxdDZHSjdVTEduRVFIVHVNNnI5ZGFNMTNBVTgzWnpTbGZLUmg2T0ItU0JBd1lmODZBZ0FKbkJ5UmZodHNYZ3NFNnVCa3RXRFRRWkhkVVRmZlVYN2pIdnVJcm9WaTNhQkw3bUZzNTFaTjF0ekY5WFN6dzB2RzVMcjBlcFRvWjRLamJTVUxmX1FnSUlsMFJFYkFiaDJkUWZrQkx6UHdrOGhwM1hjWEplY202VEo4b3pQdDFtbGJuNkxlS3lGSjdCb1VYdENPVE5CWTgyMjVkSXhBdXpuZGlVTmZtZ1FvMm9jTzk0WEJTcDJVRzdfOXFRQ0xsZGJqd1M1S0diVlJraVNRcm8zTElsYlF4NmlBcWFHandrWWROdmNpQXBSbndyQ3l0R21WU1pKRVlGRGNXSDYyQmxLbFAxcXRWRUJzd2kxMXVMOXh3SEk0R0VHU3hZamtERm9vXzVzTFBuU21LLXlqWFZwR1dXbXJLc1NRdklmMWYtQQ?oc=5",
+   "source": "Pars Today",
+   "at": "2026-12-20T19:53+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "対イラン大規模攻撃否定的 バンス氏、海峡の緊張巡り",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VYjlXdS1vYmtLTjdmSnpBLTdPelZYTHdJcjhnMnZOdV9CaVllNUxCcWFZNWQ2REVQcnQtcVd4THppSTQ5TENYelU3eDFHWkRGSWJ0VDZBSTgySnBz?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-20T14:37+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "北朝鮮の軍事技術がNATO最前線に 金正恩がベラルーシとの条約批准",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJbVJUeFJRRldvU25Lbms5VVhQY29MYmx0ZXlxOVVYYjZqWFhaQ3h4dU1sRXNwbHdJa1k1Sm12UW9Da0tWMnktQ2prNGlrT04xelhJMkpYc2JiWjUyc25sOU1OSGV2dlFqOUoxQkhR?oc=5",
+   "source": "au Webポータル",
+   "at": "2026-12-20T14:17+09:00",
+   "topic": "欧州・NATO"
   }
  ],
  "status": {
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "「佐野正弘のケータイ業界情報局 第192回 NTTドコモが3度の通信障害を発生させ」"
+    "「NTTドコモが3度の通信障害を発生させた「5G SA」、被害は小さいのになぜ重要」"
    ]
   },
   "japan": {
@@ -607,17 +602,16 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「ミサイル」5件",
+    "イラン・アメリカ：「攻撃」1件",
     "北朝鮮：「攻撃」3件",
-    "ロシア：「攻撃」「ミサイル」3件",
-    "欧州・NATO：「攻撃」1件"
+    "ロシア：「攻撃」「ミサイル」2件"
    ],
    "items": [
     {
-     "title": "対イラン大規模攻撃否定的 バンス氏、海峡の緊張巡り",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LTDZTd0ZEZTA3STlvUjdKRWhqbUQ2QmQ4ejVKRWF5Z0VPdVhWVWNHNlVMZXFNejFMMVFFandxZFVCdzdJWGhsMDZjRmhTWHNOQUdzTzI3TEtkelVL?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-21T11:55+09:00"
+     "title": "原油上昇、イランが中東でタンカー攻撃拡大－ブレント90ドル超",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HMWxodmh6WEt6bnlUTlVobUVDVFY1TlpsMnh4ZTdvYWxCTlJiSDJJUGxjVGl6X3RoZXFwQ2lUUDJlNWJNdFFlUVA5LXhCUGZnTzhVRGhxS2VVbkxCaWh6WmM0V3ZXdzN3VDlnNHVYZG5QWlV6?oc=5",
+     "source": "TBS NEWS DIG",
+     "at": "2026-12-21T10:43+09:00"
     },
     {
      "title": "北朝鮮系とみられる攻撃が大半 暗号資産盗難、2026年は過去最高100億ドル",
@@ -626,10 +620,10 @@
      "at": "2026-12-21T15:01+09:00"
     },
     {
-     "title": "クリミア大橋にウクライナが相次ぐ攻撃、鉄道交通も停止に…ロシアの重要補給ルートを狙った攻撃の映像",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SRXU2NGJhUElSaVNyVzQ1SFY0Q0ZLWDU4TkZfV0Q3Vy1xMXp0ZWk1Y0VWRkVBNTZnY1NDTHhGVFFITXRoaG5icEtETUVhWE81OEJSV1l5aWdQQlZMRW1j?oc=5",
-     "source": "ニューズウィーク日本版",
-     "at": "2026-12-21T15:07+09:00"
+     "title": "ロシア軍を支える重要工場に「大打撃」か 攻撃を受けた施設の衛星画像が公開 ミサイル250発の生産に影響も（1/2 ページ）",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1icm1adWJRWlNGMnFfa01WR2lTMzRmLXVqd3RXb3BuYlJvdUFMWS02OVNnYTlyY0FJSkhWY3M0YkE2Z1M5OWxxQUxn?oc=5",
+     "source": "乗りものニュース",
+     "at": "2026-12-21T15:17+09:00"
     }
    ]
   }
