@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:30+09:00",
+ "updated": "2026-12-21T22:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -138,8 +138,8 @@
    "items": [
     {
      "title": "中国に台湾外交尊重を要求 パラオ首脳「揺るぎない」",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GejNqdnBnRzM1MGJCS3l5SXZNbGZieTN4QUcyUFluMjBEd3UyOHdsdmwyNC1xQ1QyXzFGaGg4U3QtdFdtdGdMRXV0X3FlUDhpdW5odENLdlQ3R1NrQmc?oc=5",
-     "source": "新潟日報",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CWFR0aTk0d01LWkx3Y2hWT0otNmdjQm96MnFWRjhmVEx5RktHSUllaFcya1BydmpkSFo0QUI0S1VtMDY1WENoaGJrdEItQnRN?oc=5",
+     "source": "日本海新聞",
      "at": "2026-12-21T21:00+09:00"
     },
     {
@@ -197,12 +197,6 @@
      "at": "2026-12-21T12:31+09:00"
     },
     {
-     "title": "北朝鮮製ミサイル使用か ロシア軍、ウクライナに",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtTmVpRjBYNndtYWhnV2dMTlFDWDc1TVUxd2hENXlqRjdsODZZa1RWVUVRcFZKSno5YUhhVEtkWm91U2lQVHJ6Y1k2S1JIMXRXWG01QnlDS3dhWXJoY1dJdW43emJJNkxfWTBfbUJVeFJXQQ?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-21T11:50+09:00"
-    },
-    {
      "title": "暗号資産の盗難、過去最悪の100億ドル超 うち北朝鮮系の攻撃が8割を占める",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15SEFnMWZaWjZwaDg5TDd4TnlDQmpmQjZZb2l5Rk5TcXRWeXFQa2d5RHJ0eEVrNzYyR3VWQ2VPOWVvRVNQWGZhV1BYNTZKb3ItS1E?oc=5",
      "source": "CNET Japan",
@@ -213,6 +207,12 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83RENXT19IUVgtZGFsRDk1Y3BCd180bE1Cb2k2WWV2TFh0X2pWaXhRcm55WjlfYzgwOVRjb0lmTHRtMk9lZ0ZURENJQmdYdWRjX3JwYjlCcVUxTk5ySzZQUGRCcmpCa2NtVU1LbERxcTZObGVCaTZyYUc2QnNvQ2M?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-21T07:46+09:00"
+    },
+    {
+     "title": "警察庁、ＩＴ２社に感謝状 北朝鮮サイバー攻撃受け",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yZktIQi1HRWxUNmNZNG00ZlpMUTN0YWo1S0pCNFFWbjhpS3VScmg2R1R6TmlFcENsaVNPcFJLakNMeG93TUxnVVY4UXNERmJ0R19CNHRjZjB1dw?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-21T07:18+09:00"
     }
    ]
   },
@@ -350,6 +350,12 @@
  ],
  "cyber": [
   {
+   "title": "【通信障害のお知らせ】ライドの開始・終了操作ができない場合がある事象について（12月21日 21時50分頃〜）",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4wYXd4cmhnUkU3RXdIS3dSQ01PLXJ4ZWRSTmx3T1FqWm5uM0NjR2VRRmgzZG9Lb01yby0wSGtOcVN0QnVXZ3k0?oc=5",
+   "source": "Luup",
+   "at": "2026-12-21T22:44+09:00"
+  },
+  {
    "title": "西日本１２８信金でシステム障害 決済、ＡＴＭ利用できず",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfRlNIeGZpUW5JQjF6R0ZzNDJEUEIzNnN6RjZmcGxFWUNBR2dMRDdMZWtvMjJMWFB1ZFpJczZ1aGwwSGNISnBKdTJqUDhqMnVPRGVSNGpoZXFYWHRETE11R0pmU19iN0E?oc=5",
    "source": "山陽新聞",
@@ -404,10 +410,10 @@
    "at": "2026-12-21T21:00+09:00"
   },
   {
-   "title": "Artexへのサイバー攻撃がサイバーセキュリティ株の上昇を後押し、OneSpanが首位に",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQW4tTGxfQUkzTVh1SHJpY0VZWlhBQUtvMmxLT1M1U2lkQ2lNRl81VEd5OFFVVEpsNnFxLURfNDhlN3VBbDZYa2hWNGctOVktbWtIeVZCMlBmbGM0NVpUbWFQZ3BDdkRCVzlNTzZHem5JZUJqcmszekdRUS04MUlfWGhfNXhKN25DaDlzMFprdnVBQk5IbWppVFlJeUdjNWNlZU82U2d4UQ?oc=5",
-   "source": "OrcaRouter",
-   "at": "2026-12-21T20:41+09:00"
+   "title": "セブン‐イレブン、税込700円以上のPayPay決済で最大全額還元 12月26日から9日間限定で実施",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLNmRSWE9TLWpnRTBDTUJnOHI5WUJ2UjdKZjJ1dkdkeWoxZnV5OWluN2hyVkRiNTR3enpadTRrOXAyVXFlTGtpekR5YTRRZkxSZXh5MA?oc=5",
+   "source": "AMP[アンプ]",
+   "at": "2026-12-21T20:36+09:00"
   },
   {
    "title": "八十二長野銀行のウェブシステムで不正アクセス、個人情報4万5000件が閲覧された可能性あり",
@@ -432,12 +438,6 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUTNLODdvaFNhMFJaN0l2aGxuM2dwYll0Vldvbk5ENm1kdG5ZT0RCVV9tdF8taEhneDBQcUV2ejJtU21ObUJ3cWFid3h2REVWeVdodUpiRHpvTE1VSWp0cTh3UVZ1UFJEaWhtOHlfaVl2ekVYdU8xcm1IenNGZDdwVkN1alNzZkNkZ2xqWktqX1hVQzZTZ0ZYRzFyVkRUOVJCaHdPNDJWZzUyZ0FTck9fRm9n?oc=5",
    "source": "合同会社ロケットボーイズ",
    "at": "2026-12-21T20:26+09:00"
-  },
-  {
-   "title": "ノジマ、個人情報1800万件漏えい＝社内システムに不正アクセス(時事通信)",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVlJBbzJGdmtIV3JtaEYtUjIyTFBMOTROLXBWOFNtOHQxWlpWbDE3ZDFiYjNMS3hXTDVuODVYWEtuS3JhWnVSWEcwUmRWdWYtbS1tTHhocDZlZldJdGpoVGg4NWNWRkVtbzlBQVFEQXUwRTAwUFZzbVpfUUVtRDE3SDZGNXFVNVE?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "at": "2026-12-21T20:20+09:00"
   }
  ],
  "tokyo": [],
@@ -459,8 +459,8 @@
   },
   {
    "title": "中国に台湾外交尊重を要求 パラオ首脳「揺るぎない」",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GejNqdnBnRzM1MGJCS3l5SXZNbGZieTN4QUcyUFluMjBEd3UyOHdsdmwyNC1xQ1QyXzFGaGg4U3QtdFdtdGdMRXV0X3FlUDhpdW5odENLdlQ3R1NrQmc?oc=5",
-   "source": "新潟日報",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CWFR0aTk0d01LWkx3Y2hWT0otNmdjQm96MnFWRjhmVEx5RktHSUllaFcya1BydmpkSFo0QUI0S1VtMDY1WENoaGJrdEItQnRN?oc=5",
+   "source": "日本海新聞",
    "at": "2026-12-21T21:00+09:00",
    "topic": "中国・台湾"
   },
@@ -601,7 +601,7 @@
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「攻撃」「ミサイル」2件",
-    "北朝鮮：「攻撃」「ミサイル」3件",
+    "北朝鮮：「攻撃」3件",
     "ロシア：「攻撃」「ミサイル」5件",
     "欧州・NATO：「攻撃」1件"
    ],
