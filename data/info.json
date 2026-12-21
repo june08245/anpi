@@ -1,8 +1,6 @@
 {
- "updated": "2026-12-21T22:00+09:00",
- "errors": [
-  "nankai"
- ],
+ "updated": "2026-12-21T22:15+09:00",
+ "errors": [],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -139,9 +137,9 @@
    "label": "中国・台湾",
    "items": [
     {
-     "title": "中国に台湾外交尊重を要求 パラオ首脳「揺るぎない」 | | 全国のニュース",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sZlduUVkzNnE3NmdmaHBrMkFjQXp2V0dETng2bTF1b2pKUFVUZzdpOWI0TUdPMkZ6WmxFQjJxZnVYM2xfQXRnSVNoamdwTWxQZnFDaDF3?oc=5",
-     "source": "佐賀新聞",
+     "title": "中国に台湾外交尊重を要求 パラオ首脳「揺るぎない」",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jVDhYZmlEWHlocHJTcWM3MjJDc1ljdU54ampZeVcxMHJabnBzdk96LXZrUEs2SnFrLWw5dWt4STdZRjlGY1VFZGRBUE5xN0FsT3N6UUxwZDdBRDlW?oc=5",
+     "source": "琉球新報デジタル",
      "at": "2026-12-21T21:00+09:00"
     },
     {
@@ -179,7 +177,44 @@
   {
    "key": "nk",
    "label": "北朝鮮",
-   "items": []
+   "items": [
+    {
+     "title": "北朝鮮系とみられる攻撃が大半 暗号資産盗難、2026年は過去最高100億ドル",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sdk1qQjZpcVExMFRWYU0weVplcFU2R1ZkSllBTjV5bkxTZGhvZnF3Ti02T1FMVzVobWVfd2wyelhEOE55REp3Y29zdDVIOHJYM2Jn?oc=5",
+     "source": "東京報道新聞",
+     "at": "2026-12-21T17:11+09:00"
+    },
+    {
+     "title": "北朝鮮、非核化だけでなく「核軍縮」交渉にも応じない可能性…韓国専門家、2027年も米朝関係膠着と予測",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xaFV5VEx2al9yRG1qQ0M5WnRSZ3FYNlB6bGtBNUp3ay1uMVB4Qm04Tk1LQ1JiYTRoUEx6aDJZUXdjVlMzMmpia2pielBpbkNOQ2fSAVRBVV95cUxQOF9LNmlUbEV3V29aYmxGZDhySUFBRnh5N1A5M2RXRzhlTEwydmpqdExYa2FKUlRiQ3Vib2VpSHBhOFZBOXJoRy03YUFNQUZSWUw0S2s?oc=5",
+     "source": "AFPBB News",
+     "at": "2026-12-21T12:35+09:00"
+    },
+    {
+     "title": "北朝鮮を巡る各国の思惑 - 【金正恩氏訪中】中朝接近、長期共闘へ 核黙認に日韓懸念 - 写真・画像(1/1)",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00MEF1OXlOWGpsWE5Ybi00bEFoTVRlQnVGMWktQ0lYNElGbFV0VnQ3eDY0dnFfa3BXXzhHQ3VOQ0JXUEVleUp3QkVlc0c4d1Axei1rQy1vOA?oc=5",
+     "source": "西日本新聞me",
+     "at": "2026-12-21T12:31+09:00"
+    },
+    {
+     "title": "暗号資産の盗難、過去最悪の100億ドル超 うち北朝鮮系の攻撃が8割を占める",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15SEFnMWZaWjZwaDg5TDd4TnlDQmpmQjZZb2l5Rk5TcXRWeXFQa2d5RHJ0eEVrNzYyR3VWQ2VPOWVvRVNQWGZhV1BYNTZKb3ItS1E?oc=5",
+     "source": "CNET Japan",
+     "at": "2026-12-21T09:10+09:00"
+    },
+    {
+     "title": "金正恩委員長、党中央委員会全員会議で党規律を強調…核態勢強化「追加措置」に注目（中央日報日本語版）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83RENXT19IUVgtZGFsRDk1Y3BCd180bE1Cb2k2WWV2TFh0X2pWaXhRcm55WjlfYzgwOVRjb0lmTHRtMk9lZ0ZURENJQmdYdWRjX3JwYjlCcVUxTk5ySzZQUGRCcmpCa2NtVU1LbERxcTZObGVCaTZyYUc2QnNvQ2M?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-21T07:46+09:00"
+    },
+    {
+     "title": "警察庁、ＩＴ２社に感謝状 北朝鮮サイバー攻撃受け",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yZktIQi1HRWxUNmNZNG00ZlpMUTN0YWo1S0pCNFFWbjhpS3VScmg2R1R6TmlFcENsaVNPcFJLakNMeG93TUxnVVY4UXNERmJ0R19CNHRjZjB1dw?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-21T07:18+09:00"
+    }
+   ]
   },
   {
    "key": "russia",
@@ -315,10 +350,28 @@
  ],
  "cyber": [
   {
+   "title": "マイナポータルの障害・緊急メンテナンスについて",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWFZ4YTc5RXJKVWZfNTBfWW10RDRxTmtGNVFOcE5kTmtrSjBVQ1RMaTdfVDM4MVdYLUFTc0JHeGJzLVlobWhwUDRxZ0pZSkJmVUZLMEJCd2VDS3pfMHdqcTEzdnNwSXN5WFU5LUJGbS1ZMTVtUzZiUm12V0M5MnJrZUxZVmg0Qm14dXpIQ3ZmbjljWWtGSXJ4MzFQbWkwUHM?oc=5",
+   "source": "佐野市",
+   "at": "2026-12-21T20:33+09:00"
+  },
+  {
    "title": "西日本１２８信金でシステム障害 決済、ＡＴＭ利用できず",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfRlNIeGZpUW5JQjF6R0ZzNDJEUEIzNnN6RjZmcGxFWUNBR2dMRDdMZWtvMjJMWFB1ZFpJczZ1aGwwSGNISnBKdTJqUDhqMnVPRGVSNGpoZXFYWHRETE11R0pmU19iN0E?oc=5",
    "source": "山陽新聞",
-   "at": "2026-12-21T20:38+09:00"
+   "at": "2026-12-21T19:40+09:00"
+  },
+  {
+   "title": "ファンケル、個人情報漏えいか＝67万人対象、不正アクセスで(時事通信)",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUzk0bnJkZENUYURoNW16WE5JOGd1WWg0dFFrdFYxMGQzNjlCVjVfcmZRbHp1cHNaMXpfMFJTQWdzc3dicEdJTDRxV1VhclhTdFliWU9HQTIxSjdZZmZSd3IwVy1uQ0NDNjZzd2VMZEQ5MkpZdXZLVTA3MFpLMG5MRlE5eFpXUEU?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "at": "2026-12-21T22:07+09:00"
+  },
+  {
+   "title": "三井住友FG社長、IT投資の追加に意欲 サイバー攻撃対策（毎日新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8ySlRXQmtRR01TY3pwbHRwVF9CUkE2Y3N4WWtQTDJLRVJLNENRa01OVmkyVTlVOTNueWxzQ0dpZTlRLWFLUG50Rjg2UHIzaGREZEoxdF9Sa3NYNEtrelEyNzhzNzN3Q2c1RGNNbFlTUEg0MjZyc3R0dmIxdVk5Ymc?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-21T22:05+09:00"
   },
   {
    "title": "OLTAクラウドファクタリングにサイバー攻撃、顧客の提出書類が流出|セキュリティニュースのセキュリティ対策Lab",
@@ -349,12 +402,6 @@
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUEYtQjdic1BHNGxhakxCaTRPYzM5Z2xucmtWNEZMcE1lcVdmZDJ4WU40ZXpUOUN1TGY4TXFINUo1UEgwdGdrSkRTc0hxazFlbEpOdXE0N01FYktEc0JHcVlKZFJwWGpaT3laYlBiVXd5bzVyUWJCTGEzb3NjaGk5V3V1eTZ1SnVKcko5MEd1NW9OdjFnM1FZSHhaZDdvNkxNR3BBakJqNnp1RmkyZlpPYU1aOENiczhreExTVGV2MUR2b0JEUmc?oc=5",
    "source": "合同会社ロケットボーイズ",
    "at": "2026-12-21T21:00+09:00"
-  },
-  {
-   "title": "Artexへのサイバー攻撃がサイバーセキュリティ株の上昇を後押し、OneSpanが首位に",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQW4tTGxfQUkzTVh1SHJpY0VZWlhBQUtvMmxLT1M1U2lkQ2lNRl81VEd5OFFVVEpsNnFxLURfNDhlN3VBbDZYa2hWNGctOVktbWtIeVZCMlBmbGM0NVpUbWFQZ3BDdkRCVzlNTzZHem5JZUJqcmszekdRUS04MUlfWGhfNXhKN25DaDlzMFprdnVBQk5IbWppVFlJeUdjNWNlZU82U2d4UQ?oc=5",
-   "source": "OrcaRouter",
-   "at": "2026-12-21T20:41+09:00"
   },
   {
    "title": "八十二長野銀行のウェブシステムで不正アクセス、個人情報4万5000件が閲覧された可能性あり",
@@ -391,18 +438,6 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3XzdvbFVBSDJFQ3FCUE1LWGJjMmtaTGgxSmsybVRpdENwcFBuazI3TllVM0ZMMWFlWXFKRDlMc1IxeWQwNWdvTUxWUks2cE94ZS1ONS0wMDVWMHFYdl93?oc=5",
    "source": "選挙ドットコム",
    "at": "2026-12-21T20:20+09:00"
-  },
-  {
-   "title": "三井住友信託銀、暗証番号850件漏えいの可能性 不正アクセスで",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ0NxZFFna2pZcjNhTjRVQllGbWdHa3k0b1Bkd2hLUnJYbUdJTHlEYmNzcUdLOGNaVGtfUHg0czBLTjVOUlZHemVlTk9CX1BFZW10Q3ZLeHp5SjhnWjhvSUFOMkRNb0tUUk1TaXRIUFdXRXBnYmZXMU9VNm1vZlNKSHBMZXJBcDFHQjhWa3JZWTRXdw?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-21T20:19+09:00"
-  },
-  {
-   "title": "三井住友信託銀に不正アクセス＝顧客情報流出か、暗証番号も(時事通信)",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT3lfM0hna0REN2xwYnRPMWJjR3FNcnZkNmtnTE9YODl2aUc2ZVBqR3hObTZmaF9ZSVpIY0lGMjBvYklxV1hJbElHazZCU1hNV05pZi1qelNJb2NsdFdUaEpPcE1oLUVhVW1GWkw4M3lSbHMwS2k2Y245VWlkTC1MR1N5S3FKaWs?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "at": "2026-12-21T20:14+09:00"
   }
  ],
  "tokyo": [],
@@ -423,9 +458,9 @@
    "topic": "ロシア"
   },
   {
-   "title": "中国に台湾外交尊重を要求 パラオ首脳「揺るぎない」 | | 全国のニュース",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sZlduUVkzNnE3NmdmaHBrMkFjQXp2V0dETng2bTF1b2pKUFVUZzdpOWI0TUdPMkZ6WmxFQjJxZnVYM2xfQXRnSVNoamdwTWxQZnFDaDF3?oc=5",
-   "source": "佐賀新聞",
+   "title": "中国に台湾外交尊重を要求 パラオ首脳「揺るぎない」",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jVDhYZmlEWHlocHJTcWM3MjJDc1ljdU54ampZeVcxMHJabnBzdk96LXZrUEs2SnFrLWw5dWt4STdZRjlGY1VFZGRBUE5xN0FsT3N6UUxwZDdBRDlW?oc=5",
+   "source": "琉球新報デジタル",
    "at": "2026-12-21T21:00+09:00",
    "topic": "中国・台湾"
   },
@@ -507,6 +542,13 @@
    "topic": "イラン・アメリカ"
   },
   {
+   "title": "北朝鮮系とみられる攻撃が大半 暗号資産盗難、2026年は過去最高100億ドル",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sdk1qQjZpcVExMFRWYU0weVplcFU2R1ZkSllBTjV5bkxTZGhvZnF3Ti02T1FMVzVobWVfd2wyelhEOE55REp3Y29zdDVIOHJYM2Jn?oc=5",
+   "source": "東京報道新聞",
+   "at": "2026-12-21T17:11+09:00",
+   "topic": "北朝鮮"
+  },
+  {
    "title": "台湾問題介入をけん制＝安保文書改定で新型潜水艦警戒―中国軍",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3amNDLW1tc1ZCemNPaVlJQ0VOQzl5TThWc19kOWVoeVRiLWlCY0cyeFRYdVVzTy1XMFMxbDUwOUxzZEpZNDRwQS1BdTQ3U292VEZKeXpRSDJRUWpnRHBn?oc=5",
    "source": "Excite エキサイト",
@@ -528,25 +570,18 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "黒海の商船3隻攻撃、ロシアの関与と断定＝ルーマニア大統領",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZG1HR3V2aXNWTllHVnJKYkV1aTdnWEtqbzZneHZKWjBwczJTX2MyTVA1dE1OM1A4OWxNaHFzRjFMSnVqR1ROdFU1QmlZa1RaTW9KTUJKSmJwaDhua1gwOHpGRDh5TkVoZG5GSV9FLWs4ejBGOF9nOFVoWUFqTmRKaXRjUzNWdw?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-21T09:25+09:00",
-   "topic": "欧州・NATO"
+   "title": "北朝鮮、非核化だけでなく「核軍縮」交渉にも応じない可能性…韓国専門家、2027年も米朝関係膠着と予測",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xaFV5VEx2al9yRG1qQ0M5WnRSZ3FYNlB6bGtBNUp3ay1uMVB4Qm04Tk1LQ1JiYTRoUEx6aDJZUXdjVlMzMmpia2pielBpbkNOQ2fSAVRBVV95cUxQOF9LNmlUbEV3V29aYmxGZDhySUFBRnh5N1A5M2RXRzhlTEwydmpqdExYa2FKUlRiQ3Vib2VpSHBhOFZBOXJoRy03YUFNQUZSWUw0S2s?oc=5",
+   "source": "AFPBB News",
+   "at": "2026-12-21T12:35+09:00",
+   "topic": "北朝鮮"
   },
   {
-   "title": "トランプ大統領、台湾製チップを「中国で作る」…反発する台湾「われわれは隷属しない」",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObEU1eDVvdTVSQUV4djJyTzMyR2pOR3pBU2I5ckxXeEZIWEVNWHZtM29iSGk0cU1OVW5Fam1IZ0p1Ukx2TmhvUjVhQVoyMkxiU0xCRmZ1anNxVkE3by1lQ0M5OUlPM19PVkF4Vlk4eHdlTS1sRDVhWDBsRTVvb3g1bFdBQXBXNDDSAYwBQVVfeXFMT3p0QlNEUzZYQXpuaERMaDZxVHg3UlktV2tBQTVmUnVuN0ZUY0FWM3NhVnFHbnJYVXRlX2x5R3dkNmlXZDV0UFprSHNUV09DWTlsQmtKUHc2VnktRUdCWG5BZU0zZUhkekN6N3ZqNFlrUGp2WHllN0l6VXVJR2U0WHgzTGozMFpfNGFZcWg?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-21T06:49+09:00",
-   "topic": "中国・台湾"
-  },
-  {
-   "title": "北朝鮮の軍事技術がNATO最前線に 金正恩がベラルーシとの条約批准",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJbVJUeFJRRldvU25Lbms5VVhQY29MYmx0ZXlxOVVYYjZqWFhaQ3h4dU1sRXNwbHdJa1k1Sm12UW9Da0tWMnktQ2prNGlrT04xelhJMkpYc2JiWjUyc25sOU1OSGV2dlFqOUoxQkhR?oc=5",
-   "source": "au Webポータル",
-   "at": "2026-12-20T14:17+09:00",
-   "topic": "欧州・NATO"
+   "title": "北朝鮮を巡る各国の思惑 - 【金正恩氏訪中】中朝接近、長期共闘へ 核黙認に日韓懸念 - 写真・画像(1/1)",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00MEF1OXlOWGpsWE5Ybi00bEFoTVRlQnVGMWktQ0lYNElGbFV0VnQ3eDY0dnFfa3BXXzhHQ3VOQ0JXUEVleUp3QkVlc0c4d1Axei1rQy1vOA?oc=5",
+   "source": "西日本新聞me",
+   "at": "2026-12-21T12:31+09:00",
+   "topic": "北朝鮮"
   }
  ],
  "status": {
@@ -566,6 +601,7 @@
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「攻撃」「ミサイル」2件",
+    "北朝鮮：「攻撃」3件",
     "ロシア：「攻撃」「ミサイル」5件",
     "欧州・NATO：「攻撃」1件"
    ],
@@ -577,16 +613,16 @@
      "at": "2026-12-21T18:29+09:00"
     },
     {
+     "title": "北朝鮮系とみられる攻撃が大半 暗号資産盗難、2026年は過去最高100億ドル",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sdk1qQjZpcVExMFRWYU0weVplcFU2R1ZkSllBTjV5bkxTZGhvZnF3Ti02T1FMVzVobWVfd2wyelhEOE55REp3Y29zdDVIOHJYM2Jn?oc=5",
+     "source": "東京報道新聞",
+     "at": "2026-12-21T17:11+09:00"
+    },
+    {
      "title": "ロシア軍を支える重要工場に「大打撃」か 攻撃を受けた施設の衛星画像が公開 ミサイル250発の生産に影響も（1/2 ページ）",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1icm1adWJRWlNGMnFfa01WR2lTMzRmLXVqd3RXb3BuYlJvdUFMWS02OVNnYTlyY0FJSkhWY3M0YkE2Z1M5OWxxQUxn?oc=5",
      "source": "乗りものニュース",
      "at": "2026-12-21T21:57+09:00"
-    },
-    {
-     "title": "黒海の商船3隻攻撃、ロシアの関与と断定＝ルーマニア大統領",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZG1HR3V2aXNWTllHVnJKYkV1aTdnWEtqbzZneHZKWjBwczJTX2MyTVA1dE1OM1A4OWxNaHFzRjFMSnVqR1ROdFU1QmlZa1RaTW9KTUJKSmJwaDhua1gwOHpGRDh5TkVoZG5GSV9FLWs4ejBGOF9nOFVoWUFqTmRKaXRjUzNWdw?oc=5",
-     "source": "Reuters",
-     "at": "2026-12-21T09:25+09:00"
     }
    ]
   }
