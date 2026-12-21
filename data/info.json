@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-21T10:45+09:00",
- "errors": [],
+ "updated": "2026-12-21T11:00+09:00",
+ "errors": [
+  "outage"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -95,10 +97,16 @@
    "label": "イラン・アメリカ",
    "items": [
     {
+     "title": "原油先物上昇、イランやフーシ派の攻撃巡る懸念続く",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CRThIMG9PYVEwemdOWjJWVEhHVWlOeEprY203ZXViYmpTLTIwRE4tS0g3QXk5YnZqY0R4RzU0QmozY2F6anY3N0tPYmdncUpVV2QxZE56NnJ6LXAwNkZjRzIxQ2s3OXRBTWk4MmF4bWNNY0JPQ3puMUxMREVCdFE?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-21T10:51+09:00"
+    },
+    {
      "title": "原油上昇、イランが中東でタンカー攻撃拡大－ブレント90ドル超",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMW1GV0Vtd1RWdHNySEZDcEoxRTNTS2RreEwxbW83TlU5M09GR2E5RF9SdTgxeEx5RktYUzNpRTdMaTF2azdKazYzMUdLNjRGdVl3NkQ4N3hnakkwNURFYU1jMGhmY0RtWThGU0tkRFZoRkFibExaZE9hVklsUGc5MjlTS05COXNZZjdTMXFR?oc=5",
-     "source": "Bloomberg.com",
-     "at": "2026-12-21T08:30+09:00"
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HMWxodmh6WEt6bnlUTlVobUVDVFY1TlpsMnh4ZTdvYWxCTlJiSDJJUGxjVGl6X3RoZXFwQ2lUUDJlNWJNdFFlUVA5LXhCUGZnTzhVRGhxS2VVbkxCaWh6WmM0V3ZXdzN3VDlnNHVYZG5QWlV6?oc=5",
+     "source": "TBS NEWS DIG",
+     "at": "2026-12-21T10:43+09:00"
     },
     {
      "title": "イラン戦争の「終わり」が見えてきた、クーパー司令官とラトクリフCIA長官が握る終戦のカギ",
@@ -123,12 +131,6 @@
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vakZUdkZHR1JZX3JvazZ2aVZ4dGN4Tm0xM254NEhtRHVaU0VtcTJGYnJiemluUHByaFpac1lwVTBDQ0lzZ2NmclBn?oc=5",
      "source": "乗りものニュース",
      "at": "2026-12-20T20:12+09:00"
-    },
-    {
-     "title": "イランの軍事警告から世界の思想家らの自白まで；「米の対イラン戦争の目的は未成就」",
-     "link": "https://news.google.com/rss/articles/CBMikgRBVV95cUxQSWRsQTdrbVFJTEZLY2phQTVIMFBMbWo2UlhmNWdDcjhzaVo1c3pTSldTWUthb1I1NWZLYlVJZUVia2FmYjVjSTJOaU9qbnRUbFFPbm02UG5YaEozQ2hIWWdCMnU5R1QtbHA5aXJ6N2xET2s0R1JVYnpYekIxd2pkWkZfblhTbEhKWDZ3eUZPZERXY1JRN1ZjTU9QY2pFVXQxdDZHSjdVTEduRVFIVHVNNnI5ZGFNMTNBVTgzWnpTbGZLUmg2T0ItU0JBd1lmODZBZ0FKbkJ5UmZodHNYZ3NFNnVCa3RXRFRRWkhkVVRmZlVYN2pIdnVJcm9WaTNhQkw3bUZzNTFaTjF0ekY5WFN6dzB2RzVMcjBlcFRvWjRLamJTVUxmX1FnSUlsMFJFYkFiaDJkUWZrQkx6UHdrOGhwM1hjWEplY202VEo4b3pQdDFtbGJuNkxlS3lGSjdCb1VYdENPVE5CWTgyMjVkSXhBdXpuZGlVTmZtZ1FvMm9jTzk0WEJTcDJVRzdfOXFRQ0xsZGJqd1M1S0diVlJraVNRcm8zTElsYlF4NmlBcWFHandrWWROdmNpQXBSbndyQ3l0R21WU1pKRVlGRGNXSDYyQmxLbFAxcXRWRUJzd2kxMXVMOXh3SEk0R0VHU3hZamtERm9vXzVzTFBuU21LLXlqWFZwR1dXbXJLc1NRdklmMWYtQQ?oc=5",
-     "source": "Pars Today",
-     "at": "2026-12-20T19:53+09:00"
     }
    ]
   },
@@ -143,12 +145,6 @@
      "at": "2026-12-21T06:55+09:00"
     },
     {
-     "title": "日本が軍備増強を表明すると…米国は「歓迎」、中国は「猛反発」",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UaFZ5bFZha19RTW4xWVp6eHMyUGxhTGZSbk9ZcWVKNE9CcTItLTJxUS1OZERJV1Nrc0Z3NkZjT3JQbWE4bVdjal9Ea3J0Rjg?oc=5",
-     "source": "매일경제",
-     "at": "2026-12-20T21:49+09:00"
-    },
-    {
      "title": "トランプ大統領の台湾をめぐる発言、中国側の引用は「不正確」アメリカ政府当局者「台湾政策に変更なし」",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwZXFJNFh5X0pSTEZVMHI2OGNiaVItc0NZZ1hjOGFHdTRGSUdHQ3hRbnlnWVZLbkxWWS16a3VmM0d6dWZQajRhcEV6RkwxZEx5UlFyalJEbXFjR2QyTUlZSGlXdDZNRjFrbEJDUUtB?oc=5",
      "source": "au Webポータル",
@@ -156,9 +152,9 @@
     },
     {
      "title": "日本の軍事力増強の具体例、中国の「台湾方面」への影響とは―香港誌",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EMzVpNkFOdUVpdW9ES0lMV2tQQkx4ZEw3cW1ZVm0wczlodUF1d05qS1preTZIYjZ3SHRYQ24xTXFZTnZOdHVmb3NlWTdOaW5ZaVA4aXBENm1RckJ3M2RIQTBSblV3eWowcTMyemZ3?oc=5",
-     "source": "au Webポータル",
-     "at": "2026-12-20T09:06+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PTmxmRkhSWVZGVVVLNkl5SmNLSF94ZkY0RE1UcDJURTFmdEtHdy1SVkZTNDVzZmlobWdibXc3TEJKTUNVQ1ZjMVgtbGs2b1NrQ3dhdXExU19HU2E4dHhDU2x5VUlaeHdj?oc=5",
+     "source": "Record China",
+     "at": "2026-12-20T09:00+09:00"
     },
     {
      "title": "中国軍、「極秘」ドローン基地向けにエヌビディアの禁輸半導体を調達か",
@@ -171,50 +167,19 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsRjRmdThXZ0ZhMng3OUhOS0pJOEk1R0FETDZCOG55ZWpjdDVfNy1yU2J1Vkl6dnhHVVR0WFBQU0FyeW1HM1o1RUNNbXZldV9Xdld2VWFEVmk1ei1BY1E?oc=5",
      "source": "Record China",
      "at": "2026-12-19T20:03+09:00"
+    },
+    {
+     "title": "最新鋭軍事兵器に子どもくぎ付け 中国航空宇宙ショー、愛国教育",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNQ3U3U0xINW5Va2htcDIyQ3NnVXZKNV9mX0FpeVhOTG1CYjc5eG1ZUE9Nc3o2b2RvV0hqNHVaOWgyM09wekVBSFkwNldKRWlKQS1KZ3NR?oc=5",
+     "source": "西日本新聞me",
+     "at": "2026-12-19T16:22+09:00"
     }
    ]
   },
   {
    "key": "nk",
    "label": "北朝鮮",
-   "items": [
-    {
-     "title": "暗号資産の盗難、過去最悪の100億ドル超 うち北朝鮮系の攻撃が8割を占める",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90MFlhckR6Qk5KSWdMVzFiYkVCU2J2czdpS1k5bXhMemtDYXNtZmV1QWl5N0NqbWM2dTM1Um53NWhEZEhtSF9scVZoNFdPaXF4bUlLQ0ZHYy1DX3VKczdJ?oc=5",
-     "source": "千葉テレビ放送株式会社",
-     "at": "2026-12-21T09:27+09:00"
-    },
-    {
-     "title": "金正恩委員長、党中央委員会全員会議で党規律を強調…核態勢強化「追加措置」に注目（中央日報日本語版）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83RENXT19IUVgtZGFsRDk1Y3BCd180bE1Cb2k2WWV2TFh0X2pWaXhRcm55WjlfYzgwOVRjb0lmTHRtMk9lZ0ZURENJQmdYdWRjX3JwYjlCcVUxTk5ySzZQUGRCcmpCa2NtVU1LbERxcTZObGVCaTZyYUc2QnNvQ2M?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-21T07:46+09:00"
-    },
-    {
-     "title": "金正恩の「核」に屈した？李在明、トランプとの会談で「北朝鮮非核化」に言及せず（高英起） - エキスパート",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd0NLWGlLV1d0b1Baa0lrMW9CX2s4aUhKaFNENjQ0XzVkaWdkT25lM3I3YlFNRUlqVUl2VEo3TTJkNXctY3l5bzNJbkllYzRjUnJhQy1GcXplb3RyUEVEUlZFZ0hUekM5bGVUQkptVUhfYXpnTjUybXB1SGd1OGtvOF9rc2NGYUZr?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-21T06:05+09:00"
-    },
-    {
-     "title": "核を保有する中国、北朝鮮、ロシアの3国と…",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UU3l4SWZrTzFRMV9Lekpud0tMTW92N3NmN2RWeTkyQVNncmxtTExZNnRqUnR6TmRTS2VsSGlQaFhERnI5bjhlWU5Db1dOVlZfSUE0V25MVzc2VkdLRHRV?oc=5",
-     "source": "奈良新聞",
-     "at": "2026-12-21T06:00+09:00"
-    },
-    {
-     "title": "飢餓の蔓延を顧みず、国民に軍艦の建設費を負担させようとする北朝鮮",
-     "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQLVBiLXQ0ZXd2dVhsdWdjMTdDVDBKNkpON21TTVRDdmk3VFpNOHlWcDZEdnBrN2VaRHhhdkdfT0FDOTJNM2FKdEJSTlhMVW1vYTFiNVBrVmExMU5Rc0tXZHFLMzAybXh0OThyZEJfV3VRbHowS2IyNEZrdXozY2g2ajlJX2s4cDVpU3Q0MXVzZzVwNDN1RzRTcmF3Q0kxOHdDRkVLRVd3TGVZWWdKNUg3aEZXZEFzYW5rMG5Ma1Y1QlEwdkhWU2k3bnNZTjFXRGdLbGhBdTVsa1NBQmd0T0JsbmxXRm91QWI3WXk3bElpN3FQRHk1dmlYODdoSHdrOG5XMVV6SHQ1bVRDaDFVdkpHZDlEX3BWTlNiQTYzbnp2MmZkXzd6cmJoaVQ3QlZVSDN5bGtYcXFfZUJvWDFydUV6UXUwRG1xZnhuUFppQnJwOU9fMlVsNHVqaw?oc=5",
-     "source": "Indo-Pacific Defense",
-     "at": "2026-12-20T23:00+09:00"
-    },
-    {
-     "title": "北朝鮮の軍事技術がNATO最前線に 金正恩がベラルーシとの条約批准（金賢） - エキスパート",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRV90UUxFWm9wdUhnbTdMTFZCQlZPT0ljLS1xaUprX2VVeWlLUGpHa2d4UVNyTGJGcmxUYkxxdXBjNzRyeXluMHZjWi1HcTBmRHZjbEJnak5NdWFlWXZ2M1VHWUJaOWR3VWZDci1MUEdpYVVqS1pCSGgyZFhDTUYzMEZnMFRpZkta?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-20T16:35+09:00"
-    }
-   ]
+   "items": []
   },
   {
    "key": "russia",
@@ -356,28 +321,10 @@
  ],
  "cyber": [
   {
-   "title": "【速報】川口市が「マイナポータル」のシステム障害について発表。復旧の目途たたず。",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3R2VhY0F6Z290XzlORzljb1lqV0RSS3JBYlpselVEMlhuVjN0TjhPNllWYmV6VWlubW8zNGo5SDBQNUFOMTFxYkZ4aW5ZbjViaGk2X3ltaWl0QQ?oc=5",
-   "source": "川口マガジン",
-   "at": "2026-12-21T10:25+09:00"
-  },
-  {
    "title": "Windows 11の12月更新プログラムに不具合、Microsoftが再インストールを案内",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1scVFMM0d1U3lXcXA2ak54bDgtUW9FTmx2ZG91RUJoUXhKLVpNMUFVc1pCbVRvdlZkTW5VOVFibTBHV2djbUlqUTlBZVFYbVV1azNtaFA1RUhqVUF1aElMNzJVV3F1ZGt5?oc=5",
    "source": "マイナビニュース",
    "at": "2026-12-21T10:21+09:00"
-  },
-  {
-   "title": "海の交通に乱れ　しけや船体不具合のため　鹿児島",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GRUFoMl9IMXdWaFlXSnUyODk3WGtqZHhoWjhURkhoTHYzcW5hX1ppTlJuRThyY3lDOEdGUFZSM3RFS1hoLXJNekJmUjBmcnMzWVNmdVkySUMxbEpr0gFiQVVfeXFMT2M0TTNuUU1RS1hTeE1OcU9LaG1TUHdKbndZRFp4RHlzMVRFWlNwb2U5cFZRMHEwekJpM3ZieWN1cVZhOFJncFpfcnNtYUVEek9UaXhUbTAwb1JseEtmSEhNRmc?oc=5",
-   "source": "Infoseek",
-   "at": "2026-12-21T09:11+09:00"
-  },
-  {
-   "title": "マイナカード関連業務停止、いわき市システム障害（福島民友新聞）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mNlJrVDgxMnBIUXJlMmdxeTgydTJtcFpSR1VEX2p1Z2RXYnBWUHpRUDV2X1J0NkotQWI2SlN5THJaX3JzNzFJcGpnc2txR1VyY25iVHZWWjNjWmd5Zmd1YmVMWnpja25ZWDB3LW04NlBlOERUVDFZWk1iU1U3RWs?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-21T08:12+09:00"
   },
   {
    "title": "パンパシＨＤ－4日続落 majicaの不正アクセスで個人情報などが漏えい(トレーダーズ・ウェブ)",
@@ -444,17 +391,42 @@
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tcWpEUmFrc3h5RmwzMXVudjNUaDVZUVdDRktkQ0FSYVc0NGZLX1o5Y3I4b0tYNjNVRFJTVGZHalFTOWo3dW9OU25Xa3F5bXBpeXdTdVVVTjc1QkNPWmRSU09YWmhfM1Vya0JGS0l6bnlIT2Ra?oc=5",
    "source": "BigGo ファイナンス",
    "at": "2026-12-21T09:35+09:00"
+  },
+  {
+   "title": "暗号資産レンディングのユーホドラー、サイバー攻撃受け停止──資金は安全と説明",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kd3dQckUyU0VGVkVZUEVFY3pkaGV1b3BWajNLRU9UcUxIM3ZfYXo0WjM2ckp6WGpQUUtXSDhpc3J5Wk14WDNNSld0d29MSEVBVFNoOW5mc3BtVFBiNFM1Ty1RajU?oc=5",
+   "source": "JinaCoin",
+   "at": "2026-12-21T09:32+09:00"
+  },
+  {
+   "title": "「ファミマネットワークプリント」アプリに不正アクセス 印刷番号とサムネイル画像36万5,303件が漏えいした可能性",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE01ZElsTjl4cVU1V3FlTjkzaTliY1hEMFBjcmNMeXdiS3A1RGxndVRoSmhkOVhyZXVucGk2bXVCQnFRX3I3OU5VQw?oc=5",
+   "source": "株式会社アクト",
+   "at": "2026-12-21T09:28+09:00"
+  },
+  {
+   "title": "ノジマに不正アクセス 分析用システムから会員情報最大約1,848万件漏えい",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FSzhiM2xOMzlOeXQzZGhPMk1UTTJucWRSWkNteWZPdEFsbElxbVJyZm81Sm51NUpKSDB5N25zd0lMR3czeWhWTw?oc=5",
+   "source": "株式会社アクト",
+   "at": "2026-12-21T09:25+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
   {
-   "title": "暗号資産の盗難、過去最悪の100億ドル超 うち北朝鮮系の攻撃が8割を占める",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90MFlhckR6Qk5KSWdMVzFiYkVCU2J2czdpS1k5bXhMemtDYXNtZmV1QWl5N0NqbWM2dTM1Um53NWhEZEhtSF9scVZoNFdPaXF4bUlLQ0ZHYy1DX3VKczdJ?oc=5",
-   "source": "千葉テレビ放送株式会社",
-   "at": "2026-12-21T09:27+09:00",
-   "topic": "北朝鮮"
+   "title": "原油先物上昇、イランやフーシ派の攻撃巡る懸念続く",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CRThIMG9PYVEwemdOWjJWVEhHVWlOeEprY203ZXViYmpTLTIwRE4tS0g3QXk5YnZqY0R4RzU0QmozY2F6anY3N0tPYmdncUpVV2QxZE56NnJ6LXAwNkZjRzIxQ2s3OXRBTWk4MmF4bWNNY0JPQ3puMUxMREVCdFE?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-21T10:51+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "原油上昇、イランが中東でタンカー攻撃拡大－ブレント90ドル超",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HMWxodmh6WEt6bnlUTlVobUVDVFY1TlpsMnh4ZTdvYWxCTlJiSDJJUGxjVGl6X3RoZXFwQ2lUUDJlNWJNdFFlUVA5LXhCUGZnTzhVRGhxS2VVbkxCaWh6WmM0V3ZXdzN3VDlnNHVYZG5QWlV6?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-21T10:43+09:00",
+   "topic": "イラン・アメリカ"
   },
   {
    "title": "黒海の商船3隻攻撃、ロシアの関与と断定＝ルーマニア大統領",
@@ -462,13 +434,6 @@
    "source": "Reuters",
    "at": "2026-12-21T09:25+09:00",
    "topic": "ロシア"
-  },
-  {
-   "title": "原油上昇、イランが中東でタンカー攻撃拡大－ブレント90ドル超",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMW1GV0Vtd1RWdHNySEZDcEoxRTNTS2RreEwxbW83TlU5M09GR2E5RF9SdTgxeEx5RktYUzNpRTdMaTF2azdKazYzMUdLNjRGdVl3NkQ4N3hnakkwNURFYU1jMGhmY0RtWThGU0tkRFZoRkFibExaZE9hVklsUGc5MjlTS05COXNZZjdTMXFR?oc=5",
-   "source": "Bloomberg.com",
-   "at": "2026-12-21T08:30+09:00",
-   "topic": "イラン・アメリカ"
   },
   {
    "title": "「月給2500ドル、建設現場の仕事」と言われたのに…ロシア軍に戦場へ送り込まれた東南アジアの人々 (中央日報日本語版)",
@@ -483,13 +448,6 @@
    "source": "Forbes JAPAN",
    "at": "2026-12-21T08:00+09:00",
    "topic": "ロシア"
-  },
-  {
-   "title": "金正恩委員長、党中央委員会全員会議で党規律を強調…核態勢強化「追加措置」に注目（中央日報日本語版）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83RENXT19IUVgtZGFsRDk1Y3BCd180bE1Cb2k2WWV2TFh0X2pWaXhRcm55WjlfYzgwOVRjb0lmTHRtMk9lZ0ZURENJQmdYdWRjX3JwYjlCcVUxTk5ySzZQUGRCcmpCa2NtVU1LbERxcTZObGVCaTZyYUc2QnNvQ2M?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-21T07:46+09:00",
-   "topic": "北朝鮮"
   },
   {
    "title": "【写真】ロシアの軍服を着た父親の写真を手にするタイ人女性",
@@ -513,25 +471,11 @@
    "topic": "ロシア"
   },
   {
-   "title": "金正恩の「核」に屈した？李在明、トランプとの会談で「北朝鮮非核化」に言及せず（高英起） - エキスパート",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd0NLWGlLV1d0b1Baa0lrMW9CX2s4aUhKaFNENjQ0XzVkaWdkT25lM3I3YlFNRUlqVUl2VEo3TTJkNXctY3l5bzNJbkllYzRjUnJhQy1GcXplb3RyUEVEUlZFZ0hUekM5bGVUQkptVUhfYXpnTjUybXB1SGd1OGtvOF9rc2NGYUZr?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-21T06:05+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "イラン戦争の「終わり」が見えてきた、クーパー司令官とラトクリフCIA長官が握る終戦のカギ",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51Q1FCS0NnQU1RNHYtZDc4T1BubXhCX1VKdVBncHJrRmFRVlN1cmRTZHBqdS1uQXBDUzRBMzByNkdvZlVtclFrRC13ZjRkb21lQmdUWkFR?oc=5",
    "source": "JBpress",
    "at": "2026-12-21T06:00+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "核を保有する中国、北朝鮮、ロシアの3国と…",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UU3l4SWZrTzFRMV9Lekpud0tMTW92N3NmN2RWeTkyQVNncmxtTExZNnRqUnR6TmRTS2VsSGlQaFhERnI5bjhlWU5Db1dOVlZfSUE0V25MVzc2VkdLRHRV?oc=5",
-   "source": "奈良新聞",
-   "at": "2026-12-21T06:00+09:00",
-   "topic": "北朝鮮"
   },
   {
    "title": "プーチン氏、欧州に核の威嚇 ウクライナ戦争への不満に募るいらだち",
@@ -555,20 +499,6 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "飢餓の蔓延を顧みず、国民に軍艦の建設費を負担させようとする北朝鮮",
-   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQLVBiLXQ0ZXd2dVhsdWdjMTdDVDBKNkpON21TTVRDdmk3VFpNOHlWcDZEdnBrN2VaRHhhdkdfT0FDOTJNM2FKdEJSTlhMVW1vYTFiNVBrVmExMU5Rc0tXZHFLMzAybXh0OThyZEJfV3VRbHowS2IyNEZrdXozY2g2ajlJX2s4cDVpU3Q0MXVzZzVwNDN1RzRTcmF3Q0kxOHdDRkVLRVd3TGVZWWdKNUg3aEZXZEFzYW5rMG5Ma1Y1QlEwdkhWU2k3bnNZTjFXRGdLbGhBdTVsa1NBQmd0T0JsbmxXRm91QWI3WXk3bElpN3FQRHk1dmlYODdoSHdrOG5XMVV6SHQ1bVRDaDFVdkpHZDlEX3BWTlNiQTYzbnp2MmZkXzd6cmJoaVQ3QlZVSDN5bGtYcXFfZUJvWDFydUV6UXUwRG1xZnhuUFppQnJwOU9fMlVsNHVqaw?oc=5",
-   "source": "Indo-Pacific Defense",
-   "at": "2026-12-20T23:00+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "日本が軍備増強を表明すると…米国は「歓迎」、中国は「猛反発」",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UaFZ5bFZha19RTW4xWVp6eHMyUGxhTGZSbk9ZcWVKNE9CcTItLTJxUS1OZERJV1Nrc0Z3NkZjT3JQbWE4bVdjal9Ea3J0Rjg?oc=5",
-   "source": "매일경제",
-   "at": "2026-12-20T21:49+09:00",
-   "topic": "中国・台湾"
-  },
-  {
    "title": "米国もマネしたイランの「格安自爆ドローン」韓国も導入へ！ 最新鋭戦闘機メーカーが独自の機体を初公開",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vakZUdkZHR1JZX3JvazZ2aVZ4dGN4Tm0xM254NEhtRHVaU0VtcTJGYnJiemluUHByaFpac1lwVTBDQ0lzZ2NmclBn?oc=5",
    "source": "乗りものニュース",
@@ -576,18 +506,53 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "イランの軍事警告から世界の思想家らの自白まで；「米の対イラン戦争の目的は未成就」",
-   "link": "https://news.google.com/rss/articles/CBMikgRBVV95cUxQSWRsQTdrbVFJTEZLY2phQTVIMFBMbWo2UlhmNWdDcjhzaVo1c3pTSldTWUthb1I1NWZLYlVJZUVia2FmYjVjSTJOaU9qbnRUbFFPbm02UG5YaEozQ2hIWWdCMnU5R1QtbHA5aXJ6N2xET2s0R1JVYnpYekIxd2pkWkZfblhTbEhKWDZ3eUZPZERXY1JRN1ZjTU9QY2pFVXQxdDZHSjdVTEduRVFIVHVNNnI5ZGFNMTNBVTgzWnpTbGZLUmg2T0ItU0JBd1lmODZBZ0FKbkJ5UmZodHNYZ3NFNnVCa3RXRFRRWkhkVVRmZlVYN2pIdnVJcm9WaTNhQkw3bUZzNTFaTjF0ekY5WFN6dzB2RzVMcjBlcFRvWjRLamJTVUxmX1FnSUlsMFJFYkFiaDJkUWZrQkx6UHdrOGhwM1hjWEplY202VEo4b3pQdDFtbGJuNkxlS3lGSjdCb1VYdENPVE5CWTgyMjVkSXhBdXpuZGlVTmZtZ1FvMm9jTzk0WEJTcDJVRzdfOXFRQ0xsZGJqd1M1S0diVlJraVNRcm8zTElsYlF4NmlBcWFHandrWWROdmNpQXBSbndyQ3l0R21WU1pKRVlGRGNXSDYyQmxLbFAxcXRWRUJzd2kxMXVMOXh3SEk0R0VHU3hZamtERm9vXzVzTFBuU21LLXlqWFZwR1dXbXJLc1NRdklmMWYtQQ?oc=5",
-   "source": "Pars Today",
-   "at": "2026-12-20T19:53+09:00",
-   "topic": "イラン・アメリカ"
+   "title": "北朝鮮の軍事技術がNATO最前線に 金正恩がベラルーシとの条約批准",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJbVJUeFJRRldvU25Lbms5VVhQY29MYmx0ZXlxOVVYYjZqWFhaQ3h4dU1sRXNwbHdJa1k1Sm12UW9Da0tWMnktQ2prNGlrT04xelhJMkpYc2JiWjUyc25sOU1OSGV2dlFqOUoxQkhR?oc=5",
+   "source": "au Webポータル",
+   "at": "2026-12-20T14:17+09:00",
+   "topic": "欧州・NATO"
   },
   {
-   "title": "北朝鮮の軍事技術がNATO最前線に 金正恩がベラルーシとの条約批准（金賢） - エキスパート",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRV90UUxFWm9wdUhnbTdMTFZCQlZPT0ljLS1xaUprX2VVeWlLUGpHa2d4UVNyTGJGcmxUYkxxdXBjNzRyeXluMHZjWi1HcTBmRHZjbEJnak5NdWFlWXZ2M1VHWUJaOWR3VWZDci1MUEdpYVVqS1pCSGgyZFhDTUYzMEZnMFRpZkta?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-20T16:35+09:00",
-   "topic": "北朝鮮"
+   "title": "エストニア国防相「ロシアはNATO攻撃の準備を開始」―仏フィガロ紙に警告（財経新聞）",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rQVFGZk1IcUFic2dWSDI4YzNfUXhKQmlxOTBOOXNnaGpoSzlFbEpWOUt2RDdhQURubjhWTEEyOC1kYllZNHNDdVFDYXNEdw?oc=5",
+   "source": "グノシー",
+   "at": "2026-12-20T11:46+09:00",
+   "topic": "欧州・NATO"
+  },
+  {
+   "title": "トランプ大統領の台湾をめぐる発言、中国側の引用は「不正確」アメリカ政府当局者「台湾政策に変更なし」",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwZXFJNFh5X0pSTEZVMHI2OGNiaVItc0NZZ1hjOGFHdTRGSUdHQ3hRbnlnWVZLbkxWWS16a3VmM0d6dWZQajRhcEV6RkwxZEx5UlFyalJEbXFjR2QyTUlZSGlXdDZNRjFrbEJDUUtB?oc=5",
+   "source": "au Webポータル",
+   "at": "2026-12-20T09:13+09:00",
+   "topic": "中国・台湾"
+  },
+  {
+   "title": "日本の軍事力増強の具体例、中国の「台湾方面」への影響とは―香港誌",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PTmxmRkhSWVZGVVVLNkl5SmNLSF94ZkY0RE1UcDJURTFmdEtHdy1SVkZTNDVzZmlobWdibXc3TEJKTUNVQ1ZjMVgtbGs2b1NrQ3dhdXExU19HU2E4dHhDU2x5VUlaeHdj?oc=5",
+   "source": "Record China",
+   "at": "2026-12-20T09:00+09:00",
+   "topic": "中国・台湾"
+  },
+  {
+   "title": "【欧州へのハイブリッド攻撃】無人機や偽情報、背後にロ ＮＡＴＯ足並み乱す狙いも",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yMnh0OHgxWmVXVGFHNUFPYjJlY0pzcEdZTFJsbEgwY09DcTZLb1BxVVd1UjVSRW9zRkotbGZaQzlGR1hoa0xDRFJGZ3Y0WHVDT2phZUlCR2hxMHR0MTlTbWd3aTRvVkhRam5YemZyS2VEOXl0N2l3?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-20T08:30+09:00",
+   "topic": "欧州・NATO"
+  },
+  {
+   "title": "中国軍、「極秘」ドローン基地向けにエヌビディアの禁輸半導体を調達か",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01bGw4ZjNtTE4yT3VLa1k0b3EwaWVoY2dlT3VzTmlNN2tmMFdKMjc0VXZ0TU8ycTJHWlY2YnE1NWFVbEQxT1kyMWhmWlJHZ09oT3dv?oc=5",
+   "source": "クーリエ・ジャポン",
+   "at": "2026-12-20T06:30+09:00",
+   "topic": "中国・台湾"
+  },
+  {
+   "title": "黒海で無人機が商船3隻を攻撃 ルーマニア大統領がロシアを非難",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sX2p1Xy11SzZpWjFYWTNiUjkzLWlZZFlZdldTZk8zNzE4WjFzandhVHBRclk2Y1lDaGl4bFB5Vl96c1lmYmc5QnlqbUdEaVN6ZFVXWmViT094OWx5ekRj?oc=5",
+   "source": "NHKニュース",
+   "at": "2026-12-20T06:11+09:00",
+   "topic": "欧州・NATO"
   }
  ],
  "status": {
@@ -606,23 +571,22 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「ミサイル」2件",
-    "北朝鮮：「攻撃」1件",
+    "イラン・アメリカ：「攻撃」「ミサイル」3件",
     "ロシア：「攻撃」「ミサイル」3件",
     "欧州・NATO：「攻撃」2件"
    ],
    "items": [
     {
-     "title": "原油上昇、イランが中東でタンカー攻撃拡大－ブレント90ドル超",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMW1GV0Vtd1RWdHNySEZDcEoxRTNTS2RreEwxbW83TlU5M09GR2E5RF9SdTgxeEx5RktYUzNpRTdMaTF2azdKazYzMUdLNjRGdVl3NkQ4N3hnakkwNURFYU1jMGhmY0RtWThGU0tkRFZoRkFibExaZE9hVklsUGc5MjlTS05COXNZZjdTMXFR?oc=5",
-     "source": "Bloomberg.com",
-     "at": "2026-12-21T08:30+09:00"
+     "title": "原油先物上昇、イランやフーシ派の攻撃巡る懸念続く",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CRThIMG9PYVEwemdOWjJWVEhHVWlOeEprY203ZXViYmpTLTIwRE4tS0g3QXk5YnZqY0R4RzU0QmozY2F6anY3N0tPYmdncUpVV2QxZE56NnJ6LXAwNkZjRzIxQ2s3OXRBTWk4MmF4bWNNY0JPQ3puMUxMREVCdFE?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-21T10:51+09:00"
     },
     {
-     "title": "暗号資産の盗難、過去最悪の100億ドル超 うち北朝鮮系の攻撃が8割を占める",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90MFlhckR6Qk5KSWdMVzFiYkVCU2J2czdpS1k5bXhMemtDYXNtZmV1QWl5N0NqbWM2dTM1Um53NWhEZEhtSF9scVZoNFdPaXF4bUlLQ0ZHYy1DX3VKczdJ?oc=5",
-     "source": "千葉テレビ放送株式会社",
-     "at": "2026-12-21T09:27+09:00"
+     "title": "黒海の商船3隻攻撃、ロシアの関与と断定＝ルーマニア大統領",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZG1HR3V2aXNWTllHVnJKYkV1aTdnWEtqbzZneHZKWjBwczJTX2MyTVA1dE1OM1A4OWxNaHFzRjFMSnVqR1ROdFU1QmlZa1RaTW9KTUJKSmJwaDhua1gwOHpGRDh5TkVoZG5GSV9FLWs4ejBGOF9nOFVoWUFqTmRKaXRjUzNWdw?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-21T09:25+09:00"
     },
     {
      "title": "黒海の商船3隻攻撃、ロシアの関与と断定＝ルーマニア大統領",
