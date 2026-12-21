@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:00+09:00",
+ "updated": "2026-12-21T10:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -263,12 +263,6 @@
    "label": "欧州・NATO",
    "items": [
     {
-     "title": "黒海の商船3隻攻撃、ロシアの関与と断定＝ルーマニア大統領",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZG1HR3V2aXNWTllHVnJKYkV1aTdnWEtqbzZneHZKWjBwczJTX2MyTVA1dE1OM1A4OWxNaHFzRjFMSnVqR1ROdFU1QmlZa1RaTW9KTUJKSmJwaDhua1gwOHpGRDh5TkVoZG5GSV9FLWs4ejBGOF9nOFVoWUFqTmRKaXRjUzNWdw?oc=5",
-     "source": "Reuters",
-     "at": "2026-12-21T09:25+09:00"
-    },
-    {
      "title": "北朝鮮の軍事技術がNATO最前線に 金正恩がベラルーシとの条約批准",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJbVJUeFJRRldvU25Lbms5VVhQY29MYmx0ZXlxOVVYYjZqWFhaQ3h4dU1sRXNwbHdJa1k1Sm12UW9Da0tWMnktQ2prNGlrT04xelhJMkpYc2JiWjUyc25sOU1OSGV2dlFqOUoxQkhR?oc=5",
      "source": "au Webポータル",
@@ -279,6 +273,12 @@
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rQVFGZk1IcUFic2dWSDI4YzNfUXhKQmlxOTBOOXNnaGpoSzlFbEpWOUt2RDdhQURubjhWTEEyOC1kYllZNHNDdVFDYXNEdw?oc=5",
      "source": "グノシー",
      "at": "2026-12-20T11:46+09:00"
+    },
+    {
+     "title": "【欧州へのハイブリッド攻撃】無人機や偽情報、背後にロ ＮＡＴＯ足並み乱す狙いも",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yMnh0OHgxWmVXVGFHNUFPYjJlY0pzcEdZTFJsbEgwY09DcTZLb1BxVVd1UjVSRW9zRkotbGZaQzlGR1hoa0xDRFJGZ3Y0WHVDT2phZUlCR2hxMHR0MTlTbWd3aTRvVkhRam5YemZyS2VEOXl0N2l3?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-20T08:30+09:00"
     },
     {
      "title": "ヨーロッパは、破壊工作や、モスクワがNATO加盟国の連帯を試すのではないかという懸念を背景に、ロシアとの対決のリスクを警告（The Guardian）",
@@ -353,12 +353,6 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XTlBpOGdOaEEzM3VYNE5MY3JqY2thaTNiQUowdWdXbFRUdFYwNXRPbWdOVndGYVFYQWJEX0t3WEQ0VEYzV0dmOGZ6Y3ZjR3NsVklqOENBamstb29tN3ktLUNNLUhEb3FqQzZYYVgzUEU2ZmV4Wkc5aVdn?oc=5",
    "source": "テレ朝NEWS",
    "at": "2026-12-21T04:25+09:00"
-  },
-  {
-   "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxRXhtQ0JvZFJLZFJrOEgyWWRKMW05OHZwT3RkbGpMSnFDVGxKWU51QlVYOS1MZmNMQUNQZk1oVkRTQ29FbzctaFVIZl84SkM3Y3RkdmU0dnZNSGNRYl9KTl9wYl9iQkpwNUw2aUZZMA?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-20T13:09+09:00"
   }
  ],
  "cyber": [
@@ -375,15 +369,39 @@
    "at": "2026-12-21T08:12+09:00"
   },
   {
-   "title": "通信障害11月に3度発生、ドコモが報告書…品質劣化改善も信頼回復険しく",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE01dU1WUzhNVUpmRDRaelR6ay1Dakc5WmxiaFpNdDFxZi1aRDZKM3RTOVkzeUVVTWFaM2ZmNzhIV2o4Zw?oc=5",
-   "source": "ニュースイッチ by 日刊工業新聞社",
-   "at": "2026-12-21T06:01+09:00"
+   "title": "ノジマ、不正アクセスで個人情報漏洩 会員情報最大1848万件",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tcXR1V0xaU0xpVlI4Mk1yNVM0aWtoLW02dDQxa3JPTzg2UFRKWUJRNV9zdXc0U2tXQkl6ZjdFR1hyaXE3RzRIU2RQQkQzbzVMN0YxZ1lPWm5WNFBIMkZlRkFnbElPU0o5SVBKWA?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-21T10:07+09:00"
+  },
+  {
+   "title": "オーストラリア内務省にサイバー攻撃－企業や政府機関の被害相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU19aalZ6N1Y3U2sxSjhQRTJnM1F4Wk8zRlNpUGdiQzZESnFMUmpZT3dwOWlkR0wzZ010QTQwa0EzcEdXdjF5UGJ3Y0F0dlhHckZRN2ZPcEt2cHAtc2JvUE1pRFl5dDdsUVN4dVRBN1BoRzJqU3RkUFJDT01kRzZ0cmh6R1lsY0o3Mm9sVHpR?oc=5",
+   "source": "Bloomberg.com",
+   "at": "2026-12-21T10:04+09:00"
+  },
+  {
+   "title": "「ウマ娘」などに影響、NHNテコラスへの不正アクセスは顧客システムの侵害が起点 脆弱性突かれ管理サーバに侵入許す",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93UkRtYTI3S3FaWjM4RVVTZ3IxLU1KUlNFUkpySkFvNDZPZTZnamw0R29Ja0oxbDhXV2R0TmQxOFVQNkR1Z3lHU2ktbDJGZGpFR3hjVjU2b3B0N0EzU3lkX1V5ZEtOXzN3aVE?oc=5",
+   "source": "ITmedia",
+   "at": "2026-12-21T10:00+09:00"
+  },
+  {
+   "title": "「Sorry.html笑笑笑」の裏で23年分・224万件――この1ヶ月、7社を襲った不正アクセス【編集部まとめ】",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9NUFNkN0c1VGJvM2s4dUpQTm5UWkFhMmpPQ0QzQUgyTHdVUVZMN1ByelFGeE5CU1ktOWRFLXJKU0VUeFk?oc=5",
+   "source": "shiritomo",
+   "at": "2026-12-21T10:00+09:00"
+  },
+  {
+   "title": "サイバー攻撃：カナダ政府と銀行業界、預金の安全性を強調",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHRWYycEJFakhPTzU4cWgtR0JXUFVkWW80OW04ZlFWNGFnLUMtLTlGc3ZzZWJxNGlHdkFPOHpFd0h4N3BXV3RTODZiN3NjUXBnUl9udjdMZ2Z4dHg4dXZWdUtIX0VjN2ZrVnoyWUVuZXBNMWdi?oc=5",
+   "source": "BigGo ファイナンス",
+   "at": "2026-12-21T09:55+09:00"
   },
   {
    "title": "MicrosoftのナデラCEO、AIによるサイバー攻撃の高度化に警鐘 - 防御側の優位性確立へ3つの提言",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jRGpwRFRPMk4yT1IzZ0dPcVVlaXRBZ1JEeWprMGpvaUdlYlowenJlRXdjNE1BaFFrc3JlRU9xMF83ZldkY21jVll4N2NDaXBCSEFJSzVrMFp5TlFBeVIyWGV6QUJyZmp0?oc=5",
-   "source": "マイナビニュース",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85Ymc3UHM1ZW1BSW1HMGk1UTBPTlhobEdJSVNsTjNFY3ZXbHdObnNRdjVUdWxlRVlDYm4wOFhjUHI0dldyeFRrRVVmcU5sMzA1LU5KMHllRGlBeVRRSWNCbTdhbWs2THdyZGNJY3lnSVl6OGpLUWhB0gF8QVVfeXFMUFVXSVRfOG5qbFpSYjJEend2c0x0VXhVcW9DMElKY2pQZG9GRUVianJSQ3VLYldzZWU5RjdxeGE0NlVJNlNFTkZVc3c4aXQyeDk4TGFLbDdtT3NjTlJWVk45UXNMUGc0bmRKZ3g3Unpza3JRZThzWFVWNmQzbQ?oc=5",
+   "source": "ｄメニューニュース",
    "at": "2026-12-21T09:51+09:00"
   },
   {
@@ -397,6 +415,12 @@
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tcWpEUmFrc3h5RmwzMXVudjNUaDVZUVdDRktkQ0FSYVc0NGZLX1o5Y3I4b0tYNjNVRFJTVGZHalFTOWo3dW9OU25Xa3F5bXBpeXdTdVVVTjc1QkNPWmRSU09YWmhfM1Vya0JGS0l6bnlIT2Ra?oc=5",
    "source": "BigGo ファイナンス",
    "at": "2026-12-21T09:35+09:00"
+  },
+  {
+   "title": "暗号資産レンディングのユーホドラー、サイバー攻撃受け停止──資金は安全と説明",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kd3dQckUyU0VGVkVZUEVFY3pkaGV1b3BWajNLRU9UcUxIM3ZfYXo0WjM2ckp6WGpQUUtXSDhpc3J5Wk14WDNNSld0d29MSEVBVFNoOW5mc3BtVFBiNFM1Ty1RajU?oc=5",
+   "source": "JinaCoin",
+   "at": "2026-12-21T09:32+09:00"
   },
   {
    "title": "「ファミマネットワークプリント」アプリに不正アクセス 印刷番号とサムネイル画像36万5,303件が漏えいした可能性",
@@ -421,36 +445,6 @@
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1mb0VZWXZTeVMtb003dnVlZ2x4cUJCS3FzRGU5QWk0T0l0U0Ixb1FVejYzSGY2bzMydEJXZEEwVjB5LUVFUi1Xbg?oc=5",
    "source": "株式会社アクト",
    "at": "2026-12-21T09:22+09:00"
-  },
-  {
-   "title": "津エアポートラインで個人情報漏洩の恐れ、31万7,512件の予約データを調査 委託先メイテツコムに不正アクセスの疑い、WEB予約停止|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSHd0YUg1NlM2Tks5QmhqTnV5bmQwMWtGZWJrSHFjUzhpNTFlM1NOSHV5bFZ4ZjRsQWFLZHg0NUJHVEhCdEpqM0hQREVBNGIycmV6WGc3a3pBMnhMYkQzaS16UHdkZzdjZW9VclMyVkZEekx3TV9LUG5sUVhpQ3FyV0ZxdVRtNWRGY3FzbjR5cnI0cGNTS1ZUempyTWw?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-21T09:00+09:00"
-  },
-  {
-   "title": "AI決済拡大へ承認・監査体制が焦点 銀行に統制権限の整備求める声",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY0tyYTRaU3dzb1hhZ0pUb05iZlp6N1EwLThXNWFhSkdnWWhJRDg0Qm1OVjhIdFpKczkza1NBYnhvZXZCbGZzQi1GMjFUMlQ5RGl5WThmVGd3Y0lBZDhkMzR3WWtkZ1dOY1FvbXUzZTJfWWlacEhtR1pzWVZJTloxTDQ4Z2F2aWEzN3E5NmRRZlBWMWZwMWVwbngtZnBiSXByX3d0dFp1bkRXYWlmaUJNaXZ4akxvUkhxSXhpR1dqcnV6cnFPMkRuYw?oc=5",
-   "source": "디지털투데이",
-   "at": "2026-12-21T08:26+09:00"
-  },
-  {
-   "title": "＠Press、11月のサイバー攻撃で47,479人の個人情報漏洩の恐れ 認証なしの旧APIが残存、4か月超の不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWWthenFPQmZ3d1pZWnZxRFVyNEVYTUk1TVBxaXVRLVpEZmtfaUl1MHlNWllybTliY3JHb1FtNWtDblpNdTRDWElGVzI2Z0M4czVNVXVyOURKc3VpNTNyVDg1Z19HcGVsbUVzbmZTdE9wTDlkZFJtTDdQOFJMVFVxbEZXS0ZlUE4tMUI4R2xlcmFIbjZvd19KU0xoTnFDMHByRmJJTFZPMnNxbnJIUzhzREp3OA?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-21T08:15+09:00"
-  },
-  {
-   "title": "月額利用料の10％減額を調整 ～ 不正アクセスによるSpeeCAN RAIDEN停止",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XNTBCTGFZWXRSMExlR2cwNUVrekVabEdmRE1CX082RlV1OGhLZVIxR0tYRjJkMG0tbUszSlAtaUVZLWtuWldvN0d1NnpxVFdFa3pWQUg1bHZwekV2ZVFFTXhBd0pMU0p5Z21kMQ?oc=5",
-   "source": "ScanNetSecurity",
-   "at": "2026-12-21T08:05+09:00"
-  },
-  {
-   "title": "大阪ガスのシステムに不正アクセス、一部のサービスを停止",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5bk1rVG1FSk4ycGJJMmREeGE5cHVueVhSQXFJd0FTMjVWQ3BkSXZZeUtoclVjeEQyVGgzUUJnLV96c1U5ODRGTlpLWnEtLVF3WFlGWi1Od01ZcDQ0dnljVWJFUTZ5cW9Od1BVbQ?oc=5",
-   "source": "ScanNetSecurity",
-   "at": "2026-12-21T08:05+09:00"
   }
  ],
  "tokyo": [],
@@ -599,15 +593,15 @@
  ],
  "status": {
   "osaka": {
-   "level": "yellow",
+   "level": "green",
    "reasons": [
-    "「通信障害11月に3度発生、ドコモが報告書…品質劣化改善も信頼回復険しく」"
+    "警報なし・大きな揺れや停電の報道なし"
    ]
   },
   "japan": {
-   "level": "yellow",
+   "level": "green",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本海に数発、２日連続）"
+    "大きな地震やミサイルの報道なし"
    ]
   },
   "world": {
@@ -616,7 +610,7 @@
     "イラン・アメリカ：「攻撃」「ミサイル」2件",
     "北朝鮮：「攻撃」1件",
     "ロシア：「攻撃」「ミサイル」3件",
-    "欧州・NATO：「攻撃」2件"
+    "欧州・NATO：「攻撃」1件"
    ],
    "items": [
     {
