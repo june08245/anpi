@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:00+09:00",
+ "updated": "2026-12-22T04:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-17T22:29:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-22T03:56:00+09:00",
+   "place": "鳥島近海",
+   "mag": "5.7",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-22T03:04:00+09:00",
    "place": "岩手県沖",
@@ -72,16 +82,6 @@
    "at": "2026-12-21T02:51:00+09:00",
    "place": "宮城県北部",
    "mag": "2.9",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-20T16:19:00+09:00",
-   "place": "岐阜県飛騨地方",
-   "mag": "2.3",
    "maxi": "1",
    "maxiRank": 1,
    "osaka": "",
@@ -362,10 +362,16 @@
    "at": "2026-12-21T20:33+09:00"
   },
   {
-   "title": "大和証券、不正アクセスで243口座の氏名と口座番号が漏えい パスワードは含まれず（ビジネス＋IT）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wekZwR3huV3hIdzkza180UHQzM2FBMDF4ZXA4SzgtSFJvZWp0Y3F4dERfclVweElGNk5oaG5xaWtvdDNmeW5zNTZlb2JSRXdXUk9Ib1kyVHVUTHlTMFB2clRQYzFSa1VBdEprcFZyalBnS2RYeHNWOWhDQTFGak0?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-22T03:55+09:00"
+   "title": "不正アクセスから資産を守る｜お金の教科書Vol.105",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNc1dETnJMcVlZQWFnUk1CM0lmekFESUN1WVpiMmdmTTlUbkZabklUYlVKMjN2d0tkYzNpeS1DblBqc0pSaExiQ1NfbEJwR2M?oc=5",
+   "source": "TRILL",
+   "at": "2026-12-22T04:05+09:00"
+  },
+  {
+   "title": "大和証券、不正アクセスで243口座の氏名と口座番号が漏えい パスワードは含まれず ｜FinTech Journal",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCTVppUEJGbkVPRUNiRHV4b1FwUUFwdzYzYzJramx6dGxYWWRtWDBUTjZzOFRQRm1HOC0zbXVGbW9BSlVwbm9iY2Nhc09oT00?oc=5",
+   "source": "ビジネス+IT",
+   "at": "2026-12-22T03:43+09:00"
   },
   {
    "title": "スペイン交通当局にサイバー攻撃、復旧に数日かかる可能性",
@@ -432,12 +438,6 @@
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWdId0cwM2FxU0p5UW9aVTJyLU1tZDMyWVEwNHpVSWN0bnliSDF2cTAydjREUlRjVTJiZ1dna3F4TDZmd01WbHZGNjNJcjYxV3VZd2FCWmx3VzdCRW9MenQzcWNtUkVpaS1SbG5Pa1lTeVRXUHh4YjNidUNCVTFpOGlTQzhldw?oc=5",
    "source": "Reuters",
    "at": "2026-12-21T23:48+09:00"
-  },
-  {
-   "title": "三井住友信託 暗証番号など漏えいの恐れ 一部サービスに不正アクセスうけ",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE01SXA4VWNqM21fUG1sQkUzaWJwTkVJTzc0NDVXNmJCU2ZudXBqV2FhS2R1QldrQXBKMzFkQzF5Rjk3MGlDQUttRmdpX3B3NWFiTXlYV0xZY1JsTFJvSGtXdnh3VWpQZklhb0VRc0R6bWkyUQ?oc=5",
-   "source": "テレ朝NEWS",
-   "at": "2026-12-21T23:05+09:00"
   }
  ],
  "tokyo": [],
