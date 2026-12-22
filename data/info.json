@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-22T12:15+09:00",
- "errors": [
-  "world_topics",
-  "nankai",
-  "outage",
-  "japan",
-  "cyber",
-  "osaka"
- ],
+ "updated": "2026-12-22T12:30+09:00",
+ "errors": [],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -186,6 +179,30 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "北朝鮮の新型乾ドック、軍艦進水準備の可能性から造船所へ移動",
+     "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQNF9RblRHZzNOQlVfREVNd3I4cWpiVDU5bExVZVY4VHhXb3o4ck9WbmxKTjI5RTVmVDJobUtvOWxWQnlua19UNzJsNkJ4YUNmRHpYeVZGN1BxWW1pM0NsNkZ6N3ZWa0ZLX0Z3dlVaV1FvS0Raa3NoOFVCbFM1MEREdG11NmQxX2trQWl2Rm1pempzQjNINDNzSVpQcmhLRXk5YTk4WC0wdE5VdDM1YkFOamdYS1VZNmlxbTJ3aFNmOGNUOERxQTNWWGtXWGNUcWUzTmNaNlhnTmoxQXVPY0tkRmIzSnNMcUVuSGY0Mm16WUVmclFmV3FqLXFFM3Y2SjBfV3pDeTAtY2RPLWd2MjNma19meVA3TTVBcXlrZkV3SEg5N1VkclZGLUJNV1lleUxzd2FERHpnZzhkS3dSV1NVejFtbUwzOXB3aTB6YktB?oc=5",
+     "source": "NK News",
+     "at": "2026-12-22T12:22+09:00"
+    },
+    {
+     "title": "北朝鮮、核戦力態勢強化へ追加措置 金総書記が拡充表明＝ＫＣＮＡ",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT1F2eVZCN1E4WmhzVkJGWU1OTmxmWHNzS2tXb1FPLXRUT2t5aU91ajVLcVFCUE5EUktvS2M2Z084VU85MWZZbWxlRVZHOXBhUnByQ0g2WVdwaWJTT3pVZ0FwRVlHcDJGYUdKTXRWSUhCdVEteEJIQ2xfY1Qwbkg0NUUyR2pPeW8?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-22T12:18+09:00"
+    },
+    {
+     "title": "北朝鮮・金正恩総書記「核態勢を強化」 日本の長射程ミサイル念頭か",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04U3lFU0ZsMDNsMmNkbVF2cXZ2T1BsNUdkSXdaMVA1UnpWaUJNTHdrU3FRQ0NiM09WMGpfZmhoX2k1VE5adjRhSFdic1ZjYTg?oc=5",
+     "source": "khb東日本放送",
+     "at": "2026-12-22T12:13+09:00"
+    },
+    {
+     "title": "北朝鮮・金総書記“核戦力強化へ追加措置講じた” 朝鮮労働党の重要会議終了（2026年12月21日掲載）",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRDBfTEplREhGN1o3RWhCWnAwWlFwOG5KWENNd29sUGhGdWFQVmNicDRoZkMyR1B5YVFOczJWQWkza3dLWkRBSGxoNFJXRHlSMVZpOWlyTkFmc3RnUDFiX09URy1kN3M5NGNvU1cwQjhMaEdEZGRNU28yN0w0WlZhVGMyNFU?oc=5",
+     "source": "日テレNEWS NNN",
+     "at": "2026-12-22T12:13+09:00"
+    },
+    {
      "title": "北朝鮮・金正恩総書記「対外政策・国防路線にいかなる変化もない」…核戦力強化を継続",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mYzhuaHMwRXJDU0hoYXdlMXlISlpjbUZoT3ZoM2IxVHZYelI2U3pGQzBCU19rTHNrTmJ0MjJ5NXEwYzM3MkFRTjZOdW9zNkJBOUl6TDBDVXNDVVlQV2N5dzJOcUJEZmVvejlrRHdkdk9IZ9IBVEFVX3lxTFBtanhtd1cxMlk4M1kyV1hZbjNhWXN3Y0doYzhPSE9rQUJzU1VLbDYwT0R3OTFtOUczeEFiUDUxUEpSQkUtbFFERW10MzZOdG90ZnFraA?oc=5",
      "source": "AFPBB News",
@@ -196,30 +213,6 @@
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oa3d6NWlzSm9TOVJYWWIxWGVacUFvc1B0VDBqTUVzN1kzcHh2YktNMW5PMWxIcDhkdE13VTdyTWZiWEJDcUdGdkJtV2JaOUExQmfSAVRBVV95cUxObWQyenFRbjIxN2lvd0FyREVldFFBUTFYVnBoUDBhNmdYMW10Z0Z1SUpOSzRfTjNDN3NidmVub2xfbThKZ3NKVXlrbWJYdEhNT0dndmU?oc=5",
      "source": "AFPBB News",
      "at": "2026-12-22T11:12+09:00"
-    },
-    {
-     "title": "G20で中国の習主席がトランプ氏と金正恩氏の首脳会談の仲介を提案、情報筋が明らかに",
-     "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNaXB3LXgxYTg4a0p1cjJld2pDOTJ5UXFVZmxHMzB4eGZMVFdHZmZpb0hpanFUY2hORFZPbTNZWXNQMm9uV2RPR2ljREg2MXVycm0yalJ2aUlCaU9PdWdDaThOcnNDY2M0VXdlaWJCTzMxSk9JWkQwLVBINzNDV1pabjg2QlBwcE14NnJoaE1GdWE1NVBJenhvT1pwWWVfbHNSUmZ4TDQ0enByOEdUeWpta2dLWkhLc2RzRVRCYzl3c1RLdEpUZ1Q5RndZY3RyREVRNXhubWRkOFp3T3drT3BBUE9XRE9mcHhqNjZXVEM0aGN3RURndUFQQmpHOFVRaFE3YS04N3lhd3VoWFVUNmFCbHNDaExGa0lkMXk5N1htSTRxNEpMWDNYREFSN2lUQm9sWE5hbHM5ZnJCdF9scmJ3Tm12UnNaZ0Y4aWVR?oc=5",
-     "source": "NK News",
-     "at": "2026-12-22T10:22+09:00"
-    },
-    {
-     "title": "金正恩氏「核態勢強化で追加措置」 日本の長射程ミサイル念頭か（毎日新聞）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LYXlZYjdfZndrdmxESzZQSmZyTUpleTgzRWVOOXFvV0xMXzRncGF2ODk1NWR2SG9ybklNV0tXUjJLN2VXNmJfMzNVVXBDeHFHRURKUE44MmxMV0R2SUJCcjFqZjNMcTE1azk4OXZsdEVjUVBXRzZnVld4V0xISms?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-22T10:16+09:00"
-    },
-    {
-     "title": "金正恩氏、核戦力強化へ「決定的な追加措置」 北メディアが重要会議終了と報道",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQjhmWlNQT1p0bVlMVHdJeTh4YUoybDJFaTVfSC1FdkhUeng2TkdWcUJJVkNyZHN3bmtEWGRnWjRRYmZzLWh1VmdMX3Y5QVBpYXdBUmJkaHp6M0ZJUEwtYmw5TjduSEJPb3JQZ3hrT1RsSWpGQWtOX0xVckxwZktSOUMyNWgxcF9ZRTNacQ?oc=5",
-     "source": "産経ニュース",
-     "at": "2026-12-22T10:10+09:00"
-    },
-    {
-     "title": "金正恩氏「国家核態勢を強化」 敵対勢力を抑止、日本念頭か",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pcUxDTWtUTm8xOUxvWmsyTHpyWGRwU21feGRlOGN5TEJWaTdWX3RCUjhpa3V5OS1GRHRRZDJhUkZKUHRKX05VQWlHQk9rc0hQS29FWA?oc=5",
-     "source": "中日新聞Web",
-     "at": "2026-12-22T09:54+09:00"
     }
    ]
   },
@@ -228,22 +221,28 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "ロシア、ウクライナのエネルギーインフラを攻撃 2州で大規模停電、大統領は電力輸入拡大を指示",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yQ183eG5BS2FJVmJiUWFjbDlaUUFSdUgyVXR4bC13UnlMY05UVTRjREJaQmxoX2cyLWtadzFBSlNzaE1uZElCR1NRWW9BS3VVdGp2NDNoQWZIMlNUMHBxQjZwci1MVmVPV2c?oc=5",
+     "source": "NOVAIST",
+     "at": "2026-12-22T12:13+09:00"
+    },
+    {
      "title": "ポーランド、ロシア指示の破壊工作阻止と発表―ウクライナ軍向けタイヤ倉庫の放火計画で4人逮捕",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tN2VQQVBCLUpmaFBQeG1pSTE0OTB2TEE4Vm1tc1d1QmtzRW9HSzVqTHRubUZiRldqVzdnc1k4Z1RBdkt6Z256NVNpVEplUjF2bWIxNUg3ZFpOWFpCdTZGTVI0SFFGR3NtN3RyMHpLZjhhUdIBaEFVX3lxTE9mUy1kb3V4N2lsejVWYUw2QzI5aUIxMWhEWEdtNVV4R1J0eUo0SXZzNkV1YmFxVmRVQmVVeXFEOUpGc1hjMFhFWl9mVVpNNEZzYVVCaGFwLThBNE9wSGFfcEljbDB2WURm?oc=5",
      "source": "財経新聞",
      "at": "2026-12-22T11:20+09:00"
     },
     {
+     "title": "ウクライナのエネ施設にロシアの攻撃、複数地域で大規模停電 (ロイター)",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNXE5T3JJa3hRWnVGbWZGTloyYUlrZjBsdVdlUEdFS1owNURac2hIczhtY3lSTjZIekdCYzM5ZUhkN0hPLTVIR3JidVc0V2ZRaHNuUnhuTDd6YzJNQU1DWmFXMEdMNmE3dzZoVHpHN1FCNGZzOGJsWTh0YWREU0RmQmRscC1saktJLVQxWjh3?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-22T06:33+09:00"
+    },
+    {
      "title": "ロシアの重要インフラに「20発以上の命中弾」か 「巨大ミサイルが迫る瞬間」捉えた映像が公開 “弱点”直撃も（1/2 ページ）",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ZWGJFb0F2NVZjZDU0elBCbUlLeFRmOTBwX2drTnJ5MmtxcUVhNE9pUTFBYnAyRGktYXlSd1gtanhUSmlOTC1SRUhn?oc=5",
      "source": "乗りものニュース",
      "at": "2026-12-22T06:12+09:00"
-    },
-    {
-     "title": "ウクライナのエネ施設にロシアの攻撃、複数地域で大規模停電",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTzNqaVc3ODU3UWI2ejcxNzAtZmhIT1d4REVDVkNXU29paWRtTGIxMHVNSGdLaG9rNVdzdFpxZTBzSVdjMmVvaXQwT0ZCUEtGV3c5NEdkM0ZNRFRLdVNGcmFsUGZOVVBGR3dmZmpOVUNOV2w3eW5rSDdwT0R6NFZjN0g3UFN1QQ?oc=5",
-     "source": "Reuters",
-     "at": "2026-12-22T05:37+09:00"
     },
     {
      "title": "ゼレンシキー宇大統領、ロシア軍によるウクライナへの新たなミサイル攻撃を警告",
@@ -256,12 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVThVV2o1czAyTE41d3YwWDdVVXZuTE9ZaDNBODVjdzlFamNueTdCQ3BiUnJ1b3l6NEFBSV9vcHhhTk1rUXI5aXcxUFgyVVpTWjJ3TFkzeU0xNVYtMWRSTmFYMTVEa3hRcWItdzhFWGJ1OXdBNlpSS1BSVmNqQm5KQWczbXRCdTN6TkZhd3dlSGNoUi1yWmxBVVU2VFppYWNkNmdVd3hB?oc=5",
      "source": "Informat.ro",
      "at": "2026-12-22T01:59+09:00"
-    },
-    {
-     "title": "ザポリッジャでロシア軍攻撃により学生寮と大学校舎が損傷　１０名負傷",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNVNpQllsWTdNWTcyUUZZOEZjSk04dURqNU1OUDZXYWhaaXlJRHI2UXZkY202SWhjTlJaZllOYVlUQmNJekQ4TW1CZ0JUb0N0b1dPQ1JIRVdySjItd0FCa1Y3dktiYVpSMll0YmhQeVFIcHBDX2R2ZFIzWU1VbGVwdU9hOWRNbG1Wb21jbWhrZnhCOGtEOFlZMW5SMXR2OUNzSDVhaVNVa1RiUFd2NllSSEZ4VDItZVRjWURNWUJlalBWZUE0WTV5YllmeUNGbG1sc1prUklqX1JFd9IB3wFBVV95cUxOTkFWN3JrZV9vMTc0N01xc1F4dUxsN0F6dVFkLS15RjBJaGI2OXBEVVJfVGtYbndJZm14NGpsOERiblkzSk9NSWptSDEtMG1oRDByZF9PV0hUNl9lSktaejRKYnRrTTVuRVNMMDFIQXczdFJTRXZNTHpYdUFlQ1pyWXhuYUlkdFNlQ19UeUFkOUJmbk5mQ2Uyc3o5bzNQcWEyRXFFSElHV3pWcmFSbVR2VGFYb0JPS1JPS0Zmd29saXY1Z2szVUdweXpWdENPZWFJVjJxWU5QMk9uV19lYUZV?oc=5",
-     "source": "ウクルインフォルム通信",
-     "at": "2026-12-22T01:04+09:00"
     }
    ]
   },
@@ -328,12 +321,6 @@
    "at": "2026-12-22T09:41+09:00"
   },
   {
-   "title": "南海トラフ沿いで100年から150年間隔で繰り返されてきた巨大地震 昭和南海地震から80年 北海道で震度5強 備えを新たに",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UcmNfTHdWNjIybjlpVDJOTlMtcWxMWUtySGtzQnNRUHdGcVVyLUpYYWluTEtxbUNpYTFYbmZ2T1Z2YWhtdjlWSVlFTmVzZ1FEMHRVQ2ZTU0RYdi04TmFn?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-22T01:09+09:00"
-  },
-  {
    "title": "昭和南海地震80年 南海トラフ 次の巨大地震へのエネルギー蓄積",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MVEYzck5KcFp1U0ZMV2Z6RTZJQ3AtYkNHUTduZk03NXZteHlRdTh5aUF0UGZWemZEc2UwVk53ZHZhd19NdnR0MWl2dE4xMHB6QlZFZ1VlVDd0YXNwQnRR?oc=5",
    "source": "NHKニュース",
@@ -344,6 +331,12 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9meFJIOW52UFpQNXhhQjZWZjVzQjJSLW9ORnRGcVBRN2gtZEtUM21Hdi1ZLUpkUURDT09DQmc1YmdMNlVRaHhON2NsWGNrUURGd3JrY09WS3BUdw?oc=5",
    "source": "中国新聞デジタル",
    "at": "2026-12-21T19:16+09:00"
+  },
+  {
+   "title": "「今も震えるぐらい怖い」昭和南海地震から80年 暗闇の中、線路を襲った津波…95歳が語る当時の記憶 南海トラフ地震は「いつ来てもおかしくない時期」気象庁長官が警鐘",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU3lCQ29PczJ5cG9CTnpTLXlhNFQ2ZlJoRU5RS0RZZ0xiN0lPaHU2cm9uUk1YVnFBQUhXVVpHcHdFblhQSTl3dHdoM1A4UnMtR2NQMDhncGc2OEc3OWZIWVVTMTFzU0p4ZktMSWY0b1liWFItMkNtbzc2LWRWRDFJam1SMmxjZExXY01vekZn?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-21T19:06+09:00"
   }
  ],
  "outage": [],
@@ -356,10 +349,64 @@
    "at": "2026-12-22T11:06+09:00"
   },
   {
-   "title": "【不正アクセス】「八十二長野銀行」業務委託先のシステム、約4万5000件の顧客情報が漏えいしたおそれ…氏名や住所、電話番号、生年月日のほか、普通預金の口座開設などに関する情報",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95dDB2STdzUDN0T1hJbFB0Qkx6WkNVc2RoMVp3ajJmV1daWXcxX0FhNENaamNmSXlGemYydE1Ld01uMGdoT19tTTlYZy0zX3ZqWWFEZnhtc1A2cV9kaENnNTJtLW8?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-22T11:54+09:00"
+   "title": "マイナポータル 不正アクセスで一部サービス停止",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxR2wwQy0yY09leThXd0RkYkVNdmNKYzhHRjlIdFAxUFllRDdGTEtCNmI3QV9WTkdnZHZ4TG93Q2l6NmI3NXF1M3ppSE9IcXNpb1hpQg?oc=5",
+   "source": "ABEMA TIMES",
+   "at": "2026-12-22T12:25+09:00"
+  },
+  {
+   "title": "申請システムに不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZWjZXVDNDTEFmNUNiTFM4TllFdGx2TmRRRHZKYzgzMGtIcUVNNFhGQXZDMlpGbE1IUzN3MktrSUtmWkpjWmlYUnkzUjBpYl9fYTBld0J5bkdnUFE?oc=5",
+   "source": "下野新聞社",
+   "at": "2026-12-22T12:22+09:00"
+  },
+  {
+   "title": "豪首相、サイバー攻撃頻発で企業・消費者保護と供給網維持に全力",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1N2MGtxRWpJZEJZWG1udHhEb0tkRTB6djhyUUF5MEk4bkMtWWVWcWJhTmpkbFd5d3Bha0gzSG0xOUtSb0RBS0QyWmVCV1BZYVRhNGJEYll3bmZKSWxPbk5TTGs0X2h5MUh6NlFhb0MtZmR6eVlRekxxemF0N2Vqd2NGQTNxU1lHSjhRUDd3ZzZpQQ?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-22T12:20+09:00"
+  },
+  {
+   "title": "マイナポータルに不正アクセス、自治体への申請・登録サービスを停止…情報流出など影響範囲は調査中（読売新聞オンライン）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1US1EwXzRsajBsWkptWnZvOVZnWm56TTdyX29EVDMxRkg3cF9LX1ZFa1ZOY2lxaEtxWG1uTHlIMl9wQlgtXzV5aGRMak5PenhMRkRfbllCeERnUUlObnFzTkFZaTB3VkswREtyN3p4S3o5OU00d2NHUk9oVzRrcjQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-22T12:13+09:00"
+  },
+  {
+   "title": "申請システムに不正アクセス マイナポータル",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05ZV9ScmpoVFFNRnc1bWNhN3JPQWJyYXRRLTdJR2pLc21HQXBSOWVhZVozZlNRc1JXd3lUbllhNU5GeE9QYktjSnUxMFlUa0ZkYWRhWXNFemdHVnZS?oc=5",
+   "source": "琉球新報デジタル",
+   "at": "2026-12-22T12:10+09:00"
+  },
+  {
+   "title": "スペイン交通総局、サイバー攻撃で電子行政サービスに影響 交通違反データの持ち出しの可能性も",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5faGkyN3dKZjJUS29kM2JEY2Z4clozc0ZWb20tSTM0MmRrVC14YzNucEVqamNiVUlnTUF3YjJERDBINGFjVFdJRWF1REcyRmU3THRQNWZaNFYtT3h4NEFZd0ZESzktUQ?oc=5",
+   "source": "NOVAIST",
+   "at": "2026-12-22T12:09+09:00"
+  },
+  {
+   "title": "約4万5000件情報漏えいか…八十二長野銀行で不正アクセス 氏名や住所、口座番号などが含まれる これまでに被害確認されず【長野】（テレビ信州）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UakY4S3h2cG5uT0otWUQ2dFpDd09UaUl1MU1GNjloMGVfYVlzNjFvNDFkejZsQkxaN2h5NDB3c251MHc3bnZ6TmlMV29XYVZ4blNWTlZwMXVmR3VmRkJmRTZ6TDFFdHZVOUprSDg1ZmV4bFRZTldLenI3NTJuZnM?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-22T12:07+09:00"
+  },
+  {
+   "title": "熊本県内の企業サーバーへの不正アクセス 9月以降に集中 県警への相談件数も増加（RKK熊本放送）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CNkdLRWNQQlItbTBQdW5wLWxnRjUyTFBHNTU5UWh3aXNtWXU3WmZaY05VWGhRbllTOGpLOE1wRnVnWFBPT1NfNEVQZlNSanBZVFNOdXI2dmVXWVdrcmlsbnRoSEpZM21YdGc5QV9SdDBEWS15V2xXaUdZeFdyRlE?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-22T12:04+09:00"
+  },
+  {
+   "title": "サイバー攻撃・情報漏えいが株価材料化、対策需要に波及【今日の市場はどう動いた？】",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UczJSWXFRVlRpTUhBQkstV2NNdl80M2F3RGQyRmcybDR5djZBUEt6aTI1YkdsM0JKUnNrdkhhNDl4ekQtOEd2YVV3SWNaODJjRnpEalBXYkhFRkY2U0xtOVBCS3Q?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "at": "2026-12-22T11:56+09:00"
+  },
+  {
+   "title": "Microsoftのサティア・ナデラCEOが「AI研究所がサイバーセキュリティ危機を引き起こし金儲けに利用している」と非難",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaUpZTkR2eVBuWTBxa3JmRlpUZVFvMllRbnUwX055cS1qNFR3Z1lEUHhNY0lESFY3TVBsQ09fUW83bjdoMmJDM2docG9BX3JCajd0REtub184VS1fSmFHSzZHV2lsSk1TX1FEVXZ1TUQ5T3VHSnVSeUFlRi1QanJLeGNMMTVnZWQtS0ZnNFdQOA?oc=5",
+   "source": "GIGAZINE",
+   "at": "2026-12-22T11:52+09:00"
   },
   {
    "title": "「マイナポータル」一部サービスを停止 不正アクセス検知で",
@@ -368,14 +415,8 @@
    "at": "2026-12-22T11:50+09:00"
   },
   {
-   "title": "【速報】マイナポータルに不正アクセス 古川デジタル大臣「調査進める」",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lUnN1YldxR1dSMTNrWmFHczBSR0YyWWFhNzhxMVlzSklSMi1iNmk1eG9YVWtNYlZQdkNJd1ItcnpFYlA4eFNtS0ttVzJ6SkNh?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-22T11:46+09:00"
-  },
-  {
    "title": "【速報】マイナポータルに不正アクセス 電子申請システムなど一部サービス停止 旅券申請など手続き急ぐ方は窓口などから申請するよう呼びかけ デジタル庁",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02VGtpMVhOUnZDNjZZVTV1Snhjbm1BNnM4T0RSa3dEUVZodzNWZnNuZGRIRVpPSzFmTWZsbEdQM0l1aFNMYnk4MzNmdXZ1cHRmY3oyV3N1NmNYSFVOYXBjbnRpQ3kwV09QNFZjWGlzOXluejRZ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aclgxbnBGYTJ3RGExOGZDQy03dzZJVkdXbWVFVE1VOFY2VkN3dEI5cnhQT0RXZElHNURGR3hqOHI5ZVlnS2dLVkg4ZUk4RXZpZXB1eG04NA?oc=5",
    "source": "TBS NEWS DIG",
    "at": "2026-12-22T11:38+09:00"
   },
@@ -386,63 +427,50 @@
    "at": "2026-12-22T11:37+09:00"
   },
   {
-   "title": "【速報】マイナポータルに不正アクセス 一部サービス停止 古川デジタル大臣「調査進める」（テレビ朝日系（ANN））",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RX181Wl9tZXJ0UXRuTk5SVzhuaFVpcHUzYTdhSWpwUTBmdktHaktRTHRSUnJIeWZ1Tkl3Q0w1RS12QzVJQ1lZeDVjalB4Wm1mc3JyTXJRSUF0U1RrVXh2QWZCLUZrcGliZHAzcnFidF8yb2htMWR6THhVZFpURWM?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-22T11:35+09:00"
-  },
-  {
-   "title": "マイナポータル申請システムに不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Zc3AtYWVsTjhaczVoQmFyNXJtcXB0bkNyT1h2cV8zZUEwQmJWY3ptX3VpLTZvVVhqY0g3ZmJiRHk5Tm84LTM4ZlRTSHNmZExuMm5sMElQTlhjRXd1R1E?oc=5",
-   "source": "沖縄タイムス社",
-   "at": "2026-12-22T11:32+09:00"
-  },
-  {
-   "title": "ECB、非常時に備え自宅に現金を置くよう呼び掛け サイバー攻撃倍増（ＡＦＰ＝時事）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PZlBxbm1Tc2lUUndlb2IybDVRVkE1MXRWYm5IdGsyRmpSZndmdjBmQ3gtak9Rc05feVpvNHR0WkhwRDA5ckg5TzRrZVlycDEtOWF6a2pXai1fU21oOUpUcHFFbV8tQVNJNnUybUFsaHNaYnUzTTZpSVFoXzBfWEU?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-22T11:17+09:00"
-  },
-  {
    "title": "サイバー攻撃で個人情報などの流出が判明した企業・団体の一覧",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rQndkOWo3RndrVWo4TG9RdkZuSVVNUzd0SnpIZmVvM2NDVjBvTXc5czFPUmtwenE2eXRaeFZEY1ZoX2lreFB3WXlHWHZkMnFNQ3JTaWxDcW1pWEREbjlITTdPLXZGdw?oc=5",
    "source": "読売新聞",
    "at": "2026-12-22T11:14+09:00"
-  },
-  {
-   "title": "サイバー攻撃 サイバー対処能力強化巡る政府の有識者会議が初会合…国内通信監視の是非や事業者との官民連携など論点",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlSkxnRnpoU1FpdTBBT1prd291ektLMlo2dFRiSWJGdXk5NUg5RkdxMktOUl91dERfU3ZJLUFPYzhYU21kSmUtMHRFbGdhcXhiSk0ycUt1M1ZwcmdLT3Y1ZW84VDlOUQ?oc=5",
-   "source": "読売新聞",
-   "at": "2026-12-22T11:13+09:00"
-  },
-  {
-   "title": "米デロイトへのサイバー攻撃、38万9,450人の個人情報漏洩の恐れと米報道 給与情報や社会保障番号も対象",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOajV4Uy1pM3dVNUxEZU1KX3NUc0xmOU1LZ0dlTjJhN3M4TTFSQm1BUEhhRUpHbVFVa1RtelcxbDhXbnBMbnRmX1RhRV8xRXcxc0I2MzRTTGVCRDdqckFHa1VTaG1WdGNyVTVSLW43M0FNN3pVNXBuS01jMy1fOU5yZGV0ZUNST1VOXzRvZnNpSlR4Q3loSUE?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-22T11:00+09:00"
-  },
-  {
-   "title": "キャッシュカードの暗証番号流出か＝不正アクセスで８５０件―三井住友信託銀",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NeFJlRFgwN09STWt0WEI0aE4yQUw4ZUV6LWRNckZfSXhIa3MwOUhvSmVVZV9LR3NXTVZKR1ZueE03SVVER3RvV1oydFRmM0VKRGRZMQ?oc=5",
-   "source": "時事通信ニュース",
-   "at": "2026-12-22T10:57+09:00"
-  },
-  {
-   "title": "三井住友信託銀行に不正アクセス、確定拠出年金の加入者など約360万件が漏えいの可能性 基礎年金番号や暗証番号850件も",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fbFVfQmxWSzV2UHhxVktuX3BNMmgyWGZsVHA2WE85bjZQb2hweUwzOThPVEJ1TWh3VmRPNDBnTmFhNzdRaWh1enNfTVhaZmp1eUNJajQ0bm9WYXhtNS1V?oc=5",
-   "source": "千葉テレビ放送株式会社",
-   "at": "2026-12-22T10:56+09:00"
-  },
-  {
-   "title": "ファンケルの通販サイトに不正アクセス、会員67万712人の氏名や住所を第三者が閲覧 決済情報は対象外",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RaXdza29QRTd2QUZ1ZVVWTXhGQmFGMGxpVEpXZ3BGUkN3UkpnTEI2ZnJqOXgzVDJ2Mm96XzUyT3FKWElPaUhQN2k3ZGc2NmlKZHZCcGpLR1hicHhTWTA0?oc=5",
-   "source": "千葉テレビ放送株式会社",
-   "at": "2026-12-22T10:56+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "北朝鮮の新型乾ドック、軍艦進水準備の可能性から造船所へ移動",
+   "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQNF9RblRHZzNOQlVfREVNd3I4cWpiVDU5bExVZVY4VHhXb3o4ck9WbmxKTjI5RTVmVDJobUtvOWxWQnlua19UNzJsNkJ4YUNmRHpYeVZGN1BxWW1pM0NsNkZ6N3ZWa0ZLX0Z3dlVaV1FvS0Raa3NoOFVCbFM1MEREdG11NmQxX2trQWl2Rm1pempzQjNINDNzSVpQcmhLRXk5YTk4WC0wdE5VdDM1YkFOamdYS1VZNmlxbTJ3aFNmOGNUOERxQTNWWGtXWGNUcWUzTmNaNlhnTmoxQXVPY0tkRmIzSnNMcUVuSGY0Mm16WUVmclFmV3FqLXFFM3Y2SjBfV3pDeTAtY2RPLWd2MjNma19meVA3TTVBcXlrZkV3SEg5N1VkclZGLUJNV1lleUxzd2FERHpnZzhkS3dSV1NVejFtbUwzOXB3aTB6YktB?oc=5",
+   "source": "NK News",
+   "at": "2026-12-22T12:22+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "北朝鮮、核戦力態勢強化へ追加措置 金総書記が拡充表明＝ＫＣＮＡ",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT1F2eVZCN1E4WmhzVkJGWU1OTmxmWHNzS2tXb1FPLXRUT2t5aU91ajVLcVFCUE5EUktvS2M2Z084VU85MWZZbWxlRVZHOXBhUnByQ0g2WVdwaWJTT3pVZ0FwRVlHcDJGYUdKTXRWSUhCdVEteEJIQ2xfY1Qwbkg0NUUyR2pPeW8?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-22T12:18+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "北朝鮮・金正恩総書記「核態勢を強化」 日本の長射程ミサイル念頭か",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04U3lFU0ZsMDNsMmNkbVF2cXZ2T1BsNUdkSXdaMVA1UnpWaUJNTHdrU3FRQ0NiM09WMGpfZmhoX2k1VE5adjRhSFdic1ZjYTg?oc=5",
+   "source": "khb東日本放送",
+   "at": "2026-12-22T12:13+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "北朝鮮・金総書記“核戦力強化へ追加措置講じた” 朝鮮労働党の重要会議終了（2026年12月21日掲載）",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRDBfTEplREhGN1o3RWhCWnAwWlFwOG5KWENNd29sUGhGdWFQVmNicDRoZkMyR1B5YVFOczJWQWkza3dLWkRBSGxoNFJXRHlSMVZpOWlyTkFmc3RnUDFiX09URy1kN3M5NGNvU1cwQjhMaEdEZGRNU28yN0w0WlZhVGMyNFU?oc=5",
+   "source": "日テレNEWS NNN",
+   "at": "2026-12-22T12:13+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "ロシア、ウクライナのエネルギーインフラを攻撃 2州で大規模停電、大統領は電力輸入拡大を指示",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yQ183eG5BS2FJVmJiUWFjbDlaUUFSdUgyVXR4bC13UnlMY05UVTRjREJaQmxoX2cyLWtadzFBSlNzaE1uZElCR1NRWW9BS3VVdGp2NDNoQWZIMlNUMHBxQjZwci1MVmVPV2c?oc=5",
+   "source": "NOVAIST",
+   "at": "2026-12-22T12:13+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "北朝鮮・金正恩総書記「対外政策・国防路線にいかなる変化もない」…核戦力強化を継続",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mYzhuaHMwRXJDU0hoYXdlMXlISlpjbUZoT3ZoM2IxVHZYelI2U3pGQzBCU19rTHNrTmJ0MjJ5NXEwYzM3MkFRTjZOdW9zNkJBOUl6TDBDVXNDVVlQV2N5dzJOcUJEZmVvejlrRHdkdk9IZ9IBVEFVX3lxTFBtanhtd1cxMlk4M1kyV1hZbjNhWXN3Y0doYzhPSE9rQUJzU1VLbDYwT0R3OTFtOUczeEFiUDUxUEpSQkUtbFFERW10MzZOdG90ZnFraA?oc=5",
@@ -477,34 +505,6 @@
    "source": "日本経済新聞",
    "at": "2026-12-22T11:00+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "G20で中国の習主席がトランプ氏と金正恩氏の首脳会談の仲介を提案、情報筋が明らかに",
-   "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNaXB3LXgxYTg4a0p1cjJld2pDOTJ5UXFVZmxHMzB4eGZMVFdHZmZpb0hpanFUY2hORFZPbTNZWXNQMm9uV2RPR2ljREg2MXVycm0yalJ2aUlCaU9PdWdDaThOcnNDY2M0VXdlaWJCTzMxSk9JWkQwLVBINzNDV1pabjg2QlBwcE14NnJoaE1GdWE1NVBJenhvT1pwWWVfbHNSUmZ4TDQ0enByOEdUeWpta2dLWkhLc2RzRVRCYzl3c1RLdEpUZ1Q5RndZY3RyREVRNXhubWRkOFp3T3drT3BBUE9XRE9mcHhqNjZXVEM0aGN3RURndUFQQmpHOFVRaFE3YS04N3lhd3VoWFVUNmFCbHNDaExGa0lkMXk5N1htSTRxNEpMWDNYREFSN2lUQm9sWE5hbHM5ZnJCdF9scmJ3Tm12UnNaZ0Y4aWVR?oc=5",
-   "source": "NK News",
-   "at": "2026-12-22T10:22+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "金正恩氏「核態勢強化で追加措置」 日本の長射程ミサイル念頭か（毎日新聞）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LYXlZYjdfZndrdmxESzZQSmZyTUpleTgzRWVOOXFvV0xMXzRncGF2ODk1NWR2SG9ybklNV0tXUjJLN2VXNmJfMzNVVXBDeHFHRURKUE44MmxMV0R2SUJCcjFqZjNMcTE1azk4OXZsdEVjUVBXRzZnVld4V0xISms?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-22T10:16+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "金正恩氏、核戦力強化へ「決定的な追加措置」 北メディアが重要会議終了と報道",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQjhmWlNQT1p0bVlMVHdJeTh4YUoybDJFaTVfSC1FdkhUeng2TkdWcUJJVkNyZHN3bmtEWGRnWjRRYmZzLWh1VmdMX3Y5QVBpYXdBUmJkaHp6M0ZJUEwtYmw5TjduSEJPb3JQZ3hrT1RsSWpGQWtOX0xVckxwZktSOUMyNWgxcF9ZRTNacQ?oc=5",
-   "source": "産経ニュース",
-   "at": "2026-12-22T10:10+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "金正恩氏「国家核態勢を強化」 敵対勢力を抑止、日本念頭か",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pcUxDTWtUTm8xOUxvWmsyTHpyWGRwU21feGRlOGN5TEJWaTdWX3RCUjhpa3V5OS1GRHRRZDJhUkZKUHRKX05VQWlHQk9rc0hQS29FWA?oc=5",
-   "source": "中日新聞Web",
-   "at": "2026-12-22T09:54+09:00",
-   "topic": "北朝鮮"
   },
   {
    "title": "日本が防衛費を大幅増額、中国外交部「国際社会は厳重に警戒すべき」",
@@ -556,6 +556,13 @@
    "topic": "欧州・NATO"
   },
   {
+   "title": "ウクライナのエネ施設にロシアの攻撃、複数地域で大規模停電 (ロイター)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNXE5T3JJa3hRWnVGbWZGTloyYUlrZjBsdVdlUEdFS1owNURac2hIczhtY3lSTjZIekdCYzM5ZUhkN0hPLTVIR3JidVc0V2ZRaHNuUnhuTDd6YzJNQU1DWmFXMEdMNmE3dzZoVHpHN1FCNGZzOGJsWTh0YWREU0RmQmRscC1saktJLVQxWjh3?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-22T06:33+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "ロシアの重要インフラに「20発以上の命中弾」か 「巨大ミサイルが迫る瞬間」捉えた映像が公開 “弱点”直撃も（1/2 ページ）",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ZWGJFb0F2NVZjZDU0elBCbUlLeFRmOTBwX2drTnJ5MmtxcUVhNE9pUTFBYnAyRGktYXlSd1gtanhUSmlOTC1SRUhn?oc=5",
    "source": "乗りものニュース",
@@ -568,20 +575,6 @@
    "source": "ｄメニューニュース",
    "at": "2026-12-22T05:57+09:00",
    "topic": "中国・台湾"
-  },
-  {
-   "title": "関西財界の代表団　中国・何副首相と会談　レアアース輸出許可の迅速化など求める",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVVJScHkzTUVacnU2aWZkTTYxVXFoSHVXSFJvYzdnREJBV01LRFhweHRtSm9waTFtQmVrNXdqR1lRQ29hOHNZNkNOUHFCd2ktXzN6V2FoVXd0UVd0NlV6dUJPRkdacnpFRjZJenVYbGFmOUZ6N2s1M2liek1OaTZsbzJvOTN6Q0g0VkVz0gGLAUFVX3lxTE5VUlJweTNNRVpydTZpZmRNNjFVcWhIdVdIUm9jN2dEQkFXTUtEWHB4dG1Kb3BpMW1CZWs1d2pHWVFDb2E4c1k2Q05QcUJ3aS1fM3pXYWhVd3RRV3Q2VXp1Qk9GR1pyekVGNkl6dVhsYWY5Rno3azUzaWJ6TU5pNmxvMm85M3pDSDRWRXM?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-22T05:56+09:00",
-   "topic": "中国・台湾"
-  },
-  {
-   "title": "ウクライナのエネ施設にロシアの攻撃、複数地域で大規模停電",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTzNqaVc3ODU3UWI2ejcxNzAtZmhIT1d4REVDVkNXU29paWRtTGIxMHVNSGdLaG9rNVdzdFpxZTBzSVdjMmVvaXQwT0ZCUEtGV3c5NEdkM0ZNRFRLdVNGcmFsUGZOVVBGR3dmZmpOVUNOV2w3eW5rSDdwT0R6NFZjN0g3UFN1QQ?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-22T05:37+09:00",
-   "topic": "ロシア"
   }
  ],
  "status": {
@@ -613,16 +606,16 @@
      "at": "2026-12-22T11:00+09:00"
     },
     {
-     "title": "金正恩氏「核態勢強化で追加措置」 日本の長射程ミサイル念頭か（毎日新聞）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LYXlZYjdfZndrdmxESzZQSmZyTUpleTgzRWVOOXFvV0xMXzRncGF2ODk1NWR2SG9ybklNV0tXUjJLN2VXNmJfMzNVVXBDeHFHRURKUE44MmxMV0R2SUJCcjFqZjNMcTE1azk4OXZsdEVjUVBXRzZnVld4V0xISms?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-22T10:16+09:00"
+     "title": "北朝鮮・金正恩総書記「核態勢を強化」 日本の長射程ミサイル念頭か",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04U3lFU0ZsMDNsMmNkbVF2cXZ2T1BsNUdkSXdaMVA1UnpWaUJNTHdrU3FRQ0NiM09WMGpfZmhoX2k1VE5adjRhSFdic1ZjYTg?oc=5",
+     "source": "khb東日本放送",
+     "at": "2026-12-22T12:13+09:00"
     },
     {
-     "title": "ポーランド、ロシア指示の破壊工作阻止と発表―ウクライナ軍向けタイヤ倉庫の放火計画で4人逮捕",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tN2VQQVBCLUpmaFBQeG1pSTE0OTB2TEE4Vm1tc1d1QmtzRW9HSzVqTHRubUZiRldqVzdnc1k4Z1RBdkt6Z256NVNpVEplUjF2bWIxNUg3ZFpOWFpCdTZGTVI0SFFGR3NtN3RyMHpLZjhhUdIBaEFVX3lxTE9mUy1kb3V4N2lsejVWYUw2QzI5aUIxMWhEWEdtNVV4R1J0eUo0SXZzNkV1YmFxVmRVQmVVeXFEOUpGc1hjMFhFWl9mVVpNNEZzYVVCaGFwLThBNE9wSGFfcEljbDB2WURm?oc=5",
-     "source": "財経新聞",
-     "at": "2026-12-22T11:20+09:00"
+     "title": "ロシア、ウクライナのエネルギーインフラを攻撃 2州で大規模停電、大統領は電力輸入拡大を指示",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yQ183eG5BS2FJVmJiUWFjbDlaUUFSdUgyVXR4bC13UnlMY05UVTRjREJaQmxoX2cyLWtadzFBSlNzaE1uZElCR1NRWW9BS3VVdGp2NDNoQWZIMlNUMHBxQjZwci1MVmVPV2c?oc=5",
+     "source": "NOVAIST",
+     "at": "2026-12-22T12:13+09:00"
     }
    ]
   }
