@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:30+09:00",
+ "updated": "2026-12-22T13:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -179,6 +179,12 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "北朝鮮が核戦力強化に向けた新措置を採択、金正恩氏が言明",
+     "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNOWl3NjNudXNLbzl0YU9oV2hYNksxMTh3bW45enNPUERlZ3BWMzhnNGJ1Y1ZMTVUtUEhrQk1uZmxhU2M2RmRYeXBGRHI5aXg1WU8wS1p5VHc5WVdQWGp3TEcyVEFCajBWcF9mcDdPY3N1Q0d0dUV6cVlacWNUZW5ZUFgxaHlOOE1Ebi1fS05wbkVacXZLRy0xQmV1X0lkeFFZVVIyVnZDX1pCeTRsU1hyeWRzb3FjdnhUSUptU2JoR1JWWTd0STczQ0gwOHo5N1h5SlMyRWdTNkIwMVU4MHJtUUhtanFPV2tVODhiYTVUU0s5TjkxVnZVWE9sTGFsQm5sOF9XT0FvNUJTU3dLVUlFSC1KS1JpQmxOXzR5dXJHSFA4LTd6d0x0Q2lGRkFYV1pEeW5PV0RKSHJTbWhIMEduMFNiZWhzUzB4YmtCZUY1cXhvMmNxQXlSWHhWUk00M0RBMmtyNkk4OUhvZHFhRHVLeHhuOXRySFhRTi10bWFlaWIwSTF2eEtB?oc=5",
+     "source": "アラブニュース",
+     "at": "2026-12-22T13:37+09:00"
+    },
+    {
      "title": "北朝鮮キム・ジョンウン総書記「国家の核態勢を強化」",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TWGxMVXV3dFhROWtmN1VIcWEtLTVwS09TeTJUWVEtNHpPRlI3TllyRmhnOUUtUkNfNDViS2Z5aUNuZHRSZFJlQzNET3RXUUZ4U19Hak1FOHRqTVM3LW5z?oc=5",
      "source": "NHKニュース",
@@ -207,12 +213,6 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlZDAwMW5IV0dsR0ZJVjVkeUZCdHg1OXVQaTloUm4zWDZLNUhpSEF6Q0dxTVRQTzlsNnNEZHFwNmNESldJNWk0N1pJdFZQTjZEWkliWDh1QUZpQQ?oc=5",
      "source": "ニューズウィーク日本版",
      "at": "2026-12-22T12:21+09:00"
-    },
-    {
-     "title": "北朝鮮・金正恩総書記「核態勢を強化」 日本の長射程ミサイル念頭か",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vaHFLUGN2ZVdYMnNqVzM2NVpCNGZCdS1WMWh3V1hybXplRDFrbkgyRW5JWWsxeVlfeEFMN1FtSm5UejdLa3R6UWNPc1VSY2pyWFlma0t2c0ZKd1VNVDBWNHRYM2xGV2VLTzdVbl94SGpuWlRIaWs2b0Vn?oc=5",
-     "source": "テレ朝NEWS",
-     "at": "2026-12-22T12:13+09:00"
     }
    ]
   },
@@ -303,6 +303,12 @@
  ],
  "nankai": [
   {
+   "title": "南海トラフ沿いで100年から150年間隔で繰り返されてきた巨大地震 昭和南海地震から80年 北海道で震度5強 備えを新たに",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UcmNfTHdWNjIybjlpVDJOTlMtcWxMWUtySGtzQnNRUHdGcVVyLUpYYWluTEtxbUNpYTFYbmZ2T1Z2YWhtdjlWSVlFTmVzZ1FEMHRVQ2ZTU0RYdi04TmFn?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-22T13:16+09:00"
+  },
+  {
    "title": "「南海トラフ地震の分析はまずは静岡から」 細野豪志防災大臣が静岡県内での防災政策の推進について発言（静岡朝日テレビ）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mak5oT1RiaFVZNnNzRUUyc1R2NjNobGJNNFNDWElvUmJBQ3hYVFlMZ3NqREk5T2tuTHU1ZnVDaEJ5bk5sVmhRa29oaTY4dHJ3RVdSX244NFZNWnhON2VuRXpJTktuZW1HaGw0YWl2LW9oVkxBSE9GbUFyYmNJZlk?oc=5",
    "source": "Yahoo!ニュース",
@@ -319,12 +325,6 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE40SHNzNUxpVF9OQm5KNnhxQURqUGdsZUdKc1BHQ2tfc01Wbl9aN2FSOVhmVnREZTBHMWNKZllwUTFYaHBMTDNGeThMWmVpTnF5SHZEMHpzTFFDMDg2aFdiVUxYaTZ3YUZrdVIwaWtPZ0p6UQ?oc=5",
    "source": "読売新聞",
    "at": "2026-12-22T05:45+09:00"
-  },
-  {
-   "title": "南海トラフ沿いで100年から150年間隔で繰り返されてきた巨大地震 昭和南海地震から80年 北海道で震度5強 備えを新たに",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UcmNfTHdWNjIybjlpVDJOTlMtcWxMWUtySGtzQnNRUHdGcVVyLUpYYWluTEtxbUNpYTFYbmZ2T1Z2YWhtdjlWSVlFTmVzZ1FEMHRVQ2ZTU0RYdi04TmFn?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-22T01:09+09:00"
   },
   {
    "title": "昭和南海地震80年 南海トラフ 次の巨大地震へのエネルギー蓄積",
@@ -349,10 +349,46 @@
    "at": "2026-12-22T12:20+09:00"
   },
   {
-   "title": "マイナポータルにおいて、一部の申請・照会業務が利用できない状況が発生しています",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPY0ItYlNVVmhyM2REbERLcGJ3UXZsVkdnN0pxTlFQM044M2VCSm9RbTUyQXVYWnN5SGFfMk95Y3Q4Y19FZktJbS15RmprdDZYUlI2QXltMUxMRjNSR3BIbjlkMW5Ub1BaWWx6QkZlREJxaDR3VlN1d2RjZXdLUXlDQ3NIblBvUQ?oc=5",
-   "source": "新潟市",
-   "at": "2026-12-22T11:06+09:00"
+   "title": "損保ジャパン、委託先への不正アクセスで最大約2,757万件の情報漏えいか 顧客の特定進める",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zNWtLc2lsRFE0YzRETEhpYy11RjJvaVVhaW44TWZMN1Vrd3JPUGhUbENfdy1UdmlheE9ZT3hZMkZBcnpzRmNBY2lFb0l3LUhjQUU1QkpwQmxwb05TRkhhYVp3?oc=5",
+   "source": "NOVAIST",
+   "at": "2026-12-22T13:37+09:00"
+  },
+  {
+   "title": "カインズに不正アクセス、会員情報が最大約176万件流出か 非会員の購入履歴も",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IWWpHVy1GbXBYTnJsbzZwTXo5cFZQZmJaZnRzTTFfekN5eVFyU2t5dnN5UGEzcWVzYUdQcmd6ZGNiQUphTU5EQUxPdHk1d1loZEE?oc=5",
+   "source": "CNET Japan",
+   "at": "2026-12-22T13:35+09:00"
+  },
+  {
+   "title": "ファンケルオンラインに不正アクセス 10月にも会員情報漏えい、12月は67万712人が対象",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lN2F0ZWExTk11aWxtNTN6ek1SUm5mYjg5Z05GbXZncEZHbGhsZGhvclA0bzVqaEFBcHdkNlpMNi1MMnQ5QzVUT0VENFRhZ1NjejI1LUNqTEtaX0RvMzI4c2dnVQ?oc=5",
+   "source": "NOVAIST",
+   "at": "2026-12-22T13:32+09:00"
+  },
+  {
+   "title": "三井住友信託銀行、不正アクセスで顧客情報漏えいの可能性 キャッシュカード暗証番号850件も",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IbERrV3l2dUgwczBXYmFxM2V6dndxdS0zWXBIaHFPb0t0ZWU2NGt6S0NsbW1CckdSWGlJOUQxVXlBT2szWWkydzZzOVVlRkUyRy1kZGs0ZGEzVDdqd3pNbQ?oc=5",
+   "source": "NOVAIST",
+   "at": "2026-12-22T13:29+09:00"
+  },
+  {
+   "title": "コーナン商事、取引先情報1690件漏洩 外部システムに不正アクセスで",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zbmJoSFhCb3ROV2FBTmZNYWNYbmdHSlo0R0RVZU92RmJud3prNHlXczJlYUVYNDA2STVZVVV4djVIR2R6QmRZUEFJYWFkNHpTb3ppREVyTGlNSDJBWlR1cS1mX1Nxem82VUt1ZA?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-22T13:28+09:00"
+  },
+  {
+   "title": "マイナポータルに不正アクセス 自治体への電子申請など一部停止 デジタル相が明らかに",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZdVFHd2RueXV6Nks2RVg2djMwaWM1ZFM2WnpRUWl6SG00S09lRW1Vc1FtVmJlR3FFak8wYS03Rm04SDhnMldqVWRnalhiWDBtdmtVZVBSQ2hzNDlwbWtzZnM4N29ITjBuSmc?oc=5",
+   "source": "ITmedia",
+   "at": "2026-12-22T13:21+09:00"
+  },
+  {
+   "title": "「不正アクセス受けた」企業13.2％ 過半数が複数回の被害 研修や点検は企業規模で差",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sNkE0UjdDTXI4V1NtcVY5UllIT29IeXg0TmpQbEk2RTluUjlvaEpEeldBZ2VocVUzbERuak1jNlpHLXFQWGczbDdCY19vN0kzbzktNzhXQzlFTkhKbG5oR2hOd1d1SlR6MlpKb0VTZHl2Zw?oc=5",
+   "source": "テレ朝NEWS",
+   "at": "2026-12-22T13:02+09:00"
   },
   {
    "title": "歯科大手・徳真会グループにサイバー攻撃、役職員の認証情報が漏洩 2歯科医院の電子カルテ情報も流出の恐れ",
@@ -365,6 +401,12 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xdlhYYjAtTjRLODhqQkJNSTB4RzJyRjZlRl9xR0ZpbTJITTJwblM2eG5vb0NSZWp6Z3BVakJNd2hsbXdiTFpXUmpIRGNsNjBrd192NnhqZjlMWkstNV9kN0J2QjlybmM?oc=5",
    "source": "朝日新聞",
    "at": "2026-12-22T12:57+09:00"
+  },
+  {
+   "title": "マイナポータルが不正アクセスを受け、自治体への電子申請などを停止中 急ぐ場合は窓口の利用を",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PWFB5QmowMTh3MW9kNjBQZ08zUlIzYUlVTnQwVl9NWll3OHozWkJwOXZ5ZVI4Wnh2MkNNM3ZjT1hXUy1Zck15TzFxbWtPY0ZCTmJtaFJHVE9FN0d4TjJJ?oc=5",
+   "source": "千葉テレビ放送株式会社",
+   "at": "2026-12-22T12:56+09:00"
   },
   {
    "title": "三井住友信託銀、キャッシュカードの暗証番号流出か＝不正アクセスで850件(時事通信)",
@@ -385,57 +427,22 @@
    "at": "2026-12-22T12:42+09:00"
   },
   {
-   "title": "マイナポータルに不正アクセス、自治体申請など停止 古川デジタル相「影響範囲は調査中」",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zeUNnTEtaYkJNc3Y2NGNLTVRfYnNucUpqUGVhejFFeHFBaEJjd1BvMmVNZ2lZUG4xcGRfRUNNM2xEYkFrXzhBdjh0OFA4UjYzY1dYOGFZbXdlZ1k0NFFLc3hJTmRiYUktMUIzQnJ1cHlkVG5n?oc=5",
-   "source": "BigGo ファイナンス",
-   "at": "2026-12-22T12:35+09:00"
-  },
-  {
    "title": "「りらくる」で顧客情報漏洩の恐れ、NHNテコラスへのサイバー攻撃で予約リマインドメールの配信停止",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbS16d2dDSDdhcDhGM3JfZ3h6czVjM0lRbHNWYm1TNHk0RGVTVGdMN3NFdVZzTTlJZk9CcmZEVXRLWjJMcmFwcXM3c1NDUnNzSnJNR284ZU92MDJDWGRqYmw4SHFhMDFteW04WlFOc1FMMnZFaDh2QUZ4TUJmejhpa0lQRnpwRkxFNllzZjRwYjJWcWpjX2kycExLUVpyOTIxTWJF?oc=5",
    "source": "合同会社ロケットボーイズ",
    "at": "2026-12-22T12:34+09:00"
-  },
-  {
-   "title": "ＧＭＯインタ、不正アクセスによる下方修正で反落(ウエルスアドバイザー)",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOXhjVzJjU0JDM3p6Slc0TW9uZDk2Nkw3a1ZHWi1nVXIwMVNBcmcyMXBwYlE3b0ZSTm1ZRXNqbnlfYy13VUdROEFmNDJtSDVMVXR3M1ctRjdpc2lJdV9IM3dvTFA5M1g4czNFVC0wZGVuZVZvQ2EyNE1ta0NIamdqNWVkalpZVkE?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "at": "2026-12-22T12:34+09:00"
-  },
-  {
-   "title": "英国：Ofgem、サイバー攻撃の試みで一部システムを停止、太陽光の売電収入の支払いが止まる",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ZTG55YndnWHBPWksxdWZPaVlJdUJSbnlkazh1bjZpOVpSM1ZFN3FwRWhvajYtQmhXMjlF?oc=5",
-   "source": "Howl.link",
-   "at": "2026-12-22T12:30+09:00"
-  },
-  {
-   "title": "マイナポータルが不正アクセスを受け、自治体への電子申請などを停止中 急ぐ場合は窓口の利用を",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IQ2NHZi15NGxFTTFoeUdGal9hZjBXaFkwWTM3SzJOc1dERHMta3FjQmk0a0YyRHU2cUd1OG1KMXg3YzdEaTYwd19UWVRwZDgzNzc4WEs3blpqZTZQRlhzUkVoYkVyVlhienJV?oc=5",
-   "source": "INTERNET Watch",
-   "at": "2026-12-22T12:29+09:00"
-  },
-  {
-   "title": "ゼンショーHD傘下のココス、不正アクセスで顧客情報114万件流出",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wZ29IVEpWajloUHFXUEEtdUNSTmZqbkg1VnVWMTRZLVJ1M1ZhdGhDcGtHWE1yQnphNFNRUVYwcFdNZ0tFWHdBV3Z2U3ZoSGZBQ29Kc2NXQ1J3WFZqMXFKUTZfUUUtX19QY0YxNw?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-22T12:27+09:00"
-  },
-  {
-   "title": "マイナポータル申請システムに不正アクセス 古川氏「多大なご迷惑をかけ深くおわび」",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVUgxWXJpcENHelU1MTc3T1Z0dVdKb3VWR2JZN1hsZnZaeU5rWFZjZnFIbVN1dVdrNjNLaHNsdVNCUWZ0bWRDM0Y1RGR5YUFOQVlYOHFNdm9kVksyakQyUldsc3lPUTBNazk3bTZnckNPQWRHX3ZNdVZpMmhVck9NODVmYTlhUEhiYTZ2QTVn?oc=5",
-   "source": "スポニチ Sponichi Annex",
-   "at": "2026-12-22T12:27+09:00"
-  },
-  {
-   "title": "申請システムに不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZWjZXVDNDTEFmNUNiTFM4TllFdGx2TmRRRHZKYzgzMGtIcUVNNFhGQXZDMlpGbE1IUzN3MktrSUtmWkpjWmlYUnkzUjBpYl9fYTBld0J5bkdnUFE?oc=5",
-   "source": "下野新聞社",
-   "at": "2026-12-22T12:22+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "北朝鮮が核戦力強化に向けた新措置を採択、金正恩氏が言明",
+   "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNOWl3NjNudXNLbzl0YU9oV2hYNksxMTh3bW45enNPUERlZ3BWMzhnNGJ1Y1ZMTVUtUEhrQk1uZmxhU2M2RmRYeXBGRHI5aXg1WU8wS1p5VHc5WVdQWGp3TEcyVEFCajBWcF9mcDdPY3N1Q0d0dUV6cVlacWNUZW5ZUFgxaHlOOE1Ebi1fS05wbkVacXZLRy0xQmV1X0lkeFFZVVIyVnZDX1pCeTRsU1hyeWRzb3FjdnhUSUptU2JoR1JWWTd0STczQ0gwOHo5N1h5SlMyRWdTNkIwMVU4MHJtUUhtanFPV2tVODhiYTVUU0s5TjkxVnZVWE9sTGFsQm5sOF9XT0FvNUJTU3dLVUlFSC1KS1JpQmxOXzR5dXJHSFA4LTd6d0x0Q2lGRkFYV1pEeW5PV0RKSHJTbWhIMEduMFNiZWhzUzB4YmtCZUY1cXhvMmNxQXlSWHhWUk00M0RBMmtyNkk4OUhvZHFhRHVLeHhuOXRySFhRTi10bWFlaWIwSTF2eEtB?oc=5",
+   "source": "アラブニュース",
+   "at": "2026-12-22T13:37+09:00",
+   "topic": "北朝鮮"
+  },
   {
    "title": "北朝鮮キム・ジョンウン総書記「国家の核態勢を強化」",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TWGxMVXV3dFhROWtmN1VIcWEtLTVwS09TeTJUWVEtNHpPRlI3TllyRmhnOUUtUkNfNDViS2Z5aUNuZHRSZFJlQzNET3RXUUZ4U19Hak1FOHRqTVM3LW5z?oc=5",
@@ -476,13 +483,6 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlZDAwMW5IV0dsR0ZJVjVkeUZCdHg1OXVQaTloUm4zWDZLNUhpSEF6Q0dxTVRQTzlsNnNEZHFwNmNESldJNWk0N1pJdFZQTjZEWkliWDh1QUZpQQ?oc=5",
    "source": "ニューズウィーク日本版",
    "at": "2026-12-22T12:21+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "北朝鮮・金正恩総書記「核態勢を強化」 日本の長射程ミサイル念頭か",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vaHFLUGN2ZVdYMnNqVzM2NVpCNGZCdS1WMWh3V1hybXplRDFrbkgyRW5JWWsxeVlfeEFMN1FtSm5UejdLa3R6UWNPc1VSY2pyWFlma0t2c0ZKd1VNVDBWNHRYM2xGV2VLTzdVbl94SGpuWlRIaWs2b0Vn?oc=5",
-   "source": "テレ朝NEWS",
-   "at": "2026-12-22T12:13+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -594,7 +594,7 @@
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「攻撃」「空爆」5件",
-    "北朝鮮：「ミサイル」2件",
+    "北朝鮮：「ミサイル」1件",
     "ロシア：「攻撃」「ミサイル」5件",
     "欧州・NATO：「攻撃」「破壊工作」2件"
    ],
