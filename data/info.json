@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:15+09:00",
+ "updated": "2026-12-22T17:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -179,6 +179,12 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "北朝鮮、核強化で追加措置を決定 党総会、日本を標的指定か",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81bkhzc0NKamZyWFNZNVRiMjNEVGo1cjhFRGhJYmZ1RjZpaG9Fc0N1Q2ZrMzMwRURCaWM3OEtoUjFoZG5ZMGU2enFqamNjQXBiWnlYQ0RKNG1YbHVOUWhPSDZTMA?oc=5",
+     "source": "時事ドットコム",
+     "at": "2026-12-22T16:43+09:00"
+    },
+    {
      "title": "金正恩の「側近ランキング」上位に変化…”軍需重視”が鮮明（金賢） - エキスパート",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZkJpelhGV3ZSVm5acFYyWW5meHYwTVgwc29nY3VkcTFsVEUzVUxTU0hYVmp0Y0FuUWRLNHZCOElmRWRQOFBLZ3JXU3pnSmFlQ3ZqLW9HalFVSUVZTENFSTduQmRFWDB0V0toR2J3b05ReFdmdkVNWXg3X192eTZ0X0hOZHF0UFBn?oc=5",
      "source": "Yahoo!ニュース",
@@ -207,12 +213,6 @@
      "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNOWl3NjNudXNLbzl0YU9oV2hYNksxMTh3bW45enNPUERlZ3BWMzhnNGJ1Y1ZMTVUtUEhrQk1uZmxhU2M2RmRYeXBGRHI5aXg1WU8wS1p5VHc5WVdQWGp3TEcyVEFCajBWcF9mcDdPY3N1Q0d0dUV6cVlacWNUZW5ZUFgxaHlOOE1Ebi1fS05wbkVacXZLRy0xQmV1X0lkeFFZVVIyVnZDX1pCeTRsU1hyeWRzb3FjdnhUSUptU2JoR1JWWTd0STczQ0gwOHo5N1h5SlMyRWdTNkIwMVU4MHJtUUhtanFPV2tVODhiYTVUU0s5TjkxVnZVWE9sTGFsQm5sOF9XT0FvNUJTU3dLVUlFSC1KS1JpQmxOXzR5dXJHSFA4LTd6d0x0Q2lGRkFYV1pEeW5PV0RKSHJTbWhIMEduMFNiZWhzUzB4YmtCZUY1cXhvMmNxQXlSWHhWUk00M0RBMmtyNkk4OUhvZHFhRHVLeHhuOXRySFhRTi10bWFlaWIwSTF2eEtB?oc=5",
      "source": "アラブニュース",
      "at": "2026-12-22T13:37+09:00"
-    },
-    {
-     "title": "北朝鮮キム・ジョンウン総書記「国家の核態勢を強化」",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TWGxMVXV3dFhROWtmN1VIcWEtLTVwS09TeTJUWVEtNHpPRlI3TllyRmhnOUUtUkNfNDViS2Z5aUNuZHRSZFJlQzNET3RXUUZ4U19Hak1FOHRqTVM3LW5z?oc=5",
-     "source": "NHKニュース",
-     "at": "2026-12-22T12:52+09:00"
     }
    ]
   },
@@ -321,6 +321,12 @@
    "at": "2026-12-22T14:00+09:00"
   },
   {
+   "title": "４Ｍ超の津波で死者・行方不明者１４００人超、昭和南海地震から８０年…南海トラフ地震に備え",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2QWRfMDE1VzVMWm9FRG1qaktpZVladG1zem5IU2xiRmp4X3BKZ1d3SnMyY2I5bEM4RWxnM0VhVVlIMFFCRVpFMXJXYWhSSXVKMy12ZkV3aUtmUlVDSDc5NC1wcDFPd2tZSlhkcEZn?oc=5",
+   "source": "au Webポータル",
+   "at": "2026-12-22T14:00+09:00"
+  },
+  {
    "title": "南海トラフ巨大地震などに備え 高知県と葬儀会社が協定締結",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12bklEMnNVc3pxUDZFc3V3T1lYbTRJcUlBMGhNQWxySm41djJhY2VBbjhIQUFpRzhlOXVPRUhxdGZVdnBRNUdhVVFfNDZubEk5SExsSVM4YTNXTGFBWnlR?oc=5",
    "source": "NHKニュース",
@@ -331,22 +337,35 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mak5oT1RiaFVZNnNzRUUyc1R2NjNobGJNNFNDWElvUmJBQ3hYVFlMZ3NqREk5T2tuTHU1ZnVDaEJ5bk5sVmhRa29oaTY4dHJ3RVdSX244NFZNWnhON2VuRXpJTktuZW1HaGw0YWl2LW9oVkxBSE9GbUFyYmNJZlk?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-22T10:44+09:00"
-  },
-  {
-   "title": "【独自】地震対策に２９０３億円 ２７年度予算案、首都直下、南海トラフに備え―国交省",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51LXF3OWpwZEdEQmJleEVhOUgxNFF0SGJ4V0xZaWJPeERzQXQ5dWhFbmRtSEM1UFJvX1YwTThxNm5sQU1sd1RVdzF1dWdsQXMtbjR0QnQzVVYzQU9Ib1FnTG5DUQ?oc=5",
-   "source": "時事ドットコム",
-   "at": "2026-12-22T09:41+09:00"
   }
  ],
  "outage": [],
- "japan": [],
+ "japan": [
+  {
+   "title": "北朝鮮弾道ミサイル迎撃可能…HD現代重工業、海軍に茶山丁若鏞艦引き渡し",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcHZ6RnRJN1NxbTFKOEpDc1daTmNJaWlnTkEzR1djdWpPVUpubTZuQXM2dU9Cbk0wQUNzYks3UkJtWGd1U0dEN2J6ZFJtU3FkVXV5VS1KWGhsZnFBYWN0djloTXhuTzd6NS1JbVJQNk9uSmd5cDdZQUxZZzJkdVRmUg?oc=5",
+   "source": "조선일보",
+   "at": "2026-12-22T11:27+09:00"
+  }
+ ],
  "cyber": [
   {
    "title": "マイナポータルの障害・メンテナンス情報について",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkOHZlMktQWDQ5d0VleVNaaXFYeHJqREZYaUdrUXhaUVlfQjlqTlFkTW9VbnVGNGNsM0pzeV8zR0w2NzBHVDRkSVE4dUFmeHZrcklQaEtlZlV6VURoc1dnbFVHdGN5Q0dlZjhlTkhOZUJCS2p6ZjFBakJzUQ?oc=5",
    "source": "北海道北広島市",
    "at": "2026-12-22T15:33+09:00"
+  },
+  {
+   "title": "東京科学大学、不正アクセスで約16万人分の個人情報が漏えいのおそれ 旧東工大の1975年以降の名簿や在籍者のパスワード関連情報も",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5INWZDUWM3bjE0eGJmYV9uU0tRdGxRMW1DS3RXd3BwOTZnZmlqQldtclpzQktZM29qQW1BbFZwR1BxUmZZVHk1bkJiaXF3RUtSdkNacnBmcjY3Y2dRUmdNZEZXRkw5ZkFlQ1hEZ1p3?oc=5",
+   "source": "au Webポータル",
+   "at": "2026-12-22T17:11+09:00"
+  },
+  {
+   "title": "スターバックスの会員サービスに不正アクセス、延べ約93万件のデータが漏えいのおそれ パスワードや決済情報は対象外",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ieGxTX3ZnbEtwbUVJQWI1UkNObXNJLXdLQURxak9BSUpGMXlraW1YQjNnOGJhcUhqRlI0cWxlYVlWc2huRDFtUTU0cG5IbnhoaFN2TGNfR3RZWm5lOXlfRGhwMUgyNmQxV1FlQUFR?oc=5",
+   "source": "au Webポータル",
+   "at": "2026-12-22T17:11+09:00"
   },
   {
    "title": "システムサポートホールディングス[4396]：当社連結子会社における不正アクセスの発生および情報漏えいの可能性に関するお知らせ 2026年12月22日(適時開示) ：日経会社情報DIGITAL",
@@ -361,12 +380,6 @@
    "at": "2026-12-22T16:54+09:00"
   },
   {
-   "title": "東京科学大学、不正アクセスで約16万人分の個人情報が漏えいのおそれ 旧東工大の1975年以降の名簿や在籍者のパスワード関連情報も",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MRzhnWmxnWjVlREpmakxzOGlLUVFkS3N3RTVGT1VVYUlSNll2VUt1Q0pFd1JVeE5QZHRXblJBcFpJZFFleWFWbHA4WHlZeGUxMnVWQnFheXFlR3dLendrVTFMQjVNS1k?oc=5",
-   "source": "テクノエッジ TechnoEdge",
-   "at": "2026-12-22T16:53+09:00"
-  },
-  {
    "title": "CMS Movable Typeに4件の脆弱性、CVE-2026-144980はサイバー攻撃への悪用 観測、PowerCMSへの影響を調査中",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcmVHeV8yVEsycWFvUUpWeklweE03ak01ZERlbUtTUG1uRWpCNC1aTlNua0EwLV9Zdk8tUHBEamVlN2YwR0oybEZNdzNjYjRZTV9WR1VoUjRsQTlvWG44b0VqM0tZS2UzY09MYnRJSDZiS2hjUVkya1hZMDZjcmxmdGxrNUFFbHJJVkNDbDduOXVNbmNaTVp0blZCOXpaTmpBY0ttYVFtbHAzM21nVnZN?oc=5",
    "source": "合同会社ロケットボーイズ",
@@ -377,12 +390,6 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTENCdGNhdHFrZXh6bjZsN2FadGtqSVdxbmlvdVNkZjJvMEdXb1hadUtJaVVaalg0S2hRNEI5Q2VDd2hfdjdVWjlwSk5pb3lNMmRaRmx1WnZxX0FsbDMwd3ZzMm5rY3M4NzdISUozbFhKVUROZ1dXUjhoS2ZiazYtRGFuLU04RUJBVElxWUlR?oc=5",
    "source": "Bloomberg.com",
    "at": "2026-12-22T16:53+09:00"
-  },
-  {
-   "title": "スターバックスの会員サービスに不正アクセス、延べ約93万件のデータが漏えいのおそれ パスワードや決済情報は対象外",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91cXRvUnVYdDNoZFZzVGdQOEU0QmJ0dnpMWnh2LUZtOWdPZXdGRzJTcEV6VXpGUmxPNDU2SkxiR2RwQmdRbXBrOTN2b0ZzVFJtUTVEejlySDNodUh1c29tcF9IMl84S1k?oc=5",
-   "source": "テクノエッジ TechnoEdge",
-   "at": "2026-12-22T16:52+09:00"
   },
   {
    "title": "「REALITY」で不正アクセス、ユーザーID最大700万788件が閲覧・流出の対象に 復旧に2〜3日を見込む",
@@ -436,6 +443,13 @@
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "北朝鮮、核強化で追加措置を決定 党総会、日本を標的指定か",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81bkhzc0NKamZyWFNZNVRiMjNEVGo1cjhFRGhJYmZ1RjZpaG9Fc0N1Q2ZrMzMwRURCaWM3OEtoUjFoZG5ZMGU2enFqamNjQXBiWnlYQ0RKNG1YbHVOUWhPSDZTMA?oc=5",
+   "source": "時事ドットコム",
+   "at": "2026-12-22T16:43+09:00",
+   "topic": "北朝鮮"
+  },
   {
    "title": "金正恩の「側近ランキング」上位に変化…”軍需重視”が鮮明（金賢） - エキスパート",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZkJpelhGV3ZSVm5acFYyWW5meHYwTVgwc29nY3VkcTFsVEUzVUxTU0hYVmp0Y0FuUWRLNHZCOElmRWRQOFBLZ3JXU3pnSmFlQ3ZqLW9HalFVSUVZTENFSTduQmRFWDB0V0toR2J3b05ReFdmdkVNWXg3X192eTZ0X0hOZHF0UFBn?oc=5",
@@ -518,13 +532,6 @@
    "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNOWl3NjNudXNLbzl0YU9oV2hYNksxMTh3bW45enNPUERlZ3BWMzhnNGJ1Y1ZMTVUtUEhrQk1uZmxhU2M2RmRYeXBGRHI5aXg1WU8wS1p5VHc5WVdQWGp3TEcyVEFCajBWcF9mcDdPY3N1Q0d0dUV6cVlacWNUZW5ZUFgxaHlOOE1Ebi1fS05wbkVacXZLRy0xQmV1X0lkeFFZVVIyVnZDX1pCeTRsU1hyeWRzb3FjdnhUSUptU2JoR1JWWTd0STczQ0gwOHo5N1h5SlMyRWdTNkIwMVU4MHJtUUhtanFPV2tVODhiYTVUU0s5TjkxVnZVWE9sTGFsQm5sOF9XT0FvNUJTU3dLVUlFSC1KS1JpQmxOXzR5dXJHSFA4LTd6d0x0Q2lGRkFYV1pEeW5PV0RKSHJTbWhIMEduMFNiZWhzUzB4YmtCZUY1cXhvMmNxQXlSWHhWUk00M0RBMmtyNkk4OUhvZHFhRHVLeHhuOXRySFhRTi10bWFlaWIwSTF2eEtB?oc=5",
    "source": "アラブニュース",
    "at": "2026-12-22T13:37+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "北朝鮮キム・ジョンウン総書記「国家の核態勢を強化」",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TWGxMVXV3dFhROWtmN1VIcWEtLTVwS09TeTJUWVEtNHpPRlI3TllyRmhnOUUtUkNfNDViS2Z5aUNuZHRSZFJlQzNET3RXUUZ4U19Hak1FOHRqTVM3LW5z?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-22T12:52+09:00",
    "topic": "北朝鮮"
   },
   {
