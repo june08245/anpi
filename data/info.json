@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:35+09:00",
+ "updated": "2026-12-23T12:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -95,6 +95,18 @@
    "label": "イラン・アメリカ",
    "items": [
     {
+     "title": "トランプ大統領がイスラエル・アイゼンコット新首相と初の対面会談 イラン軍事作戦「差し迫った計画はない」",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZVjd1QTNFRTBXV2tETThBaHdXaTJuQUVjR2JaSVNuMlVWU3lLWEhCcjd1QlpFdmczMHlyam5MVi1iUktaYnJMaWM0SmxoellwdUV1bEg1bU9oa2gzdGNqdXRIb1k0bnVLQk1Kb0xB?oc=5",
+     "source": "au Webポータル",
+     "at": "2026-12-23T12:36+09:00"
+    },
+    {
+     "title": "イラン無人機に米企業の半導体 エヌビディア製、攻撃利用（共同通信）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBobEEtUTFCSURuSWxZLWlRYmtsWHdtOTExTG9ndmhWYXNNM0VJeDJWVHY4cDhRdkdqOW9rdUVuS3J6NmgtLWZjZmVPWHJhcFZMcWg2UENnSjdsZHhZSkphRVZULW1vZFUyMzVCOEU4M1ZrSm85bnlFVDNCTUJ2TlU?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-23T12:34+09:00"
+    },
+    {
      "title": "米大統領 イラン対応「直近の計画ない」 イスラエル首相と会談",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4cFB5NmlhYUM1c2FuZHpxUUxCTWo5NFRGaEJ5bjZiN0RSZE5XZ0JfeVZHOVNWVGRQN19TUmJpdGE1TGl5WnNUU0lZQ3A3NlZXMkFWRVRJT3h4ai1tbXBj?oc=5",
      "source": "NHKニュース",
@@ -117,18 +129,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44MHJYZlRabWRRMk5lQlZWUS1PN1lCeUFKZWJZd0llWDJLX1U4N00zZHZocDJnRS1wdHFqUGNZU3JwS3FNaU80ZmZJZGFFdGRCcjdUUy1KRVVoalBvRXpMTWM3YlNIdmNmUjZ0TGdaYkpIdFlYczM5UUVsYW8zeEU?oc=5",
      "source": "Reuters",
      "at": "2026-12-23T11:46+09:00"
-    },
-    {
-     "title": "米軍を攻撃したイラン製ドローンにエヌビディア製チップ…「中国・東南アジア経由で密輸」（中央日報日本語版）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0TkhvcldCekp1RlRUbVBleURzZTBFYm03al9PeHBXb3RyZWVVVHY5TTJfb1FpUVBaU0xSS2FzODdWcHp4VEMtQ0VsWVY4ZFdXTndoT0xVa3hXYllFdUVyUElMblBWeW4xZHQxY0RlMWZzelpQaDNESVl3SElOVlk?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-23T11:45+09:00"
-    },
-    {
-     "title": "米民主党、国防長官を調査へ　イラン戦争や省運営巡り",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORkRkU3hPUVliUzNwdzJLbTRTTUhUcElrNFBDZm56SWNETzctQ3I4cnB1V0tjQldyazhNYWgxb0lMN3JhQ3Y0ZVUwRFdwNm1OT1pNSzAyX2dKR29FVzZVMmMtcnRVeU43NERCM2ctLUMwcTJibXhTUllhWkpsYUd4RFZMSkpoaXF40gGcAUFVX3lxTE5EM1pMUno4VW5TR2dRcktqaFZJRWlPTkhpdU9zTXJ6ZEgzS281MXcxNXBnYzZ1RGd2R0RkaU1xT0N6MWJlOFpyUm1qTEJQV0Jzb3Axb1ZjbUMxWFB2XzRnNGlLTEo5QlA2M0Q1TGRnckJwdW5mRVhodVJEYlRKeW54RGFtRnhvOUU0M3JnUnNpSE5nQlYwUzFVN19kQw?oc=5",
-     "source": "Chosunbiz",
-     "at": "2026-12-23T10:57+09:00"
     }
    ]
   },
@@ -327,25 +327,55 @@
    "at": "2026-12-23T07:00+09:00"
   },
   {
-   "title": "南海トラフ想定した全社防災訓練 中部電力：ニュース",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhbVk3VTZpckJIWmZKNFBzZy1lV2JfNVN3WTV1czlXSXNSNTZpNTVqelZyOUt2NlJZdUdPUmhNVjlyZ3BWaXczN0FDVEhhMDlaZk9GRi1wQVNNUU9OUGJTN3ZwN3I?oc=5",
-   "source": "中日BIZナビ",
-   "at": "2026-12-23T05:22+09:00"
-  },
-  {
    "title": "南海トラフ地震など大規模災害に備え、ひつぎや納体袋を確保へ 高知県がＪＡメモリアルこうちと協定",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YejJMamR1WFoyR1FuaGNEVFB2SHFXcTRtUHlRZWwtMGFjTWZVQWlxUWV5SExGYm5FZHRJQVhFVFRVbC1xaFFDZEl3Y0w0dGlnQlpQYnVTYl9PeE4yUy1Z?oc=5",
    "source": "高知新聞",
    "at": "2026-12-22T17:48+09:00"
+  },
+  {
+   "title": "南海トラフ地震へ 昭和南海地震の教訓をつなぐ",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaRUZ3LTl3UFBSSWthOVhjcHM4Q1E1bVBuakpOcFlMQllwVzJRNmVVc08zS1hjMUdsMTdCUnZWMkhxa2o5b05YSDE4SENMa1dzcjRoeHhOaDNHaU4td0FR?oc=5",
+   "source": "NHKニュース",
+   "at": "2026-12-22T15:16+09:00"
   }
  ],
  "outage": [],
  "japan": [
   {
+   "title": "【写真・画像】ゼレンスキー大統領「国産弾道ミサイルで攻撃初成功」 2枚目",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UdWVhZy12YU5HN0ZLSUVOeUxHWVVoaUlmcGtyNGJveW1waU9aU1hfNjB6UjVOZzNybEYxdHV0NEF4b2NWMllUSlNIZDNZeUVkVXMtQ05KNVhZMzFEbkloNw?oc=5",
+   "source": "ABEMA TIMES",
+   "at": "2026-12-23T09:02+09:00"
+  },
+  {
+   "title": "キーウにロシア軍の弾道ミサイル攻撃、1人死亡・6人負傷",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQampaOEh1SHBOeE4wMFBQTEJmOGZkWVI2cmo3cWRZa1BwY2FZQ1Y2SWRRbHRvdGZSU0FTNFFhNzZVNktNdmVuazNVeFR2LWoyY21aTUpkeEFqNy1RLWpCX0NsNmFEbmNDWXE5QUd5TExUUFF6c2hhQTYtWTJyNDdPY1ZfbUxQQQ?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-23T08:13+09:00"
+  },
+  {
+   "title": "ウクライナ国産弾道ミサイルで初攻撃に成功",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUHlLZUlMeTBGcUlHbXYtd1ZCZTRDV3FwWU41bzJ6VVBYd0g1NklzSWliaXdkekk5TURNdmRGMXpTZUQzLVRKVlhMMXVzZ3RWODNFcG55ZFRRVnlwNVZaRFpGV1RMaFRMZTBlc3BaM3Z5ZHRIQmJKOXlmeDZ2Q3FveG5xdDNzZmVvX012d2tfYy1xNTRSWWZXbllHQ3E4cmNhMTQ0QUNDdDJfRFdHSEFwekVqSlRNS1QyMGJaSEJnLW1HTERXb3J0Tm8ydE54UlRGZUNyVS16ZFRjNG9JbmlSTXRaR184WkpN?oc=5",
+   "source": "ABEMA",
+   "at": "2026-12-23T08:07+09:00"
+  },
+  {
    "title": "【大田区・国民保護共同訓練】～令和9年2月5日（金）大田区総合体育館で実施～12月21日（月）...",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIMlhNX250eFFubHROR3VjOHl6YWxLakVlbVNVUXhteUdPWmp4akI1cS1EbWw5a3JjdWJ0YloyRXZBMERzYmp1ZkRtM3NjVllKekYzQUZhOGpodDdyLWVR?oc=5",
    "source": "選挙ドットコム",
    "at": "2026-12-23T07:00+09:00"
+  },
+  {
+   "title": "ロシア、クリスマス停戦前も攻撃継続 首都キーウに弾道ミサイル",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdzNGY3lXMlBQa2dJWGNBSmVsZklPUU5VUmx2VjJQc3ltaThFaVRqcjRWazYxVHZGY0ExYVl1VGlkaXA3QjZMWmZSQU1uVzJiellJT19jVXRlR2s5UFhzNnpKa1cyNV80QndJNTdHMFRRaFA0MDVlUzdzdHIxNDdNYUREZ0FpZw?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-23T06:45+09:00"
+  },
+  {
+   "title": "「ウクライナ製弾道ミサイルFPー7での完璧な攻撃に初成功」 ゼレンスキー氏動画投稿",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRlBpdmEzbjhmanpYa2drbzhmYkJWQXY4cEZBUVRhY01hLUhuY1JGdDhobEp1LXZxeG5jeU9JZlBHdlVJV0lTbDZXQ3lwWUNDWlpROWliYzJWX2JmeFlLRHotOEVZdmQzck5sRGJqcjNXMHc3NWtuTHJ6WTRpSlg2aG1qOHVUWWVDX0h1WnZESmVReWVZLTRCMVMyZTlNM0xmb0FLZkxLeG5mR0RDTW1EMVMzdHU?oc=5",
+   "source": "ABEMA",
+   "at": "2026-12-23T06:28+09:00"
   }
  ],
  "cyber": [
@@ -360,6 +390,12 @@
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jSkp2ZXRvNzFpZlhraVJHT3MtTWlOUlZoclZJU0VjbmsxVmRmcHhWVVk5bTZoM3dMTzhDNjJ3ZWJhRGQwZ2pXbHFiZ0hQQ0l4bkRDTEpYU3VXR2lQRW1PYTZGclpDMGVmTjVCZEFSU28zUUl3clhCeWN0YUc1UQ?oc=5",
    "source": "Gamereactor",
    "at": "2026-12-23T10:52+09:00"
+  },
+  {
+   "title": "Xboxで大規模障害発生、「大半のプレイヤーは再びサインイン可能」との発表",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTc1N5OWNvNzZDd3pjUzJ4OERpbjlEd0ZaQkNnY3FucUhDZEU1Y1RWM0FuTndZS1VxQ2F0TDNFZnVIWVFvdU9XQVZySXNVLUJ0N3NDOVVqRjJ2bEVib3JIRlhJbXNrVVRkM2k0YjFYWnNtYms2bHVTRVhvUk9jNjg?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-23T10:00+09:00"
   },
   {
    "title": "不正アクセスで建築確認申請などの登録情報漏えい 山梨",
@@ -386,9 +422,9 @@
    "at": "2026-12-23T12:00+09:00"
   },
   {
-   "title": "県の河川砂防情報システムにサイバー攻撃 利用者177人の個人情報が漏えいした可能性《長崎》（長崎国際テレビ）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hOVZCS2NKRl9BWFBYa25rc3ltREpocXV5UFh5QUVxSjFGS3JHWGZfaWY3UnZadlpkdWRjZTRmRFU3cnhoQmlmU3VSeVZlMWRpa3FkYzd1b255ZDZpNk1TOE1OakRxNU40enJ3OC1VVG13SHZvX1l6OE9rSjl5QzA?oc=5",
-   "source": "Yahoo!ニュース",
+   "title": "県の河川砂防情報システムにサイバー攻撃 利用者177人の個人情報が漏えいした可能性《長崎》",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMldIZlpkSHdVNU9NdjZIemFlOG5pMzRnRmlacWNxMmRESGpEeHFHaV9sUUhaaGxtbm1iM3UtUW8xbjZUNFBQQTM5U3VTQXpiV3dzdUNKV21DUWRrdTczbHU5ZWNSYTY2RjdscV92Yzg1UWExZHZzWG1fQmNqRnJfTzFPT29SWjQ?oc=5",
+   "source": "日テレNEWS NNN",
    "at": "2026-12-23T12:00+09:00"
   },
   {
@@ -432,17 +468,25 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SQU44TDFvOExGcUpRRkxaTkNBeUc0cjlzS1ljalVEdmhzX2ZqV0tROFd3b0Q2WEhXZjdQaHNwM3puSFlmd2p5bHVSWU1ISDN5Z0tCMllzeDhUdmxJaGJBNmk2ZkprSHc?oc=5",
    "source": "朝日新聞",
    "at": "2026-12-23T11:00+09:00"
-  },
-  {
-   "title": "ランサムウェアに感染、どうする？ 埼玉県警が初動対応シートを作成 [埼玉県]",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aNVZoQ01aU1QwbzRYaEdMWU0wcGtKM1BnMmJYTmFWbjVmcmpvc3pFU2N2QUNfVkhkVUJhcjVRRkFtRl91OHM3dlRuc05SOFpyOTFMTHpMbXdPSTgyemhRZF9idlZBOHM?oc=5",
-   "source": "朝日新聞",
-   "at": "2026-12-23T11:00+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "トランプ大統領がイスラエル・アイゼンコット新首相と初の対面会談 イラン軍事作戦「差し迫った計画はない」",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZVjd1QTNFRTBXV2tETThBaHdXaTJuQUVjR2JaSVNuMlVWU3lLWEhCcjd1QlpFdmczMHlyam5MVi1iUktaYnJMaWM0SmxoellwdUV1bEg1bU9oa2gzdGNqdXRIb1k0bnVLQk1Kb0xB?oc=5",
+   "source": "au Webポータル",
+   "at": "2026-12-23T12:36+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "イラン無人機に米企業の半導体 エヌビディア製、攻撃利用（共同通信）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBobEEtUTFCSURuSWxZLWlRYmtsWHdtOTExTG9ndmhWYXNNM0VJeDJWVHY4cDhRdkdqOW9rdUVuS3J6NmgtLWZjZmVPWHJhcFZMcWg2UENnSjdsZHhZSkphRVZULW1vZFUyMzVCOEU4M1ZrSm85bnlFVDNCTUJ2TlU?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-23T12:34+09:00",
+   "topic": "イラン・アメリカ"
+  },
   {
    "title": "北朝鮮 安保3文書「日本は『自衛』超え戦争国家に変身」",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JV3ZpWmtfOGVUU3JwM2NZNkc0ckpldUstRmJWYWY3R1l5MmZ1Y2ZlbFJlMF92TkotT1NQYlpkVHZieVoxbmthYWhuOXF0QTlldTF5QV91UjRIX0RaWEhZ?oc=5",
@@ -479,13 +523,6 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "米軍を攻撃したイラン製ドローンにエヌビディア製チップ…「中国・東南アジア経由で密輸」（中央日報日本語版）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0TkhvcldCekp1RlRUbVBleURzZTBFYm03al9PeHBXb3RyZWVVVHY5TTJfb1FpUVBaU0xSS2FzODdWcHp4VEMtQ0VsWVY4ZFdXTndoT0xVa3hXYllFdUVyUElMblBWeW4xZHQxY0RlMWZzelpQaDNESVl3SElOVlk?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-23T11:45+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
    "title": "もはや安価な「巡航ミサイル」ロシアの新型ジェットドローンが不時着 人と比べるとかなりの大きさ",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ZV0VkaVo3My1kcUZ2MHpPUlJtLXBIUmlaTHBrS3E5RzFmMFpYaTBjYnZQaHJIR3lCSlpjWDZ1d1plZWI1dm5FRDd3?oc=5",
    "source": "乗りものニュース",
@@ -505,13 +542,6 @@
    "source": "アラブニュース",
    "at": "2026-12-23T11:25+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "米民主党、国防長官を調査へ　イラン戦争や省運営巡り",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORkRkU3hPUVliUzNwdzJLbTRTTUhUcElrNFBDZm56SWNETzctQ3I4cnB1V0tjQldyazhNYWgxb0lMN3JhQ3Y0ZVUwRFdwNm1OT1pNSzAyX2dKR29FVzZVMmMtcnRVeU43NERCM2ctLUMwcTJibXhTUllhWkpsYUd4RFZMSkpoaXF40gGcAUFVX3lxTE5EM1pMUno4VW5TR2dRcktqaFZJRWlPTkhpdU9zTXJ6ZEgzS281MXcxNXBnYzZ1RGd2R0RkaU1xT0N6MWJlOFpyUm1qTEJQV0Jzb3Axb1ZjbUMxWFB2XzRnNGlLTEo5QlA2M0Q1TGRnckJwdW5mRVhodVJEYlRKeW54RGFtRnhvOUU0M3JnUnNpSE5nQlYwUzFVN19kQw?oc=5",
-   "source": "Chosunbiz",
-   "at": "2026-12-23T10:57+09:00",
-   "topic": "イラン・アメリカ"
   },
   {
    "title": "北朝鮮「日本列島全体が標的に」 安保3文書を批判「戦争国家へと変貌」",
@@ -606,10 +636,10 @@
    ],
    "items": [
     {
-     "title": "米国大統領、イスラエル首相との会談後、イラン攻撃の可能性について立場を表明",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTlF0TGtpVXNveDR5ZGpuUngzeS1JSWZPWVJGVzVpR1dTNVNJVFJENmxWOExmYVl4dXpjd3JiX2oxelk0V0tVQmw2MFhyMkVHV2R2TU95d3hJcmNmNjl6ajBmMUoyc0pVRmk4ZXN6eVNCa0VxWklYTkJGd3dOTzBQeEFTYUFlbEo1cVItSXFtUXljTzVEV1h0bjZfQ3ZiT1hKTzdra2I2d1ZQRVl6NWs4ZVFtZEIzTWxtVW9FdnBKaS01NF9lMmc?oc=5",
-     "source": "Laodong.vn",
-     "at": "2026-12-23T11:52+09:00"
+     "title": "イラン無人機に米企業の半導体 エヌビディア製、攻撃利用（共同通信）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBobEEtUTFCSURuSWxZLWlRYmtsWHdtOTExTG9ndmhWYXNNM0VJeDJWVHY4cDhRdkdqOW9rdUVuS3J6NmgtLWZjZmVPWHJhcFZMcWg2UENnSjdsZHhZSkphRVZULW1vZFUyMzVCOEU4M1ZrSm85bnlFVDNCTUJ2TlU?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-23T12:34+09:00"
     },
     {
      "title": "もはや安価な「巡航ミサイル」ロシアの新型ジェットドローンが不時着 人と比べるとかなりの大きさ",
