@@ -1,6 +1,9 @@
 {
- "updated": "2026-12-24T03:15+09:00",
- "errors": [],
+ "updated": "2026-12-24T03:30+09:00",
+ "errors": [
+  "nankai",
+  "osaka"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -251,10 +254,10 @@
      "at": "2026-12-24T00:39+09:00"
     },
     {
-     "title": "キーウへのロシア軍大規模攻撃　死者８名、負傷者３５名以上",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObHhaeVI2VExnZWZaRWZsbGJpVXRnNGU4NVVBLW9wU0pFb3dVQ1VXajAzdGxJM3lqck9CUS1vckFDRTE1WVYxbkJYR1VjZ2NCUXFDa1otWGxkNTdTZmJwUkR3MmFiVGt2TlMwMXFKYnhoYzRzeHJLRzZYMHdjWU9qb1FadW9lSm5EMThHcUU2bXJkbkltamI5OHd0cE55Y3pzSjg1UVIwSE9NUXVHaEZ2LVlmYnBUcktBMkFxT9IBwgFBVV95cUxQbFl5cXNGZzI2R3JfZUtkVl9kbFNSUWttS2RMMzZ3dlQxNmZjR1lnOG04NzI2ZllXNW1BRWgyMnBNX1hlZDlrNWVCWjFDVnAzeHhDUTJhMlNTSkdEaFItZnhmcG9DMFJJclNGTGY1RUtFb0VOWm11MmwzeFVhNlJYM05TbFA4ZHVCc1l4YU5ZejFDM1V5MVBBWGQ3ZThVTmozeVJjb0lUX2RhZDd1VVAwT3NxdGhsNFc2RmZxQ3dtLXV1Zw?oc=5",
-     "source": "ウクルインフォルム通信",
-     "at": "2026-12-24T00:09+09:00"
+     "title": "フィンランド空軍、領空侵入の無人機とみられる物体を撃墜―ロシアのウクライナ侵攻の余波広がる",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GSmx1VmlNN0dUSUctZ1gzVVVONnBMcmh2YVVEcUtFT0wzd3gwcTlYLUp4ZnMyTkdVeE9LbmtFTmFLUkJ1NXBpNzFTMTc1UU4xUnVFUVZRZmVVRXVpa1IyVC1jWdIBaEFVX3lxTFBHU191T1lUckhxb3NYclJJUjZnY2RRUW9Yd192UFZBRThOUUZ5anRHbXdFSmJveDJONGVfOHUybUI2aTJJWmRYZnRwcjdBX25RbnlNQW1wR1BWY3o1SFlsZy05SFE5aHFJ?oc=5",
+     "source": "財経新聞",
+     "at": "2026-12-24T00:03+09:00"
     }
    ]
   },
@@ -262,6 +265,12 @@
    "key": "europe",
    "label": "欧州・NATO",
    "items": [
+    {
+     "title": "フィンランド、東方から領空侵入の飛行物体撃墜 ＮＡＴＯ東部で警戒続く",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY1YweHNpNEtObXM4MGI0c3d2MmpMZHV1bzhtUGNIVmxEUTBCSVZCempmTkVIVzZobkp3SE5kRUVjN3FNMXo4Vl9FeXREdjRRWU1kZEE2MDU3WG5RMUNaZEk1WGVnRVJUenBTVldIMkRockVZaDBiVzkxTHdmdkN5SGJNeDg?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-24T03:25+09:00"
+    },
     {
      "title": "焦点：欧州防衛産業、ロシアの破壊工作や暗殺計画で高まる脅威 企業は警備強化",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR2I5OG41c3lUWDRGa1c4UmU5M01mSEIxbVZUQUpUN1VQd1V4RHFSZncyYVhsdmRwaFI5Nl9FQm4zNnM1MWZDTVQ5Y0lnOW5uMkxZaUMtMVJGc3Y5RThBc1RVOUMwYldENE1za2hoSjhPMkRDSWJnRm1uRmlQSWF5RmlfZmcyUQ?oc=5",
@@ -291,12 +300,6 @@
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fN2hGakI3SHZYR1RxVGlVOUszSjNnS2poVmx4dkxxZC10YW1lU0ZFQ29Mb2JpcXRjZkxRcnZ2NUlmM1IzTDA2QjBoV2RWVXc0YVJZUw?oc=5",
      "source": "財経新聞",
      "at": "2026-12-22T11:21+09:00"
-    },
-    {
-     "title": "ポーランド、ロシア指示の破壊工作阻止と発表―ウクライナ軍向けタイヤ倉庫の放火計画で4人逮捕",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aYWdSMl9CLWhlaVFJbWRtb1JoUV92cEZTS1BRWGZiZDdFNFU1bncxV295XzQzVE54ZkRqMWxrOWktdHI5ZGVFMVRXNTBYQUhTcXRXRUpBMDBlODBBbVdmZ25OWdIBaEFVX3lxTE9mUy1kb3V4N2lsejVWYUw2QzI5aUIxMWhEWEdtNVV4R1J0eUo0SXZzNkV1YmFxVmRVQmVVeXFEOUpGc1hjMFhFWl9mVVpNNEZzYVVCaGFwLThBNE9wSGFfcEljbDB2WURm?oc=5",
-     "source": "財経新聞",
-     "at": "2026-12-22T11:20+09:00"
     }
    ]
   }
@@ -339,43 +342,20 @@
    "at": "2026-12-23T12:18+09:00"
   }
  ],
- "outage": [],
+ "outage": [
+  {
+   "title": "近畿の停電情報",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTYjNKZHJ5WjFfeDB6dDRyNFZqTmVJbDZpbU03UmU0VUkzRkxLOVFkVFVSWkc2SVoxNDJHcXJlSEhOaE9UNDVmdWRiVGhYUjFmRXVKakJDS2dkTTNa?oc=5",
+   "source": "ウェザーニュース",
+   "at": "2026-12-22T19:20+09:00"
+  }
+ ],
  "japan": [
-  {
-   "title": "国産弾道ミサイル「FP-7」による初の攻撃成功、ウクライナ大統領が映像を公開",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMTU1RalptT3ZpM2ZUSUVvWUFfaHlnd041U3ZIS0ZqMUpFWGpMNnZnSWFLMGx5MDI2Z01RbDVuUmZ1cjZoM3VEY1B6VEJKMVVDcEs3dmh6OEZYYlMxRFMtTXZLQ0t1aHlC?oc=5",
-   "source": "NOVAIST",
-   "at": "2026-12-23T14:31+09:00"
-  },
-  {
-   "title": "ウクライナ国産弾道ミサイルで初攻撃に成功",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUHlLZUlMeTBGcUlHbXYtd1ZCZTRDV3FwWU41bzJ6VVBYd0g1NklzSWliaXdkekk5TURNdmRGMXpTZUQzLVRKVlhMMXVzZ3RWODNFcG55ZFRRVnlwNVZaRFpGV1RMaFRMZTBlc3BaM3Z5ZHRIQmJKOXlmeDZ2Q3FveG5xdDNzZmVvX012d2tfYy1xNTRSWWZXbllHQ3E4cmNhMTQ0QUNDdDJfRFdHSEFwekVqSlRNS1QyMGJaSEJnLW1HTERXb3J0Tm8ydE54UlRGZUNyVS16ZFRjNG9JbmlSTXRaR184WkpN?oc=5",
-   "source": "ABEMA",
-   "at": "2026-12-23T08:07+09:00"
-  },
   {
    "title": "【大田区・国民保護共同訓練】～令和9年2月5日（金）大田区総合体育館で実施～12月21日（月）...",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIMlhNX250eFFubHROR3VjOHl6YWxLakVlbVNVUXhteUdPWmp4akI1cS1EbWw5a3JjdWJ0YloyRXZBMERzYmp1ZkRtM3NjVllKekYzQUZhOGpodDdyLWVR?oc=5",
    "source": "選挙ドットコム",
    "at": "2026-12-23T07:00+09:00"
-  },
-  {
-   "title": "ロシア、クリスマス停戦前も攻撃継続 首都キーウに弾道ミサイル | ロイター",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdzNGY3lXMlBQa2dJWGNBSmVsZklPUU5VUmx2VjJQc3ltaThFaVRqcjRWazYxVHZGY0ExYVl1VGlkaXA3QjZMWmZSQU1uVzJiellJT19jVXRlR2s5UFhzNnpKa1cyNV80QndJNTdHMFRRaFA0MDVlUzdzdHIxNDdNYUREZ0FpZw?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-23T06:45+09:00"
-  },
-  {
-   "title": "「ウクライナ製弾道ミサイルFPー7での完璧な攻撃に初成功」 ゼレンスキー氏動画投稿",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRlBpdmEzbjhmanpYa2drbzhmYkJWQXY4cEZBUVRhY01hLUhuY1JGdDhobEp1LXZxeG5jeU9JZlBHdlVJV0lTbDZXQ3lwWUNDWlpROWliYzJWX2JmeFlLRHotOEVZdmQzck5sRGJqcjNXMHc3NWtuTHJ6WTRpSlg2aG1qOHVUWWVDX0h1WnZESmVReWVZLTRCMVMyZTlNM0xmb0FLZkxLeG5mR0RDTW1EMVMzdHU?oc=5",
-   "source": "ABEMA",
-   "at": "2026-12-23T06:28+09:00"
-  },
-  {
-   "title": "ウクライナ、新型国産弾道ミサイルで初の攻撃成功＝ゼレンスキー氏",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdDhWelNyM1YyMW1pdnNLYWtlTlpIdkZ6WDFkekR5NnI2aWN4T1laUDBoczlRQjF5ZU4wR0FNTEFNMmttdmNfLXpKTzFKWE5yb0RxWElxaXMwTGR3WW1uMFNjaWY1ODJHZ2ZYWHhfaHVKNnQ3d0xsQm5IT0w2cG5haThhdEY4dw?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-23T03:35+09:00"
   }
  ],
  "cyber": [
@@ -396,6 +376,12 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yQlMzZVdsUk1zaFNIbGxySVRMVEpKMjk5VVRoaVdFR3VQS0J0ODZfVjhtOGt5dVp4Z3FMZ1ZkSHNzbzhNcldRbjZnMzh5b0V2MGc?oc=5",
    "source": "AppMedia",
    "at": "2026-12-23T21:54+09:00"
+  },
+  {
+   "title": "【幻想水滸伝スターリープ】メンテナンス情報と不具合・エラー",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCQ3g3aWhJQjd0WnYyWEZqWG5mUFM2bWw4RHdTR3MtN2FMcTA0bGVqUG85ZmJvR253RlVjd25LRHU4d3VfdFI5V0NlS3IyT3ZBQkFYbWdlRlU?oc=5",
+   "source": "GameWith",
+   "at": "2026-12-23T20:08+09:00"
   },
   {
    "title": "ＮＺ政府、サイバー攻撃急増で官民連携強化",
@@ -458,21 +444,22 @@
    "at": "2026-12-23T22:55+09:00"
   },
   {
-   "title": "【速報】京都信用金庫、顧客の個人情報1万5千件漏えい 外部システムが不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKbWVrbmdwMERiY1ZtN205Mkg3QzJBQ3BnbXpabFJGMWRTTWJROS1xc0pEdmtVUTY4dnozSloyQ2ltVEJaQlM0ZC1nM21XaUN4MzdXemwzVTQ?oc=5",
-   "source": "京都新聞デジタル",
-   "at": "2026-12-23T22:14+09:00"
-  },
-  {
-   "title": "東北電ネットワーク、顧客情報漏えいか＝不正アクセスで最大600万件(時事通信)",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ0NYbUtrQ25yLVZqVGMxUC00akZNTFZ5RWUweGFDYTdvb1dPdEdaTU8yNU1XQzI0dC1zT1NUUlc0X21YSjJOMVhJUWdVVTdCZzlZWDdYUm5KMGNtT1hqOHpuNnEtYnRyS3d3clpZSzZpanZ1Q1YzcFAzNjJXRml3X2NsNFpBams?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "at": "2026-12-23T21:46+09:00"
+   "title": "Global Reach - IIJのセキュリティプロフェッショナルが2026年のサイバー攻撃を振り返る～サプライチェーンリスクやAIへの対応、企業が取り組むべき対策～",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wMk5faEl1MXJTaWt0d01KZ1ZxRUJHYjN6cV93RHI5RnJGSG8zX21wdXN1c1J5aTZUdTNKaFZSYmlUTDVsZ1RVOE5xRk9PWTkxajhrckJ0NmxWUnNraE1r?oc=5",
+   "source": "インターネットイニシアティブ-IIJ",
+   "at": "2026-12-23T21:43+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "フィンランド、東方から領空侵入の飛行物体撃墜 ＮＡＴＯ東部で警戒続く",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY1YweHNpNEtObXM4MGI0c3d2MmpMZHV1bzhtUGNIVmxEUTBCSVZCempmTkVIVzZobkp3SE5kRUVjN3FNMXo4Vl9FeXREdjRRWU1kZEE2MDU3WG5RMUNaZEk1WGVnRVJUenBTVldIMkRockVZaDBiVzkxTHdmdkN5SGJNeDg?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-24T03:25+09:00",
+   "topic": "欧州・NATO"
+  },
   {
    "title": "ロシア、クリスマス停戦前にウクライナ猛攻撃 制圧遅れに透ける焦り",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTN0o1VkUxa1RBSzEwRUdGc2dXSkdWTDhsV2V0VFlqanBTWl9aTGRZbV9td2c3aXBUNUFVUU5xc0lEZkZfSWl2M1J0M1d3ck9HNkxqQjh6YWNHUTh6MHRkNWRCYVMweF95MkVjSQ?oc=5",
@@ -509,18 +496,18 @@
    "topic": "ロシア"
   },
   {
-   "title": "キーウへのロシア軍大規模攻撃　死者８名、負傷者３５名以上",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObHhaeVI2VExnZWZaRWZsbGJpVXRnNGU4NVVBLW9wU0pFb3dVQ1VXajAzdGxJM3lqck9CUS1vckFDRTE1WVYxbkJYR1VjZ2NCUXFDa1otWGxkNTdTZmJwUkR3MmFiVGt2TlMwMXFKYnhoYzRzeHJLRzZYMHdjWU9qb1FadW9lSm5EMThHcUU2bXJkbkltamI5OHd0cE55Y3pzSjg1UVIwSE9NUXVHaEZ2LVlmYnBUcktBMkFxT9IBwgFBVV95cUxQbFl5cXNGZzI2R3JfZUtkVl9kbFNSUWttS2RMMzZ3dlQxNmZjR1lnOG04NzI2ZllXNW1BRWgyMnBNX1hlZDlrNWVCWjFDVnAzeHhDUTJhMlNTSkdEaFItZnhmcG9DMFJJclNGTGY1RUtFb0VOWm11MmwzeFVhNlJYM05TbFA4ZHVCc1l4YU5ZejFDM1V5MVBBWGQ3ZThVTmozeVJjb0lUX2RhZDd1VVAwT3NxdGhsNFc2RmZxQ3dtLXV1Zw?oc=5",
-   "source": "ウクルインフォルム通信",
-   "at": "2026-12-24T00:09+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "パラオのウィップス大統領、「台湾のパートナーであることを誇りに思う」",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HdXJGOXloc1pRQmItU0JtZTlUcXpnUDJUNFhQSDJITmcwZVNta3hnUGdrd0MzQ3lkRVhuaDNwYXJNRDRQMV9BVnJjZ2JsZ1dTYXlxRnhwXzR0MkN4?oc=5",
    "source": "Rti 中央廣播電臺",
    "at": "2026-12-24T00:03+09:00",
    "topic": "中国・台湾"
+  },
+  {
+   "title": "フィンランド空軍、領空侵入の無人機とみられる物体を撃墜―ロシアのウクライナ侵攻の余波広がる",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GSmx1VmlNN0dUSUctZ1gzVVVONnBMcmh2YVVEcUtFT0wzd3gwcTlYLUp4ZnMyTkdVeE9LbmtFTmFLUkJ1NXBpNzFTMTc1UU4xUnVFUVZRZmVVRXVpa1IyVC1jWdIBaEFVX3lxTFBHU191T1lUckhxb3NYclJJUjZnY2RRUW9Yd192UFZBRThOUUZ5anRHbXdFSmJveDJONGVfOHUybUI2aTJJWmRYZnRwcjdBX25RbnlNQW1wR1BWY3o1SFlsZy05SFE5aHFJ?oc=5",
+   "source": "財経新聞",
+   "at": "2026-12-24T00:03+09:00",
+   "topic": "ロシア"
   },
   {
    "title": "【日経解説】米国・イスラエル初会談 イラン再攻撃の可能性は？",
@@ -604,13 +591,6 @@
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kSzNBb0ZBWUk1VW5iaENWUE92VmxyWDMwOHRxeTJab01JaFp3Yi1RNGhVR2pmeGVaaFdBNFJ2Um1JbDVHbGJyQmxfeUJLdmJrcElzU2F2eE4xVk1Ed2xORG9Xa3dOUjdReFhVNnBVWXRGZ19RTXNfVEIyTHLSAXxBVV95cUxNZEszQW9GQVlJNVVuYmhDVlBPdlZsclgzMDh0cXkyWm9NSWhad2ItUTRoVUdqZnhlWmhXQTRSdlJtSWw1R2xickJsX3lCS3Zia3BJc1NhdnhOMVZNRHdsTkRvV2t3TlI3UXhYVTZwVVl0RmdfUU1zX1RCMkxy?oc=5",
    "source": "ｄメニューニュース",
    "at": "2026-12-23T14:14+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "北朝鮮 安保3文書「日本は『自衛』超え戦争国家に変身」",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JV3ZpWmtfOGVUU3JwM2NZNkc0ckpldUstRmJWYWY3R1l5MmZ1Y2ZlbFJlMF92TkotT1NQYlpkVHZieVoxbmthYWhuOXF0QTlldTF5QV91UjRIX0RaWEhZ?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-23T12:16+09:00",
    "topic": "北朝鮮"
   }
  ],
