@@ -1,8 +1,6 @@
 {
- "updated": "2026-12-23T22:01+09:00",
- "errors": [
-  "outage"
- ],
+ "updated": "2026-12-23T22:15+09:00",
+ "errors": [],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -10,6 +8,26 @@
   "reported": "2026-12-17T22:29:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-23T22:03:00+09:00",
+   "place": "トカラ列島近海",
+   "mag": "2.0",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
+  {
+   "at": "2026-12-23T22:01:00+09:00",
+   "place": "トカラ列島近海",
+   "mag": "2.2",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-23T21:27:00+09:00",
    "place": "福島県会津",
@@ -64,26 +82,6 @@
    "at": "2026-12-21T22:16:00+09:00",
    "place": "宮城県沖",
    "mag": "3.6",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-21T15:54:00+09:00",
-   "place": "千葉県東方沖",
-   "mag": "4.3",
-   "maxi": "3",
-   "maxiRank": 3,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-21T12:46:00+09:00",
-   "place": "長野県南部",
-   "mag": "2.6",
    "maxi": "1",
    "maxiRank": 1,
    "osaka": "",
@@ -163,16 +161,16 @@
      "at": "2026-12-23T05:30+09:00"
     },
     {
-     "title": "【画像】2028年までに台湾海峡の緊張が高まる可能性 自民・松川るい議員が私的",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxOFZubHhMTEtfNVlUY29ZN09QV3BLQkhwazdoRGxGMGxxeE02c2thZEEtSXpmZVFMZlpyLWp2em1XeDB3R2lDV3pieVFMb1VPT2Jyd0t1NVhQWktIZmUzM1EtMHk0SmRBb2cyaHVzTWQzX3RydFQ0T1dpQjc?oc=5",
-     "source": "ライブドアニュース",
-     "at": "2026-12-22T22:20+09:00"
-    },
-    {
      "title": "「2028年までに台湾海峡の緊張高まる可能性」松川るい議員が警鐘 米中接近の背景と日本の対中外交",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5md2lVdk5kanlhYk4xekloZzJGZmtxbGNGLWE3MmZQZ2RMRFlidTBBRXYxSUN2dHFBOUM4RFF6cTBSai1NS3JSVHR2VjFVNnhyMHJTd25mVWJTeEtuUTBIMy05YkZ6bmEtQmVoQlIyWTV1b2o1VTZyb0VoUi1ONHc?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-22T21:11+09:00"
+    },
+    {
+     "title": "パラオ大統領、日本との安保協力評価　台湾との関係「変化なし」",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObWo1VjlLNzdpVVR1SGw0anV3N0gzd0xybEpHNmo3VzdLSFBJUEd1LWVyT1J3SjRoVDgyaUZ5WEtHYm9SemxSOGUxb1FNcWd0MDEzaENmVGVnWVBGU1B2c01pODhPSE83cnN0NDNPR29Semp0akxGQXJ2djVyc1YwRjFWd3lma1dmcVN6NUlDNVU2QdIBlwFBVV95cUxOMjNfOFBhTV9vQ0c1SnRNeWVyTzNDUVd4WUtZSWxKbXNRWXBpTm54MnhZcm5vWnVabHAzZHFYRUJ0bElZNi1mT0pTWmx1bEViTWpGUjRpa2JuYVkwS1NCZVRxQ0QwLV9YekJ0b05FVVIwNGxaWUpvNlBhTmotLVZSbzdYOTNWdmJPZTRBbjBwVHhRcnYzM3o4?oc=5",
+     "source": "ｄメニューニュース",
+     "at": "2026-12-22T18:06+09:00"
     }
    ]
   },
@@ -223,9 +221,9 @@
    "label": "ロシア",
    "items": [
     {
-     "title": "ロシア軍への偽装勧誘　被害のタイ人から救出要請相次ぐ　死者も",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWxVM09EYjdCMjhfM3AxRG5OUzhSSXVJUTlBeW9aVzJBWnduYzl0U1JvaEVsTXo5YVVPQnNYZmloNExkVkZVNzZ1bHpOaERaYjdUOG1ITTJDOW9FMkNPeTJya29yWVZaZ0hJTTRERnhVNnlfZURuaWhrNnoyNmM5dUh2MFMtdWhRS2xtUnNCWmF1QdIBlwFBVV95cUxQXzVSRzhOd3hCX3hKUXV3MmU1MWRSMFpOczJWMk1aUG5NbzB6UFJScmJQSFJ0M013UzlFc2pBOGNBUm04UHRuR2Z0MkxQeDZrRFN6SFE3U1dYV3RlSUpCanhBdnFIcWl2clVIaWhEQXJqUFU4YkdEUEZqZVNaV0Q5Yk05SnFRVGEzNUp3QU1zbEdrRDE4TEJB?oc=5",
-     "source": "ｄメニューニュース",
+     "title": "ロシア軍への偽装勧誘 被害のタイ人から救出要請相次ぐ 死者も（毎日新聞）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zbkVfdl9tSi00Zmhubks5R2MtNUVXRmZxYkZ4Y1VSTmFfSVZrdTg0aXNta0I5RV9rSEQtVnpZd0RNbFlhSk1KUF9kUnVfSGpuWjBXcWlQOVYtM3NzLUYzX2hIMEtiTGdwQnhaTVotZF9DanlIX2NTeS1oeGtJRms?oc=5",
+     "source": "Yahoo!ニュース",
      "at": "2026-12-23T21:52+09:00"
     },
     {
@@ -235,28 +233,28 @@
      "at": "2026-12-23T20:49+09:00"
     },
     {
-     "title": "ロシア軍参加のタイ人「自らの意思で」 外相（ＡＦＰ＝時事）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CRi13QzJ3c29lYzdndWwxcWFweVBGNjZlVFNGUnF6LXdBbWlWMHk5VTJDVlI4SUpKd0lxSWRsSTRLcG84b1pSeWQ3XzJYcWtkWE11V2VDNG5NMWFnRkpWdldwWi1WZHAyTTFFT1dwc3I3dW1GRFpZRzRvX3RITmc?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-23T20:01+09:00"
+     "title": "ロシア軍参加のタイ人「自らの意思で」 外相",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96QTJtWnNrT19kWmtLX2pQT1RDMWFPaC00SWZ4SUFLdHpOdGdaT1JlN05uZWVpR05WNHFsb3VnWDE5YmN1RXlUTkRxWGxEOWt2NllFd1hSV3lSRDVtLVBQNVJ0TjNhcnBRbm5rX3owVi1fMXfSAXhBVV95cUxObDBlOEl1UFlxcmxVSC1tN2dDbGdkdE1YODJBU1JRYzlLMHhIdnoycjFVTVhJNFNrVXhNZlFfTXA4QU9rQnlfSG5sZjRURXBFNXlPUm1lU3haLTlPRmR5X2h2VGVpVnFmYmxHdlVqMWx3MXYxd0tOa08?oc=5",
+     "source": "ｄメニューニュース",
+     "at": "2026-12-23T19:47+09:00"
     },
     {
      "title": "ロシア、クリスマス停戦入り目前にウクライナ大規模攻撃",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lVTJoU0Q5VkJoTGlMbmFNU3pyaS13c2NBaHFUb0YtTGNVcUN0S3Z5TmowMTdyTUthUlR2R18tYmpJZXducU9Cb3llS3VjSVBqcUFPX2FOREZyNDl3VmNXU0VwODBybUF0Z1RlSmpB?oc=5",
-     "source": "Infoseek",
-     "at": "2026-12-23T19:44+09:00"
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnZvTWtJOW9odzVkcWhYZ2kyTHBaYUdqeUNPVW15NC1SaVgzVzZnNmRYTkJUTEFzdTVnSjYzWld4VGdNTDhvLU1hZURJbGFmS0oyLTZCRDNNemZJSUl3V2pheTR0YUdWYTBtR203SzlxdUZQM2RHUWFUQ0QxSzhjdU0wV2psZw?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-23T19:45+09:00"
+    },
+    {
+     "title": "ロシア、クリスマス停戦直前にウクライナ大規模攻撃－インフラに被害",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oVlRNZWlUQmQ5cnVzM3V5anVzMm9WaDN0OW9CNkJqeTIxYjdEMkxWQzRVOVBUSl80UzN4bGFTWG1zYmNDaGRFaTIwanlaNUY3cmx6a1VHMG05RVY1ajUzd1FMbjdSOGFOLWdGV2xsVmhzWU85V0pv?oc=5",
+     "source": "Bloomberg.com",
+     "at": "2026-12-23T19:33+09:00"
     },
     {
      "title": "ロシア軍、ザポリッジャのガソリンスタンドをＦＰＶ無人機で攻撃 １名死亡、２名負傷",
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdlRhSnBNYmlNMUFaS0hoSFJveWRzdFF0LVZnbFhXeVlFN2t4MjJVcS1PODd6TXZ5b1E2dW1IMVBNMHRYeGh0QjRiU0ZIZzRmOWRXOGZKeWJCZndPeFNDSVVCQVF5U0dHdzBPLXRuNVdmZWJYcFBkWHZTMHdyWE9CYm1WSFh4c1hXN29Gc0hqbVFwM3dPeVhnVkJaSkpIM3JmaVlTenNBM04tQVJDMHZndjkwRnE2eFI2Y2JTajdLQTNnUWFQR3hlUEw0c0PSAdIBQVVfeXFMUG9jTWpRY1BnaTd6MW5mMXhoTW1vT3I1S0k1a21kNmdMQ2xzZ2R0MzROUzUwVDBIdUVmYWpIenU1SnE2QXNMWHFqbGliNk1paWF1bHBoZXdLeUVTbVE3VDFFVkFfem9LXzdGd2VNdGRXUVF0ZmVTVXd6Rno1MHpxS1lCRlNwcEdLY3dhTjZiMnp3VkdIX29Va3pDb2dpbXVYenpLUUJ2cXJVUVJsRVpXM2E2bGhIeGJEN3cwR2VRSHNWLXg4QnMyLU56enJZdnVlZGZR?oc=5",
      "source": "ウクルインフォルム通信",
      "at": "2026-12-23T18:57+09:00"
-    },
-    {
-     "title": "ロシア軍、ウクライナの都市部に向けミサイル約３０弾と無人機１４０機以上で攻撃＝ゼレンシキー氏",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVEgwazRWajhaRXMwZWJua3NGMENyMV9YelJsU01rYUhvUnY1YmROd2pELVJ5dEQzTklyVEN6VEc4OTg1LUlkNlpHTVA5LTlLWVVRV2h3dm94SWRTY0JUdFFQdEZhQ21odnFBdjZwaW5QS2ZvNTBNMkpKX0czQkNNc1BCUHJtaXJBY2UyVFFQSjlIQzM4dGs0NlMwODdNZm9LUk44eHZMSUItVlNPMFA3RE1neU1zZkNRdGpkTjByS0RTaGxwSzBRbkpLWVpOVnE3X01LYU9hd0MwdEYxVDh1SWRLV3VmQdIB6wFBVV95cUxNd1d3Q0taS3dWM29JbV9JOEFZWE4yQWlyQ0tvR3F4OXFXd1NXZ2RsV2t1a09ia3VFdkxOLTlEbGF5UWgtdkNYM054N25RdGJTaVgzMXlUcXRZYVRGbTJlcHdBcGtaeVMtemw1ZXdZckxJR1JVRUJGYk1KZC1CM2o0aGVIbkxNSzJGWEUzM3pabGlGT0VTckJZNzBQd1ZEa1ZRUExVMm5qanRteF92OXRBUXNNY2Fzc3hQWDVhV3FEZGFOdGpOdHFLY01uQ05IOXk4ZXkzTWlvVnhhejM3M1haUUZBRlZST2hFczFr?oc=5",
-     "source": "ウクルインフォルム通信",
-     "at": "2026-12-23T18:37+09:00"
     }
    ]
   },
@@ -323,22 +321,22 @@
    "at": "2026-12-23T19:30+09:00"
   },
   {
-   "title": "南海トラフ想定 浅口で救出訓練 県警と消防など救助や対策本部設置",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IeXBvYVpUWm5EUUpWWVJNX2xVTm9IM3ZBNHUzbEVrVXM3XzVmNUtOaGJTNHl1bExlYW1UTGpBVWhmVlRzMVAtMVZjNFg3bTZoaXc0YUVjd0g?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-23T12:50+09:00"
-  },
-  {
    "title": "いつどこでも…南海トラフ巨大地震に備え一斉に「シェイクアウトえひめ」災害発生時の対応確認【愛媛】",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sdmpaM0R3QWI1U2lGbzdCRVJwZ2FRX29XVVhLc2hCQWh4YzRGQ3ZZT1dDZ0RMYTBsMk5pYzU2YVJibldTaERIMGQ5UmhVUQ?oc=5",
    "source": "FNNプライムオンライン",
    "at": "2026-12-23T12:18+09:00"
   },
   {
-   "title": "南海トラフ津波の車被害二百万台 １２府県分推計、カーシェア協会",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ac3drVG44Uk9IWnBYbG93WFZGM3A2LWU2Y19JVlUwVHNEQWpBektQQXA3RU1NTWtUTlJrcGktbkE1dEpLS29raUYyUk85VFNQMG5YZ2IzRzF3aUZJeW5IM09VbWVTTmREVENSLXJxSQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-23T07:25+09:00"
+   "title": "４年前には能登半島の謎の地殻変動をGPS予測が察知 南海トラフで『ひずむ日本列島』活断層が集中する地域に大地震の足音迫る | MBSニュース | 関西の最新ニュースを分かりやすく。 (8ページ)",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RRWNEbmdiVlI3ZHZPdENiREhFQ0ZkbWVMcEJHMkhLM0NwNU9qUzNEUGdoXzJ2VmtHREIwRjlYbWxicnplOEQybXE4SnFGVS1SWVgwS3E3dFpEaVBqa29qeXZ5OA?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-23T08:40+09:00"
+  },
+  {
+   "title": "南海トラフ地震など大規模災害に備え、ひつぎや納体袋を確保へ 高知県がＪＡメモリアルこうちと協定",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YejJMamR1WFoyR1FuaGNEVFB2SHFXcTRtUHlRZWwtMGFjTWZVQWlxUWV5SExGYm5FZHRJQVhFVFRVbC1xaFFDZEl3Y0w0dGlnQlpQYnVTYl9PeE4yUy1Z?oc=5",
+   "source": "高知新聞",
+   "at": "2026-12-22T17:48+09:00"
   }
  ],
  "outage": [],
@@ -348,12 +346,6 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMTU1RalptT3ZpM2ZUSUVvWUFfaHlnd041U3ZIS0ZqMUpFWGpMNnZnSWFLMGx5MDI2Z01RbDVuUmZ1cjZoM3VEY1B6VEJKMVVDcEs3dmh6OEZYYlMxRFMtTXZLQ0t1aHlC?oc=5",
    "source": "NOVAIST",
    "at": "2026-12-23T14:31+09:00"
-  },
-  {
-   "title": "北朝鮮が弾道ミサイル発射 ７００キロ飛行、日本ＥＥＺ外に",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoNDRTMW03blJDaE85Vkg1eTZEa1YzUkwtNkEtak1iTzQtWkM5aDJXNHVob0U2SzNQclhUT2Ezck9LZGNQQkR0Nk1qQUtGelhLaV9zb3pCZWg5OXBKN3hSZUlzNVI?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-23T08:08+09:00"
   },
   {
    "title": "ウクライナ国産弾道ミサイルで初攻撃に成功",
@@ -378,14 +370,32 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRlBpdmEzbjhmanpYa2drbzhmYkJWQXY4cEZBUVRhY01hLUhuY1JGdDhobEp1LXZxeG5jeU9JZlBHdlVJV0lTbDZXQ3lwWUNDWlpROWliYzJWX2JmeFlLRHotOEVZdmQzck5sRGJqcjNXMHc3NWtuTHJ6WTRpSlg2aG1qOHVUWWVDX0h1WnZESmVReWVZLTRCMVMyZTlNM0xmb0FLZkxLeG5mR0RDTW1EMVMzdHU?oc=5",
    "source": "ABEMA",
    "at": "2026-12-23T06:28+09:00"
+  },
+  {
+   "title": "ウクライナ、新型国産弾道ミサイルで初の攻撃成功＝ゼレンスキー氏",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdDhWelNyM1YyMW1pdnNLYWtlTlpIdkZ6WDFkekR5NnI2aWN4T1laUDBoczlRQjF5ZU4wR0FNTEFNMmttdmNfLXpKTzFKWE5yb0RxWElxaXMwTGR3WW1uMFNjaWY1ODJHZ2ZYWHhfaHVKNnQ3d0xsQm5IT0w2cG5haThhdEY4dw?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-23T03:35+09:00"
   }
  ],
  "cyber": [
+  {
+   "title": "2026年の技術業界10大ニュース 〜 人工知能から史上最大のIPO、システム障害、フアン騒動まで",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBWVXprdUN3ck5KTWdNSHduaGxaaVNnb3k0Qmgtc1F0Mk4yTDMwbFRIdXFWbjVWWUFKTkdqMHVlWV9MUQ?oc=5",
+   "source": "U.S. FrontLine",
+   "at": "2026-12-23T22:03+09:00"
+  },
   {
    "title": "西日本１２８信金でシステム障害 決済、ＡＴＭ利用できず",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfRlNIeGZpUW5JQjF6R0ZzNDJEUEIzNnN6RjZmcGxFWUNBR2dMRDdMZWtvMjJMWFB1ZFpJczZ1aGwwSGNISnBKdTJqUDhqMnVPRGVSNGpoZXFYWHRETE11R0pmU19iN0E?oc=5",
    "source": "山陽新聞",
    "at": "2026-12-23T20:24+09:00"
+  },
+  {
+   "title": "【幻想水滸伝スターリープ】メンテナンス情報と不具合・エラー",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCQ3g3aWhJQjd0WnYyWEZqWG5mUFM2bWw4RHdTR3MtN2FMcTA0bGVqUG85ZmJvR253RlVjd25LRHU4d3VfdFI5V0NlS3IyT3ZBQkFYbWdlRlU?oc=5",
+   "source": "GameWith",
+   "at": "2026-12-23T20:08+09:00"
   },
   {
    "title": "ケンタッキー 最大1700万人余の情報漏えいの可能性",
@@ -448,37 +458,25 @@
    "at": "2026-12-23T20:55+09:00"
   },
   {
-   "title": "京都信用金庫 不正アクセスで1万5000件余顧客情報漏えい",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVMEVHVGM5TjRNSFVlcmxKNlZIX09ZVVM1eF90UTNNQzd2V1JmWmloVmxhZWRGeDNfclBjUWR4Tk1INjI5eU5jMVcwLWNjMVFvSnUwbkFqTGdXRFJqdS00?oc=5",
+   "title": "「いよてつ高島屋」サイト不正アクセス 個人情報漏えいか 松山",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zYTNoWHcwcWJJS1RuY0k2SE1EMFBSOVRxWkxsZ1V5SUxPc3U4a0RjcGk2Z2V1eF9EbFJHRGVfTHhjV2tYMV9iYWN0bnlhN1BlLTREU3NQRE83ZTMzWkh3?oc=5",
    "source": "NHKニュース",
-   "at": "2026-12-23T20:46+09:00"
+   "at": "2026-12-23T20:42+09:00"
   },
   {
-   "title": "東ガス、顧客情報4.5万件漏洩 サービス提供「ミレトス」に不正アクセス",
+   "title": "東京ガス、顧客情報4.5万件漏洩 ミレトスに不正アクセス",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UM0ZkalVfWHl5ai1jNzBsVDRVb2I2c0hoZmIxWXlVM29USzY4blBQclRuNl9jSmp6VDhrODdlQkJFYkVXRlRwaGdLdDNoVVpHSEhCbUwyblkza29HVEtQdkdqeTBfYXVUNmR6bA?oc=5",
    "source": "日本経済新聞",
    "at": "2026-12-23T20:40+09:00"
-  },
-  {
-   "title": "ジャックス、委託先への不正アクセスで個人情報3万2622件が流出 免許証やマイナカード画像も",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55RnY3blZwaG5PSmtYV0NXS0tPRHJSZEd0Zkt3U3AzXy1fSHBJQkM4VUQ1QWFoU21OdVlobUg2SEF4Tk5YaW1GZ1hld0UwTjZTY0ZhbzA4N2VSdEh5cThkdTlCcmk2bXd0Ujl0Z0NJcFFoVkVK?oc=5",
-   "source": "BigGo ファイナンス",
-   "at": "2026-12-23T20:35+09:00"
-  },
-  {
-   "title": "AIの乗っ取り、暴走…27年サイバー攻撃予測 既に兆候も（毎日新聞）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1La2ppWURWdTlTYXVIbk9uUkZHUzNiQXpqV0FNZnZNWnV1dVlUTnF6WndmTlJVaTFjNERnck9WSnowbVZCUVNSZERNSVktU080S200ckpUdHllR1hYeGhWYWcwc0M1eWhaZXRxS1o2NlNMc3dLMENweW9QbmdjRG8?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-23T20:33+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
   {
-   "title": "ロシア軍への偽装勧誘　被害のタイ人から救出要請相次ぐ　死者も",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWxVM09EYjdCMjhfM3AxRG5OUzhSSXVJUTlBeW9aVzJBWnduYzl0U1JvaEVsTXo5YVVPQnNYZmloNExkVkZVNzZ1bHpOaERaYjdUOG1ITTJDOW9FMkNPeTJya29yWVZaZ0hJTTRERnhVNnlfZURuaWhrNnoyNmM5dUh2MFMtdWhRS2xtUnNCWmF1QdIBlwFBVV95cUxQXzVSRzhOd3hCX3hKUXV3MmU1MWRSMFpOczJWMk1aUG5NbzB6UFJScmJQSFJ0M013UzlFc2pBOGNBUm04UHRuR2Z0MkxQeDZrRFN6SFE3U1dYV3RlSUpCanhBdnFIcWl2clVIaWhEQXJqUFU4YkdEUEZqZVNaV0Q5Yk05SnFRVGEzNUp3QU1zbEdrRDE4TEJB?oc=5",
-   "source": "ｄメニューニュース",
+   "title": "ロシア軍への偽装勧誘 被害のタイ人から救出要請相次ぐ 死者も（毎日新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zbkVfdl9tSi00Zmhubks5R2MtNUVXRmZxYkZ4Y1VSTmFfSVZrdTg0aXNta0I5RV9rSEQtVnpZd0RNbFlhSk1KUF9kUnVfSGpuWjBXcWlQOVYtM3NzLUYzX2hIMEtiTGdwQnhaTVotZF9DanlIX2NTeS1oeGtJRms?oc=5",
+   "source": "Yahoo!ニュース",
    "at": "2026-12-23T21:52+09:00",
    "topic": "ロシア"
   },
@@ -511,13 +509,6 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "ロシア軍参加のタイ人「自らの意思で」 外相（ＡＦＰ＝時事）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CRi13QzJ3c29lYzdndWwxcWFweVBGNjZlVFNGUnF6LXdBbWlWMHk5VTJDVlI4SUpKd0lxSWRsSTRLcG84b1pSeWQ3XzJYcWtkWE11V2VDNG5NMWFnRkpWdldwWi1WZHAyTTFFT1dwc3I3dW1GRFpZRzRvX3RITmc?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-23T20:01+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "アメリカ軍への攻撃に使用されたイラン製ドローンの残骸からNVIDIA製AIチップ発見",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IWEs5M3cyMWR5dE9ucGxYenZPVHJFYmVyRWZKZ3lTa09VOFh0NDJ4RUlXRmtnOFlaVDFvSWxobmFlSFRfbk9ELTR2dDg3a1JRY3YzajdMdWVQZmtnbjlxRkVLQlJ2Y0NZcmZkU2ZaLUs?oc=5",
    "source": "GIGAZINE",
@@ -525,10 +516,24 @@
    "topic": "イラン・アメリカ"
   },
   {
+   "title": "ロシア軍参加のタイ人「自らの意思で」 外相",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96QTJtWnNrT19kWmtLX2pQT1RDMWFPaC00SWZ4SUFLdHpOdGdaT1JlN05uZWVpR05WNHFsb3VnWDE5YmN1RXlUTkRxWGxEOWt2NllFd1hSV3lSRDVtLVBQNVJ0TjNhcnBRbm5rX3owVi1fMXfSAXhBVV95cUxObDBlOEl1UFlxcmxVSC1tN2dDbGdkdE1YODJBU1JRYzlLMHhIdnoycjFVTVhJNFNrVXhNZlFfTXA4QU9rQnlfSG5sZjRURXBFNXlPUm1lU3haLTlPRmR5X2h2VGVpVnFmYmxHdlVqMWx3MXYxd0tOa08?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-23T19:47+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "ロシア、クリスマス停戦入り目前にウクライナ大規模攻撃",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lVTJoU0Q5VkJoTGlMbmFNU3pyaS13c2NBaHFUb0YtTGNVcUN0S3Z5TmowMTdyTUthUlR2R18tYmpJZXducU9Cb3llS3VjSVBqcUFPX2FOREZyNDl3VmNXU0VwODBybUF0Z1RlSmpB?oc=5",
-   "source": "Infoseek",
-   "at": "2026-12-23T19:44+09:00",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnZvTWtJOW9odzVkcWhYZ2kyTHBaYUdqeUNPVW15NC1SaVgzVzZnNmRYTkJUTEFzdTVnSjYzWld4VGdNTDhvLU1hZURJbGFmS0oyLTZCRDNNemZJSUl3V2pheTR0YUdWYTBtR203SzlxdUZQM2RHUWFUQ0QxSzhjdU0wV2psZw?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-23T19:45+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "ロシア、クリスマス停戦直前にウクライナ大規模攻撃－インフラに被害",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oVlRNZWlUQmQ5cnVzM3V5anVzMm9WaDN0OW9CNkJqeTIxYjdEMkxWQzRVOVBUSl80UzN4bGFTWG1zYmNDaGRFaTIwanlaNUY3cmx6a1VHMG05RVY1ajUzd1FMbjdSOGFOLWdGV2xsVmhzWU85V0pv?oc=5",
+   "source": "Bloomberg.com",
+   "at": "2026-12-23T19:33+09:00",
    "topic": "ロシア"
   },
   {
@@ -536,13 +541,6 @@
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdlRhSnBNYmlNMUFaS0hoSFJveWRzdFF0LVZnbFhXeVlFN2t4MjJVcS1PODd6TXZ5b1E2dW1IMVBNMHRYeGh0QjRiU0ZIZzRmOWRXOGZKeWJCZndPeFNDSVVCQVF5U0dHdzBPLXRuNVdmZWJYcFBkWHZTMHdyWE9CYm1WSFh4c1hXN29Gc0hqbVFwM3dPeVhnVkJaSkpIM3JmaVlTenNBM04tQVJDMHZndjkwRnE2eFI2Y2JTajdLQTNnUWFQR3hlUEw0c0PSAdIBQVVfeXFMUG9jTWpRY1BnaTd6MW5mMXhoTW1vT3I1S0k1a21kNmdMQ2xzZ2R0MzROUzUwVDBIdUVmYWpIenU1SnE2QXNMWHFqbGliNk1paWF1bHBoZXdLeUVTbVE3VDFFVkFfem9LXzdGd2VNdGRXUVF0ZmVTVXd6Rno1MHpxS1lCRlNwcEdLY3dhTjZiMnp3VkdIX29Va3pDb2dpbXVYenpLUUJ2cXJVUVJsRVpXM2E2bGhIeGJEN3cwR2VRSHNWLXg4QnMyLU56enJZdnVlZGZR?oc=5",
    "source": "ウクルインフォルム通信",
    "at": "2026-12-23T18:57+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "ロシア軍、ウクライナの都市部に向けミサイル約３０弾と無人機１４０機以上で攻撃＝ゼレンシキー氏",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVEgwazRWajhaRXMwZWJua3NGMENyMV9YelJsU01rYUhvUnY1YmROd2pELVJ5dEQzTklyVEN6VEc4OTg1LUlkNlpHTVA5LTlLWVVRV2h3dm94SWRTY0JUdFFQdEZhQ21odnFBdjZwaW5QS2ZvNTBNMkpKX0czQkNNc1BCUHJtaXJBY2UyVFFQSjlIQzM4dGs0NlMwODdNZm9LUk44eHZMSUItVlNPMFA3RE1neU1zZkNRdGpkTjByS0RTaGxwSzBRbkpLWVpOVnE3X01LYU9hd0MwdEYxVDh1SWRLV3VmQdIB6wFBVV95cUxNd1d3Q0taS3dWM29JbV9JOEFZWE4yQWlyQ0tvR3F4OXFXd1NXZ2RsV2t1a09ia3VFdkxOLTlEbGF5UWgtdkNYM054N25RdGJTaVgzMXlUcXRZYVRGbTJlcHdBcGtaeVMtemw1ZXdZckxJR1JVRUJGYk1KZC1CM2o0aGVIbkxNSzJGWEUzM3pabGlGT0VTckJZNzBQd1ZEa1ZRUExVMm5qanRteF92OXRBUXNNY2Fzc3hQWDVhV3FEZGFOdGpOdHFLY01uQ05IOXk4ZXkzTWlvVnhhejM3M1haUUZBRlZST2hFczFr?oc=5",
-   "source": "ウクルインフォルム通信",
-   "at": "2026-12-23T18:37+09:00",
    "topic": "ロシア"
   },
   {
@@ -624,9 +622,9 @@
    ]
   },
   "japan": {
-   "level": "yellow",
+   "level": "green",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 ７００キロ飛行、日本ＥＥＺ外に）"
+    "大きな地震やミサイルの報道なし"
    ]
   },
   "world": {
@@ -634,7 +632,7 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」2件",
     "中国・台湾：「ミサイル」1件",
-    "ロシア：「攻撃」「ミサイル」4件",
+    "ロシア：「攻撃」4件",
     "欧州・NATO：「破壊工作」1件"
    ],
    "items": [
