@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:30+09:00",
+ "updated": "2026-12-23T21:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-17T22:29:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-23T21:27:00+09:00",
+   "place": "福島県会津",
+   "mag": "1.8",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-22T21:01:00+09:00",
    "place": "茨城県南部",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-21T11:49:00+09:00",
-   "place": "愛媛県南予",
-   "mag": "3.1",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -149,12 +149,6 @@
      "at": "2026-12-23T08:52+09:00"
     },
     {
-     "title": "中国、原潜ミサイル発射実験 太平洋に着弾、日本は懸念伝達",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93RE55WkhpMV9kVU84UzNReHZCenZjakNxVzN4UjJvdTlhRFJNVlhHc20xVVg5aE1HazBQSXpGckp3OWZ1al9jOWdWbkZnTFkwN2hpQ3VJVm9qc1VSSDRkcVpUaXRkSFNiS2JoWVdqUQ?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-23T06:15+09:00"
-    },
-    {
      "title": "重要施設周辺の土地・建物取得、中国が最多の1,688件-中国の軍事的脅威と日本の安全保障対策の課題",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd1BZcDY1SmNvbTVfTl9zeDU1R2NDaFhtSHNScXRFdnp5Z1owUHlram1FM2dJZk9SaHYtS05fUEdBVDJVVzRlQjhmem44VnZtZjFVM3hxNVhBV3FXSjl3MEhneU04ajg0ejRKYkdRVUF3VlpVX0Q3dmJlQnphMlh1VUhSYjJpV2JRekZnNmVVaVFwY0o1bFJ4YkhHakN1YWVkRE50MWNXUjF3ZEt3RG8wSmFsQ0ZxSGI4eVVFVXNPRC1vQ2hWcHVmZg?oc=5",
      "source": "合同会社ロケットボーイズ",
@@ -171,6 +165,12 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5md2lVdk5kanlhYk4xekloZzJGZmtxbGNGLWE3MmZQZ2RMRFlidTBBRXYxSUN2dHFBOUM4RFF6cTBSai1NS3JSVHR2VjFVNnhyMHJTd25mVWJTeEtuUTBIMy05YkZ6bmEtQmVoQlIyWTV1b2o1VTZyb0VoUi1ONHc?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-22T21:11+09:00"
+    },
+    {
+     "title": "パラオ大統領、日本との安保協力評価　台湾との関係「変化なし」",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObWo1VjlLNzdpVVR1SGw0anV3N0gzd0xybEpHNmo3VzdLSFBJUEd1LWVyT1J3SjRoVDgyaUZ5WEtHYm9SemxSOGUxb1FNcWd0MDEzaENmVGVnWVBGU1B2c01pODhPSE83cnN0NDNPR29Semp0akxGQXJ2djVyc1YwRjFWd3lma1dmcVN6NUlDNVU2QdIBlwFBVV95cUxOMjNfOFBhTV9vQ0c1SnRNeWVyTzNDUVd4WUtZSWxKbXNRWXBpTm54MnhZcm5vWnVabHAzZHFYRUJ0bElZNi1mT0pTWmx1bEViTWpGUjRpa2JuYVkwS1NCZVRxQ0QwLV9YekJ0b05FVVIwNGxaWUpvNlBhTmotLVZSbzdYOTNWdmJPZTRBbjBwVHhRcnYzM3o4?oc=5",
+     "source": "ｄメニューニュース",
+     "at": "2026-12-22T18:06+09:00"
     }
    ]
   },
@@ -339,26 +339,13 @@
    "at": "2026-12-23T05:22+09:00"
   }
  ],
- "outage": [
-  {
-   "title": "近畿の停電情報",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTYjNKZHJ5WjFfeDB6dDRyNFZqTmVJbDZpbU03UmU0VUkzRkxLOVFkVFVSWkc2SVoxNDJHcXJlSEhOaE9UNDVmdWRiVGhYUjFmRXVKakJDS2dkTTNa?oc=5",
-   "source": "ウェザーニュース",
-   "at": "2026-12-22T19:20+09:00"
-  }
- ],
+ "outage": [],
  "japan": [
   {
    "title": "国産弾道ミサイル「FP-7」による初の攻撃成功、ウクライナ大統領が映像を公開",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMTU1RalptT3ZpM2ZUSUVvWUFfaHlnd041U3ZIS0ZqMUpFWGpMNnZnSWFLMGx5MDI2Z01RbDVuUmZ1cjZoM3VEY1B6VEJKMVVDcEs3dmh6OEZYYlMxRFMtTXZLQ0t1aHlC?oc=5",
    "source": "NOVAIST",
    "at": "2026-12-23T14:31+09:00"
-  },
-  {
-   "title": "北朝鮮が弾道ミサイル発射 ７００キロ飛行、日本ＥＥＺ外に",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoNDRTMW03blJDaE85Vkg1eTZEa1YzUkwtNkEtak1iTzQtWkM5aDJXNHVob0U2SzNQclhUT2Ezck9LZGNQQkR0Nk1qQUtGelhLaV9zb3pCZWg5OXBKN3hSZUlzNVI?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-23T08:08+09:00"
   },
   {
    "title": "ウクライナ国産弾道ミサイルで初攻撃に成功",
@@ -383,6 +370,12 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRlBpdmEzbjhmanpYa2drbzhmYkJWQXY4cEZBUVRhY01hLUhuY1JGdDhobEp1LXZxeG5jeU9JZlBHdlVJV0lTbDZXQ3lwWUNDWlpROWliYzJWX2JmeFlLRHotOEVZdmQzck5sRGJqcjNXMHc3NWtuTHJ6WTRpSlg2aG1qOHVUWWVDX0h1WnZESmVReWVZLTRCMVMyZTlNM0xmb0FLZkxLeG5mR0RDTW1EMVMzdHU?oc=5",
    "source": "ABEMA",
    "at": "2026-12-23T06:28+09:00"
+  },
+  {
+   "title": "ウクライナ、新型国産弾道ミサイルで初の攻撃成功＝ゼレンスキー氏",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdDhWelNyM1YyMW1pdnNLYWtlTlpIdkZ6WDFkekR5NnI2aWN4T1laUDBoczlRQjF5ZU4wR0FNTEFNMmttdmNfLXpKTzFKWE5yb0RxWElxaXMwTGR3WW1uMFNjaWY1ODJHZ2ZYWHhfaHVKNnQ3d0xsQm5IT0w2cG5haThhdEY4dw?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-23T03:35+09:00"
   }
  ],
  "cyber": [
@@ -390,7 +383,7 @@
    "title": "西日本１２８信金でシステム障害 決済、ＡＴＭ利用できず",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfRlNIeGZpUW5JQjF6R0ZzNDJEUEIzNnN6RjZmcGxFWUNBR2dMRDdMZWtvMjJMWFB1ZFpJczZ1aGwwSGNISnBKdTJqUDhqMnVPRGVSNGpoZXFYWHRETE11R0pmU19iN0E?oc=5",
    "source": "山陽新聞",
-   "at": "2026-12-23T19:26+09:00"
+   "at": "2026-12-23T20:24+09:00"
   },
   {
    "title": "ケンタッキー（KFC）、外部サービスへのサイバー攻撃で最大約1,745万人の個人情報漏洩の恐れ プリペイドカード番号・暗証番号も対象|セキュリティと情報漏洩のニュース-セキュリティ対策Lab",
@@ -471,10 +464,10 @@
    "at": "2026-12-23T20:31+09:00"
   },
   {
-   "title": "“ふるさと納税”の委託先が不正アクセスの北広島市―個人情報“漏洩”寄付者200人以上の氏名・住所・電話番号などが閲覧可能に…同じ業者を使う深川市・釧路市でも流出_北海道",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qZ0FORzNYd29vb0JDUkJRUlo4bGhTdEw2NzU2aGdzMHJndXdqVU1UYWd1WXpQUk5yOGxTbFJVMkpVeWFwY2pOZE9ybmpDcW8tMjlkMEhINA?oc=5",
-   "source": "UHB 北海道文化放送",
-   "at": "2026-12-23T20:24+09:00"
+   "title": "いよてつ高島屋オンラインストアに不正アクセス 顧客個人情報１万5540件漏えい",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vbmpLLVVsQzZnY052VkRCWnBuS2N4OUp3MXlLZnZNZ0RXREpRV3ZvTWp5eXlRdU5YRlRYU1RDUVFNT1BPdTJZZ0N0SXNzZ25NWkNHSjFkQ0tMeXZYV3g3dw?oc=5",
+   "source": "愛媛新聞",
+   "at": "2026-12-23T20:31+09:00"
   }
  ],
  "tokyo": [],
@@ -629,16 +622,15 @@
    ]
   },
   "japan": {
-   "level": "yellow",
+   "level": "green",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 ７００キロ飛行、日本ＥＥＺ外に）"
+    "大きな地震やミサイルの報道なし"
    ]
   },
   "world": {
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「攻撃」2件",
-    "中国・台湾：「ミサイル」1件",
     "ロシア：「攻撃」「侵攻」5件",
     "欧州・NATO：「破壊工作」1件"
    ],
@@ -650,16 +642,16 @@
      "at": "2026-12-23T19:50+09:00"
     },
     {
-     "title": "中国、原潜ミサイル発射実験 太平洋に着弾、日本は懸念伝達",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93RE55WkhpMV9kVU84UzNReHZCenZjakNxVzN4UjJvdTlhRFJNVlhHc20xVVg5aE1HazBQSXpGckp3OWZ1al9jOWdWbkZnTFkwN2hpQ3VJVm9qc1VSSDRkcVpUaXRkSFNiS2JoWVdqUQ?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-23T06:15+09:00"
-    },
-    {
      "title": "ロシア軍の攻撃激化、ウクライナ各地で14人死亡　「停戦重要」とゼレンスキー氏",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZRURZRllEVzdVY2l3THdiWHhxUDl5NlotRWlzYXJjX1JFUy04MVEzRi1FWFRfX0FTWWdHWEFQS0tfeS01QnppcElQeVU2bnBNY3VfUFBwcEgwR2J2eXZQNkFoY0xLQU1qc185eU9KLUlqYXN00gGIAUFVX3lxTFBGOHFwM1p6aVR1b2hqSFN0OWpFVkNsVWhub0xFb2RaUnZta2xkT2dVeE9CeWlkZDJsNFVONl8zMUZGdFNLdUItSG13anRMTnhJZ3pUNTZBR1NuRTQyTnlLTmJjZjFDZzlwR0xyRThkXzBPWG5WVXRhM05YTG9kQlZlRkhIM2dZeTg?oc=5",
      "source": "イザ！",
      "at": "2026-12-23T20:49+09:00"
+    },
+    {
+     "title": "焦点：欧州防衛産業、ロシアの破壊工作や暗殺計画で高まる脅威 企業は警備強化",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR2I5OG41c3lUWDRGa1c4UmU5M01mSEIxbVZUQUpUN1VQd1V4RHFSZncyYVhsdmRwaFI5Nl9FQm4zNnM1MWZDTVQ5Y0lnOW5uMkxZaUMtMVJGc3Y5RThBc1RVOUMwYldENE1za2hoSjhPMkRDSWJnRm1uRmlQSWF5RmlfZmcyUQ?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-23T09:14+09:00"
     }
    ]
   }
