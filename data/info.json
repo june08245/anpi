@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:30+09:00",
+ "updated": "2026-12-24T07:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -95,10 +95,10 @@
    "label": "イラン・アメリカ",
    "items": [
     {
-     "title": "アメリカ軍へ攻撃のイラン製ドローンからエヌビディア半導体 中国など経由で密輸か",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05eGp2MzNCa0ZBMW1TUE9yWmhvNTFRR20wanVJOTVoSHJpMEplY2RoVmhHcm9ISlhOd3Q5Q3lVd054ZERtX2hkWGVVb3Z3Zw?oc=5",
-     "source": "FNNプライムオンライン",
-     "at": "2026-12-24T07:25+09:00"
+     "title": "アメリカ軍へ攻撃のイラン製ドローンからエヌビディア半導体 中国など経由で密輸か（FNNプライムオンライン）",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQT05ucGxSWW42WjdaQ1NSWWVlRU53dDZLQmQ3NWd5R25Ibmp0S2FoTjFJaWZ3RE1sWWZFQi1ZTVVkR25WTkdrTEJSank0ZjVsU0VRYzNaZUlYQ184YkxxUVNKRXNnYldwNjdqV21R?oc=5",
+     "source": "ｄメニューニュース",
+     "at": "2026-12-24T07:32+09:00"
     },
     {
      "title": "【日経解説】米国・イスラエル初会談 イラン再攻撃の可能性は？",
@@ -179,6 +179,12 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "「中国・北朝鮮が日本標的、AI攻撃激しく」 クラウドストライクCEO",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DRkhoc3BkU2U5eUMxZ2dkYTh5ZHl4dXJKcjJQTHdWMk5jS3p3UzlSRWQxTkdDUFRzbEpHNkljZ0JERXkxNlBzMXVFb3ZmN2VKTFM3VjRpMGJhaktMaHZROTBCMGY0d0x0QWZ5eQ?oc=5",
+     "source": "日本経済新聞",
+     "at": "2026-12-24T06:05+09:00"
+    },
+    {
      "title": "４回目のトランプ・金正恩会談で起こりうる、日本にとっての〝最悪シナリオ〟対抗策に必要な国内での核に関する議論とは？",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NQ2k3clpTSC1CZTh5dHV3bHo1M3puYVhDZml1ckltVG1KSlkzTDV5MTR3dDVvMTB0aThsU1VWeWRqU3FmdXoyQzBWRTdSeU15V0xVWm43SWE4eTBBQ0gtb1czNVEzSldtMGFhY3dDWlVyQkZEaUNuSVZfOTEtSU0?oc=5",
      "source": "Yahoo!ニュース",
@@ -207,12 +213,6 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5icDNBeWppR0lvTnRuZ0NUemJiaUtCUi1hLUFuNEJ0WXVUMUtwVGxDT1FIQVIzVXVLc0ZlR3ZGTy0zMGpDdG9rYnBZcHgzeG5CZnNGb2VQZFBlWS1RY3Rn?oc=5",
      "source": "NHKニュース",
      "at": "2026-12-23T14:22+09:00"
-    },
-    {
-     "title": "「列島が丸ごと我々の標的に」北朝鮮、日本への軍事的威嚇をエスカレート",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kSzNBb0ZBWUk1VW5iaENWUE92VmxyWDMwOHRxeTJab01JaFp3Yi1RNGhVR2pmeGVaaFdBNFJ2Um1JbDVHbGJyQmxfeUJLdmJrcElzU2F2eE4xVk1Ed2xORG9Xa3dOUjdReFhVNnBVWXRGZ19RTXNfVEIyTHLSAXxBVV95cUxNZEszQW9GQVlJNVVuYmhDVlBPdlZsclgzMDh0cXkyWm9NSWhad2ItUTRoVUdqZnhlWmhXQTRSdlJtSWw1R2xickJsX3lCS3Zia3BJc1NhdnhOMVZNRHdsTkRvV2t3TlI3UXhYVTZwVVl0RmdfUU1zX1RCMkxy?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-23T14:14+09:00"
     }
    ]
   },
@@ -220,6 +220,12 @@
    "key": "russia",
    "label": "ロシア",
    "items": [
+    {
+     "title": "ロシアとウクライナ「クリスマス停戦」合意が発効",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GZkhwTUdvRjBiSGlibDBkMmljbncyU2NQa2Q3ZVlLYzFOV0JLcFVadHVxU1VERGdmamc3WFBCd2RiNGkwQ3FDWHRpd0Rqc3JZR252bm5GQ2lIOUF3OWtB?oc=5",
+     "source": "NHKニュース",
+     "at": "2026-12-24T07:13+09:00"
+    },
     {
      "title": "ロシア、ウクライナXマス停戦 直前に攻撃、実効性不透明",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92YkZWbzdWczRhMHNNQXdGQzlsNVdFczhoTXVteW1XOXVUS0Q4ekRLMzRLUldwTjltTGFkWmZtWlpBNlRHSGJNUnczZWh5aWFIdldHY2tZZnhLZw?oc=5",
@@ -249,12 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2LWlNZ0o4eW9iWFpwbzdfenNLMmQ0M2J3clZsRC1EY0p0UlZ1SEV6X3JNelZiamd3UkpLUzJGTHlHcnFBWGxwMTN0TnhVdw?oc=5",
      "source": "FNNプライムオンライン",
      "at": "2026-12-24T06:18+09:00"
-    },
-    {
-     "title": "ロシアとウクライナ、Xマス停戦期間入り",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQWVKZUZCbVg4YlNWcnpfMlpFZjY3OWs1TjVUWWJhUWpUd2VyeDNGcG5pZ3VYSnRVNGhPXzdtZW5ZSXBGcnF0YUIzRVhPNlFVcXEzV0U0UktSZmd6TW1BMl8xQmpPSGhWQ3RwMDgtS3Y0T3VWeWZOY1hYRU1WS3RBVHFmMFdOQmd6cGfSAY8BQVVfeXFMTUNBWjBkRnNySXIxMjAyc3AydS1uM3R0NlVWZzE0TzRqbUcwWUhBdU1HaGQ1cmMtaEFfdnJuY2FQd0VpVlB5NDZJWUZ2ZkY3c0NqaXdLNEgzbTN0Zk9yQWNReXFsS2tZLXJTVS15bEZJaGZNX09EVDJ1dHNEWEFhZDg2VUdkZEQ2cE1fLW9CNGM?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-24T06:12+09:00"
     }
    ]
   },
@@ -327,20 +327,33 @@
    "at": "2026-12-23T17:24+09:00"
   },
   {
+   "title": "南海トラフ想定 浅口で救出訓練 県警と消防など救助や対策本部設置",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IeXBvYVpUWm5EUUpWWVJNX2xVTm9IM3ZBNHUzbEVrVXM3XzVmNUtOaGJTNHl1bExlYW1UTGpBVWhmVlRzMVAtMVZjNFg3bTZoaXc0YUVjd0g?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-23T12:50+09:00"
+  },
+  {
    "title": "いつどこでも…南海トラフ巨大地震に備え一斉に「シェイクアウトえひめ」災害発生時の対応確認【愛媛】",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sdmpaM0R3QWI1U2lGbzdCRVJwZ2FRX29XVVhLc2hCQWh4YzRGQ3ZZT1dDZ0RMYTBsMk5pYzU2YVJibldTaERIMGQ5UmhVUQ?oc=5",
    "source": "FNNプライムオンライン",
    "at": "2026-12-23T12:18+09:00"
-  },
-  {
-   "title": "南海トラフ津波の車被害二百万台 １２府県分推計、カーシェア協会",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ac3drVG44Uk9IWnBYbG93WFZGM3A2LWU2Y19JVlUwVHNEQWpBektQQXA3RU1NTWtUTlJrcGktbkE1dEpLS29raUYyUk85VFNQMG5YZ2IzRzF3aUZJeW5IM09VbWVTTmREVENSLXJxSQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-23T07:25+09:00"
   }
  ],
- "outage": [],
+ "outage": [
+  {
+   "title": "近畿の停電情報",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTYjNKZHJ5WjFfeDB6dDRyNFZqTmVJbDZpbU03UmU0VUkzRkxLOVFkVFVSWkc2SVoxNDJHcXJlSEhOaE9UNDVmdWRiVGhYUjFmRXVKakJDS2dkTTNa?oc=5",
+   "source": "ウェザーニュース",
+   "at": "2026-12-22T19:20+09:00"
+  }
+ ],
  "japan": [
+  {
+   "title": "ロシア軍の拠点に新型弾道ミサイルが「直撃」 着弾の瞬間を捉えた映像が公開 ドローンにない利点とは",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4bm50ay00bjM0S2h2X2RBeHlreWh6ZFBDU0RNNmxfYm5WZklKU08tZUZXdVBoSEtOT0ZkOGpNcUpyYkJadlh4TXI2aklMYXpaRGZkMEhRRDBPSTF0eE1VeExFSTY5X2k5MG1scVFn?oc=5",
+   "source": "au Webポータル",
+   "at": "2026-12-24T06:12+09:00"
+  },
   {
    "title": "国産弾道ミサイル「FP-7」による初の攻撃成功、ウクライナ大統領が映像を公開",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMTU1RalptT3ZpM2ZUSUVvWUFfaHlnd041U3ZIS0ZqMUpFWGpMNnZnSWFLMGx5MDI2Z01RbDVuUmZ1cjZoM3VEY1B6VEJKMVVDcEs3dmh6OEZYYlMxRFMtTXZLQ0t1aHlC?oc=5",
@@ -380,34 +393,28 @@
    "at": "2026-12-24T01:25+09:00"
   },
   {
-   "title": "パリの空港でシステム障害：クリスマスを前にシャルル・ド・ゴール空港とオルリー空港に影響",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTTFyMnQweFhCUGZrM0VoQmR2N2h3U09DaVFNTGNFVU1ITGIwSTZweHB1NHNPeXFJWGYwZGdSbS0yTFJEX1lGRXFHRkR1UkZGamxnS3JBYzUydW53eWpWcjZfWVV2S3lLbFhMbHZmcmIyQ2FxSzNzekJGcjhva0NOY0xKOWp6VGM3a0pIRDExSmRONHNudDVoZjQzNWxwTndnMnZTUDdMMFREWDltaWp2ZWpJTUx1alZQdXMtbGF1c2lmR2o3YVdzZUduY2ZSNzQzOGtNS2hJTWc?oc=5",
-   "source": "Sortir à Paris",
-   "at": "2026-12-23T22:35+09:00"
+   "title": "【令和8年熊本地震】“アイラップ炊飯”公式が紹介 通信障害などの可能性も踏まえ「各自、画像を保存しておいて下さい」",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UNzN1S1RwX3NHWmtqZndzQ3BHd3RSa2lwak1oYm5uUV9vcU1zcDNZRmFHOV95SzZlcWcyX2s3OXRMYk5vRkRseHFLNUVBMDkyMy02TEVZZXV0SXpxRWc?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-24T01:13+09:00"
   },
   {
-   "title": "2026年の技術業界10大ニュース 〜 人工知能から史上最大のIPO、システム障害、フアン騒動まで",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBWVXprdUN3ck5KTWdNSHduaGxaaVNnb3k0Qmgtc1F0Mk4yTDMwbFRIdXFWbjVWWUFKTkdqMHVlWV9MUQ?oc=5",
-   "source": "U.S. FrontLine",
-   "at": "2026-12-23T22:04+09:00"
-  },
-  {
-   "title": "【ほの暮しの庭】アップデート・不具合情報まとめ",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yQlMzZVdsUk1zaFNIbGxySVRMVEpKMjk5VVRoaVdFR3VQS0J0ODZfVjhtOGt5dVp4Z3FMZ1ZkSHNzbzhNcldRbjZnMzh5b0V2MGc?oc=5",
-   "source": "AppMedia",
-   "at": "2026-12-23T21:54+09:00"
-  },
-  {
-   "title": "【幻想水滸伝スターリープ】メンテナンス情報と不具合・エラー",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCQ3g3aWhJQjd0WnYyWEZqWG5mUFM2bWw4RHdTR3MtN2FMcTA0bGVqUG85ZmJvR253RlVjd25LRHU4d3VfdFI5V0NlS3IyT3ZBQkFYbWdlRlU?oc=5",
-   "source": "GameWith",
-   "at": "2026-12-23T20:08+09:00"
+   "title": "東京ガス・東京ガスネットワーク、外部サービスへのサイバー攻撃で約4万5,000件の顧客情報流出 工事の取引金額も",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTTc0MlBwOXVpSXBKZ3Q0Y1JlbXJUckw5NGJ6NlNHSTV4Zjh2NUxrTlctZHAzQlpJWElMT2l5T0JJa3lHZXFMX182TDY3RzRjYzNlYUlhVVJJZzJ3ZUlveEx1Ry1mM2pheDc4M1BBeldRd3NnR3NhN3dPYmpuZFBJVW51Z1FsbzZmV28tVVlYa1RYY1NaN0VueUVkU3YxZjBEenprb2VtUQ?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-24T07:36+09:00"
   },
   {
    "title": "セブン‐イレブン、ChatPlusへのサイバー攻撃で2万5,006件の個人情報漏洩の恐れ アプリなど4窓口が対象",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNenMxMnM1NW90eDB2MnJaalp6c0VDWE80dmsyaGdESTNpbG5YTUtBWmpQVEZYaWUxaWFKVWExTDhnb0Y3c3BpME9LTUprSjdaZXZOT3A3T2lJVWIyRFpzQ2Y2Y3U0Y2MwY1o1bS1GY1NRNzRHQ0RNdFdvOXc1SjRmektnZENkSUxHa0pSa1I4NW1iYmcyenc4OHYtVERpSms?oc=5",
    "source": "合同会社ロケットボーイズ",
    "at": "2026-12-24T07:28+09:00"
+  },
+  {
+   "title": "「ミリシタ」開発環境に不正アクセス、最大約50万アカウントの情報漏えい 課金履歴など",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94Y29tbUEtWThMeWd2NHRhNVVVVHUtbkh2Q29mQXFYbURzbkhVWklzR0xfamtVOEg3MXlfSFU4WllfQVAzUURibFl6VUtZbmZzdXNBZks3enNNSDlBRjJFeUlBcWdjV2I3VkE?oc=5",
+   "source": "ITmedia",
+   "at": "2026-12-24T07:26+09:00"
   },
   {
    "title": "サントリー、サイバー攻撃で13万人超の個人情報漏洩の恐れ 物流乗務員約3,000人は漏洩確認、給与振込口座情報も対象",
@@ -417,15 +424,15 @@
   },
   {
    "title": "サイバー攻撃から復旧の「Notta」、無料ユーザーにも補償 有料版を7日間提供",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzNEpua2RZSURYZ1dkVUs1Y0o0bUExZGJGd0FIdTlRQlZMelFIcW15V2dPN2EyVF9sTXMxV1RUcEVSYi1SUUVwSEdCNWVHUUF5Qnc?oc=5",
-   "source": "CNET Japan",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qYXlCQTNLZFdnay1xNE5wdGhUdG9QZ0VYUTMyX1p1T255UnFRZDJ4Q1Y1bTBOWUpiTUJGS1NkRkUwWmRDYmo4RGVYaUIxZ25JSi1ZZFlCWXRSWE8zeGZQU3d4UWpOLXpQc0tXc0lONjFJVjloaTN4T3o1V3huTW8?oc=5",
+   "source": "Yahoo!ニュース",
    "at": "2026-12-24T07:25+09:00"
   },
   {
-   "title": "東北電気保安協会にサイバー攻撃、最大約605万件の情報漏洩の恐れ 事業者の銀行口座番号も対象",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZXNfOXdQQkJkbDR6c3R0UFZnZ2NKdnNNcWZhN2hpZzBSSk1XcW5tUGhrWnd3djQwZm9iNlRqWlB0VS1wUldHbjJ2bVJhZGY5cnZRSm1MOUVtby01OFlKSjNVTmVhYkhkejM2dmpqbU9KdTNzWWJiVUNuQVlUanI4OXFLWlp2dXRQLUp2R2RkSWhyRE5rY01mVnM1RW5VQTZhcHZYaGxhQUQ2RnF4Q01UWk96UVlOdUpEZ2NVWQ?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-24T07:21+09:00"
+   "title": "「本当に必要なデータや資産が何かを見極めろ！」 相次ぐ不正アクセス問題の教訓",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RdEUwWWQ4QktDR056LUs4b0Y0aUN4OFNYNS1UNGhOVG5wbk9RdDUtTlNFcmt2MHdmNEtVbXNOYmgwZkRFOUIwWWpCTnp2X1F6NGlnOVR1aDZrTXE5WmMtTnZUbV9YWU1B?oc=5",
+   "source": "マイナビニュース",
+   "at": "2026-12-24T07:00+09:00"
   },
   {
    "title": "ＮＺ政府、サイバー攻撃急増で官民連携強化",
@@ -440,33 +447,46 @@
    "at": "2026-12-24T06:36+09:00"
   },
   {
-   "title": "サイバー攻撃から都市を守るには何が必要か、欧州の専門家が指摘する規制強化だけでは解決できない理由",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2pVOHBKaW1HZGNEdFBzekpCcTRzMEJ5eTZ2VzZDamNPdW5Ia2FEZ1FaTVlyRE55X1VUSlkzQzl5Zm1RZGZWajZUVS1US0JmTGozanJicnJzTFluZk9na3JsaENQZDhWX01XU005ZWtfV0M2b0V1dnNzU2xEMlVqUy1mWk9vdkU1?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-24T06:26+09:00"
+   "title": "組織ガバナンスから読み解く「GMO不正アクセス問題」――企業経営者のためのサイバーセキュリティ“7つのチェックリスト”",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1adWJJUGtkSnk5bHpveDFQb3RfLVRaSzhkeEFFeEZ5SkRtVjgwb2o5d3ZUOFdNd18tZl9iYTRDcW5WQ0lRYmpBdFRqU1pFRDV1?oc=5",
+   "source": "新潮QUE",
+   "at": "2026-12-24T06:12+09:00"
+  },
+  {
+   "title": "毎小ニュース：IT マイナポータルに不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ycmZpNFlaVE1RcHRKeFBfXy0xcllvTDNHVVRIa1lLM2tpSl9kYUxiN3dpOUQzemJTbi1qWE5UeEVoU2gtVWJzMm41MGg4OGhSel9jQUhlZVlWY0pNMXNVS3N3ek13enBZQ01hRjlGdHdadw?oc=5",
+   "source": "毎日新聞",
+   "at": "2026-12-24T06:01+09:00"
+  },
+  {
+   "title": "業務委託先の東北電気保安協会に不正アクセス 東北電力ネットワークの顧客情報が最大600万件漏えい可能性",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX0VnVWhPVmc1QnBwdndtWUhxX3JidHI0S1lfd21mUTROZ2ZhVUJaZnl6eEhpUGZLSmlJUXB5dzN2eGRpRXo2X0tlZzYyTllBSnRTU2swQ21veE8xSDgzSG5lNFVtUEhtak1ERGt6U19MRlhKQW1zRHlENnBKRFo4TzRWT3dsWm8?oc=5",
+   "source": "日テレNEWS NNN",
+   "at": "2026-12-24T05:55+09:00"
   },
   {
    "title": "サイバー被害は27年も続く､ ｢狙われない組織｣はもはやない､2カ月余りで3000組織超が被害を公表､約8割が委託先経由",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13a3lubzV0QllqSmhvZG80MXhNYy13MUUzZ2pNSHBScWRRUDNWS0o5WkxvX1FQaEdjX2tXLVZZTUtUVmx2cnF5bUlxQzdaR2pEbEljbEMyNnhzdzdfZzJ3?oc=5",
    "source": "東洋経済オンライン",
    "at": "2026-12-24T05:30+09:00"
-  },
-  {
-   "title": "京都府内で企業狙うサイバー攻撃、被害急拡大 京都府警が「相談・通報窓口」新設の狙いとは",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2WlAwbnZob0xqeWJ2bU12b2kzb2RoakM5XzZDQm9EcWd3OHVkWE50WFdHXzM5ek1USmYwMFUwdERocmhKOFhyeEItUGItNFlWZEgtc05Ldlc?oc=5",
-   "source": "京都新聞デジタル",
-   "at": "2026-12-24T05:20+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
   {
-   "title": "アメリカ軍へ攻撃のイラン製ドローンからエヌビディア半導体 中国など経由で密輸か",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05eGp2MzNCa0ZBMW1TUE9yWmhvNTFRR20wanVJOTVoSHJpMEplY2RoVmhHcm9ISlhOd3Q5Q3lVd054ZERtX2hkWGVVb3Z3Zw?oc=5",
-   "source": "FNNプライムオンライン",
-   "at": "2026-12-24T07:25+09:00",
+   "title": "アメリカ軍へ攻撃のイラン製ドローンからエヌビディア半導体 中国など経由で密輸か（FNNプライムオンライン）",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQT05ucGxSWW42WjdaQ1NSWWVlRU53dDZLQmQ3NWd5R25Ibmp0S2FoTjFJaWZ3RE1sWWZFQi1ZTVVkR25WTkdrTEJSank0ZjVsU0VRYzNaZUlYQ184YkxxUVNKRXNnYldwNjdqV21R?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-24T07:32+09:00",
    "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "ロシアとウクライナ「クリスマス停戦」合意が発効",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GZkhwTUdvRjBiSGlibDBkMmljbncyU2NQa2Q3ZVlLYzFOV0JLcFVadHVxU1VERGdmamc3WFBCd2RiNGkwQ3FDWHRpd0Rqc3JZR252bm5GQ2lIOUF3OWtB?oc=5",
+   "source": "NHKニュース",
+   "at": "2026-12-24T07:13+09:00",
+   "topic": "ロシア"
   },
   {
    "title": "ロシア、ウクライナXマス停戦 直前に攻撃、実効性不透明",
@@ -504,11 +524,11 @@
    "topic": "ロシア"
   },
   {
-   "title": "ロシアとウクライナ、Xマス停戦期間入り",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQWVKZUZCbVg4YlNWcnpfMlpFZjY3OWs1TjVUWWJhUWpUd2VyeDNGcG5pZ3VYSnRVNGhPXzdtZW5ZSXBGcnF0YUIzRVhPNlFVcXEzV0U0UktSZmd6TW1BMl8xQmpPSGhWQ3RwMDgtS3Y0T3VWeWZOY1hYRU1WS3RBVHFmMFdOQmd6cGfSAY8BQVVfeXFMTUNBWjBkRnNySXIxMjAyc3AydS1uM3R0NlVWZzE0TzRqbUcwWUhBdU1HaGQ1cmMtaEFfdnJuY2FQd0VpVlB5NDZJWUZ2ZkY3c0NqaXdLNEgzbTN0Zk9yQWNReXFsS2tZLXJTVS15bEZJaGZNX09EVDJ1dHNEWEFhZDg2VUdkZEQ2cE1fLW9CNGM?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-24T06:12+09:00",
-   "topic": "ロシア"
+   "title": "「中国・北朝鮮が日本標的、AI攻撃激しく」 クラウドストライクCEO",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DRkhoc3BkU2U5eUMxZ2dkYTh5ZHl4dXJKcjJQTHdWMk5jS3p3UzlSRWQxTkdDUFRzbEpHNkljZ0JERXkxNlBzMXVFb3ZmN2VKTFM3VjRpMGJhaktMaHZROTBCMGY0d0x0QWZ5eQ?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-24T06:05+09:00",
+   "topic": "北朝鮮"
   },
   {
    "title": "４回目のトランプ・金正恩会談で起こりうる、日本にとっての〝最悪シナリオ〟対抗策に必要な国内での核に関する議論とは？",
@@ -593,13 +613,6 @@
    "source": "47NEWS",
    "at": "2026-12-23T16:10+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "「日本列島全体が標的」…北朝鮮、攻勢的・先制的に対応すると威嚇 (中央日報日本語版)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTGN5SC1ZWDNxcWRhdGRKcTl1MU9ob1NBN0g5dEhDVDRuNXI3ZEdEd3lkeklqcmJhM1JsNHkzYW1NQnlNQ191emhPV0I3V3RkN01oMU9XMWVYU1g0ZVVObXVzYmNCQ1VHUl9JSG1xU1BpNFhma0VrSlhGTTQ1akk2MTlGa042U0RUcUZXRXFR?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-23T14:36+09:00",
-   "topic": "北朝鮮"
   }
  ],
  "status": {
@@ -619,27 +632,28 @@
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「攻撃」4件",
+    "北朝鮮：「攻撃」1件",
     "ロシア：「攻撃」3件",
     "欧州・NATO：「攻撃」「破壊工作」2件"
    ],
    "items": [
     {
-     "title": "アメリカ軍へ攻撃のイラン製ドローンからエヌビディア半導体 中国など経由で密輸か",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05eGp2MzNCa0ZBMW1TUE9yWmhvNTFRR20wanVJOTVoSHJpMEplY2RoVmhHcm9ISlhOd3Q5Q3lVd054ZERtX2hkWGVVb3Z3Zw?oc=5",
-     "source": "FNNプライムオンライン",
-     "at": "2026-12-24T07:25+09:00"
+     "title": "アメリカ軍へ攻撃のイラン製ドローンからエヌビディア半導体 中国など経由で密輸か（FNNプライムオンライン）",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQT05ucGxSWW42WjdaQ1NSWWVlRU53dDZLQmQ3NWd5R25Ibmp0S2FoTjFJaWZ3RE1sWWZFQi1ZTVVkR25WTkdrTEJSank0ZjVsU0VRYzNaZUlYQ184YkxxUVNKRXNnYldwNjdqV21R?oc=5",
+     "source": "ｄメニューニュース",
+     "at": "2026-12-24T07:32+09:00"
+    },
+    {
+     "title": "「中国・北朝鮮が日本標的、AI攻撃激しく」 クラウドストライクCEO",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DRkhoc3BkU2U5eUMxZ2dkYTh5ZHl4dXJKcjJQTHdWMk5jS3p3UzlSRWQxTkdDUFRzbEpHNkljZ0JERXkxNlBzMXVFb3ZmN2VKTFM3VjRpMGJhaktMaHZROTBCMGY0d0x0QWZ5eQ?oc=5",
+     "source": "日本経済新聞",
+     "at": "2026-12-24T06:05+09:00"
     },
     {
      "title": "ロシア、ウクライナXマス停戦 直前に攻撃、実効性不透明",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92YkZWbzdWczRhMHNNQXdGQzlsNVdFczhoTXVteW1XOXVUS0Q4ekRLMzRLUldwTjltTGFkWmZtWlpBNlRHSGJNUnczZWh5aWFIdldHY2tZZnhLZw?oc=5",
      "source": "北海道新聞デジタル",
      "at": "2026-12-24T06:25+09:00"
-    },
-    {
-     "title": "ニクショル・ダン氏、ロシアが欧州によるウクライナ支援を止めるため、破壊工作やサイバー攻撃を利用していると警告",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ3otaUl3T0JXV0VPTnc3MVlSU2F4ZzNYY2pSWXN4b3RrTXZUMF8ybXEtYVhmZ2tfMWd1dUhLaDRVQW9HWHVrTENGbHpPWTVvdXdhSnhpc0gxcW52c2lwQ1NpcnphV0pRaEJFZjZFd1JxMzJkSFROV1EtcGRQVkh2dU5HZHZ4VFgyZkZsRmR5SWx2YWduWTBqUnpIZ0dZd3p6YU8zTW9wZw?oc=5",
-     "source": "Informat.ro",
-     "at": "2026-12-24T04:53+09:00"
     }
    ]
   }
