@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:15+09:00",
+ "updated": "2026-12-23T20:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -227,6 +227,12 @@
      "at": "2026-12-23T20:01+09:00"
     },
     {
+     "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月23日の動き）",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrQ20weUNyakQtU1pjODBDZ1JBU19pT2FDLUhCaTEtU3d1MW1ubXREYzN2WEVGVXhFR1NQR3FMWmlfNjFZLTNyN2pSY1ZxTlQ5bV9xSkltSVBTZWtnOFk4?oc=5",
+     "source": "NHKニュース",
+     "at": "2026-12-23T19:53+09:00"
+    },
+    {
      "title": "ロシア、クリスマス停戦入り目前にウクライナ大規模攻撃",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnZvTWtJOW9odzVkcWhYZ2kyTHBaYUdqeUNPVW15NC1SaVgzVzZnNmRYTkJUTEFzdTVnSjYzWld4VGdNTDhvLU1hZURJbGFmS0oyLTZCRDNNemZJSUl3V2pheTR0YUdWYTBtR203SzlxdUZQM2RHUWFUQ0QxSzhjdU0wV2psZw?oc=5",
      "source": "Reuters",
@@ -249,12 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVEgwazRWajhaRXMwZWJua3NGMENyMV9YelJsU01rYUhvUnY1YmROd2pELVJ5dEQzTklyVEN6VEc4OTg1LUlkNlpHTVA5LTlLWVVRV2h3dm94SWRTY0JUdFFQdEZhQ21odnFBdjZwaW5QS2ZvNTBNMkpKX0czQkNNc1BCUHJtaXJBY2UyVFFQSjlIQzM4dGs0NlMwODdNZm9LUk44eHZMSUItVlNPMFA3RE1neU1zZkNRdGpkTjByS0RTaGxwSzBRbkpLWVpOVnE3X01LYU9hd0MwdEYxVDh1SWRLV3VmQdIB6wFBVV95cUxNd1d3Q0taS3dWM29JbV9JOEFZWE4yQWlyQ0tvR3F4OXFXd1NXZ2RsV2t1a09ia3VFdkxOLTlEbGF5UWgtdkNYM054N25RdGJTaVgzMXlUcXRZYVRGbTJlcHdBcGtaeVMtemw1ZXdZckxJR1JVRUJGYk1KZC1CM2o0aGVIbkxNSzJGWEUzM3pabGlGT0VTckJZNzBQd1ZEa1ZRUExVMm5qanRteF92OXRBUXNNY2Fzc3hQWDVhV3FEZGFOdGpOdHFLY01uQ05IOXk4ZXkzTWlvVnhhejM3M1haUUZBRlZST2hFczFr?oc=5",
      "source": "ウクルインフォルム通信",
      "at": "2026-12-23T18:37+09:00"
-    },
-    {
-     "title": "クリスマス停戦前にロシア軍がウクライナへ大規模攻撃 キーウで22人死傷",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QNUJEbTRPNE1SREJUNzFocGdxWlhOcEhDU3o4cHotazFveHg3U0hJdHZ1UUVOUXpha3YwYkR4MnpSeXRzUm82dlNMSmpMdk9HMVRjaUE5XzNEZzNoRnRzQjNzc1FBcDR5Z0pwc2xR?oc=5",
-     "source": "Excite エキサイト",
-     "at": "2026-12-23T18:32+09:00"
     }
    ]
   },
@@ -380,28 +380,46 @@
  ],
  "cyber": [
   {
+   "title": "“ふるさと納税”の委託先が不正アクセスの北広島市―個人情報“漏洩”寄付者200人以上の氏名・住所・電話番号などが閲覧可能に…同じ業者を使う深川市・釧路市でも流出_北海道",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qZ0FORzNYd29vb0JDUkJRUlo4bGhTdEw2NzU2aGdzMHJndXdqVU1UYWd1WXpQUk5yOGxTbFJVMkpVeWFwY2pOZE9ybmpDcW8tMjlkMEhINA?oc=5",
+   "source": "UHB 北海道文化放送",
+   "at": "2026-12-23T20:24+09:00"
+  },
+  {
+   "title": "サッカー協会4千人超情報流出か サイトが不正アクセス（共同通信）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0VG5TYlJtZFVtNEJodTRXU0dDSkdSR2JqcGRnbXFaeGNmLUlpSm1wOG16M2x0ZWk2TkJnMVQzVjdZR3lKbHVyVTVOQkdUUlMzanV4TlQwMkJISWFGVDZEWDNkWkk5ZFctRkFzR1hfdElFRExEY1pteVFUUm42YlU?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-23T20:23+09:00"
+  },
+  {
+   "title": "インプレス、「Watch+」「インプレスID」の会員情報も漏洩の可能性 不正アクセスで（ケータイ Watch）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DVzFaRkNIY3pSYTFHclYwVFBKSXhvRXJUNjVnUXBHazU3U3lMLVMtVmxSU01lY2FOR0VOdDZWWnBnVFd5OWJ3MDUyeVlrNW5EWUF1TFM4eGZfQWVSbWpNWVNyenk5bXdEdHphSExpWHItdUxjOE5UMjVmOW5hSTQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-23T20:21+09:00"
+  },
+  {
+   "title": "東北電力など、不正アクセスで個人情報流出の可能性、「ｍｙフロンティア」の最大337アカウント",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81R3BsOVRaQWxIakRmVmNKNVdUVmwyZExNc3hHT2o1cm5SSE9Qd1NsQThPZENIb1pmY3poNGtqX09ON0VpdElWS251SQ?oc=5",
+   "source": "47NEWS",
+   "at": "2026-12-23T20:10+09:00"
+  },
+  {
    "title": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzdTFwYlZqOU0xNUo2NUZ1b1lZZlVIRnROMjNxTFBjcE9rbmgzMlc2R2dFMXkydkdlS2hZQ05QdGtyaVZ4cndpODBMbk9SUkp0VGdmXw?oc=5",
    "source": "JFA",
-   "at": "2026-12-23T20:07+09:00"
+   "at": "2026-12-23T20:06+09:00"
+  },
+  {
+   "title": "サントリー、13万人の個人情報漏えいか（時事通信）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oTlJCSnZjbWxOa3gxbkFPOER5WjdVcVNFLUFUX3dQUGJGb2ZjcXRPUGJDN0QydGpscExZNGlXQVA2RUFuX1NrbDhrUTNEUWlOTHh6d1NGLVNSbjJyV1A3eU5IU3RYR242RzFOeDgtdERnX1QzZGpPdWx6SjVEMGs?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-23T20:01+09:00"
   },
   {
    "title": "エスプール子会社の委託先に不正アクセス、神戸市の大型ごみ受付システムで個人情報漏洩の恐れ",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOUYtU1o3TVVEMjd3UElrZTdsdGxkbXdnQi1vRHY4NXl1QUQ5VVNabGJtRXhoZG5MV3ZzdFVhVjNBNVhrVzNVLVpuNGZ0a2lCaTl1NzVkR184SDU5Z1lwNGZHLTY0WXpPZjZZb0otSGthRzR0MFp0cDBHdV9xajBOMktWekY3NWZGUVU1OTU2R1lqRGNmNkl0eTlzVmlXc29iMGl2QnhGZw?oc=5",
    "source": "合同会社ロケットボーイズ",
    "at": "2026-12-23T20:00+09:00"
-  },
-  {
-   "title": "東北電力など、不正アクセスで個人情報流出の可能性、「ｍｙフロンティア」の最大337アカウント",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qVFViRmwzQUV6cXkwX1J2TWpLWTBWa0RhNzRwdU00TGNLQkpiYldvY21vOFJmamttSUpLS1pIWnZHVENCdzl3SEpocnN6em14dWYxem9FOEZKcWR1WXc?oc=5",
-   "source": "新潟日報",
-   "at": "2026-12-23T20:00+09:00"
-  },
-  {
-   "title": "インプレス、「Watch+」「インプレスID」の会員情報も漏洩の可能性 不正アクセスで",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FTnAtS1o1aFFkM0dobF9pc2s4WUM4dHE4dDlUUVNBWEF6ZDFJNE9OWVh4eWRfc3puRWxvZjZxWEdpdFlSTkdJaDJqLWlOSktvWV9KeVFldVBHNjF0dGJMaUdiaGxiQUU?oc=5",
-   "source": "ケータイ Watch",
-   "at": "2026-12-23T19:51+09:00"
   },
   {
    "title": "ジャックスで免許画像流出 委託先に不正アクセス",
@@ -440,34 +458,16 @@
    "at": "2026-12-23T19:29+09:00"
   },
   {
-   "title": "最大600万件の顧客情報漏えいか 東北電気保安協会のサーバーに不正アクセス 不審電話に注意（青森放送）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80eW9ETTd2bUZkcm9ZMjVNWkd2OW5GNklfYzlVQzhNS0kxVlNoLWhCVHV2TmNySE55Mk01ekNsTjdHMlprdWxPeUFEcUM4ZFJ6MnE4WElHZ0hRZVhSNTFwYmR5cWR2OXhyYXNERjYyTGFvSUdHMFJNTTlOWjREUTA?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-23T19:26+09:00"
-  },
-  {
    "title": "サントリー攻撃、従業員と家族13万人の個人情報流出の恐れ",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LbDB6Wk5OYmphc3Q3ZXFCNEk4UHRGaU0tVV9KTU1zWjBDamhLTzZnU0RTYmtFbDgzV2pScjIzSVZzaG1uMFctRjI0RlRUdXhqZi0wMnF3QXFNLVhLcVZUWTN6TUZLbTg1SG50RF9Db1llQ0pz?oc=5",
    "source": "BigGo ファイナンス",
    "at": "2026-12-23T19:25+09:00"
   },
   {
-   "title": "ＮＨＫ ＯＮＥで情報漏えい 不正アクセスで 【２２日発表】メアド、ログインＩＤなどの個人情報（デイリースポーツ）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ablVHWEZFc2VBdXlRMV9QNUM1NkRGMmw3T2VuV3R0TzNHdmp2OFFuRDY5U1h1VmNxWEtkM1hhd3pJMkZ0T1dlTjM3emE1R1didG5EaS0tWkJ4QXFuMnRraFBIUWtYMktaakpqV3I5RWxYODMtbFBNZktDZkJoS0E?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-23T19:24+09:00"
-  },
-  {
    "title": "カバー、Notion AI委託先の不正アクセスで情報漏えいの可能性があると発表",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPalp0NDdJOEY2VDBJdWtycDg3c1UyYURkdjJ4US1rUmNOdW56Rk9Ha1BxcTVTX2hnRDloRmwtbUpCYjlzOUliaWNtb2lpN2FLUWxDOWpMbVZTZG5ZS0pDdU1DXzhQdzBjRDg0aGZCYVlnclZvb0d3ZDN6bDl3WWZYbw?oc=5",
    "source": "Mogura VR",
    "at": "2026-12-23T19:18+09:00"
-  },
-  {
-   "title": "DCMホールディングス、「DCMオンライン」「XPRICE」の個人情報漏洩の恐れ 佐川急便への不正アクセスで",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOWNkZkVLN1FoLVNjRzI4bkQ4RmxBVFdCaDVJVVBLSmowekxnSE1sRmJmeGswYmZMNTR5aThEYm1lSF84TGFTX3pwYVc0d21jZmNYMHJkOEZZYnZ5ajBTOWJXNkhKLS1PbUpWdzdxcFpBUHp4X0VvdmhtaWx1UDg2STh3RWFfM3ZpVlo2cDJsNGl6UEJBRzZNbUY3ajlFal8y?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-23T19:07+09:00"
   }
  ],
  "tokyo": [],
@@ -478,6 +478,13 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CRi13QzJ3c29lYzdndWwxcWFweVBGNjZlVFNGUnF6LXdBbWlWMHk5VTJDVlI4SUpKd0lxSWRsSTRLcG84b1pSeWQ3XzJYcWtkWE11V2VDNG5NMWFnRkpWdldwWi1WZHAyTTFFT1dwc3I3dW1GRFpZRzRvX3RITmc?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-23T20:01+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月23日の動き）",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrQ20weUNyakQtU1pjODBDZ1JBU19pT2FDLUhCaTEtU3d1MW1ubXREYzN2WEVGVXhFR1NQR3FMWmlfNjFZLTNyN2pSY1ZxTlQ5bV9xSkltSVBTZWtnOFk4?oc=5",
+   "source": "NHKニュース",
+   "at": "2026-12-23T19:53+09:00",
    "topic": "ロシア"
   },
   {
@@ -513,13 +520,6 @@
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVEgwazRWajhaRXMwZWJua3NGMENyMV9YelJsU01rYUhvUnY1YmROd2pELVJ5dEQzTklyVEN6VEc4OTg1LUlkNlpHTVA5LTlLWVVRV2h3dm94SWRTY0JUdFFQdEZhQ21odnFBdjZwaW5QS2ZvNTBNMkpKX0czQkNNc1BCUHJtaXJBY2UyVFFQSjlIQzM4dGs0NlMwODdNZm9LUk44eHZMSUItVlNPMFA3RE1neU1zZkNRdGpkTjByS0RTaGxwSzBRbkpLWVpOVnE3X01LYU9hd0MwdEYxVDh1SWRLV3VmQdIB6wFBVV95cUxNd1d3Q0taS3dWM29JbV9JOEFZWE4yQWlyQ0tvR3F4OXFXd1NXZ2RsV2t1a09ia3VFdkxOLTlEbGF5UWgtdkNYM054N25RdGJTaVgzMXlUcXRZYVRGbTJlcHdBcGtaeVMtemw1ZXdZckxJR1JVRUJGYk1KZC1CM2o0aGVIbkxNSzJGWEUzM3pabGlGT0VTckJZNzBQd1ZEa1ZRUExVMm5qanRteF92OXRBUXNNY2Fzc3hQWDVhV3FEZGFOdGpOdHFLY01uQ05IOXk4ZXkzTWlvVnhhejM3M1haUUZBRlZST2hFczFr?oc=5",
    "source": "ウクルインフォルム通信",
    "at": "2026-12-23T18:37+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "クリスマス停戦前にロシア軍がウクライナへ大規模攻撃 キーウで22人死傷",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QNUJEbTRPNE1SREJUNzFocGdxWlhOcEhDU3o4cHotazFveHg3U0hJdHZ1UUVOUXpha3YwYkR4MnpSeXRzUm82dlNMSmpMdk9HMVRjaUE5XzNEZzNoRnRzQjNzc1FBcDR5Z0pwc2xR?oc=5",
-   "source": "Excite エキサイト",
-   "at": "2026-12-23T18:32+09:00",
    "topic": "ロシア"
   },
   {
@@ -649,10 +649,10 @@
      "at": "2026-12-23T06:15+09:00"
     },
     {
-     "title": "ロシア、クリスマス停戦入り目前にウクライナ大規模攻撃",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnZvTWtJOW9odzVkcWhYZ2kyTHBaYUdqeUNPVW15NC1SaVgzVzZnNmRYTkJUTEFzdTVnSjYzWld4VGdNTDhvLU1hZURJbGFmS0oyLTZCRDNNemZJSUl3V2pheTR0YUdWYTBtR203SzlxdUZQM2RHUWFUQ0QxSzhjdU0wV2psZw?oc=5",
-     "source": "Reuters",
-     "at": "2026-12-23T19:45+09:00"
+     "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月23日の動き）",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrQ20weUNyakQtU1pjODBDZ1JBU19pT2FDLUhCaTEtU3d1MW1ubXREYzN2WEVGVXhFR1NQR3FMWmlfNjFZLTNyN2pSY1ZxTlQ5bV9xSkltSVBTZWtnOFk4?oc=5",
+     "source": "NHKニュース",
+     "at": "2026-12-23T19:53+09:00"
     }
    ]
   }
