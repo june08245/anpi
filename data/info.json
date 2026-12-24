@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:30+09:00",
+ "updated": "2026-12-24T21:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -221,6 +221,12 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "ロシアが停戦違反とウクライナ大統領",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LbWtwWXY4anFsaXk3Wkg4NnBvUUx3Qzk4OWVERmktX0I0WjhrSlFlVVhQeDR3SDBoWmkwQzdJRkpGSW5yektwSWJKZXRYdm51UGhWUUVQRWpDN3JxaWc?oc=5",
+     "source": "沖縄タイムス社",
+     "at": "2026-12-24T21:37+09:00"
+    },
+    {
      "title": "ロシア、ウクライナの一時停戦違反を主張 トランプ氏は仲介自賛",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4bFFIclgzLWFxX3FxRjNCT2kwWWtTa2J4bDJYeVg1WWxudXFIZ1owb05JcGlvUHM3eVZQMnd2aTNXSkJmdXNSWVpSd2k0bDNTV1JFVDRXbVJPMUQ4blU1ZURVbmpHd25u?oc=5",
      "source": "毎日新聞",
@@ -249,12 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVckFBWTNwcmVrU3VoYVp3eTZhNlR1azFlRldNZjd3SXBhRFVZRHJYRFI1SzFBYXd6VV9hQ2lsTE1GbEdKWmQyem1fVVpQV1o1eDRUeEthcm00clkwQW5tTFFraEZIM0lr?oc=5",
      "source": "毎日新聞",
      "at": "2026-12-24T18:34+09:00"
-    },
-    {
-     "title": "プーチン氏はだまされているのか 現実とかけ離れた「戦果」、ロシア軍自身の足かせにも",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tV0xpQmJ1R2dqTWZNMW82Ym9Vemg4UUVTTkJ3RmxrNlA3UURKZ2x4Ry1sUDdaUnQ2aFJIRGRyaUE4dDlCWG5Za3RNT25jbm45QXhDVnUwM1I?oc=5",
-     "source": "NewSphere",
-     "at": "2026-12-24T18:33+09:00"
     }
    ]
   },
@@ -356,16 +356,34 @@
    "at": "2026-12-24T21:14+09:00"
   },
   {
+   "title": "Yahooメールで世界的な障害が発生／ユーザーはログインやメール送信ができず",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSkVNOEtZeXU2clZLTzAtREpmTnFaTEk3N094RWV5T1ZoRUc5akxNc2VKNmtORG16LXZKYjVKa1QxcGMyQXJDQTlFbU5xWUp5Z1BrdGVkRWFGaTFaSlNiZTg3WkUxVHhVMktsSkZKNS1LWFdCQUo2bFZqdHY1Nmt3N01XLWpKM2dhTFNkbkI4djZXUVpsWWFjcEwyTjd1T2hkb1hLc3RpdEw0ckhYWjNOejdieUJ5eTVK?oc=5",
+   "source": "Informat.ro",
+   "at": "2026-12-24T21:07+09:00"
+  },
+  {
+   "title": "総務省がドコモに行政指導、11月の「5G SA」通信障害3件で厳重注意 「社会的影響は極めて大きい」（ITmedia Mobile）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14dDU3ay00bnFuQzZwYVVfNkowTmFlc1ZQeHhDZXFHZzlIbWt2b0lINDFLT2k1bUFMU1pCMGFmUk1SWkFWZU1VWE1MSDc2emc3bDZhSm04cC03cG1hek1VN1F1VUFTYUJmYldOa2dMZDhHTGZ5OVJwbFAwWkgza1E?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-24T20:49+09:00"
+  },
+  {
    "title": "総務省、NTTドコモに厳重注意の行政指導 11月に3度の通信障害",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZQW1pamU3T1RlSTdMeExjQkttQi1OdUszU0Y2T0VxRUp3QlRpRGNhZ2tHemR3ZlFWY0lJd1MydEUyZ1JvbXNTQXFwUnJnTzJ5S3JTQzdhYVp0blZ4YVhoZW1fcFNzaG8teFBNcmJ3?oc=5",
    "source": "Excite エキサイト",
    "at": "2026-12-24T20:07+09:00"
   },
   {
-   "title": "ドコモの通信障害が3回続いた原因 1回目の復旧作業で設定まで削除、総務省が厳重注意 「圏外」で緊急通報に必要だった操作",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhMUxaSDlUSUlnbVp2c2hTdmV1VEVoTUpBVjE4WHV0UFJDZ1k4U05CUjA4ZGpaSzRkb2k3TkxHLW1nSzZzNmpGRDdfSWFpZnR4RUQxM3J0TG1FRkRGZTdKb2NieDZCWUkzV2ZpMzY5b0RXUQ?oc=5",
-   "source": "mediadogs.jp",
-   "at": "2026-12-24T18:38+09:00"
+   "title": "NHK「日本賞映像祭」システムに不正アクセス 個人情報漏えい",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qVWIzd2VHR0RoWEFYY2g0UEZZWjNKRllLRzJZeGRvM2hMRmJyR04yUFN4M05IZFdoTzlzdnZLWjFLRXJyMjNPSGZtZzl1cXlyVlN1WUpGN1hGZV9UR29z?oc=5",
+   "source": "NHKニュース",
+   "at": "2026-12-24T21:31+09:00"
+  },
+  {
+   "title": "アイリスオーヤマ通販サイト 不正アクセスによる漏えい可能性は875万件",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFbkFlLVcyNjBxNjRDTlg5a1J1dmxVbW92VUJMVFoyTTE3YWZPQlg2UXhMSW5HdUNRcThnZmtpUW1zOVFWRkoxSmZTVFRZVldBLXk4ZDRrTjBiUUk?oc=5",
+   "source": "河北新報オンライン",
+   "at": "2026-12-24T21:30+09:00"
   },
   {
    "title": "GMO、不正アクセス受けたサービスの再開を断念",
@@ -374,10 +392,10 @@
    "at": "2026-12-24T21:21+09:00"
   },
   {
-   "title": "GMO、不正アクセスのクラウド終了 10月から停止、再開できず（時事通信）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBubU9sMTREY1JIZHhpdjdyTDNLYUZsQ1ZNaHltQ1RsLXVkaXVEenNFZXZUWXpRVGRQRXRSdHgwZkxRcll3ZVVwRGtILWNaLW1XdnZ4VXZxbjgyTzZjNVRVaEhST2lwYjNidGVmbnZ5NFNOdTN6OUllYXV4MGtnY1U?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-24T21:17+09:00"
+   "title": "ＧＭＯ、不正アクセスのクラウド終了＝１０月から停止、再開できず",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iODVwM0tiYjNCTEpYZ25NUDVkUDBVdTFRNHFOR0ZKUHBLM3Q3Y0FEamp1T25Bd1VNQXFpSTFEYlJaT283ZzFBemdjRHd2M1NuR0E0MQ?oc=5",
+   "source": "時事通信ニュース",
+   "at": "2026-12-24T21:16+09:00"
   },
   {
    "title": "GMO、不正アクセス受けたクラウドサービス終了 データは返却せず (朝日新聞)",
@@ -390,6 +408,12 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92TUhvcWtNdVpKaldkNDdodV91NDE3cVVfd0szVzZ5U0pPV0FEM1UxOThwalZ4M1VQWVdIUkZBbWgzXzlXUHozY054anlJMHZuOU1fYTZKV01mSTk3cWtXNlNteVlsSDdvRGM1bko4dGd1ZjlqQ1F2SWdfVWM3WWs?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-24T21:04+09:00"
+  },
+  {
+   "title": "Keychron Launcherの配布ファイルが不正アクセスで改ざん、利用者に削除とウイルススキャンを呼びかけ",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBidTFfRkM5YlBBUVMxTnRxSVE5Z3d3QjhGc0RDODRTLWRCRDFMYnhPZkJJZTZYZERsS1dUVmt3bm81eWlCZm1hdlpxRlhKQTdHYjRMUFJCSXVzeWMx?oc=5",
+   "source": "マイナビニュース",
+   "at": "2026-12-24T20:45+09:00"
   },
   {
    "title": "GMO、不正アクセス受けたFX関連サービス終了 「顧客の安全を優先」",
@@ -414,35 +438,18 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY1M2R0p1cDFxaEJCc1A4ZC1RZEFrV1RZZmlUMlgxR2s0dHJxaGx1aHBXdHV3S1d3ZjNUa2NXdl90cE8zYjNNbU9yemJFSUNpUmNFOFR4dWgzNjRObG5HM2VCT2tZZ3cxOWhCVmxkYWtCNndpSUpIQ0l3UkljbUJPYi14bXhMWHc?oc=5",
    "source": "Yahoo!ファイナンス",
    "at": "2026-12-24T20:20+09:00"
-  },
-  {
-   "title": "アイリスプラザへのサイバー攻撃で最大約875万人の個人情報漏洩の恐れ レビュー投稿機能の脆弱性を悪用、ユニディにも被害",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSHVhQ083MDdhZkk4VnhtckNnem9hdzNJR29abXR1OFd4SVhIN3pHLUpkSENQMHBxVGJsb3NaQWhRTThwUFZKTmd2MU54WndGdmRKRHRtZ1hLSVdJX2g0UmF1VlBlbFVFS3RVblR0c1N1a1BKbXhwSWhoM1hDZFZ5Y01ZdXphcVVycnUtdDd6X3dFODhQbGpuc2xjaG5FUUpiRlpyTEhIZFhTR2UzdGZxM0hjdjZ5bXpCS2c?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-24T20:09+09:00"
-  },
-  {
-   "title": "岡崎市の市立小中学校のホームページの公開を停止 不正アクセスで",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RN3VVRjBZeWJjSEtjaDFmc1pfZlJkLXNSMm1zX2dGQTZBaHpla2N6MldpLW5zc1V5MkZ4QmZYdmR2djl1akYxNjlEa0dyZmdxS3lseA?oc=5",
-   "source": "中日新聞Web",
-   "at": "2026-12-24T20:03+09:00"
-  },
-  {
-   "title": "藤田医科大学に不正アクセス 患者らの情報漏えいか",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwUm9MQVNIVzU1RWltN1dQamhQdUtaQU1pRHhLVGtHd1gxVkdxcDVDLVRjU1ZLdmZpdDlLc3NhRGpvNVFMbTVvWDcyZ2ZkamlFTXctUHRlWE1wVlk0UWNz?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-24T19:59+09:00"
-  },
-  {
-   "title": "GMO、不正アクセス被害のFX向けクラウドを終了 データ返却は原則不可",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qSEM2dzFhLWlYbm5vMW1za1U4VUVZYmZJNnhVZnh3VWx3eDR0SzR4TExkU0ZqeFdvTUFuZHB6ZkpoSUNsa1o3U29xMUtrMFRjV0RTZHVidWJDQkhkWXFkaFpvVWxxX0o2ZHpZRTNGYkIxLTZW?oc=5",
-   "source": "BigGo ファイナンス",
-   "at": "2026-12-24T19:55+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "ロシアが停戦違反とウクライナ大統領",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LbWtwWXY4anFsaXk3Wkg4NnBvUUx3Qzk4OWVERmktX0I0WjhrSlFlVVhQeDR3SDBoWmkwQzdJRkpGSW5yektwSWJKZXRYdm51UGhWUUVQRWpDN3JxaWc?oc=5",
+   "source": "沖縄タイムス社",
+   "at": "2026-12-24T21:37+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "ロシア、ウクライナの一時停戦違反を主張 トランプ氏は仲介自賛",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4bFFIclgzLWFxX3FxRjNCT2kwWWtTa2J4bDJYeVg1WWxudXFIZ1owb05JcGlvUHM3eVZQMnd2aTNXSkJmdXNSWVpSd2k0bDNTV1JFVDRXbVJPMUQ4blU1ZURVbmpHd25u?oc=5",
@@ -476,13 +483,6 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVckFBWTNwcmVrU3VoYVp3eTZhNlR1azFlRldNZjd3SXBhRFVZRHJYRFI1SzFBYXd6VV9hQ2lsTE1GbEdKWmQyem1fVVpQV1o1eDRUeEthcm00clkwQW5tTFFraEZIM0lr?oc=5",
    "source": "毎日新聞",
    "at": "2026-12-24T18:34+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "プーチン氏はだまされているのか 現実とかけ離れた「戦果」、ロシア軍自身の足かせにも",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tV0xpQmJ1R2dqTWZNMW82Ym9Vemg4UUVTTkJ3RmxrNlA3UURKZ2x4Ry1sUDdaUnQ2aFJIRGRyaUE4dDlCWG5Za3RNT25jbm45QXhDVnUwM1I?oc=5",
-   "source": "NewSphere",
-   "at": "2026-12-24T18:33+09:00",
    "topic": "ロシア"
   },
   {
