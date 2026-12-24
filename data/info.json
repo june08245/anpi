@@ -1,6 +1,9 @@
 {
- "updated": "2026-12-24T14:45+09:00",
- "errors": [],
+ "updated": "2026-12-24T15:00+09:00",
+ "errors": [
+  "nankai",
+  "osaka"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -186,7 +189,7 @@
     },
     {
      "title": "北朝鮮・金正恩総書記の随行回数、軍関係者3人が3位以内…核・ミサイル増強と通常兵器の近代化に注力",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43cWMwN3oyd2lFM01UOTUtX0o5VkhVVXFnbi05NmJqRlVXdGh1cHh0WTRQVHBITkJKRjZfWWpTT0VPa3ZDY0tEdnIwRm9Sc05XQ05MaDhNd2x3bjNKbXFzTXpfX1B0OFZ4RlozSVNIVDJkM2NZLVV0SG1VWnREM00?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkYxdUdCSFcyd2hXMUNzM2Zjbk12RmktZnJXaW1LOGtmeEdfbWY4S3J2UW5fNS1HQW8yeThubEpYTHppNHk4RDdLa3QySk40TFNXeTQ0X0xqdnAzQ2xqMGFHeENoai1ELWVfdm93ZXRoN1ZzSzVndm5RdzdEcjFBRw?oc=5",
      "source": "AFPBB News",
      "at": "2026-12-24T11:33+09:00"
     },
@@ -221,12 +224,6 @@
    "label": "ロシア",
    "items": [
     {
-     "title": "ロシアとウクライナ、48時間のクリスマス一時停戦入り 直前まで攻撃続き実効性不透明",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43ZDVhSXF1eEkydnFBTGstR3Vwc1JUSzNySmFvRXZIRXo5N3JELXFrWE5TN1JzVm4wM0ZEb3NsN2V3YnpEV25qTDdlSjZTY3Znc195eldqZkFNVlVKZXh4Q2R5N3VzN2NZaXpIOXc2Z3U1Uk92ZGc?oc=5",
-     "source": "サンスポ",
-     "at": "2026-12-24T13:21+09:00"
-    },
-    {
      "title": "クリスマス停戦を目前にロシアが攻撃、キーウでは住宅や幼稚園にも被害",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VcXNUZGQ4QmNNT0xBbkhraTdKbGgzOExYc3ZKY1NIbjZFUWFOSjFLTXRwd25GbU5rZDM0N0RuZkQ4RzlySFNCX2lWM1dwTkY4MEJoelIySEpyR2NY0gFiQVVfeXFMT1hFaXhIeWVTelQwQUtlS3ppa0pJcUdDN195R05SWnhuZXY0M3lCQWF6YXY0cHpxRWJoR2lmVkg1RmtTV09saW9KTUdIbkp6WXVIMk5oVDZ4THNYSUxpUklOQlE?oc=5",
      "source": "BBC",
@@ -255,6 +252,12 @@
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TMFcxdmNQU0VHZXllZ0dOclNKVWdISzJwM0RJZ2w0ZmFWbXA2LWJwTEZuaGNuMnVYNXZTNGxHOVY4MHY4MTFsdEJyTWY5SUkycmfSAVRBVV95cUxNdmJDNUdyTERabWUyLTd2UWI4elhpOVNwdVBocHlRNEFTeVhuNGxBZWdzQnM5YU9KcF9MS3Z5RVBxby0tYlJpUmFGaUxXSldYRmw2MGQ?oc=5",
      "source": "AFPBB News",
      "at": "2026-12-24T11:48+09:00"
+    },
+    {
+     "title": "ロシアのドローン撃墜で再び脚光 より進化した“防空車両”を新たな購入国が 既にウクライナで迎撃実績も",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56VEF3bVFvRDVULWxCTzNDZnZFWDNiQlBpbXhvZmMycjhwT0k0N1pLd285d2hFVmJqbXVCNG5XWUlsSGZXVGNKN2tZUzhuTzRNMEpmSC1TT19lSkRDelV2MGphZmVubWl0aDZmaE5iOThMWE5VZV92U1hkSnVQOTQ?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-24T11:42+09:00"
     }
    ]
   },
@@ -263,22 +266,10 @@
    "label": "欧州・NATO",
    "items": [
     {
-     "title": "セルビアでTNT火薬工場の一角が爆発、ロシア破壊工作説浮上 露否定も欧州との緊張必至",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXeU01T1owYlRXVlhQQXJvQzVETFhiV2JJb0NTaXZCWXBGUnFFeEg2a3RadmV0NTh5UEpVYVI4ckc5N1FqSWJRNURselFxTy1Vb2I2QzJXT2t0RkpSRy1tX00yOTZLVG1zUGlCZjBOSkl1djlKQUE?oc=5",
-     "source": "産経ニュース",
-     "at": "2026-12-24T10:09+09:00"
-    },
-    {
      "title": "社員は｢社名入り作業服での買い物NG｣､幹部は｢使い捨て携帯｣…ロシアを警戒する欧州防衛企業の異様すぎる日常",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81dGVRdzQxSElZX0dGQ3RBV1ZnZ2syVEJPZWpycm85Z3p2cXIzSmwxR0QzcG5wLXJFT3pSSFNSMGlJaDFvbUVNX3lHenNUODcyNVhjWDBpT1ZLdDRwNFlj?oc=5",
      "source": "東洋経済オンライン",
      "at": "2026-12-24T10:00+09:00"
-    },
-    {
-     "title": "ニクショル・ダン氏、ロシアが欧州によるウクライナ支援を止めるため、破壊工作やサイバー攻撃を利用していると警告",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ3otaUl3T0JXV0VPTnc3MVlSU2F4ZzNYY2pSWXN4b3RrTXZUMF8ybXEtYVhmZ2tfMWd1dUhLaDRVQW9HWHVrTENGbHpPWTVvdXdhSnhpc0gxcW52c2lwQ1NpcnphV0pRaEJFZjZFd1JxMzJkSFROV1EtcGRQVkh2dU5HZHZ4VFgyZkZsRmR5SWx2YWduWTBqUnpIZ0dZd3p6YU8zTW9wZw?oc=5",
-     "source": "Informat.ro",
-     "at": "2026-12-24T04:53+09:00"
     },
     {
      "title": "フィンランド、東方から領空侵入の飛行物体撃墜 ＮＡＴＯ東部で警戒続く | ロイター",
@@ -297,6 +288,18 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1maEVRNW51djdqbk5hU1EwbXhuU3JfQ0o0M3FheU9hUGlzNWg3TDBJX0tfeUM3Q3d6bTdrczI2cWxZZHp0akxjNTJWc2Jnc3phQ2dzTlI4OG1tU3ptdFRIaUFUNVFIbUU?oc=5",
      "source": "ニューズウィーク日本版",
      "at": "2026-12-23T10:20+09:00"
+    },
+    {
+     "title": "ドイツ軍が新型「自爆ドローン」の実弾試験を初公開…ロシアに対峙するNATO東部の部隊に配備へ",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zUGpUOFJ2dkJnekFhci1tVjJwQm5DV1lXS0VKdHItYWIzZHhCbm5tZXNQdEpNc2hQTmtIQ1RHa0tjTzdzTGZoMnFkb01mSW1Udm1nSG5lTUdWNHhJMFRr?oc=5",
+     "source": "ニューズウィーク日本版",
+     "at": "2026-12-23T01:54+09:00"
+    },
+    {
+     "title": "アングル：欧州防衛産業、ロシアの破壊工作や暗殺計画で高まる脅威　企業は警備強化",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ3A3Vmo3blJiRnR0YV95OXpMMFNvSmJ6OGJNZExfV3ZxSXM1OTVsdHNCQm93dEQ4VGhKZ1FsUHluY0NUcTB4VjltZURtTzZ0Q1VmNWJubnZraktoTHl6dFhNUW85ak9vWHhNZGZSeXBvTkRuaWRPV3pLMjFkTVVEa2NEUzZtNE3SAYMBQVVfeXFMT21LV0F3R0laMUFXSFVvR2JwU0VvYVhSTmZINEFWX2wzTjRQVHhwWmVwVk5BdVNVR3lZVVVZWGhmRUFxR1Jyc0VtWDd3bE50aWFVbGpfZ1lhaVAwRngtb1o4MFlqTWxLWkxraGlGd3Mwc2t6Sl9jR3BHaUx0QTc4Sm5KTGM?oc=5",
+     "source": "ｄメニューニュース",
+     "at": "2026-12-22T12:56+09:00"
     }
    ]
   }
@@ -363,22 +366,52 @@
    "at": "2026-12-24T13:20+09:00"
   },
   {
-   "title": "ドコモ光対応プロバイダー「SIS」、取引先への不正アクセスで会員ページ・顧客管理システムを緊急停止",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVldqZE50dGJObjVkYVo0N2VGV2tSeGplbjUzZDBLNGc0VUhESlZMUEFrMjhHMzlhX2JNT3Fnb1hXOFQtMGJuanJ2NlBaV29Qd3l6RW40V2hPQWJRb0U2RmxEc3pZZ0VkMU1EcHpfZ0dOdkcxdkpFWllrd2RCalVrdjl1YmU2dkF0SXc0NHlrZm5ONEZPajFzei1NSXlybTJtYkJVcVRGS1ZvbXEwb1JHN3NMWng3MjRaMm5R?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-24T14:41+09:00"
+   "title": "「ＳＥＩＹＵ」でシステム障害 ２４日午前中に全店舗で復旧 営業再開（khb東日本放送）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uN19rRU9BRTlEYVBTZEQ0VGs3Um5KdDR6cEhyV0FKRHlYZnFQaDQtcjE3WlpLVVBPUjhxWGREY3dHVlhQUTFvNF8xRHRTaU1YeDZqY3lGRTlzdzdaYjNqS0tWRElWdWZvaXpWNXBuUWt6OWpkTFMtdXNTUGF6X0U?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-24T13:03+09:00"
   },
   {
-   "title": "不燃・粗大ごみの受け付けシステムに不正アクセス 利用者ら1000人ほどの個人情報が流出 静岡市（静岡朝日テレビ）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1ODZnbTFIaVlYZmRNaFNwbzRiVTZ2ZHlCbk0zbmdfSDRMS2NaMDJmWW5xbWxLaTNpbDBfcUFLdEZ6UF9DeEk2MUtPMHkwUXVoNnhsVDdzTTkwaVNKeEVRYkhpc0x4RDNHWEJiYllKc3FiYTBGZGs0MVVRaXIycTQ?oc=5",
+   "title": "【速報】「ＳＥＩＹＵ」全店舗でシステム障害（khb東日本放送）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VcjE1aXZFekxZd2NISjkzc19weG8zckgyb2F1bEN5eUdMRk80WUJMd1IwVkxlcWg1ZnpqekZyM3VMV21aT19CSlp1QXBWVk91UUlwa1h5NjRONzNLbGNoaXVtRU1STmZYSW9YV2JSLV8xY1pEM1dJRlQxc05hQ3M?oc=5",
    "source": "Yahoo!ニュース",
-   "at": "2026-12-24T14:39+09:00"
+   "at": "2026-12-24T11:38+09:00"
   },
   {
-   "title": "ジャックスの業務委託先に不正アクセス 免許証画像など漏えい（アスキー）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hX0NIanBYdzNJRmVUNEF0UEFVcEw5Z0ZxUjlWMUVSV2R5Y0l5Rk1fekEzRjlzV09YZTBCRlJOdnRqVG9FZC1haXpaZWNhYjNJVGpQaVdaZ19iaDkxR0tMeU1ycU1JQUpvUXNhZVV1c0RXempteGpEU2FWZ29mSDQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-24T14:30+09:00"
+   "title": "【12月24日(木)】富山競輪チャンネル（489ch）の放送中止について｜障害・メンテナンス情報",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DYXA2LVJvWVduemFlMzh0blg4VEdKQ3gzSzhveXR0ZVhjUXpzWnBMWkU4T2JXeGlkejBFRTc5VnJjMTBoQXNEUTVRcHN0YWZiUmQxNWNoUDJfZWg0RHFSSUl5aGI?oc=5",
+   "source": "NICE TV",
+   "at": "2026-12-24T11:37+09:00"
+  },
+  {
+   "title": "通信障害で「つながらなかった」人の58.0%が1年以内の乗り換えを検討",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1pM1ZDZ3piTWZnNHpHUGF1Z1FwWFk0ellZVjBYb1BhX3pjT2dQODFUMHlZZ015aEVfeXRKajJRdzdNaU00Sk5r?oc=5",
+   "source": "Dellows News",
+   "at": "2026-12-24T11:00+09:00"
+  },
+  {
+   "title": "カナダで現金需要増加、サイバー攻撃による障害警告で",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY0tzcEJqUzhiOGw4bkRiNDR0REFjNW9oUkRPbFlkMC1zQTVlZTcwc0xCOEk2Z3FhanpVVWgwWDRhWjYwVzljdnMtQkFfcWZoOVNsTUNTdUZoNlZ1Q3I0NVJOWGwtbjJIMWc3VFdZZUNiZjRaTlJORHFKcW5mT1hVSFhLbWxmZw?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-24T10:45+09:00"
+  },
+  {
+   "title": "競輪 全8場がシステム障害で中止",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV3BpbWdrMTdZSXRXNjI4V1dxQUFTMlVhRzlXX2xrcVM3R2dLSVlXRGwzRi1kajl0cUFwTG9yRU1kdzFJRFR3RV9scE1Gb0Q0RW11WjBPSmVxWGpGQ1puMTZFYnV4VkN0cGx1R0JqbUZpOTJjVkJ3UFFPTU43MkhjeDhBUmNubVBDdFJsZDFlSGNld0xE0gGaAUFVX3lxTE5LU25CZEZRaGN5Z0dIeFBZUkZqYmtJZDV3Q2d6bHVOeVYtc1RFVXhtdFU0c3FmZDJoMWZVRzVZZEtwY1VIZk1jZXRLVTM0bWItczJPSlhLaFBjSlFIX09Qakl0cTRsai11cTN3QlNyamNfUm5SWFVrZHFNQVowckxoeUdQdl82dWl2X3U3cXJFcDctWXppZGk5bmc?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-24T10:23+09:00"
+  },
+  {
+   "title": "サーバーワークス、セキュリティ事故やシステム障害時の臨時電話窓口を最短3週間で構築するサービス",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPUjFnLWFkRWpEVUZDb0doQTVMSk8xU3pPeUxIN21KdGRGcEMwSnVDczdvYW85OVJrMTZUUGIyNUwwMWZyTXZHMTgwOUNJTDZtaG1z?oc=5",
+   "source": "IT Leaders",
+   "at": "2026-12-24T10:02+09:00"
+  },
+  {
+   "title": "競輪、12月24日の全レースが中止・順延 システム障害発生 公式サイトはアクセス不可、イベントも中止",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yMWxMMXZwSzJHSWY5YVhHaWFDb3JOOGpfOFlDZU51STVITlNqVDVNSk5jbzZTRnZNc2JvQzl2bWxxNFl5RzBRYXc2QmZGd0pMc3JTcXlyZGhWWXIwVUdZ?oc=5",
+   "source": "ライブドアニュース",
+   "at": "2026-12-24T09:25+09:00"
   },
   {
    "title": "競輪全8場が不正アクセスで中止、個人情報漏洩か　「有馬記念、大丈夫か」の声",
@@ -393,40 +426,16 @@
    "at": "2026-12-24T14:25+09:00"
   },
   {
-   "title": "ドスパラ、727万人超の情報漏えいのおそれ じゃんぱらも78万件",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNYlQtcHhlNEMzNFpZNFlZeHIyZ2V6WTZyeGhYSjN2NVRKdXdRTVVYRUp5cVRxWU9OUnRXWEdkRXNSWTJSczNqaVUwZ2k4VE0zN3NqdVJiemxaZUtfNGV1ODlvWHE?oc=5",
-   "source": "Impress Watch",
-   "at": "2026-12-24T14:17+09:00"
-  },
-  {
-   "title": "GMOインターネット「お名前.com レンタルサーバー」に再び不正アクセス 管理者・FTP・メールの認証情報を第三者が取得した恐れ|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3F5MEZFclN2am9yLURabzNIVUtlNnVNbktiRnd5bkFmVTdCNHIwM00zVHJpNm94a3dqa0g2cHRZUjFfY2RTc3p4LXBLOE5SMXo3R1FxZDJLelF3c01zSWN6Yi05SmJJd29EUW0yZ0szdVJrcnM0Zl9VYjF1TVZOdWsteW9yN01xRDNsNUM3OGZYcFhFSXhaQ1VR?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-24T14:14+09:00"
-  },
-  {
-   "title": "県内企業「不正アクセス受けた」14％ その半数近くが「3回以上不正アクセスを受けた」と回答 岩手（IBC岩手放送）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HY2dvckJteGtLR0I3SmE4TG9RV2FycXN0RnVUN0wyWm1rZ251RVNlQURRZTE2ZE42Uy1Da013TnpiRTAxUGZJQm83alRYMEtmUjBMcnZ5LU94dDBHTm1Mb1h3aXJLWVRlZDl4dENpOU1iQTBqR285TUJWaGpJQlE?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-24T14:10+09:00"
-  },
-  {
    "title": "HIS、欧州のホテル予約管理システムにサイバー攻撃 最大約56万件の個人情報漏洩の恐れ",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNenhQVzRmNmlKV3VyeWQwWU9MUXVfTUZuRmduOVRrVDFvM2dLU3U3WF94YWdDMjQ2SGJiLXFjdWctSnJzZHF5cFE5SHZXVE9BbENpYWp6NTRnMjNadkNMWm1mQ1RWOWp1ZWpNZjJyQmVOZTVjbXBvMFJIa0dlUWtYSjlhRy1wd1NnZUxieEdxTEozSnlUN0IwZDE2NnZQQnZ3Z1U4SlhB?oc=5",
    "source": "合同会社ロケットボーイズ",
    "at": "2026-12-24T14:05+09:00"
   },
   {
-   "title": "競輪の基幹システムに不正アクセス 全8開催が順延、KEIRIN.JP会員の情報漏えいの恐れ",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VWDVsaUlWNzJralNaXzVyMVpCWmUxeWIzdzFGYWJzREdfeUp2Y3ZaaHFha1F3M2FST2t1bGV5UU53WkRWY05xb29fYUVDcUkwT2tv?oc=5",
-   "source": "ビジネス+IT",
-   "at": "2026-12-24T13:55+09:00"
-  },
-  {
-   "title": "ドスパラ運営のサードウェーブに不正アクセス被害、700万人超の個人情報漏えいの恐れ",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lSmthM3FGWnRudC1ORmRrYnhzeVBteFp6bWc5YURqLVFLdGRoR1lmWEh5RDM2Tkx2Vms1WWtFN0FITlFqWVI1SWw2dW05THNtbmJxVVA2UkRGOXVWTGkxWXZHck9CN2REemJaWGFBdkdmZw?oc=5",
-   "source": "AKIBA PC Hotline!",
-   "at": "2026-12-24T13:50+09:00"
+   "title": "競輪、基幹システムへのサイバー攻撃で全国8場の開催中止・順延 KEIRIN.JP会員の個人情報漏洩の恐れ",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcUlQMWowRlhjSWs4RnlRVDZSQjc1SGE1SmtlZjdRd1hsSGRpNnQzcm9xTXIta1dmeFdXUnhBTktTZE44SF9KbmZRTTdwTjV3dGZ0ZGsxMzJJc3ZKSXZaLUhLWGFuTXFRZVlBbVB0UjF6dFNiOGxUX1pHQjVkUDRwVEwzU09oVlVpU1JnYzlMbS10ekJnc29DVlA0MDJaQ05JVmxJWXB2SmU?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-24T14:01+09:00"
   },
   {
    "title": "中国の重み公開型AI、サイバー攻撃に悪用増加",
@@ -435,16 +444,10 @@
    "at": "2026-12-24T13:49+09:00"
   },
   {
-   "title": "ＡＮＡに不正アクセス、海外ツアー申し込んだ顧客２万４８００人の個人情報漏えい",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jM1VCNlh0NUw2V1lISTA1NnRYeEJneHAtdy1NUlUxLTlTNXREOHVyYmxNVlFjMFZvWUtzOVRKY0VTRk8tc2tBR3Nlc0RkdXBBR1FzNUlsMVRJUi1Ma1VfQmIzaHo?oc=5",
-   "source": "読売新聞",
-   "at": "2026-12-24T13:49+09:00"
-  },
-  {
-   "title": "当院Webサーバーへの不正アクセスによる個人情報の漏えいの可能性について",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10TnVqMnozRy1sbzh5ZEY5eHMxdGViZVZZcG1HNHBwSERNVDI3MEdfYk9YWXNxNWdQZFJvRmFIMmJFNXloMXdYUE5vVXg2NEZHYnl4LW45MlZCeFE?oc=5",
-   "source": "市立伊勢総合病院",
-   "at": "2026-12-24T13:32+09:00"
+   "title": "モトヤエデュケイツの自動車学校サイトにサイバー攻撃、個人情報漏洩の恐れ 運転免許証やマイナンバーも対象となる可能性",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVy05VDdET3hjRkxuZUh5N3FKazB4V3RBVk9uenZXdFBCSFJRR0x0aTg0aDJ0REdfd1U0SEV0TFBHQ1lEeHozNDJpWHNkQjhkSjNGVDJkZXFVblJUSXJzTE42bGY1LW5sT0I0cXRKVXhGZ0tqTTl4QXZZX3RWckE5X09lc2M1eUFuZ0NlSjhyWElEYy05ZS1RTHM0UjBXSVVEWW5YZHlTVWRBQQ?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-24T13:30+09:00"
   }
  ],
  "tokyo": [],
@@ -456,13 +459,6 @@
    "source": "BigGo ファイナンス",
    "at": "2026-12-24T14:35+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "ロシアとウクライナ、48時間のクリスマス一時停戦入り 直前まで攻撃続き実効性不透明",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43ZDVhSXF1eEkydnFBTGstR3Vwc1JUSzNySmFvRXZIRXo5N3JELXFrWE5TN1JzVm4wM0ZEb3NsN2V3YnpEV25qTDdlSjZTY3Znc195eldqZkFNVlVKZXh4Q2R5N3VzN2NZaXpIOXc2Z3U1Uk92ZGc?oc=5",
-   "source": "サンスポ",
-   "at": "2026-12-24T13:21+09:00",
-   "topic": "ロシア"
   },
   {
    "title": "クリスマス停戦を目前にロシアが攻撃、キーウでは住宅や幼稚園にも被害",
@@ -507,18 +503,18 @@
    "topic": "ロシア"
   },
   {
+   "title": "ロシアのドローン撃墜で再び脚光 より進化した“防空車両”を新たな購入国が 既にウクライナで迎撃実績も",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56VEF3bVFvRDVULWxCTzNDZnZFWDNiQlBpbXhvZmMycjhwT0k0N1pLd285d2hFVmJqbXVCNG5XWUlsSGZXVGNKN2tZUzhuTzRNMEpmSC1TT19lSkRDelV2MGphZmVubWl0aDZmaE5iOThMWE5VZV92U1hkSnVQOTQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-24T11:42+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "北朝鮮・金正恩総書記の随行回数、軍関係者3人が3位以内…核・ミサイル増強と通常兵器の近代化に注力",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43cWMwN3oyd2lFM01UOTUtX0o5VkhVVXFnbi05NmJqRlVXdGh1cHh0WTRQVHBITkJKRjZfWWpTT0VPa3ZDY0tEdnIwRm9Sc05XQ05MaDhNd2x3bjNKbXFzTXpfX1B0OFZ4RlozSVNIVDJkM2NZLVV0SG1VWnREM00?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkYxdUdCSFcyd2hXMUNzM2Zjbk12RmktZnJXaW1LOGtmeEdfbWY4S3J2UW5fNS1HQW8yeThubEpYTHppNHk4RDdLa3QySk40TFNXeTQ0X0xqdnAzQ2xqMGFHeENoai1ELWVfdm93ZXRoN1ZzSzVndm5RdzdEcjFBRw?oc=5",
    "source": "AFPBB News",
    "at": "2026-12-24T11:33+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "セルビアでTNT火薬工場の一角が爆発、ロシア破壊工作説浮上 露否定も欧州との緊張必至",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXeU01T1owYlRXVlhQQXJvQzVETFhiV2JJb0NTaXZCWXBGUnFFeEg2a3RadmV0NTh5UEpVYVI4ckc5N1FqSWJRNURselFxTy1Vb2I2QzJXT2t0RkpSRy1tX00yOTZLVG1zUGlCZjBOSkl1djlKQUE?oc=5",
-   "source": "産経ニュース",
-   "at": "2026-12-24T10:09+09:00",
-   "topic": "欧州・NATO"
   },
   {
    "title": "社員は｢社名入り作業服での買い物NG｣､幹部は｢使い捨て携帯｣…ロシアを警戒する欧州防衛企業の異様すぎる日常",
@@ -563,13 +559,6 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "ニクショル・ダン氏、ロシアが欧州によるウクライナ支援を止めるため、破壊工作やサイバー攻撃を利用していると警告",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ3otaUl3T0JXV0VPTnc3MVlSU2F4ZzNYY2pSWXN4b3RrTXZUMF8ybXEtYVhmZ2tfMWd1dUhLaDRVQW9HWHVrTENGbHpPWTVvdXdhSnhpc0gxcW52c2lwQ1NpcnphV0pRaEJFZjZFd1JxMzJkSFROV1EtcGRQVkh2dU5HZHZ4VFgyZkZsRmR5SWx2YWduWTBqUnpIZ0dZd3p6YU8zTW9wZw?oc=5",
-   "source": "Informat.ro",
-   "at": "2026-12-24T04:53+09:00",
-   "topic": "欧州・NATO"
-  },
-  {
    "title": "対イラン「直近計画ない」 米イスラエル 首脳が初会談 核の保有阻止で一致",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nV3BOOWFBRHd1NjFWQzllWWtZaWFOTTg1ZHo5cXVsYkVLUXZRUU5vT2RRWm1LWVpqUjRxN3BUY1R1ZEFuYndfYktNVWVvbDdkelVHMGxTOTNleHdrakE?oc=5",
    "source": "沖縄タイムス社",
@@ -589,13 +578,27 @@
    "source": "ABEMA",
    "at": "2026-12-24T01:46+09:00",
    "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "パラオのウィップス大統領、「台湾のパートナーであることを誇りに思う」",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HdXJGOXloc1pRQmItU0JtZTlUcXpnUDJUNFhQSDJITmcwZVNta3hnUGdrd0MzQ3lkRVhuaDNwYXJNRDRQMV9BVnJjZ2JsZ1dTYXlxRnhwXzR0MkN4?oc=5",
+   "source": "Rti 中央廣播電臺",
+   "at": "2026-12-24T00:03+09:00",
+   "topic": "中国・台湾"
+  },
+  {
+   "title": "【日経解説】米国・イスラエル初会談 イラン再攻撃の可能性は？",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmMjZFWUJDS2ZvdVdSX0tWRTdOWVhvOTBldG1OWWFwejVuSHZtSGN4YjZtYlcwY3pfaHQwZVVON0RsZXRqck5RQWhNWXZja3dhWUQwOEdEcWh4ZDBsRWRSNHhmbmJxeWFF?oc=5",
+   "source": "テレ東BIZ",
+   "at": "2026-12-23T21:00+09:00",
+   "topic": "イラン・アメリカ"
   }
  ],
  "status": {
   "osaka": {
-   "level": "green",
+   "level": "yellow",
    "reasons": [
-    "警報なし・大きな揺れや停電の報道なし"
+    "「競輪、基幹システムへのサイバー攻撃で全国8場の開催中止・順延 KEIRIN.JP」"
    ]
   },
   "japan": {
@@ -609,8 +612,7 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」2件",
     "北朝鮮：「ミサイル」1件",
-    "ロシア：「攻撃」4件",
-    "欧州・NATO：「攻撃」「破壊工作」2件"
+    "ロシア：「攻撃」3件"
    ],
    "items": [
     {
@@ -621,15 +623,15 @@
     },
     {
      "title": "北朝鮮・金正恩総書記の随行回数、軍関係者3人が3位以内…核・ミサイル増強と通常兵器の近代化に注力",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43cWMwN3oyd2lFM01UOTUtX0o5VkhVVXFnbi05NmJqRlVXdGh1cHh0WTRQVHBITkJKRjZfWWpTT0VPa3ZDY0tEdnIwRm9Sc05XQ05MaDhNd2x3bjNKbXFzTXpfX1B0OFZ4RlozSVNIVDJkM2NZLVV0SG1VWnREM00?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkYxdUdCSFcyd2hXMUNzM2Zjbk12RmktZnJXaW1LOGtmeEdfbWY4S3J2UW5fNS1HQW8yeThubEpYTHppNHk4RDdLa3QySk40TFNXeTQ0X0xqdnAzQ2xqMGFHeENoai1ELWVfdm93ZXRoN1ZzSzVndm5RdzdEcjFBRw?oc=5",
      "source": "AFPBB News",
      "at": "2026-12-24T11:33+09:00"
     },
     {
-     "title": "ロシアとウクライナ、48時間のクリスマス一時停戦入り 直前まで攻撃続き実効性不透明",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43ZDVhSXF1eEkydnFBTGstR3Vwc1JUSzNySmFvRXZIRXo5N3JELXFrWE5TN1JzVm4wM0ZEb3NsN2V3YnpEV25qTDdlSjZTY3Znc195eldqZkFNVlVKZXh4Q2R5N3VzN2NZaXpIOXc2Z3U1Uk92ZGc?oc=5",
-     "source": "サンスポ",
-     "at": "2026-12-24T13:21+09:00"
+     "title": "クリスマス停戦を目前にロシアが攻撃、キーウでは住宅や幼稚園にも被害",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VcXNUZGQ4QmNNT0xBbkhraTdKbGgzOExYc3ZKY1NIbjZFUWFOSjFLTXRwd25GbU5rZDM0N0RuZkQ4RzlySFNCX2lWM1dwTkY4MEJoelIySEpyR2NY0gFiQVVfeXFMT1hFaXhIeWVTelQwQUtlS3ppa0pJcUdDN195R05SWnhuZXY0M3lCQWF6YXY0cHpxRWJoR2lmVkg1RmtTV09saW9KTUdIbkp6WXVIMk5oVDZ4THNYSUxpUklOQlE?oc=5",
+     "source": "BBC",
+     "at": "2026-12-24T12:58+09:00"
     }
    ]
   }
