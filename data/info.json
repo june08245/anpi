@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-24T13:45+09:00",
- "errors": [
-  "world_topics",
-  "nankai",
-  "outage",
-  "japan",
-  "cyber",
-  "osaka"
- ],
+ "updated": "2026-12-24T14:00+09:00",
+ "errors": [],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -193,7 +186,7 @@
     },
     {
      "title": "北朝鮮・金正恩総書記の随行回数、軍関係者3人が3位以内…核・ミサイル増強と通常兵器の近代化に注力",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43cWMwN3oyd2lFM01UOTUtX0o5VkhVVXFnbi05NmJqRlVXdGh1cHh0WTRQVHBITkJKRjZfWWpTT0VPa3ZDY0tEdnIwRm9Sc05XQ05MaDhNd2x3bjNKbXFzTXpfX1B0OFZ4RlozSVNIVDJkM2NZLVV0SG1VWnREM00?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkYxdUdCSFcyd2hXMUNzM2Zjbk12RmktZnJXaW1LOGtmeEdfbWY4S3J2UW5fNS1HQW8yeThubEpYTHppNHk4RDdLa3QySk40TFNXeTQ0X0xqdnAzQ2xqMGFHeENoai1ELWVfdm93ZXRoN1ZzSzVndm5RdzdEcjFBRw?oc=5",
      "source": "AFPBB News",
      "at": "2026-12-24T11:33+09:00"
     },
@@ -388,9 +381,45 @@
    "at": "2026-12-24T11:37+09:00"
   },
   {
+   "title": "競輪の基幹システムに不正アクセス 全8開催が順延、KEIRIN.JP会員の情報漏えいの恐れ",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VWDVsaUlWNzJralNaXzVyMVpCWmUxeWIzdzFGYWJzREdfeUp2Y3ZaaHFha1F3M2FST2t1bGV5UU53WkRWY05xb29fYUVDcUkwT2tv?oc=5",
+   "source": "ビジネス+IT",
+   "at": "2026-12-24T13:55+09:00"
+  },
+  {
+   "title": "ドスパラ運営のサードウェーブに不正アクセス被害、700万人超の個人情報漏えいの恐れ",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lSmthM3FGWnRudC1ORmRrYnhzeVBteFp6bWc5YURqLVFLdGRoR1lmWEh5RDM2Tkx2Vms1WWtFN0FITlFqWVI1SWw2dW05THNtbmJxVVA2UkRGOXVWTGkxWXZHck9CN2REemJaWGFBdkdmZw?oc=5",
+   "source": "AKIBA PC Hotline!",
+   "at": "2026-12-24T13:50+09:00"
+  },
+  {
+   "title": "ＡＮＡに不正アクセス、海外ツアー申し込んだ顧客２万４８００人の個人情報漏えい（読売新聞オンライン）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWbHFYVjBDX2JzZXo0MEctTTJpR2RURWlzd1NJM0h6UTJwSWc1SkhsU0dxLXpfSUlGQXFCZ1B4LTZSX3F0WDJYREJ6bEZhMVc3SnZmcDlEa01qMUJpNHhkYTZkZHoySGl2bFl0anBvSmItUy1vYkx4TTI1bTNhRm8?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-24T13:49+09:00"
+  },
+  {
+   "title": "中国の重み公開型AI、サイバー攻撃に悪用増加",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zekxSMzFYUTdmX3hYMmZXaC1hNDEtRTFlVVQ4MXhkSkhGMFRlTlAxR0c5Z1VnTkVUQ0x4el9mTlNmdWM1N1lMa29BRER3clZTRFFpREszRVdONXl6RE90eWtFUm9mazd6c3ZlY09GUndLVUNFczdQcEtB0gGOAUFVX3lxTE5PaDJ2T25kNkszcnFfeldlX1hXMU80UHVlWE1fZGRxSTRCZEY1U21tY1k4M3lFZ0pRZVpBOGg3N2h3c2JoV2xyV1liZHNscWktQmxRMDJZVGMwS1Z3UWo2dU5KQkE5Y1NyeU12b09Cb1dFVmU2dm51Y1Q1clVKbGcwUkpMdUxJR3RPMEJfY0E?oc=5",
+   "source": "Chosunbiz",
+   "at": "2026-12-24T13:49+09:00"
+  },
+  {
+   "title": "当院Webサーバーへの不正アクセスによる個人情報の漏えいの可能性について",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10TnVqMnozRy1sbzh5ZEY5eHMxdGViZVZZcG1HNHBwSERNVDI3MEdfYk9YWXNxNWdQZFJvRmFIMmJFNXloMXdYUE5vVXg2NEZHYnl4LW45MlZCeFE?oc=5",
+   "source": "市立伊勢総合病院",
+   "at": "2026-12-24T13:32+09:00"
+  },
+  {
+   "title": "モトヤエデュケイツの自動車学校サイトにサイバー攻撃、個人情報漏洩の恐れ 運転免許証やマイナンバーも対象となる可能性",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVy05VDdET3hjRkxuZUh5N3FKazB4V3RBVk9uenZXdFBCSFJRR0x0aTg0aDJ0REdfd1U0SEV0TFBHQ1lEeHozNDJpWHNkQjhkSjNGVDJkZXFVblJUSXJzTE42bGY1LW5sT0I0cXRKVXhGZ0tqTTl4QXZZX3RWckE5X09lc2M1eUFuZ0NlSjhyWElEYy05ZS1RTHM0UjBXSVVEWW5YZHlTVWRBQQ?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-24T13:30+09:00"
+  },
+  {
    "title": "激化するサイバー攻撃に有効な「多層防御」への第一歩を詳しく解説！",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6RmtfMDUzcEk0MlVMN1huWHJqNlNtQjQ0ajh5bUdDdk1fRWNYdk5QTE1aVVhobmtoUGdTV3J4OWlOQ2VhVlhKTUxzMjBRNU1nekpYQkZGU2Zmam8?oc=5",
-   "source": "下野新聞社",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Id3FaOFhJQkZPWDIwYUhMN1M5STltZ2tEZnVTRXY2WjZ0ZzRUVTBtMVhtZjE5bUlsaWEyQThXOFJfVVRBbF9KYUFwV2dPaGkwRmpnY2JhazdLZjQ?oc=5",
+   "source": "共同通信PRワイヤー",
    "at": "2026-12-24T13:20+09:00"
   },
   {
@@ -422,42 +451,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IQ1dGbGgtSWtCSFZCYXo4R0NzLURVWll2Mm1pVWFpdGgxZE9pT0ZtUUx0SHNZeVlNZlEyWUxrTGc2a0xlNVN1Mm9XbGt1MUxZRVEyUmtmSWZaWUpkRDBlVXVzaE1ZVUE?oc=5",
    "source": "朝日新聞",
    "at": "2026-12-24T13:00+09:00"
-  },
-  {
-   "title": "カシオ計算機 不正アクセスで個人情報135万件余漏えいか",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05cVRyempWWDFvalJ5YTM0NXBBb1c4UnItNmFYWHlBRzJ2eWhHbUU4VFZVcW1TVktDVjFmblc4ZGZZT2U1cWNKM2JPd25vaERReDF2TTZDbWM0ZWFCbnhn?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-24T12:50+09:00"
-  },
-  {
-   "title": "競輪、24日のレース中止 不正アクセスで会員情報流出か",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5obGxfdTFKNlpqWDN5aGk1MFRRUEhfemtOZ0J1X0wzMUhINzBwQ1hRRHkyUEN3UE9LRHhLZV9yaGJtcTMwWklWLVRTSUx5WlZtRjFybDBRMGZZZlFSRy1HYS0yR1VhRFow?oc=5",
-   "source": "毎日新聞",
-   "at": "2026-12-24T12:47+09:00"
-  },
-  {
-   "title": "じゃんぱら、約78万件の個人情報漏えい 一部は口座番号も 委託先の開発環境経由で不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ta1N6R21Hd28tS3o3eGg3VTRwU3dQX0pGX05wWVVhM2V0c0NSQmNoRVdNNXV2LXF4TXNQNk9uQnY3dTJ2YWVHWnZhU1RELV9tam5qaUJDeG4tM1ZOQmJIN0lfZEc2VTFUR0E?oc=5",
-   "source": "ITmedia",
-   "at": "2026-12-24T12:44+09:00"
-  },
-  {
-   "title": "ドコモ回線、4人に1人が乗り換え検討！ 通信障害・流出不安・料金改定で離脱する？！",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NSXFFdGg2alBpc3FFaUYxM2YxbXBJRE1NZ1BDbkh6YmJZZ21vYkw0UGh2Mk5fd1pTdmxQVlBFV3l5MVhETURKRGFOSGdVZw?oc=5",
-   "source": "DXマガジン",
-   "at": "2026-12-24T12:42+09:00"
-  },
-  {
-   "title": "Cloudflare、AIサイバー攻撃対応で相談が3000％増 「開発環境」が新たな標的に",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RS2lmZXZtdzJfR09XUUNFeXdQN29WZ3NHd0t4bm16TVF3QldNYTczTldZQmR0dHFGREhaN29Yd2sxMFlyckYwOWE5dFh6cXFKQ1VOWjZfZUd0M21WdWs5a0tHdG1XcndvbktJa0gwLUE4eEJ1?oc=5",
-   "source": "BigGo ファイナンス",
-   "at": "2026-12-24T12:26+09:00"
-  },
-  {
-   "title": "競輪の基幹システムに不正アクセス 24日は全開催中止",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hZUpvc3B1NDEySWlZb3ZKSW54UjNZVE5Hb0h4dFk2QXVWdUlNN2VVNFNsTi1SVTV6OEVvU09qSUwxRHc2ZGpfMjBTY3lQTm1uWF9VdUNmS3ozRzZsdWJ3REw1VlI?oc=5",
-   "source": "Impress Watch",
-   "at": "2026-12-24T12:21+09:00"
   }
  ],
  "tokyo": [],
@@ -514,7 +507,7 @@
   },
   {
    "title": "北朝鮮・金正恩総書記の随行回数、軍関係者3人が3位以内…核・ミサイル増強と通常兵器の近代化に注力",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43cWMwN3oyd2lFM01UOTUtX0o5VkhVVXFnbi05NmJqRlVXdGh1cHh0WTRQVHBITkJKRjZfWWpTT0VPa3ZDY0tEdnIwRm9Sc05XQ05MaDhNd2x3bjNKbXFzTXpfX1B0OFZ4RlozSVNIVDJkM2NZLVV0SG1VWnREM00?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkYxdUdCSFcyd2hXMUNzM2Zjbk12RmktZnJXaW1LOGtmeEdfbWY4S3J2UW5fNS1HQW8yeThubEpYTHppNHk4RDdLa3QySk40TFNXeTQ0X0xqdnAzQ2xqMGFHeENoai1ELWVfdm93ZXRoN1ZzSzVndm5RdzdEcjFBRw?oc=5",
    "source": "AFPBB News",
    "at": "2026-12-24T11:33+09:00",
    "topic": "北朝鮮"
@@ -634,7 +627,7 @@
     },
     {
      "title": "北朝鮮・金正恩総書記の随行回数、軍関係者3人が3位以内…核・ミサイル増強と通常兵器の近代化に注力",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43cWMwN3oyd2lFM01UOTUtX0o5VkhVVXFnbi05NmJqRlVXdGh1cHh0WTRQVHBITkJKRjZfWWpTT0VPa3ZDY0tEdnIwRm9Sc05XQ05MaDhNd2x3bjNKbXFzTXpfX1B0OFZ4RlozSVNIVDJkM2NZLVV0SG1VWnREM00?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkYxdUdCSFcyd2hXMUNzM2Zjbk12RmktZnJXaW1LOGtmeEdfbWY4S3J2UW5fNS1HQW8yeThubEpYTHppNHk4RDdLa3QySk40TFNXeTQ0X0xqdnAzQ2xqMGFHeENoai1ELWVfdm93ZXRoN1ZzSzVndm5RdzdEcjFBRw?oc=5",
      "source": "AFPBB News",
      "at": "2026-12-24T11:33+09:00"
     },
