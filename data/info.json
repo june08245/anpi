@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:00+09:00",
+ "updated": "2026-12-24T13:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-17T22:29:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-24T13:06:00+09:00",
+   "place": "千葉県南東沖",
+   "mag": "4.9",
+   "maxi": "2",
+   "maxiRank": 2,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-24T10:55:00+09:00",
    "place": "愛媛県南予",
@@ -72,16 +82,6 @@
    "at": "2026-12-23T22:03:00+09:00",
    "place": "トカラ列島近海",
    "mag": "2.0",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-23T22:01:00+09:00",
-   "place": "トカラ列島近海",
-   "mag": "2.2",
    "maxi": "1",
    "maxiRank": 1,
    "osaka": "",
@@ -180,13 +180,13 @@
    "items": [
     {
      "title": "イ・ビョンホン、今度は北朝鮮のスパイに！2027年の期待作『ザ・コリアンズ』がついにベールを脱ぐ",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXQTM5eE9yUmRwRmxZQ09XNkVxS2djS1U2c21TQnY2MzhGd0E5QWpRQ25XbVdnSV8yUFNnUl9FaUxySllucnNud3JSSjNmcUhKa3NaWTlFbXJSSFZCeW9UNzNLbUszMWF5?oc=5",
-     "source": "cinemacafe.net",
-     "at": "2026-12-24T12:43+09:00"
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWW5UYnJuTmhwUmNSdmFEbzA4NW5kcXlFMmNOWkl5U2hLUS02dXRqVnhmbnFySXh5cjZ2MkEzaHpMWk9jYUpzZEZsZjJ1WXlHcDZFRE00bTNMWnNYSXBtdGF2RnFpZWlzaWtpUUpYdjI5SHJQMTMtb3p0QlUtZmc1OWlpTHMzOHJfVTh0WHdlZGp6bmZQMDZlQ01lZC1wYzJzOUlWV3ZXX1dJZUlObVRoUnBBU05JNXFyTzNIM0NoZzhScGktSTdyVDgtRjBDUFp5R1dTa1EzMFBPRTZBSlJ4OUxILS1xUdIBlgFBVV95cUxNd29zWWR4ZV9rcDJvTFdLYWVzWGdod2FKVlU2ODZJTlY3OEtpSnJ1YV9qcHE1YVFzVXNwWXItajFld3NqNERTNXZWaTRxZVhCMmpWYUNxYk8ySVc5bGlDRHNUSWVDRVNQNnBtOHJVSUxZRFlXcnQtdWtFRlo0R05jV1hSbGJBZjRvY1FMTXdBeG5RZ1pGZkE?oc=5",
+     "source": "ｄメニューニュース",
+     "at": "2026-12-24T12:24+09:00"
     },
     {
      "title": "北朝鮮・金正恩総書記の随行回数、軍関係者3人が3位以内…核・ミサイル増強と通常兵器の近代化に注力",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43cWMwN3oyd2lFM01UOTUtX0o5VkhVVXFnbi05NmJqRlVXdGh1cHh0WTRQVHBITkJKRjZfWWpTT0VPa3ZDY0tEdnIwRm9Sc05XQ05MaDhNd2x3bjNKbXFzTXpfX1B0OFZ4RlozSVNIVDJkM2NZLVV0SG1VWnREM00?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkYxdUdCSFcyd2hXMUNzM2Zjbk12RmktZnJXaW1LOGtmeEdfbWY4S3J2UW5fNS1HQW8yeThubEpYTHppNHk4RDdLa3QySk40TFNXeTQ0X0xqdnAzQ2xqMGFHeENoai1ELWVfdm93ZXRoN1ZzSzVndm5RdzdEcjFBRw?oc=5",
      "source": "AFPBB News",
      "at": "2026-12-24T11:33+09:00"
     },
@@ -221,16 +221,22 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "クリスマス停戦を目前にロシアが攻撃、キーウでは住宅や幼稚園にも被害",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VcXNUZGQ4QmNNT0xBbkhraTdKbGgzOExYc3ZKY1NIbjZFUWFOSjFLTXRwd25GbU5rZDM0N0RuZkQ4RzlySFNCX2lWM1dwTkY4MEJoelIySEpyR2NY0gFiQVVfeXFMT1hFaXhIeWVTelQwQUtlS3ppa0pJcUdDN195R05SWnhuZXY0M3lCQWF6YXY0cHpxRWJoR2lmVkg1RmtTV09saW9KTUdIbkp6WXVIMk5oVDZ4THNYSUxpUklOQlE?oc=5",
+     "source": "BBC",
+     "at": "2026-12-24T12:58+09:00"
+    },
+    {
+     "title": "「クリスマス停戦」直前にロ軍の大規模な攻撃で少なくとも20人死亡 ウクライナとロシア48時間のクリスマス一時停戦始まる",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1eDdnMk9JR2VuVzZuY3hBZXdwV3NuR3pZX2txWlp6OXl1RHRhY0g0ejFNUkRBSHd2ZzllOUhzdTBJQnI2Sy1lYW8yeWJKUmcxYjRLSlZaalBKeDB2djdtWE9ua2M5QUIwVDRHTDlTblJBSGpI?oc=5",
+     "source": "TBS NEWS DIG",
+     "at": "2026-12-24T12:12+09:00"
+    },
+    {
      "title": "クリスマス停戦開始、ウクライナでは直前にロシアの攻撃で16人死亡",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zX093ZGtXZ1RBSk5rcm9TTFBOdmtKUUsxM1VTTGxDb0s5QUktYmRucy1DX1o4THNVMDktQXZ3SlJOYXY4U3VGZXJzOVhIM042ZldRRzAwMmVtcmFuaEtmbtIBZkFVX3lxTFBmQXRSN3BRTno1OEVNUVJpUF9ORUpGYWlRVXRObXBlc19zb05iY0pubUxsQUJBbXNtakQzNFJ4Qk5lbXVQSlJPbVQyaDZDTmxub0FoNTR4aVBlNDB6TkNvQUlOVDdLZw?oc=5",
      "source": "BBC",
      "at": "2026-12-24T12:11+09:00"
-    },
-    {
-     "title": "ロシア軍の拠点に新型弾道ミサイルが「直撃」 着弾の瞬間を捉えた映像が公開 ドローンにない利点とは（1/2 ページ）",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBLYUsyOHNLa3FIdENnZUVyUzA3a3RQUW42d3BHVnZwazYyQXQ3ZGdrRW5nVXR4MWpQVThsbkc1OW1ibjF4c1ViWW5n?oc=5",
-     "source": "乗りものニュース",
-     "at": "2026-12-24T11:57+09:00"
     },
     {
      "title": "夫はだまされてロシア軍に送られた、東南アジアの家族が救出訴え ウクライナで戦う兵士の不足で採用活動を拡大か（ロイター）",
@@ -249,12 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56VEF3bVFvRDVULWxCTzNDZnZFWDNiQlBpbXhvZmMycjhwT0k0N1pLd285d2hFVmJqbXVCNG5XWUlsSGZXVGNKN2tZUzhuTzRNMEpmSC1TT19lSkRDelV2MGphZmVubWl0aDZmaE5iOThMWE5VZV92U1hkSnVQOTQ?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-24T11:42+09:00"
-    },
-    {
-     "title": "ロシアとウクライナ、クリスマス停戦を開始 24日から48時間",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13OVdxWF9aTEV6MFVtZTJPbGUzc3lRS1hjYWlXbkY5cGREcmdvbnhYNkxuMjl2d2U2SlZvM0p2VTBlZVN6dnFxMXo2OUsyMDd2MXhxejN5bUMzcUdSckFBTHdnVlh2QVo2?oc=5",
-     "source": "毎日新聞",
-     "at": "2026-12-24T11:13+09:00"
     }
    ]
   },
@@ -287,16 +287,16 @@
      "at": "2026-12-23T17:26+09:00"
     },
     {
+     "title": "ウクライナを支援する企業の経営者まで暗殺の脅威に…欧州で警戒が強まるロシアの「ハイブリッド戦」の実態",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1maEVRNW51djdqbk5hU1EwbXhuU3JfQ0o0M3FheU9hUGlzNWg3TDBJX0tfeUM3Q3d6bTdrczI2cWxZZHp0akxjNTJWc2Jnc3phQ2dzTlI4OG1tU3ptdFRIaUFUNVFIbUU?oc=5",
+     "source": "ニューズウィーク日本版",
+     "at": "2026-12-23T10:20+09:00"
+    },
+    {
      "title": "焦点：欧州防衛産業、ロシアの破壊工作や暗殺計画で高まる脅威 企業は警備強化",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR2I5OG41c3lUWDRGa1c4UmU5M01mSEIxbVZUQUpUN1VQd1V4RHFSZncyYVhsdmRwaFI5Nl9FQm4zNnM1MWZDTVQ5Y0lnOW5uMkxZaUMtMVJGc3Y5RThBc1RVOUMwYldENE1za2hoSjhPMkRDSWJnRm1uRmlQSWF5RmlfZmcyUQ?oc=5",
      "source": "Reuters",
      "at": "2026-12-23T09:14+09:00"
-    },
-    {
-     "title": "ドイツ軍が新型「自爆ドローン」の実弾試験を初公開…ロシアに対峙するNATO東部の部隊に配備へ",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zUGpUOFJ2dkJnekFhci1tVjJwQm5DV1lXS0VKdHItYWIzZHhCbm5tZXNQdEpNc2hQTmtIQ1RHa0tjTzdzTGZoMnFkb01mSW1Udm1nSG5lTUdWNHhJMFRr?oc=5",
-     "source": "ニューズウィーク日本版",
-     "at": "2026-12-23T01:54+09:00"
     }
    ]
   }
@@ -349,10 +349,10 @@
  ],
  "japan": [
   {
-   "title": "ロシア軍の拠点に新型弾道ミサイルが「直撃」 着弾の瞬間を捉えた映像が公開 ドローンにない利点とは（1/2 ページ）",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBLYUsyOHNLa3FIdENnZUVyUzA3a3RQUW42d3BHVnZwazYyQXQ3ZGdrRW5nVXR4MWpQVThsbkc1OW1ibjF4c1ViWW5n?oc=5",
-   "source": "乗りものニュース",
-   "at": "2026-12-24T11:57+09:00"
+   "title": "ロシア軍の拠点に新型弾道ミサイルが「直撃」 着弾の瞬間を捉えた映像が公開 ドローンにない利点とは",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdFJiTGg5MHRaTVdTZ0dtQ3JQN3QzUjI1empMOFQwdGo1d0x6dEJEYVZNU2REREMxTnkyTUJ3bTZGWGNJcl9XQVhCeTBJQUJFR0FLMTB3aWZaQ1hUU01aSUhrOHFlejFNQktyLVE4Q25nOHowQzFaR0JTTm5UUFd6bHpkZnIwT1FtMUJpOXRR?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-24T07:08+09:00"
   },
   {
    "title": "国産弾道ミサイル「FP-7」による初の攻撃成功、ウクライナ大統領が映像を公開",
@@ -375,10 +375,16 @@
    "at": "2026-12-24T11:13+09:00"
   },
   {
-   "title": "通信障害で「つながらなかった」人の58.0%が1年以内の乗り換えを検討",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1pM1ZDZ3piTWZnNHpHUGF1Z1FwWFk0ellZVjBYb1BhX3pjT2dQODFUMHlZZ015aEVfeXRKajJRdzdNaU00Sk5r?oc=5",
-   "source": "Dellows News",
-   "at": "2026-12-24T11:00+09:00"
+   "title": "ANA X、海外ツアーのシステムに不正アクセス 約24,800人の予約情報が漏えい、パスポート番号も",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2b2oyOXdOV1NmR21vQThXSzU0X1VHOXdEX1JiZWdJaS1NalRjQjRabDVuNmZqSkFvX0hmLTR5VEwwdmZTQ2tVaW5rZHdpc280RlEyWHVQSQ?oc=5",
+   "source": "TRAICY（トライシー）",
+   "at": "2026-12-24T13:13+09:00"
+  },
+  {
+   "title": "【競輪】基幹システムに不正アクセス…全国8会場のレースが中止・順延、公式サイト停止 顧客情報流出の可能性",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0U2Vkak1XRUVRTkZvMDlTUmV3VXNVNnR0T3laR2pzRmx0WEU5cWtIbmNLMkZBeE9VcFdRSzhteWZNVTVzaGJNM1JPZ09DcG5sd2ZmSUdwSjdtdw?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-24T13:09+09:00"
   },
   {
    "title": "カシオ計算機 不正アクセスで個人情報135万件余漏えいか",
@@ -387,10 +393,16 @@
    "at": "2026-12-24T12:50+09:00"
   },
   {
-   "title": "じゃんぱら、約78万件の個人情報漏えい 一部は口座番号も 委託先の開発環境経由で不正アクセス（ITmedia NEWS）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zd3BZb3YwVUNFbDFjblhha1MzOTJxTkpsQ0Z0eEJqbEFMRFRqOWxubURPV0pEbkIxVG0zcUUwd09GdGJ1aVFfMndWall4a3JlM0FNWFQ1aGtKekdvMUFqa283eXZpalEyZkRNLVN3YjN5TWwxZmFid0s2MnpxNms?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-24T12:49+09:00"
+   "title": "競輪、24日のレース中止 不正アクセスで会員情報流出か",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5obGxfdTFKNlpqWDN5aGk1MFRRUEhfemtOZ0J1X0wzMUhINzBwQ1hRRHkyUEN3UE9LRHhLZV9yaGJtcTMwWklWLVRTSUx5WlZtRjFybDBRMGZZZlFSRy1HYS0yR1VhRFow?oc=5",
+   "source": "毎日新聞",
+   "at": "2026-12-24T12:47+09:00"
+  },
+  {
+   "title": "じゃんぱら、約78万件の個人情報漏えい 一部は口座番号も 委託先の開発環境経由で不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ta1N6R21Hd28tS3o3eGg3VTRwU3dQX0pGX05wWVVhM2V0c0NSQmNoRVdNNXV2LXF4TXNQNk9uQnY3dTJ2YWVHWnZhU1RELV9tam5qaUJDeG4tM1ZOQmJIN0lfZEc2VTFUR0E?oc=5",
+   "source": "ITmedia",
+   "at": "2026-12-24T12:44+09:00"
   },
   {
    "title": "ドコモ回線、4人に1人が乗り換え検討！ 通信障害・流出不安・料金改定で離脱する？！",
@@ -439,42 +451,37 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sdGpIcTJYYlQ1X3B1R1dfTWdhUnR2NDJKSkd1Sld5X05DSlQ4LVRPaUEtT0E4cWRrTGYxSEl4cjhtQ2xDSEhMVFF3cjlzM1hLZkUzSTEyREZRVm01aTRMYkhtaVVpSjdYMHR0dUdhM0tCZmhIYk1Uc0hwV1J6M2c?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-24T12:08+09:00"
-  },
-  {
-   "title": "Cloudflareのサイバー攻撃対策チームへの問い合わせ件数が3000％増加",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcTRabnU4Vmdib0V1UFVCR1Q2S3VCdFNCWEgySnN5VlMzOFhZa2hvb0ZoU2ZsZ2lfdUVqVU4wSkh6V3pObzJMcEdRZ3FtMUxUUG5NUUF4bUgtVlZ1N3RiTXVjcDRoQ0syanI0Zk9nX1BQNzUxa1VISUp4blAxMVpxT0VIbHFidkJJVWg4cWhXNDN2eWhpaVE?oc=5",
-   "source": "GIGAZINE",
-   "at": "2026-12-24T12:01+09:00"
-  },
-  {
-   "title": "冷凍食品トレンド2026年、大賞は「サイバー攻撃被害」 冷凍食品PR連盟調査",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWN1hRdDdwR01Zd0pPWmplWG5kamZBYXRrVWozZ011dGlNRDVKUVRUVnFpRVJidndxNGZ6ZDVwLUVxMFNuTE00Zm53cDQzVVNDeHNlSFYybEVHdw?oc=5",
-   "source": "ECのミカタ",
-   "at": "2026-12-24T12:00+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
   {
+   "title": "クリスマス停戦を目前にロシアが攻撃、キーウでは住宅や幼稚園にも被害",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VcXNUZGQ4QmNNT0xBbkhraTdKbGgzOExYc3ZKY1NIbjZFUWFOSjFLTXRwd25GbU5rZDM0N0RuZkQ4RzlySFNCX2lWM1dwTkY4MEJoelIySEpyR2NY0gFiQVVfeXFMT1hFaXhIeWVTelQwQUtlS3ppa0pJcUdDN195R05SWnhuZXY0M3lCQWF6YXY0cHpxRWJoR2lmVkg1RmtTV09saW9KTUdIbkp6WXVIMk5oVDZ4THNYSUxpUklOQlE?oc=5",
+   "source": "BBC",
+   "at": "2026-12-24T12:58+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "イ・ビョンホン、今度は北朝鮮のスパイに！2027年の期待作『ザ・コリアンズ』がついにベールを脱ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXQTM5eE9yUmRwRmxZQ09XNkVxS2djS1U2c21TQnY2MzhGd0E5QWpRQ25XbVdnSV8yUFNnUl9FaUxySllucnNud3JSSjNmcUhKa3NaWTlFbXJSSFZCeW9UNzNLbUszMWF5?oc=5",
-   "source": "cinemacafe.net",
-   "at": "2026-12-24T12:43+09:00",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWW5UYnJuTmhwUmNSdmFEbzA4NW5kcXlFMmNOWkl5U2hLUS02dXRqVnhmbnFySXh5cjZ2MkEzaHpMWk9jYUpzZEZsZjJ1WXlHcDZFRE00bTNMWnNYSXBtdGF2RnFpZWlzaWtpUUpYdjI5SHJQMTMtb3p0QlUtZmc1OWlpTHMzOHJfVTh0WHdlZGp6bmZQMDZlQ01lZC1wYzJzOUlWV3ZXX1dJZUlObVRoUnBBU05JNXFyTzNIM0NoZzhScGktSTdyVDgtRjBDUFp5R1dTa1EzMFBPRTZBSlJ4OUxILS1xUdIBlgFBVV95cUxNd29zWWR4ZV9rcDJvTFdLYWVzWGdod2FKVlU2ODZJTlY3OEtpSnJ1YV9qcHE1YVFzVXNwWXItajFld3NqNERTNXZWaTRxZVhCMmpWYUNxYk8ySVc5bGlDRHNUSWVDRVNQNnBtOHJVSUxZRFlXcnQtdWtFRlo0R05jV1hSbGJBZjRvY1FMTXdBeG5RZ1pGZkE?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-24T12:24+09:00",
    "topic": "北朝鮮"
+  },
+  {
+   "title": "「クリスマス停戦」直前にロ軍の大規模な攻撃で少なくとも20人死亡 ウクライナとロシア48時間のクリスマス一時停戦始まる",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1eDdnMk9JR2VuVzZuY3hBZXdwV3NuR3pZX2txWlp6OXl1RHRhY0g0ejFNUkRBSHd2ZzllOUhzdTBJQnI2Sy1lYW8yeWJKUmcxYjRLSlZaalBKeDB2djdtWE9ua2M5QUIwVDRHTDlTblJBSGpI?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-24T12:12+09:00",
+   "topic": "ロシア"
   },
   {
    "title": "クリスマス停戦開始、ウクライナでは直前にロシアの攻撃で16人死亡",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zX093ZGtXZ1RBSk5rcm9TTFBOdmtKUUsxM1VTTGxDb0s5QUktYmRucy1DX1o4THNVMDktQXZ3SlJOYXY4U3VGZXJzOVhIM042ZldRRzAwMmVtcmFuaEtmbtIBZkFVX3lxTFBmQXRSN3BRTno1OEVNUVJpUF9ORUpGYWlRVXRObXBlc19zb05iY0pubUxsQUJBbXNtakQzNFJ4Qk5lbXVQSlJPbVQyaDZDTmxub0FoNTR4aVBlNDB6TkNvQUlOVDdLZw?oc=5",
    "source": "BBC",
    "at": "2026-12-24T12:11+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "ロシア軍の拠点に新型弾道ミサイルが「直撃」 着弾の瞬間を捉えた映像が公開 ドローンにない利点とは（1/2 ページ）",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBLYUsyOHNLa3FIdENnZUVyUzA3a3RQUW42d3BHVnZwazYyQXQ3ZGdrRW5nVXR4MWpQVThsbkc1OW1ibjF4c1ViWW5n?oc=5",
-   "source": "乗りものニュース",
-   "at": "2026-12-24T11:57+09:00",
    "topic": "ロシア"
   },
   {
@@ -500,17 +507,10 @@
   },
   {
    "title": "北朝鮮・金正恩総書記の随行回数、軍関係者3人が3位以内…核・ミサイル増強と通常兵器の近代化に注力",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43cWMwN3oyd2lFM01UOTUtX0o5VkhVVXFnbi05NmJqRlVXdGh1cHh0WTRQVHBITkJKRjZfWWpTT0VPa3ZDY0tEdnIwRm9Sc05XQ05MaDhNd2x3bjNKbXFzTXpfX1B0OFZ4RlozSVNIVDJkM2NZLVV0SG1VWnREM00?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkYxdUdCSFcyd2hXMUNzM2Zjbk12RmktZnJXaW1LOGtmeEdfbWY4S3J2UW5fNS1HQW8yeThubEpYTHppNHk4RDdLa3QySk40TFNXeTQ0X0xqdnAzQ2xqMGFHeENoai1ELWVfdm93ZXRoN1ZzSzVndm5RdzdEcjFBRw?oc=5",
    "source": "AFPBB News",
    "at": "2026-12-24T11:33+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "ロシアとウクライナ、クリスマス停戦を開始 24日から48時間",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13OVdxWF9aTEV6MFVtZTJPbGUzc3lRS1hjYWlXbkY5cGREcmdvbnhYNkxuMjl2d2U2SlZvM0p2VTBlZVN6dnFxMXo2OUsyMDd2MXhxejN5bUMzcUdSckFBTHdnVlh2QVo2?oc=5",
-   "source": "毎日新聞",
-   "at": "2026-12-24T11:13+09:00",
-   "topic": "ロシア"
   },
   {
    "title": "セルビアでTNT火薬工場の一角が爆発、ロシア破壊工作説浮上 露否定も欧州との緊張必至",
@@ -615,7 +615,7 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」3件",
     "北朝鮮：「ミサイル」1件",
-    "ロシア：「攻撃」「ミサイル」2件",
+    "ロシア：「攻撃」3件",
     "欧州・NATO：「攻撃」「破壊工作」2件"
    ],
    "items": [
@@ -627,15 +627,15 @@
     },
     {
      "title": "北朝鮮・金正恩総書記の随行回数、軍関係者3人が3位以内…核・ミサイル増強と通常兵器の近代化に注力",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43cWMwN3oyd2lFM01UOTUtX0o5VkhVVXFnbi05NmJqRlVXdGh1cHh0WTRQVHBITkJKRjZfWWpTT0VPa3ZDY0tEdnIwRm9Sc05XQ05MaDhNd2x3bjNKbXFzTXpfX1B0OFZ4RlozSVNIVDJkM2NZLVV0SG1VWnREM00?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkYxdUdCSFcyd2hXMUNzM2Zjbk12RmktZnJXaW1LOGtmeEdfbWY4S3J2UW5fNS1HQW8yeThubEpYTHppNHk4RDdLa3QySk40TFNXeTQ0X0xqdnAzQ2xqMGFHeENoai1ELWVfdm93ZXRoN1ZzSzVndm5RdzdEcjFBRw?oc=5",
      "source": "AFPBB News",
      "at": "2026-12-24T11:33+09:00"
     },
     {
-     "title": "クリスマス停戦開始、ウクライナでは直前にロシアの攻撃で16人死亡",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zX093ZGtXZ1RBSk5rcm9TTFBOdmtKUUsxM1VTTGxDb0s5QUktYmRucy1DX1o4THNVMDktQXZ3SlJOYXY4U3VGZXJzOVhIM042ZldRRzAwMmVtcmFuaEtmbtIBZkFVX3lxTFBmQXRSN3BRTno1OEVNUVJpUF9ORUpGYWlRVXRObXBlc19zb05iY0pubUxsQUJBbXNtakQzNFJ4Qk5lbXVQSlJPbVQyaDZDTmxub0FoNTR4aVBlNDB6TkNvQUlOVDdLZw?oc=5",
+     "title": "クリスマス停戦を目前にロシアが攻撃、キーウでは住宅や幼稚園にも被害",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VcXNUZGQ4QmNNT0xBbkhraTdKbGgzOExYc3ZKY1NIbjZFUWFOSjFLTXRwd25GbU5rZDM0N0RuZkQ4RzlySFNCX2lWM1dwTkY4MEJoelIySEpyR2NY0gFiQVVfeXFMT1hFaXhIeWVTelQwQUtlS3ppa0pJcUdDN195R05SWnhuZXY0M3lCQWF6YXY0cHpxRWJoR2lmVkg1RmtTV09saW9KTUdIbkp6WXVIMk5oVDZ4THNYSUxpUklOQlE?oc=5",
      "source": "BBC",
-     "at": "2026-12-24T12:11+09:00"
+     "at": "2026-12-24T12:58+09:00"
     }
    ]
   }
