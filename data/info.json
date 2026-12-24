@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:00+09:00",
+ "updated": "2026-12-25T05:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -263,6 +263,12 @@
    "label": "欧州・NATO",
    "items": [
     {
+     "title": "欧州、エネルギー網の防衛急ぐ 相次ぐ攻撃受け",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVk9SbkJJdWlMYmxRQ3J2VmxBSGJMMjFvdGFiVW9LaEdWOG81ODFYcG9KSDJNSjhPeGREY01nejdzTDBTenhGT05LUFh1d2pQR3RIMWlLZWhnWnZaeTBDRmxZc3VGTnBqTGlzV0JFZUNydWpIYzQ1Wjl0Zl9DbHI1OXZOaHFhR0NJMmFqM1lBcU85ZXQ0R0JMM09ITExvZ3dpTmRKMnE1b08?oc=5",
+     "source": "WSJ",
+     "at": "2026-12-25T05:00+09:00"
+    },
+    {
      "title": "セルビアでTNT火薬工場の一角が爆発、ロシア破壊工作説浮上 露否定も欧州との緊張必至",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXeU01T1owYlRXVlhQQXJvQzVETFhiV2JJb0NTaXZCWXBGUnFFeEg2a3RadmV0NTh5UEpVYVI4ckc5N1FqSWJRNURselFxTy1Vb2I2QzJXT2t0RkpSRy1tX00yOTZLVG1zUGlCZjBOSkl1djlKQUE?oc=5",
      "source": "産経ニュース",
@@ -291,12 +297,6 @@
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY1YweHNpNEtObXM4MGI0c3d2MmpMZHV1bzhtUGNIVmxEUTBCSVZCempmTkVIVzZobkp3SE5kRUVjN3FNMXo4Vl9FeXREdjRRWU1kZEE2MDU3WG5RMUNaZEk1WGVnRVJUenBTVldIMkRockVZaDBiVzkxTHdmdkN5SGJNeDg?oc=5",
      "source": "Reuters",
      "at": "2026-12-24T03:25+09:00"
-    },
-    {
-     "title": "欧州防衛企業に迫る脅威 ロシア警戒で幹部が24時間警護下に",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Cbk00N1F3V1dQYlhfWDFSWDQtWm9LdzE1NWozNDVONXpvc09mSGpYempsejNtWjktalMtNmhWVWJXZElsVm1QUUwya3RRcEdSV3dVVU5WTGx1SlBUenhzanExdzE?oc=5",
-     "source": "Dosya Haber",
-     "at": "2026-12-23T17:26+09:00"
     }
    ]
   }
@@ -350,6 +350,18 @@
  ],
  "cyber": [
   {
+   "title": "カナダ政府がサイバー攻撃に備えて現金の用意を推奨。デジタル障害への備えチェックリスト",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JSEd6ZWZ1X2tfV09ZOUFNQVlaMUlSZzJiZWgyTWxBMElGcmJJMklrMEJIXy13ZE5tSV9XR3pNeEVkamd3UFdoUlhMcV9qNDEzcTBDUEJYRHBYZm9wV2plU0lIenVQOWRzaFVNcg?oc=5",
+   "source": "lifevancouver.jp",
+   "at": "2026-12-25T05:08+09:00"
+  },
+  {
+   "title": "国交省の航空管制システム障害、約880便遅延・欠航 「見えない負荷」急増",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jZDdQT0hHNHotNXYzalFMVUUxY2lmTnp6eW91NnJVTnROQnRwTF9YX2dyU0oxeVJ3aVRzdkp0XzEzU2hMSkQ4MzB1ZjlZbFkxUS1KdnNGS1VZaFBqTTZsc2YxZWtsLW95QmVFQw?oc=5",
+   "source": "日経クロステック",
+   "at": "2026-12-25T05:00+09:00"
+  },
+  {
    "title": "総務省がNTTドコモに厳重注意と行政指導、5G SAの通信障害で",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZWHp3cW5oeURTSVN4M1BINDI5bDN5UXQ0bHhWRTFnZWN3QlZ5cnJvY1N3OEpNTEU2VGE1UXp2UTE5SDY2aXg5c3Z3SFZZUXNr?oc=5",
    "source": "blog of mobile",
@@ -360,12 +372,6 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkVEU5QnhUNmQxc3VNdzhNd1FEVldKbnYyX09zNVJySG1OYnZvRjNZRmd2cWJYQS1xbVgyQ0RVVFhuclVXVlhSNmY5NUZLOWd4d1owbm5kZ3EyX09oVkpsUXRQbThTRW5aR08yak5B?oc=5",
    "source": "au Webポータル",
    "at": "2026-12-24T22:34+09:00"
-  },
-  {
-   "title": "【ほの暮しの庭】アップデート・不具合情報まとめ",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yQlMzZVdsUk1zaFNIbGxySVRMVEpKMjk5VVRoaVdFR3VQS0J0ODZfVjhtOGt5dVp4Z3FMZ1ZkSHNzbzhNcldRbjZnMzh5b0V2MGc?oc=5",
-   "source": "AppMedia",
-   "at": "2026-12-24T22:30+09:00"
   },
   {
    "title": "「discord死んでる」――Discordでメッセージ送信障害が相次ぐ、公式ステータスは「稼働中」のまま",
@@ -390,6 +396,18 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSkVNOEtZeXU2clZLTzAtREpmTnFaTEk3N094RWV5T1ZoRUc5akxNc2VKNmtORG16LXZKYjVKa1QxcGMyQXJDQTlFbU5xWUp5Z1BrdGVkRWFGaTFaSlNiZTg3WkUxVHhVMktsSkZKNS1LWFdCQUo2bFZqdHY1Nmt3N01XLWpKM2dhTFNkbkI4djZXUVpsWWFjcEwyTjd1T2hkb1hLc3RpdEw0ckhYWjNOejdieUJ5eTVK?oc=5",
    "source": "Informat.ro",
    "at": "2026-12-24T21:07+09:00"
+  },
+  {
+   "title": "ＪＫＡ不正アクセスで富山競輪など中止 松山や岸和田も ２５日も一部順延、打ち切り（北國新聞社）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXRjBiM0VnSTdudXREenF2ZkVRbjRzSDBrTnJkUnJ6eVJRT1Y2TS1kUGl1ZXVaMUF0NXVQekVwc3ZzNFI0TjdiNVFGdXhVelJYNGRZZVMyRzVDdW1kaHFvWjlkNl9WSnZIYUFFdm9MWExTUTVjcTdJU3JXeDlBMWc?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-25T05:04+09:00"
+  },
+  {
+   "title": "平時の個人情報漏えい、軽視は禁物！ 来るサイバー攻撃の〝嵐〟に備えよ（Wedge（ウェッジ））",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEUHlQeko5S3A1MkQ2TE1ucHVZLXpHN1A1Vm5YRmZiZGR6QUhqNV9iT2RVTURzN0RfdEFIVjBPakxldkhuTm5aYmhndFBJM1BKLUYtNWVfdEdmUU02MDYyb2tsZGtBTmlDYkxwRGlQcDEydXFPa1N3bTVROGs4aXM?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-25T05:03+09:00"
   },
   {
    "title": "アジアの銀行、年末もサイバー攻撃に警戒-担当者の休暇取り消しも（TBS CROSS DIG with Bloomberg）",
@@ -420,29 +438,18 @@
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9la19MX2ZrVG15OHFyanNRV1VPN2o3ZHhhNF8xMm9XQnYxRXh4SnhFeGNEX3h6TDd3R0NaNWlSUXU0Ql9YMFgxYW5DSkxQVGI3ajJuMElNcEtTOXNTblNQOGVXbDdCQkJqeTJMZG5oT2Q3U0FR?oc=5",
    "source": "BigGo ファイナンス",
    "at": "2026-12-25T02:07+09:00"
-  },
-  {
-   "title": "不正アクセス被害を受けた企業は13.2％に急増。大企業と中小企業で対策・人材確保に格差",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwYm1henR2LTVJVlAyZ2poNkJUU3BZTVNLeTF5NXpGOUtZSThnNWFma19XSmZtR3ZiRG55YzhQaXQ2dU1rd2pxR2RRenVaRkxoZmZTdTZIelpMbjhldTVRUQ?oc=5",
-   "source": "HRプロ",
-   "at": "2026-12-25T01:52+09:00"
-  },
-  {
-   "title": "サイバー攻撃で日本の競輪が中止に",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNSUpVQklERmxUdDhXa2JnUFNocFc3am1EREp3a1N5eHo4dXNpb20tT2tIZWUzZmVPLUJNVk1oU2Jxejl4RmhQUWQyTVc4WTlqOVBsMVpnZzc1T0k1UEU3THRkOWFoRlZkMWJINFBSN1BnNDRZVFVQejJYM3A1OUR3b2lwU2NteGhnUk5hVDhTUXZ0WHJTakYxeE82R2U1TDhkSFVSZnpTb3RTQklkVC1NVmtlSjJTLUZCMExXMFZZTGdIcElsOUUxUFlrRHhEdy1ZemdIYVBNRGx0NEJfSkx6djlxNmhGZFNDSzJLbGFXN0xRWGl6TjhBRXl4MWtVdkRUZmRWd2xjVkdzUEFFZGJSVXdoWQ?oc=5",
-   "source": "アラブニュース",
-   "at": "2026-12-25T00:45+09:00"
-  },
-  {
-   "title": "【1月20日】AIの進化やサイバー攻撃の高度化、企業のセキュリティ監視・運用はどう変わるのか",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nNHVzdnBQcTc0NWxaa1J6TjE3RnBqenBlN1hNczhfQ3FUT0pwNHNMejNPQ29XMWdFMkc5cVpfRHNETlBLOWh0dVpKNEF0RGNNU3dTdm0yeURJQnpJc0JkYS1MMC1GczNxU29XRXBR?oc=5",
-   "source": "日経クロステック Active",
-   "at": "2026-12-25T00:00+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "欧州、エネルギー網の防衛急ぐ 相次ぐ攻撃受け",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVk9SbkJJdWlMYmxRQ3J2VmxBSGJMMjFvdGFiVW9LaEdWOG81ODFYcG9KSDJNSjhPeGREY01nejdzTDBTenhGT05LUFh1d2pQR3RIMWlLZWhnWnZaeTBDRmxZc3VGTnBqTGlzV0JFZUNydWpIYzQ1Wjl0Zl9DbHI1OXZOaHFhR0NJMmFqM1lBcU85ZXQ0R0JMM09ITExvZ3dpTmRKMnE1b08?oc=5",
+   "source": "WSJ",
+   "at": "2026-12-25T05:00+09:00",
+   "topic": "欧州・NATO"
+  },
   {
    "title": "ウクライナとロシアがクリスマス停戦　双方が違反主張も「おおむね守られている」",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcnBPZ3ZzV2VqLVdSVWo4VHpITXYxQ0FhNlBfWjYwOFUxSUxhNkZrNzJyTjFCVF9iLXpTYTNCNDVRUWpFSk5IOGkyQjlXdEd4SGYtWUFVX3hObkI5aTJETUdkTkR2Rkc1R1dUZ0hCalNGX1VVYVd4MjlDSTBxZDlyNjhTM1F5bHE0T0x6TUJVQWdFaFItaU0yM1pKZlRGSXZ3SjZKUVdNeVk5cmpnTFRzek12ZmNoVFYtblhscUtLSlgtd2p6SHdoUXBhdjdyZ1JfZ3lpdlR0b0pyN1HSAYsBQVVfeXFMUGZiWk04SEQ5b2VubU1XcklVTFZMcF9SN2hVRi1fYkVkM2lwNVEwbThGQjJyZmdEODBuNzBvQmcwM25vbWVHeWxWdFNVX0NMZE8ya3dHYmk0cldCb3BZaUtUVF8yVHA5RkJHV1hIUXBrS1JtR21kSGszQ3lVeVRIeHNMN290YVQ5S0ozcw?oc=5",
@@ -575,13 +582,6 @@
    "source": "日本経済新聞",
    "at": "2026-12-24T14:19+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "【年末特別企画•元陸将教授に聞く】台湾有事、日本経済への影響は 防衛費66兆円時代、問われる供給網の強靱化 エネルギー・食料・物流に広がるリスク",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5VcFBGaXMtUHNmbU9oZXQweTE0LUlUMXhWUE1NcjZhTVd3akZFTE5hUFpWa2tSdGo4anQzcHVpa1pGQQ?oc=5",
-   "source": "相模経済新聞",
-   "at": "2026-12-24T14:04+09:00",
-   "topic": "中国・台湾"
   }
  ],
  "status": {
@@ -603,7 +603,7 @@
     "イラン・アメリカ：「攻撃」「封鎖」3件",
     "北朝鮮：「ミサイル」1件",
     "ロシア：「攻撃」1件",
-    "欧州・NATO：「破壊工作」1件"
+    "欧州・NATO：「攻撃」「破壊工作」2件"
    ],
    "items": [
     {
