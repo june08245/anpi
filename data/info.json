@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-25T02:15+09:00",
- "errors": [],
+ "updated": "2026-12-25T02:30+09:00",
+ "errors": [
+  "osaka"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -221,10 +223,10 @@
    "label": "ロシア",
    "items": [
     {
-     "title": "ロシア・ウクライナのＸマス停戦おおむね維持、双方が一部違反主張（ロイター）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CdWpWelgzT1BDanlmcDUtRDVOVW02Rm1Qc21iRDNvLUtoRXRlQnNYTzNrOWZkd290SFBPdmZfWWpJT3ZSZC1iVEtaZFZ6aHFWLWlIeWRyUTFwNF9XMmZNck8ySWVsVkx4ZUpNdWZsR2duTkk3aHNLUG9tMnF0eXc?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-25T00:58+09:00"
+     "title": "ロシア・ウクライナのＸマス停戦おおむね維持、双方が一部違反主張",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORTdSRGY5Z0hvNGVmMGxXUWI0Y1YtZno4NFVXZWJTUzdhZk1EVjRXMkJ0NUg4Z2k0SG1OazFvZXExLUhHZzRpb0pXX2ctVmhlX3AzdFl5SU5XZFdWRGI0TGM3UmlyUEs0VFNEYnIzRko5Y3hyeTNnaGxiSUNTZktFSnBWb0hqdw?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-25T01:30+09:00"
     },
     {
      "title": "ロシアとウクライナ、Xマス停戦「違反」と相互非難 米国が監視体制",
@@ -333,10 +335,10 @@
    "at": "2026-12-24T16:03+09:00"
   },
   {
-   "title": "田辺市／対策本部の運営訓練／南海トラフ地震を想定",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1Y2llYVRjcTFGX2JNX0lqZVRxQ205TE5tdWJONXdIODZaOHIxdlF2OWx2Q1R3U2JvQUI4cE9oc2toRkI3MFhPaFFxWklPaWs?oc=5",
-   "source": "AGARA 紀伊民報",
-   "at": "2026-12-24T14:30+09:00"
+   "title": "もしも南海トラフ地震が発生したら…被災した高齢者や障害者を守るため ビジネスホテルを活用し“福祉避難所”を継続させる訓練 愛知･豊橋市",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vX1Bsb0lPVXFIX1hlTDNPU05PeEI4cjVLbzM1UzJjWTFaRmFHTlNnVEpoRUJ6eWVlMEhOT0dGUnNIWnVqYlR5V3k5bEhEbXEtMFV3cnBGY1BzTTAwZjNEYXlVRXl6X0tvZThoLXFhTVI?oc=5",
+   "source": "locipo.jp",
+   "at": "2026-12-24T15:34+09:00"
   }
  ],
  "outage": [],
@@ -389,7 +391,7 @@
    "title": "Gunzilla Games、サイバー攻撃を受けGUNZブロックチェーンと「Off The Grid」を停止",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9la19MX2ZrVG15OHFyanNRV1VPN2o3ZHhhNF8xMm9XQnYxRXh4SnhFeGNEX3h6TDd3R0NaNWlSUXU0Ql9YMFgxYW5DSkxQVGI3ajJuMElNcEtTOXNTblNQOGVXbDdCQkJqeTJMZG5oT2Q3U0FR?oc=5",
    "source": "BigGo ファイナンス",
-   "at": "2026-12-25T02:05+09:00"
+   "at": "2026-12-25T02:07+09:00"
   },
   {
    "title": "不正アクセス被害を受けた企業は13.2％に急増。大企業と中小企業で対策・人材確保に格差",
@@ -408,6 +410,12 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nNHVzdnBQcTc0NWxaa1J6TjE3RnBqenBlN1hNczhfQ3FUT0pwNHNMejNPQ29XMWdFMkc5cVpfRHNETlBLOWh0dVpKNEF0RGNNU3dTdm0yeURJQnpJc0JkYS1MMC1GczNxU29XRXBR?oc=5",
    "source": "日経クロステック Active",
    "at": "2026-12-25T00:00+09:00"
+  },
+  {
+   "title": "【写真・画像】サイバー攻撃被害、前年比２倍超 ２６年企業、ＡＩ悪用が本格化 | | 全国のニュース",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VWE5vZnlFaERzUlJraGZtWlRmNkdDTGFrMVAybktMRzhEZGVXQzFzeEctZTA4ZFUtYk9BYUx2YzNTcWFvUWk5MjVBQ0FXd3QyS0lySzkxNGtMUndYZWc?oc=5",
+   "source": "佐賀新聞",
+   "at": "2026-12-24T23:49+09:00"
   },
   {
    "title": "競輪、25日も一部を除き順延・打ち切り 不正アクセスで情報漏洩か",
@@ -432,22 +440,16 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sMmhGaEdPemZ3Q0FmUmdnWUdSTGRlb1Q0UHFSbThJX1NEUU5yOEhnUjl1dXdvOTR5QXA4U1ZncUhkck05eVh6NGR4a2E4bzU2LVZabGl1enRIV0plei1wVWY4eFZJY2FiTzM2bzZ1Z2xTM3NBZ09faVgweFBqTGs?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-24T23:07+09:00"
-  },
-  {
-   "title": "アイリスオーヤマ 不正アクセスでの情報漏えい 約875万人分か",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uMGlNeUtnM21Ya0d3emdRMnFmTzAxODNKT3dUeUlBSGJnRTNMZXlmcmU4V2dFRlJFTFFnUDZFc3VRUnNqbFB5MDBaendtWU9pcU1XZ3l0LWxMdEZxV3hj?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-24T22:54+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
   {
-   "title": "ロシア・ウクライナのＸマス停戦おおむね維持、双方が一部違反主張（ロイター）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CdWpWelgzT1BDanlmcDUtRDVOVW02Rm1Qc21iRDNvLUtoRXRlQnNYTzNrOWZkd290SFBPdmZfWWpJT3ZSZC1iVEtaZFZ6aHFWLWlIeWRyUTFwNF9XMmZNck8ySWVsVkx4ZUpNdWZsR2duTkk3aHNLUG9tMnF0eXc?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-25T00:58+09:00",
+   "title": "ロシア・ウクライナのＸマス停戦おおむね維持、双方が一部違反主張",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORTdSRGY5Z0hvNGVmMGxXUWI0Y1YtZno4NFVXZWJTUzdhZk1EVjRXMkJ0NUg4Z2k0SG1OazFvZXExLUhHZzRpb0pXX2ctVmhlX3AzdFl5SU5XZFdWRGI0TGM3UmlyUEs0VFNEYnIzRko5Y3hyeTNnaGxiSUNTZktFSnBWb0hqdw?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-25T01:30+09:00",
    "topic": "ロシア"
   },
   {
