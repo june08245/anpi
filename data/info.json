@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-24T21:45+09:00",
- "errors": [],
+ "updated": "2026-12-24T22:00+09:00",
+ "errors": [
+  "osaka"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -137,6 +139,12 @@
    "label": "中国・台湾",
    "items": [
     {
+     "title": "台湾総統、実戦力強化を指示 陸海空軍の統合演習視察",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Mc3hmM1ZRcGNXdU9GaFJuLURTcG82a0EzWGdMb2Joc2MxQ1RXN1BRR1FJczNFMzc3djA3MVdBbUJKZ1dfeFNzWXM0UQ?oc=5",
+     "source": "47NEWS",
+     "at": "2026-12-24T19:09+09:00"
+    },
+    {
      "title": "中国・廈門翔安空港が来年開港 顧立雄・国防部長「空域の安全と戦備を確保」",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DR1Q1QjdjdEhqVWpWZWJUdHgtM1VjaGF3YUl6bUpSOGFtUTRnWWhNV3lrRGZrc09WSm13cWNGajFicUdUa0d6QkptNDFYenFkSGZqUWc4QlhNMUJY?oc=5",
      "source": "Rti 中央廣播電臺",
@@ -147,12 +155,6 @@
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xdWlrcGVMMUNHZjFNbmRTY05CT1NZN2s2RjhGcUpEYjBnYnF1LWlDVEhOQ0VuQXBsem85ZmdnNzN0Y2ZDLWFVX0pnN2RvZTJieUdxNXh6Wm5OMHVHTTN2bGZxRHVCVDlld3M0RFRqTl8yQkZYd1RUeFhn?oc=5",
      "source": "テレ朝NEWS",
      "at": "2026-12-24T18:07+09:00"
-    },
-    {
-     "title": "台湾総統、実戦力強化を指示 陸海空軍の統合演習視察",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NeGNWYjZNV0ZKQkUzMHZ0bEVNT1FHeTlNWEJNemo3ZlNPU0ZEMEk4RGxzc3RNWW5hXzhGRk8tbmlLQXVkNlFpNllnQ0RPZURXbVZmR1VHbzdVOWlJQjFsNzZR?oc=5",
-     "source": "中日新聞Web",
-     "at": "2026-12-24T16:29+09:00"
     },
     {
      "title": "エイブラムス戦車も初参加 台湾軍が大規模実弾演習 頼総統「平和守るには実力必要」",
@@ -221,40 +223,40 @@
    "label": "ロシア",
    "items": [
     {
-     "title": "ロシアが停戦違反とウクライナ大統領",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LbWtwWXY4anFsaXk3Wkg4NnBvUUx3Qzk4OWVERmktX0I0WjhrSlFlVVhQeDR3SDBoWmkwQzdJRkpGSW5yektwSWJKZXRYdm51UGhWUUVQRWpDN3JxaWc?oc=5",
-     "source": "沖縄タイムス社",
-     "at": "2026-12-24T21:37+09:00"
-    },
-    {
-     "title": "ロシア、ウクライナの一時停戦違反を主張 トランプ氏は仲介自賛",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4bFFIclgzLWFxX3FxRjNCT2kwWWtTa2J4bDJYeVg1WWxudXFIZ1owb05JcGlvUHM3eVZQMnd2aTNXSkJmdXNSWVpSd2k0bDNTV1JFVDRXbVJPMUQ4blU1ZURVbmpHd25u?oc=5",
-     "source": "毎日新聞",
-     "at": "2026-12-24T20:57+09:00"
-    },
-    {
      "title": "タイは、ロシア軍に入隊し、ウクライナで戦うために派遣された43人の国民を特定",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX2c5N2JSUFRhM3NPTHIyY1M5U2prUHRKMVloMU5tX2xscU1tdHJhdEd4U19Yb3pDV2I1b3Brc1NGdjM1bUdvdWZRQ2lybEZDVDd6ajhfbE9SMUNtcmlSUTBEakN2MlJMM0JYYVFjZXNhaWV4LXVPODgwTlVpaE9ObTZzeDV5ZVBINmxoenlGUVA0RThvMGJ4YXdJTHRLck9qbUZJWElDbzg1dw?oc=5",
      "source": "Informat.ro",
      "at": "2026-12-24T19:50+09:00"
     },
     {
-     "title": "ウクライナがクリスマス停戦に違反、346件確認とロシア主張（ＡＦＰ＝時事）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FU1h6VXQzRXQxNnhWMjZFbm9xNDhOLVo1d0FZYVFfMDRmR1ZGRnd2cGFpU21CYXJLU09mdU9QOHhjRnlXOGNyUkRVVk1fRHR0RElCYmVMUUVCTHhVUlpkall6eTBLaWNTRTZ4R0htLVBNaXpEZFl5NTNieVlYLW8?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-24T19:16+09:00"
+     "title": "ウクライナがクリスマス停戦に違反、346件確認とロシア主張",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWSk5EeWFTa0NTUG9UbGxvS3BJNGk2WS1ybTBhNy1YbktTRWpOSVlFRmxNX25NYWtSS19SbFBkTHp4aHdKY3ZWQkhIaFp1OGZlQXhEQUNnbjdBdlFTb3JF0gFkQVVfeXFMTUh2b0JIWmQybHBrdjVTYmNvQVp6Rk5iOGZ0V2lvSGtrRFhHazAyWWFGSC1obFF4RHlrVmNjWjBYOFZ3R2swYWc5MTJxVXM4X1VzXzktOWxrMXdpX1lZVjBtVldMZw?oc=5",
+     "source": "Infoseek",
+     "at": "2026-12-24T19:03+09:00"
     },
     {
-     "title": "ロシアとウクライナ、クリスマス停戦入り 違反主張、合意崩壊も",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvaFRxWC1GaUVHOWhzUG1pVnpoSkJsVGxxX0J1UTk1eWcyYTBLdF9paXZzaTZqcVoxQjRiRjZNN2lxdTNpSW9vY05QeEhuSWxWaHRQRllSMVZiRmJ5QW5ZOVdUWQ?oc=5",
-     "source": "時事ドットコム",
-     "at": "2026-12-24T19:12+09:00"
+     "title": "プーチン氏はだまされているのか 現実とかけ離れた「戦果」、ロシア軍自身の足かせにも",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tV0xpQmJ1R2dqTWZNMW82Ym9Vemg4UUVTTkJ3RmxrNlA3UURKZ2x4Ry1sUDdaUnQ2aFJIRGRyaUE4dDlCWG5Za3RNT25jbm45QXhDVnUwM1I?oc=5",
+     "source": "NewSphere",
+     "at": "2026-12-24T18:33+09:00"
     },
     {
-     "title": "クリスマス停戦開始も…ロシアとウクライナ、和平交渉は難航必至",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVckFBWTNwcmVrU3VoYVp3eTZhNlR1azFlRldNZjd3SXBhRFVZRHJYRFI1SzFBYXd6VV9hQ2lsTE1GbEdKWmQyem1fVVpQV1o1eDRUeEthcm00clkwQW5tTFFraEZIM0lr?oc=5",
-     "source": "毎日新聞",
-     "at": "2026-12-24T18:34+09:00"
+     "title": "48時間のクリスマス停戦始まる 停戦前には…ウクライナでロシア軍による大規模攻撃、少なくとも20人死亡",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9weE0yb0p6VG5qY1hGR2NVcjVIV3hhMkZEVHMtOHhjYVhnTFVFdGdKRjlHc29SX1NqUTRncWExMjJZY3NIUWtTaHYyZw?oc=5",
+     "source": "TVer",
+     "at": "2026-12-24T18:18+09:00"
+    },
+    {
+     "title": "２３日の大規模攻撃時にロシア軍のミサイルがベラルーシ経由でも飛来＝ウクライナ外務省",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZEwzTENlZVNhSGtySUc1X3d5OVRXVnYxYjdMY2I1QjkycElLUzhSb1VNVE9vRUNQSVpWeW1HVnNzNDdUTG80VlE4dXk4bjlwTHpKX0VwcUJ5Q3JnTU84R1ltMUFMbHd2VG5kN2JTdFFoOGxCNlB1ejJMUURIcTNpQ2pvcFpHZVRWcERRS3h2Q2pWckJlVXJrNmMyQlpPVXpmWm8yQkRVbDJmdV94djlmRThqb1haUUFsTlhQRUpzdVJweE9VaHF5NDBXckQ1ODNhSnhsN3FkdTJ6UkdJUGJiVVdoZ9IB6AFBVV95cUxQajlXSHQ1ekJ5RHhsbnhjdkpIUkJ6V1lkN1V3SS1rdU5CYVBKcWpyZTFMd1lrdGdkU1dIb3I0WU1JaTZsdDJDOW9wSHRQbVd4NGNHTDNwbGtnRG5JVEVrc1hSNVpSVkJRSWxaU1FXVmR4Q3czaGpXS3VJeFZyRXU2MWYtQTNfR1hDb1psS1pBWmw5RXlQS3Q1endzVnI3bHBYM0xOM3AyYVROUC1VTk0yWVhzcVl6UnRyUmxWRnlxdG0zTG94ekNmd2tDMXBzMkVIVmpoMGVISGRmSjR5bzdrS29GOVpEbzNt?oc=5",
+     "source": "ウクルインフォルム通信",
+     "at": "2026-12-24T17:57+09:00"
+    },
+    {
+     "title": "ロシア軍へのタイ人勧誘、死亡男性の息子「選択の余地なかったのだろう」",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5seDFPOFR1MmRTRmtqN3hSVTJid2xIajhnTUtJTW83WUJQR280WmViQWgwcURQVmlfRFdVbUl6Wk8wRm9zR3ptVkRtZTZfODdXenB2Ng?oc=5",
+     "source": "時事通信ニュース",
+     "at": "2026-12-24T17:07+09:00"
     }
    ]
   },
@@ -275,6 +277,12 @@
      "at": "2026-12-24T10:00+09:00"
     },
     {
+     "title": "フィンランドが飛行物体を撃墜 露国境越え侵入、発射元は不明（毎日新聞）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03U2dsUFFPU0ZjT0d1VWtfMDY1ZVdoemZpVEk5dGlsS1luM3BUX2ExNGpmTUJpSTFkNTVxdG1pUWZDdUh0dnFLMGJRS1RWSms0QzQ5Z0NZOVFPRzJKWGw1c2UtY2pzSnQ3WldlVEQtNUhZQk9VU2dGcXBXeUFSN28?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-24T07:05+09:00"
+    },
+    {
      "title": "ニクショル・ダン氏、ロシアが欧州によるウクライナ支援を止めるため、破壊工作やサイバー攻撃を利用していると警告",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ3otaUl3T0JXV0VPTnc3MVlSU2F4ZzNYY2pSWXN4b3RrTXZUMF8ybXEtYVhmZ2tfMWd1dUhLaDRVQW9HWHVrTENGbHpPWTVvdXdhSnhpc0gxcW52c2lwQ1NpcnphV0pRaEJFZjZFd1JxMzJkSFROV1EtcGRQVkh2dU5HZHZ4VFgyZkZsRmR5SWx2YWduWTBqUnpIZ0dZd3p6YU8zTW9wZw?oc=5",
      "source": "Informat.ro",
@@ -291,12 +299,6 @@
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Cbk00N1F3V1dQYlhfWDFSWDQtWm9LdzE1NWozNDVONXpvc09mSGpYempsejNtWjktalMtNmhWVWJXZElsVm1QUUwya3RRcEdSV3dVVU5WTGx1SlBUenhzanExdzE?oc=5",
      "source": "Dosya Haber",
      "at": "2026-12-23T17:26+09:00"
-    },
-    {
-     "title": "ウクライナを支援する企業の経営者まで暗殺の脅威に…欧州で警戒が強まるロシアの「ハイブリッド戦」の実態",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1maEVRNW51djdqbk5hU1EwbXhuU3JfQ0o0M3FheU9hUGlzNWg3TDBJX0tfeUM3Q3d6bTdrczI2cWxZZHp0akxjNTJWc2Jnc3phQ2dzTlI4OG1tU3ptdFRIaUFUNVFIbUU?oc=5",
-     "source": "ニューズウィーク日本版",
-     "at": "2026-12-23T10:20+09:00"
     }
    ]
   }
@@ -356,12 +358,6 @@
    "at": "2026-12-24T21:14+09:00"
   },
   {
-   "title": "Yahooメールで世界的な障害が発生／ユーザーはログインやメール送信ができず",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSkVNOEtZeXU2clZLTzAtREpmTnFaTEk3N094RWV5T1ZoRUc5akxNc2VKNmtORG16LXZKYjVKa1QxcGMyQXJDQTlFbU5xWUp5Z1BrdGVkRWFGaTFaSlNiZTg3WkUxVHhVMktsSkZKNS1LWFdCQUo2bFZqdHY1Nmt3N01XLWpKM2dhTFNkbkI4djZXUVpsWWFjcEwyTjd1T2hkb1hLc3RpdEw0ckhYWjNOejdieUJ5eTVK?oc=5",
-   "source": "Informat.ro",
-   "at": "2026-12-24T21:07+09:00"
-  },
-  {
    "title": "総務省がドコモに行政指導、11月の「5G SA」通信障害3件で厳重注意 「社会的影響は極めて大きい」（ITmedia Mobile）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14dDU3ay00bnFuQzZwYVVfNkowTmFlc1ZQeHhDZXFHZzlIbWt2b0lINDFLT2k1bUFMU1pCMGFmUk1SWkFWZU1VWE1MSDc2emc3bDZhSm04cC03cG1hek1VN1F1VUFTYUJmYldOa2dMZDhHTGZ5OVJwbFAwWkgza1E?oc=5",
    "source": "Yahoo!ニュース",
@@ -374,6 +370,18 @@
    "at": "2026-12-24T20:07+09:00"
   },
   {
+   "title": "GMO 不正アクセス受けたサービス終了 利用者データ返却できず",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45T2h1ZkpRVEVoWVFiM0ctMlZLekg0eDdlWFZ6SGdXUVlfSTJYTnZCREQ0YmY4TWF4Q3JYQW1lUXBYU1JVQi03R0w4dDBHcjJWUDZtRmQycUlULVRjZ2FZ?oc=5",
+   "source": "NHKニュース",
+   "at": "2026-12-24T21:56+09:00"
+  },
+  {
+   "title": "サイバー攻撃で日本の競輪が中止に",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNSUpVQklERmxUdDhXa2JnUFNocFc3am1EREp3a1N5eHo4dXNpb20tT2tIZWUzZmVPLUJNVk1oU2Jxejl4RmhQUWQyTVc4WTlqOVBsMVpnZzc1T0k1UEU3THRkOWFoRlZkMWJINFBSN1BnNDRZVFVQejJYM3A1OUR3b2lwU2NteGhnUk5hVDhTUXZ0WHJTakYxeE82R2U1TDhkSFVSZnpTb3RTQklkVC1NVmtlSjJTLUZCMExXMFZZTGdIcElsOUUxUFlrRHhEdy1ZemdIYVBNRGx0NEJfSkx6djlxNmhGZFNDSzJLbGFXN0xRWGl6TjhBRXl4MWtVdkRUZmRWd2xjVkdzUEFFZGJSVXdoWQ?oc=5",
+   "source": "アラブニュース",
+   "at": "2026-12-24T21:46+09:00"
+  },
+  {
    "title": "NHK「日本賞映像祭」システムに不正アクセス 個人情報漏えい",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qVWIzd2VHR0RoWEFYY2g0UEZZWjNKRllLRzJZeGRvM2hMRmJyR04yUFN4M05IZFdoTzlzdnZLWjFLRXJyMjNPSGZtZzl1cXlyVlN1WUpGN1hGZV9UR29z?oc=5",
    "source": "NHKニュース",
@@ -384,12 +392,6 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFbkFlLVcyNjBxNjRDTlg5a1J1dmxVbW92VUJMVFoyTTE3YWZPQlg2UXhMSW5HdUNRcThnZmtpUW1zOVFWRkoxSmZTVFRZVldBLXk4ZDRrTjBiUUk?oc=5",
    "source": "河北新報オンライン",
    "at": "2026-12-24T21:30+09:00"
-  },
-  {
-   "title": "GMO、不正アクセス受けたサービスの再開を断念",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oRGJhM3Q5eTNyT0dKWFk2V0QzeG1OWHllMi04Q25tV3pabXZpeUp0WUNtMUUxeDhHTTFtaUhyOWJhYmRBUV80MzRidXJ0OVFPdWFpakRtLVY2NW9kbFJ1bG1fWjJJRGUzSkFnZVJB?oc=5",
-   "source": "au Webポータル",
-   "at": "2026-12-24T21:21+09:00"
   },
   {
    "title": "ＧＭＯ、不正アクセスのクラウド終了＝１０月から停止、再開できず",
@@ -416,6 +418,12 @@
    "at": "2026-12-24T20:45+09:00"
   },
   {
+   "title": "「GMOサイバー攻撃ネットde診断 for Webアプリ」に新機能 クローリングマップでWebサイトの画面構成と画面間の遷移を可視化",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tODZkMHdYNVdoYWJlS0gyaF9DRUNfQnFPbmN0dVhRa09ZTHNGS2VJaW5EMnpJYm1vTnlZNXAtV0tZNGRRV3d0aGY2OWZVaGVMOUNiWkNtbzdNdw?oc=5",
+   "source": "gmo-cybersecurity.co",
+   "at": "2026-12-24T20:44+09:00"
+  },
+  {
    "title": "GMO、不正アクセス受けたFX関連サービス終了 「顧客の安全を優先」",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45MGFsNG5STHpPYmd2Sl8tZC1ia0tUQUpJbm50VExYOTFPazNyRnZya3ZOUTBld3hTUmh0TnY4X1hUbWN1WGFwV0tPeHNLSmhMS2ctS1VnQXdlRk5wV3VYSlRGTEpZdDk5VUVyNQ?oc=5",
    "source": "日本経済新聞",
@@ -432,31 +440,11 @@
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBQUxJTEk4UjVoV29aS3NMWFV1YS0xek5sLTZDQVlMVTcxcG5LOV9tdms2ZHVjd3U3a2Rta2FqYWpsa0c5V1d6dkhTNW1SU2tYZGJWbQ?oc=5",
    "source": "中日新聞Web",
    "at": "2026-12-24T20:22+09:00"
-  },
-  {
-   "title": "アイリス、個人情報漏えい＝不正アクセスで最大875万人か(時事通信)",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY1M2R0p1cDFxaEJCc1A4ZC1RZEFrV1RZZmlUMlgxR2s0dHJxaGx1aHBXdHV3S1d3ZjNUa2NXdl90cE8zYjNNbU9yemJFSUNpUmNFOFR4dWgzNjRObG5HM2VCT2tZZ3cxOWhCVmxkYWtCNndpSUpIQ0l3UkljbUJPYi14bXhMWHc?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "at": "2026-12-24T20:20+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
-  {
-   "title": "ロシアが停戦違反とウクライナ大統領",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LbWtwWXY4anFsaXk3Wkg4NnBvUUx3Qzk4OWVERmktX0I0WjhrSlFlVVhQeDR3SDBoWmkwQzdJRkpGSW5yektwSWJKZXRYdm51UGhWUUVQRWpDN3JxaWc?oc=5",
-   "source": "沖縄タイムス社",
-   "at": "2026-12-24T21:37+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "ロシア、ウクライナの一時停戦違反を主張 トランプ氏は仲介自賛",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4bFFIclgzLWFxX3FxRjNCT2kwWWtTa2J4bDJYeVg1WWxudXFIZ1owb05JcGlvUHM3eVZQMnd2aTNXSkJmdXNSWVpSd2k0bDNTV1JFVDRXbVJPMUQ4blU1ZURVbmpHd25u?oc=5",
-   "source": "毎日新聞",
-   "at": "2026-12-24T20:57+09:00",
-   "topic": "ロシア"
-  },
   {
    "title": "タイは、ロシア軍に入隊し、ウクライナで戦うために派遣された43人の国民を特定",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX2c5N2JSUFRhM3NPTHIyY1M5U2prUHRKMVloMU5tX2xscU1tdHJhdEd4U19Yb3pDV2I1b3Brc1NGdjM1bUdvdWZRQ2lybEZDVDd6ajhfbE9SMUNtcmlSUTBEakN2MlJMM0JYYVFjZXNhaWV4LXVPODgwTlVpaE9ObTZzeDV5ZVBINmxoenlGUVA0RThvMGJ4YXdJTHRLck9qbUZJWElDbzg1dw?oc=5",
@@ -465,24 +453,24 @@
    "topic": "ロシア"
   },
   {
-   "title": "ウクライナがクリスマス停戦に違反、346件確認とロシア主張（ＡＦＰ＝時事）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FU1h6VXQzRXQxNnhWMjZFbm9xNDhOLVo1d0FZYVFfMDRmR1ZGRnd2cGFpU21CYXJLU09mdU9QOHhjRnlXOGNyUkRVVk1fRHR0RElCYmVMUUVCTHhVUlpkall6eTBLaWNTRTZ4R0htLVBNaXpEZFl5NTNieVlYLW8?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-24T19:16+09:00",
+   "title": "台湾総統、実戦力強化を指示 陸海空軍の統合演習視察",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Mc3hmM1ZRcGNXdU9GaFJuLURTcG82a0EzWGdMb2Joc2MxQ1RXN1BRR1FJczNFMzc3djA3MVdBbUJKZ1dfeFNzWXM0UQ?oc=5",
+   "source": "47NEWS",
+   "at": "2026-12-24T19:09+09:00",
+   "topic": "中国・台湾"
+  },
+  {
+   "title": "ウクライナがクリスマス停戦に違反、346件確認とロシア主張",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWSk5EeWFTa0NTUG9UbGxvS3BJNGk2WS1ybTBhNy1YbktTRWpOSVlFRmxNX25NYWtSS19SbFBkTHp4aHdKY3ZWQkhIaFp1OGZlQXhEQUNnbjdBdlFTb3JF0gFkQVVfeXFMTUh2b0JIWmQybHBrdjVTYmNvQVp6Rk5iOGZ0V2lvSGtrRFhHazAyWWFGSC1obFF4RHlrVmNjWjBYOFZ3R2swYWc5MTJxVXM4X1VzXzktOWxrMXdpX1lZVjBtVldMZw?oc=5",
+   "source": "Infoseek",
+   "at": "2026-12-24T19:03+09:00",
    "topic": "ロシア"
   },
   {
-   "title": "ロシアとウクライナ、クリスマス停戦入り 違反主張、合意崩壊も",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvaFRxWC1GaUVHOWhzUG1pVnpoSkJsVGxxX0J1UTk1eWcyYTBLdF9paXZzaTZqcVoxQjRiRjZNN2lxdTNpSW9vY05QeEhuSWxWaHRQRllSMVZiRmJ5QW5ZOVdUWQ?oc=5",
-   "source": "時事ドットコム",
-   "at": "2026-12-24T19:12+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "クリスマス停戦開始も…ロシアとウクライナ、和平交渉は難航必至",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVckFBWTNwcmVrU3VoYVp3eTZhNlR1azFlRldNZjd3SXBhRFVZRHJYRFI1SzFBYXd6VV9hQ2lsTE1GbEdKWmQyem1fVVpQV1o1eDRUeEthcm00clkwQW5tTFFraEZIM0lr?oc=5",
-   "source": "毎日新聞",
-   "at": "2026-12-24T18:34+09:00",
+   "title": "プーチン氏はだまされているのか 現実とかけ離れた「戦果」、ロシア軍自身の足かせにも",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tV0xpQmJ1R2dqTWZNMW82Ym9Vemg4UUVTTkJ3RmxrNlA3UURKZ2x4Ry1sUDdaUnQ2aFJIRGRyaUE4dDlCWG5Za3RNT25jbm45QXhDVnUwM1I?oc=5",
+   "source": "NewSphere",
+   "at": "2026-12-24T18:33+09:00",
    "topic": "ロシア"
   },
   {
@@ -493,6 +481,13 @@
    "topic": "中国・台湾"
   },
   {
+   "title": "48時間のクリスマス停戦始まる 停戦前には…ウクライナでロシア軍による大規模攻撃、少なくとも20人死亡",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9weE0yb0p6VG5qY1hGR2NVcjVIV3hhMkZEVHMtOHhjYVhnTFVFdGdKRjlHc29SX1NqUTRncWExMjJZY3NIUWtTaHYyZw?oc=5",
+   "source": "TVer",
+   "at": "2026-12-24T18:18+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "台湾総統「平和守るには実力必要」 陸海空軍の実弾演習を視察 米国から購入の戦車も",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xdWlrcGVMMUNHZjFNbmRTY05CT1NZN2s2RjhGcUpEYjBnYnF1LWlDVEhOQ0VuQXBsem85ZmdnNzN0Y2ZDLWFVX0pnN2RvZTJieUdxNXh6Wm5OMHVHTTN2bGZxRHVCVDlld3M0RFRqTl8yQkZYd1RUeFhn?oc=5",
    "source": "テレ朝NEWS",
@@ -500,11 +495,18 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "台湾総統、実戦力強化を指示 陸海空軍の統合演習視察",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NeGNWYjZNV0ZKQkUzMHZ0bEVNT1FHeTlNWEJNemo3ZlNPU0ZEMEk4RGxzc3RNWW5hXzhGRk8tbmlLQXVkNlFpNllnQ0RPZURXbVZmR1VHbzdVOWlJQjFsNzZR?oc=5",
-   "source": "中日新聞Web",
-   "at": "2026-12-24T16:29+09:00",
-   "topic": "中国・台湾"
+   "title": "２３日の大規模攻撃時にロシア軍のミサイルがベラルーシ経由でも飛来＝ウクライナ外務省",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZEwzTENlZVNhSGtySUc1X3d5OVRXVnYxYjdMY2I1QjkycElLUzhSb1VNVE9vRUNQSVpWeW1HVnNzNDdUTG80VlE4dXk4bjlwTHpKX0VwcUJ5Q3JnTU84R1ltMUFMbHd2VG5kN2JTdFFoOGxCNlB1ejJMUURIcTNpQ2pvcFpHZVRWcERRS3h2Q2pWckJlVXJrNmMyQlpPVXpmWm8yQkRVbDJmdV94djlmRThqb1haUUFsTlhQRUpzdVJweE9VaHF5NDBXckQ1ODNhSnhsN3FkdTJ6UkdJUGJiVVdoZ9IB6AFBVV95cUxQajlXSHQ1ekJ5RHhsbnhjdkpIUkJ6V1lkN1V3SS1rdU5CYVBKcWpyZTFMd1lrdGdkU1dIb3I0WU1JaTZsdDJDOW9wSHRQbVd4NGNHTDNwbGtnRG5JVEVrc1hSNVpSVkJRSWxaU1FXVmR4Q3czaGpXS3VJeFZyRXU2MWYtQTNfR1hDb1psS1pBWmw5RXlQS3Q1endzVnI3bHBYM0xOM3AyYVROUC1VTk0yWVhzcVl6UnRyUmxWRnlxdG0zTG94ekNmd2tDMXBzMkVIVmpoMGVISGRmSjR5bzdrS29GOVpEbzNt?oc=5",
+   "source": "ウクルインフォルム通信",
+   "at": "2026-12-24T17:57+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "ロシア軍へのタイ人勧誘、死亡男性の息子「選択の余地なかったのだろう」",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5seDFPOFR1MmRTRmtqN3hSVTJid2xIajhnTUtJTW83WUJQR280WmViQWgwcURQVmlfRFdVbUl6Wk8wRm9zR3ptVkRtZTZfODdXenB2Ng?oc=5",
+   "source": "時事通信ニュース",
+   "at": "2026-12-24T17:07+09:00",
+   "topic": "ロシア"
   },
   {
    "title": "「北朝鮮、ロシアへの武器供給を事実上中断…ドローン戦争で需要減少」（中央日報日本語版）",
@@ -602,6 +604,7 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」1件",
     "北朝鮮：「ミサイル」1件",
+    "ロシア：「攻撃」「ミサイル」2件",
     "欧州・NATO：「攻撃」「破壊工作」2件"
    ],
    "items": [
@@ -618,10 +621,10 @@
      "at": "2026-12-24T11:33+09:00"
     },
     {
-     "title": "セルビアでTNT火薬工場の一角が爆発、ロシア破壊工作説浮上 露否定も欧州との緊張必至",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXeU01T1owYlRXVlhQQXJvQzVETFhiV2JJb0NTaXZCWXBGUnFFeEg2a3RadmV0NTh5UEpVYVI4ckc5N1FqSWJRNURselFxTy1Vb2I2QzJXT2t0RkpSRy1tX00yOTZLVG1zUGlCZjBOSkl1djlKQUE?oc=5",
-     "source": "産経ニュース",
-     "at": "2026-12-24T10:09+09:00"
+     "title": "48時間のクリスマス停戦始まる 停戦前には…ウクライナでロシア軍による大規模攻撃、少なくとも20人死亡",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9weE0yb0p6VG5qY1hGR2NVcjVIV3hhMkZEVHMtOHhjYVhnTFVFdGdKRjlHc29SX1NqUTRncWExMjJZY3NIUWtTaHYyZw?oc=5",
+     "source": "TVer",
+     "at": "2026-12-24T18:18+09:00"
     }
    ]
   }
