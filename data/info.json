@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:45+09:00",
+ "updated": "2026-12-24T19:51+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-17T22:29:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-24T19:45:00+09:00",
+   "place": "宮城県沖",
+   "mag": "3.5",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-24T13:06:00+09:00",
    "place": "千葉県南東沖",
@@ -72,16 +82,6 @@
    "at": "2026-12-24T00:11:00+09:00",
    "place": "茨城県沖",
    "mag": "3.0",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-23T22:03:00+09:00",
-   "place": "トカラ列島近海",
-   "mag": "2.0",
    "maxi": "1",
    "maxiRank": 1,
    "osaka": "",
@@ -309,6 +309,12 @@
    "at": "2026-12-24T19:30+09:00"
   },
   {
+   "title": "📢【精華町・木津川市の方必見！】南海トラフ地震＆私たちの街の活断層を知る防災講演会",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZeWI2cUt6QmpsNDk3ak9jc0hoaDJzUG9WdktDaGZ6WTJDNkdJWVJxTjRXUjlfTmxKWmliTUVBYU14M1B1QWFnRDkzbFBTdGRteFAwbV9ablVlalo1cGZZ?oc=5",
+   "source": "選挙ドットコム",
+   "at": "2026-12-24T18:50+09:00"
+  },
+  {
    "title": "最大約1万4500人が死亡 南海トラフ巨大地震 県が想定を新たに公表 各市町村の被害は 大分",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SR255NG9kQW5vMEVhM3ZrYVlIeHRCUlpkMTRDTnh4TFpEbHotbkU1WWdfVkd6bzZZb1JUQlhtM3BrbmZaRGZhUXRxOWZBdw?oc=5",
    "source": "FNNプライムオンライン",
@@ -331,12 +337,6 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vTW9DVlhxSmlhN1JiTGRPTmR4QXMxdkFDbkNmUGlITDNBTU9qejMwVEx3ZDhGR0tTM0Z5a204N0pJblFReDZ6dk1CdVNGdmx0cnlQd2ZKTWh4SURSQ1VfM3V6WTAyOGswbkZ1aVlsSUlXVGpGMzBPWWF0SGRpS3M?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-24T12:02+09:00"
-  },
-  {
-   "title": "新日本空調／南海トラフ想定しＢＣＰ訓練実施／名古屋支店でＷＳ形式の訓練も",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BU3MybU5uckx2NFhfRDBnQW1JVHFudjlielVMZTlhby1TRk4waXFuU205N3JrdVg4d0h1NzFBRXAwZzQ2cU5r?oc=5",
-   "source": "日刊建設工業新聞",
-   "at": "2026-12-24T11:52+09:00"
   }
  ],
  "outage": [],
@@ -349,12 +349,6 @@
   }
  ],
  "cyber": [
-  {
-   "title": "ドコモに行政指導 11月の3度通信障害で 総務省（時事通信）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LY3ZvdExzTXFIOVIxbnU5QVVzT0lJYXRFM1k4Z1hjSmpZT05XLXFmb3JyLUpIZU9lQXRBeXNHdjVtVG04YURiVFZ1Vkk1M0V1YUNHN203eFNWNWMzYVFDNjEtbGo1bFdvc01mQU1mOG5OZzJDSmJ1dktaUWxrWGc?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-24T19:13+09:00"
-  },
   {
    "title": "ドコモに行政指導＝１１月の３度通信障害で―総務省",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmVzFOdjF3eXFrenUwd09ueGlETF91NlJDTHQ1T092blVERjgwZWszX08tVEFwc3FJaW01Wm5VYXFzVVJoNENtZU1FRzJpMVU3c1hDY2dlTlhRTi0xTXVJ?oc=5",
@@ -374,16 +368,16 @@
    "at": "2026-12-24T18:33+09:00"
   },
   {
-   "title": "「マイナポータル」システム障害 引っ越し手続きなどサービス停止",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3OWpoN3RaanlCYTdvNFdOREw5UWxybS0wNDB3SFd4WEZJejZ0LVlYcXRrZHN2NXVOV1YyNXF2VlE0NXM5QUZCVEJQQVJESWEteTFUZm1oQThGTFU?oc=5",
-   "source": "ABEMA",
-   "at": "2026-12-24T18:31+09:00"
-  },
-  {
    "title": "総務省、NTTドコモを厳重注意 3度の通信障害 「緊急通報に影響なし」の誤案内も問題視",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdXVlZVdRSDg2N0xqc0pqcXFoa3czQjA2bEJWdkdqYnczOHhxenAzUzFSaW5VeUJSQVFVMjBXMFdFSzZiWFBWVWdsVGM3SWYzanpVM3NLSG5XT1lMNTM5MFcyZDZyS0FZTml4a2R2eUpXd0c2cWFfRkdwTTdvNG1udg?oc=5",
    "source": "UQライフ",
    "at": "2026-12-24T18:22+09:00"
+  },
+  {
+   "title": "西友の一部店舗で一時レジシステム障害 クレジットカード利用やバーコード決済が不可能に 現在は全店舗復旧",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EbGJvcWR2VVM1ODg0dlZBRVB4SGQyR1B1NUo1d1htWThnZEJENkdibF9iM0RqU2ZIMjlCX2I5M0hoSEJZRG9zWkE3cDJCMjhXT2g4aFpDTDhKSnlj?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-24T18:21+09:00"
   },
   {
    "title": "総務省、NTTドコモ厳重注意 通信障害3度「深刻な影響」",
@@ -392,10 +386,28 @@
    "at": "2026-12-24T17:58+09:00"
   },
   {
-   "title": "総務省 NTTドコモに行政指導 11月の5G通信障害3件",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZTF8zZ0ZDSG42b3luSFNROVV2VFplaGdLZ0dfNFIybzNHX2pWUDBqeWtNUnhjaVN2dG1tNHhRQUJkeVJNcHEydS0xX3F1eG1Pd2tSWjE1RQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-24T17:50+09:00"
+   "title": "パンジョポイント、委託先へのサイバー攻撃で約8万4,000人の個人情報漏洩の恐れ パスワードやポイント残高も対象",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMVRFTThqcXdIdTZ5SXpiN0pJVVdLX2t0bEMxSjE2Z3h1WEtNWG5xUjU2dE5jUnoxMzc4LW5iS3FpRFhqODRjZWJ3UlctY1h2SzJQWm1iMDRFcjdFNnc2V1ByaXpTeWVpU0tSWGhIZXlQaUlMVjc5cVlSSUR4TDNpdGtOamd3UHoyb2lxZDFob2JydVVOV005Mm1WTmxmMTItVm9rTnA0MUNieXM?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-24T19:47+09:00"
+  },
+  {
+   "title": "年末年始休暇中にもサイバー攻撃の可能性…セキュリティー対策を 担当者不在で被害拡大のおそれ 国家サイバー統括室などが呼びかけ",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fb0FHMkNEY013UmR5ZExYM0hRYmtlcEVsblotbmdiMzA4eHY4R3FyRkE1cHE0djgwcjZnOTJMQmc1SmZHazdyanhHY1ZabWJHUEtmRGtndGxGRGY1bXhuSGpFSEh0QVpZ?oc=5",
+   "source": "Infoseek",
+   "at": "2026-12-24T19:46+09:00"
+  },
+  {
+   "title": "ＧＭＯがＦＸ取引用サービス終了、不正アクセスで「数百万円規模の損失」相次ぐ…被害申告は計３０億円弱",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44cmNLcUkxOE1jS3dXM3RmUEwzdjY4SUR4UmI0MHFYTjRlWmlDTC1qdlp6NmJCZjZuWnJlN0o4RGxEd04yTXNyUDFjeDVpNEVoUHoxbXA5UUMwcDJ6SGF5dEFlLUQ?oc=5",
+   "source": "読売新聞",
+   "at": "2026-12-24T19:45+09:00"
+  },
+  {
+   "title": "いよてつ高島屋オンラインストアに不正アクセス【愛媛】（eat愛媛朝日テレビ）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54bWpOSVlqYUQ2T2FaclVjWThtRGRsZ3M2eER6cVFVY3lDeDNPbGRIc0ZiRmhpbm81dGFjRE5MbFhlS0lWOUtIZHJQYmhzdGE4QzdFSHE2NzNraXN0RFVSeFN5Rk5WUGl3Rk0zNzZLdVVxQ1IwVFNMMklzR0oxdE0?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-24T19:44+09:00"
   },
   {
    "title": "GMO「お名前.com デスクトップクラウド」サービス終了を発表 不正アクセスで再開断念（TBS NEWS DIG Powered by JNN）",
@@ -422,22 +434,10 @@
    "at": "2026-12-24T19:08+09:00"
   },
   {
-   "title": "ＧＭＯ不正アクセスのクラウドサービス終了",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51aHlSclQ2SWF6YUM5ZEhsdjc5Y05YSkFGa202MjE1dkFYQVZUV2NENEQ4ajlPY3lkUXhNQ1BnMWVERDlrMWNSYlRZeXp6eTZmQ0FIY3paWVpXV3RkN0E?oc=5",
-   "source": "沖縄タイムス社",
-   "at": "2026-12-24T19:06+09:00"
-  },
-  {
    "title": "【速報】GMO不正アクセスのクラウドサービス終了",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95ellGMU5fcW5pckRULVJzMWNReklhN0luWWhpUjBjUEJFRk1PbU53anROLWFtZWtJYWo5a1RSQkU0aThjR3VMUTBjSQ?oc=5",
    "source": "47NEWS",
    "at": "2026-12-24T19:06+09:00"
-  },
-  {
-   "title": "ムービーウォーカー、映画チケット販売システムに不正アクセスで情報漏洩、購入完了メールの転送機能を悪用",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWFZaV2szTXl1N0NBZXc0UHdvdFk0a2ExQ283Z001Ukp3RlZYd055d001ZWZfRGNHYXJrMGJMZVNEcUgzczdHMWZWTERSV1Q5X2MyVEhCVnh5ZkE0UWNHLU9vYTM2N3Vtcy1KYm5OYUpDdTJDZW1yWXpSeUM5WVRrekZRbWpsbHBLX29vUW5iYnZnYVptQnpRX19NR2RtdlVOSEFiYmphNFNWTVk?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-24T19:00+09:00"
   }
  ],
  "tokyo": [],
@@ -588,7 +588,7 @@
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "「ドコモに行政指導 11月の3度通信障害で 総務省（時事通信）」"
+    "「ドコモに行政指導＝１１月の３度通信障害で―総務省」"
    ]
   },
   "japan": {
