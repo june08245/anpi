@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:30+09:00",
+ "updated": "2026-12-24T18:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -119,16 +119,16 @@
      "at": "2026-12-24T04:00+09:00"
     },
     {
-     "title": "イランの化学兵器開発阻止で合意 米イスラエル首脳会談…合同の戦略作業部会設置へ",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sREpyVXZLTDdRX3JkQjFPSnB3RGxDT00zTUNrcXZJMW1icVN3bmhSeWlWRjdPc0hoX1NzMFd1SXluYi05QXlqVVRFbXBKU3lBR0JzVUkxZnVibHc?oc=5",
-     "source": "ABEMA",
-     "at": "2026-12-24T01:46+09:00"
-    },
-    {
      "title": "【日経解説】米国・イスラエル初会談 イラン再攻撃の可能性は？",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmMjZFWUJDS2ZvdVdSX0tWRTdOWVhvOTBldG1OWWFwejVuSHZtSGN4YjZtYlcwY3pfaHQwZVVON0RsZXRqck5RQWhNWXZja3dhWUQwOEdEcWh4ZDBsRWRSNHhmbmJxeWFF?oc=5",
      "source": "テレ東BIZ",
      "at": "2026-12-23T21:00+09:00"
+    },
+    {
+     "title": "トランプ大統領、イランへの武力行使を当面見送る意向 国際原油価格が下落、米株先物は急騰",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pX1hoWW0zR0JiWmFvUi1wN3ZFbGVTSjF3MUk3OWYxRDhWZnBQU0I5am9IYld5bDBCTXMzTE9TY2phMVF0VFJhV2NzMUdSWmRsMTdzdFZRRkhuZmYwR2hBXy0yS3dUU2VXTjg4NkVWZHNYclpL?oc=5",
+     "source": "BigGo ファイナンス",
+     "at": "2026-12-23T20:55+09:00"
     }
    ]
   },
@@ -136,6 +136,12 @@
    "key": "china",
    "label": "中国・台湾",
    "items": [
+    {
+     "title": "中国・廈門翔安空港が来年開港 顧立雄・国防部長「空域の安全と戦備を確保」",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DR1Q1QjdjdEhqVWpWZWJUdHgtM1VjaGF3YUl6bUpSOGFtUTRnWWhNV3lrRGZrc09WSm13cWNGajFicUdUa0d6QkptNDFYenFkSGZqUWc4QlhNMUJY?oc=5",
+     "source": "Rti 中央廣播電臺",
+     "at": "2026-12-24T18:18+09:00"
+    },
     {
      "title": "台湾総統、実戦力強化を指示 陸海空軍の統合演習視察",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NeGNWYjZNV0ZKQkUzMHZ0bEVNT1FHeTlNWEJNemo3ZlNPU0ZEMEk4RGxzc3RNWW5hXzhGRk8tbmlLQXVkNlFpNllnQ0RPZURXbVZmR1VHbzdVOWlJQjFsNzZR?oc=5",
@@ -165,12 +171,6 @@
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZYlRVSmE0OHRYVnZMdlUtcTl5cTZsMUtaMV9fMERZUEI5VGxVZGt2ZG9MQVFGZ21OUDNfZGpMX3NXdWhXdWhwNEloeXJZX0VRVjF0NEZ6Qno?oc=5",
      "source": "大紀元 エポックタイムズ",
      "at": "2026-12-23T08:52+09:00"
-    },
-    {
-     "title": "中国、原潜ミサイル発射実験 太平洋に着弾、日本は懸念伝達",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93RE55WkhpMV9kVU84UzNReHZCenZjakNxVzN4UjJvdTlhRFJNVlhHc20xVVg5aE1HazBQSXpGckp3OWZ1al9jOWdWbkZnTFkwN2hpQ3VJVm9qc1VSSDRkcVpUaXRkSFNiS2JoWVdqUQ?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-23T06:15+09:00"
     }
    ]
   },
@@ -198,7 +198,7 @@
     },
     {
      "title": "北朝鮮・金正恩総書記の随行回数、軍関係者3人が3位以内…核・ミサイル増強と通常兵器の近代化に注力",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkYxdUdCSFcyd2hXMUNzM2Zjbk12RmktZnJXaW1LOGtmeEdfbWY4S3J2UW5fNS1HQW8yeThubEpYTHppNHk4RDdLa3QySk40TFNXeTQ0X0xqdnAzQ2xqMGFHeENoai1ELWVfdm93ZXRoN1ZzSzVndm5RdzdEcjFBRw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43cWMwN3oyd2lFM01UOTUtX0o5VkhVVXFnbi05NmJqRlVXdGh1cHh0WTRQVHBITkJKRjZfWWpTT0VPa3ZDY0tEdnIwRm9Sc05XQ05MaDhNd2x3bjNKbXFzTXpfX1B0OFZ4RlozSVNIVDJkM2NZLVV0SG1VWnREM00?oc=5",
      "source": "AFPBB News",
      "at": "2026-12-24T11:33+09:00"
     },
@@ -220,6 +220,18 @@
    "key": "russia",
    "label": "ロシア",
    "items": [
+    {
+     "title": "クリスマス停戦開始も…ロシアとウクライナ、和平交渉は難航必至",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVckFBWTNwcmVrU3VoYVp3eTZhNlR1azFlRldNZjd3SXBhRFVZRHJYRFI1SzFBYXd6VV9hQ2lsTE1GbEdKWmQyem1fVVpQV1o1eDRUeEthcm00clkwQW5tTFFraEZIM0lr?oc=5",
+     "source": "毎日新聞",
+     "at": "2026-12-24T18:34+09:00"
+    },
+    {
+     "title": "プーチン氏はだまされているのか 現実とかけ離れた「戦果」、ロシア軍自身の足かせにも",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tV0xpQmJ1R2dqTWZNMW82Ym9Vemg4UUVTTkJ3RmxrNlA3UURKZ2x4Ry1sUDdaUnQ2aFJIRGRyaUE4dDlCWG5Za3RNT25jbm45QXhDVnUwM1I?oc=5",
+     "source": "NewSphere",
+     "at": "2026-12-24T18:33+09:00"
+    },
     {
      "title": "ウクライナが停戦違反＝ロシア国防省",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Ebmd6SnAwQ2NIRkNBZnJmNXlNMVBqQ0pHTjVybVRhcGxVNjFGN1VVRHlNWHo4S1JBTlBOVmNUWmtSRHJMYWk5MDd0T2JLYVJ4UDk1Yw?oc=5",
@@ -243,18 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6b1QzMTI3R0o0VDB1N2lpelQzNzV6TUVubm1UYmxXaTNTWTd4MzlHRFAwT1VCOHFZTHF4NmNfRHZYOG4yNjRhd2JLc3NvTHNNdTl5dQ?oc=5",
      "source": "日本経済新聞",
      "at": "2026-12-24T17:38+09:00"
-    },
-    {
-     "title": "ロシア軍へのタイ人勧誘、死亡男性の息子「選択の余地なかったのだろう」",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5seDFPOFR1MmRTRmtqN3hSVTJid2xIajhnTUtJTW83WUJQR280WmViQWgwcURQVmlfRFdVbUl6Wk8wRm9zR3ptVkRtZTZfODdXenB2Ng?oc=5",
-     "source": "時事通信ニュース",
-     "at": "2026-12-24T17:07+09:00"
-    },
-    {
-     "title": "和平協議に手詰まり感漂う ロシアとウクライナ",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XZDBJTF9SQVhQV1diR0ZrcE5zX1NUSWVQSnR4UlpLQzFyUTh4Y1lKRmZoSWttMThJQl9sRjdVVDhxZjgwUzZNaDFwNnE4clB3TGNOTnE1cmltZw?oc=5",
-     "source": "北海道新聞デジタル",
-     "at": "2026-12-24T16:31+09:00"
     }
    ]
   },
@@ -287,21 +287,27 @@
      "at": "2026-12-24T03:25+09:00"
     },
     {
-     "title": "【速報】フィンランド空軍が飛行物体を撃墜 ロシア国境方面から飛来 被害なし",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SbWNodlVDREpSNERTaG9lVWZDR09paERvYUU1X1p1VUNlMWF0MkxVbmNHMG5MNExmZ3hNTGVVeFZ1T3FHVHNiV0t2Nk8zU2F3RW80dGFBZzhsSmFzZkR2VWZlSGVORENKTHFhdE5XVEVKb0JhcFlaQi1n?oc=5",
-     "source": "テレ朝NEWS",
-     "at": "2026-12-24T01:34+09:00"
-    },
-    {
      "title": "欧州防衛企業に迫る脅威 ロシア警戒で幹部が24時間警護下に",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Cbk00N1F3V1dQYlhfWDFSWDQtWm9LdzE1NWozNDVONXpvc09mSGpYempsejNtWjktalMtNmhWVWJXZElsVm1QUUwya3RRcEdSV3dVVU5WTGx1SlBUenhzanExdzE?oc=5",
      "source": "Dosya Haber",
      "at": "2026-12-23T17:26+09:00"
+    },
+    {
+     "title": "ウクライナを支援する企業の経営者まで暗殺の脅威に…欧州で警戒が強まるロシアの「ハイブリッド戦」の実態",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1maEVRNW51djdqbk5hU1EwbXhuU3JfQ0o0M3FheU9hUGlzNWg3TDBJX0tfeUM3Q3d6bTdrczI2cWxZZHp0akxjNTJWc2Jnc3phQ2dzTlI4OG1tU3ptdFRIaUFUNVFIbUU?oc=5",
+     "source": "ニューズウィーク日本版",
+     "at": "2026-12-23T10:20+09:00"
     }
    ]
   }
  ],
  "nankai": [
+  {
+   "title": "最大約1万4500人が死亡 南海トラフ巨大地震 県が想定を新たに公表 各市町村の被害は 大分",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SR255NG9kQW5vMEVhM3ZrYVlIeHRCUlpkMTRDTnh4TFpEbHotbkU1WWdfVkd6bzZZb1JUQlhtM3BrbmZaRGZhUXRxOWZBdw?oc=5",
+   "source": "FNNプライムオンライン",
+   "at": "2026-12-24T18:30+09:00"
+  },
   {
    "title": "南海トラフ地震被害想定、大分県の死者1万4500人 7年ぶり見直し",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYbDVkYXVvMzY1N3pFeGJZbjFXY0hNYXNjQVplVzR3dWtXUFFzeHRfWDZQby1nVl9zcDFPTjR5U1NDS1JlbnBURGJ4Zjd3eEU2VldKVGxyVU41RmpkYzBYMFhjVHVDQlU0Uk83ZA?oc=5",
@@ -331,12 +337,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95R2Qzd2kxU0pxdTRhdHo1V1FsVGEtU3cyZG9EczJncjJGdWFvaE45OGlhdU12LVhLR3R5QTE0b3NxMnFRT2p4Q19IYUZobzk0RUl1SERPM29laHZtQVdIVjlMM283UQ?oc=5",
    "source": "Japan Agency for Mar",
    "at": "2026-12-23T20:59+09:00"
-  },
-  {
-   "title": "南海トラフ巨大地震想定 群馬・広島の応援県職員受け入れで初訓練",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5RGhlc2lLTzZVeG1OaFEtT0VzenBHUE5ELUt0OVJ5Z24tbWgwTTFoUjJNcXcyQVN5Wjk1TDdwdTlrenR6cVVlUDcweTRoX1JsV0Q0bVJMR21OVHJ1MmtpUA?oc=5",
-   "source": "愛媛新聞",
-   "at": "2026-12-23T20:52+09:00"
   }
  ],
  "outage": [
@@ -357,10 +357,28 @@
  ],
  "cyber": [
   {
+   "title": "ドコモの通信障害が3回続いた原因 1回目の復旧作業で設定まで削除、総務省が厳重注意 「圏外」で緊急通報に必要だった操作",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhMUxaSDlUSUlnbVp2c2hTdmV1VEVoTUpBVjE4WHV0UFJDZ1k4U05CUjA4ZGpaSzRkb2k3TkxHLW1nSzZzNmpGRDdfSWFpZnR4RUQxM3J0TG1FRkRGZTdKb2NieDZCWUkzV2ZpMzY5b0RXUQ?oc=5",
+   "source": "mediadogs.jp",
+   "at": "2026-12-24T18:38+09:00"
+  },
+  {
+   "title": "総務省、NTTドコモに行政指導 ― 11月に相次いだ3件の5G SA通信障害を受けて",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCVW5URVVqVGRBMmVob3c0U2hlVWZOLWpOSGU4d1RVdGp5RlJJdTFWTmJtWWYxLWVnY01oemozRG9UNDdrNm9OYU5mVWlmZzA5TEZQb1ZjQS1SYXZKV0dwS210a0VYR3VfM3c?oc=5",
+   "source": "OREFOLDER",
+   "at": "2026-12-24T18:34+09:00"
+  },
+  {
    "title": "総務省、NTTドコモを厳重注意 3度の通信障害 「緊急通報に影響なし」の誤案内も問題視",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdXVlZVdRSDg2N0xqc0pqcXFoa3czQjA2bEJWdkdqYnczOHhxenAzUzFSaW5VeUJSQVFVMjBXMFdFSzZiWFBWVWdsVGM3SWYzanpVM3NLSG5XT1lMNTM5MFcyZDZyS0FZTml4a2R2eUpXd0c2cWFfRkdwTTdvNG1udg?oc=5",
    "source": "UQライフ",
    "at": "2026-12-24T18:22+09:00"
+  },
+  {
+   "title": "NTTドコモ障害 総務省が厳重注意",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tNkNYc1JvTnlWRFFDY2tCenNKZ3JKb0hQclE1T3BZbmt4T21sd0ZfMno5Q2ZWWGlBZGtIMFM1T2F1aFNkVXc4VUNhUlc3VXc0?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-24T18:20+09:00"
   },
   {
    "title": "総務省 NTTドコモに行政指導 11月の5G通信障害3件",
@@ -399,6 +417,18 @@
    "at": "2026-12-24T17:00+09:00"
   },
   {
+   "title": "山口県で研修予約システムに不正アクセス、受講者情報約600件流出",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuQ1B0UjZSckR2OVozdGJqNGphZld0Q0VDRXZaRzVlaUZoLUtBOHVRdmFuM2NFSldjbkpRMGJrQkpILXppTlpIaUl4cw?oc=5",
+   "source": "47NEWS",
+   "at": "2026-12-24T18:34+09:00"
+  },
+  {
+   "title": "Joshin、個人情報の漏洩のべ38万件 不正アクセス最終調査で",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDRE5VLVdiVzFPSzhUTHJ6NEM4XzdsOVFVMlhTdDZWbUI2emxKV0N5QjNEMU1paDc3eWJCbjZXZHlOQnJFdGlrdDJmYXExUlZYa2hHX2NpRmk5ZmtSNGNCTWUyM1JUYVhHTzI0Sg?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-24T18:29+09:00"
+  },
+  {
    "title": "バンナム、ゲーム開発環境への不正アクセスを発表ー『アイマス ミリシタ』最大約50万アカウントの情報が漏えい（インサイド）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXMXNUQ1lCcVo1bG9jRGdZbzZfQUlaWHhfNnNIOUthZkE2Q2M2VjMyVnVQeEFvNVo5XzB6enQ3aUx0emxkVkI1a3p1ZVBkakpoZXU4Wi1VSkUtVDlCZ3IwUFBSYlpzYW1WZFEwVFFkQzFSS3Bsc3l2WWkweEtyOVE?oc=5",
    "source": "Yahoo!ニュース",
@@ -415,47 +445,38 @@
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SNjFNdWFjOFhWWjRQV29sRTVha3o1ZWFEbGJ5MjJPeDFGaUR6LUdqdHF3RGV0TFppWktKRnJPWFByV211QTlxeFFYY2VMUUV6UnJQOFcyUQ?oc=5",
    "source": "TRAICY（トライシー）",
    "at": "2026-12-24T18:17+09:00"
-  },
-  {
-   "title": "カバヤ食品、通常出荷再開 不正アクセスで停止",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1STnczYzB4VWdmZXBFVXRLWUt0YndRdEFFZUtieWZnWHpwYTB4TlRCWmZ0aGRhcTJ4elBlc3NuWElFTFFGeEVWU25HYkE2ak10WWlmUU5CaUo3dw?oc=5",
-   "source": "北海道新聞デジタル",
-   "at": "2026-12-24T18:11+09:00"
-  },
-  {
-   "title": "中部電、選考辞退者3941人の個人情報漏洩 委託先に不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wbjlnQTRVWFdQNUY1YVM5bldEZkZ2ODQ3MnlEb283dVlBTVE5d1lxQ3VUYXBuT0xOWGdXM0l1bjAxVzlVVy1PV0d1TjRzajg0dGE1UHNVRlZqNGUtUk9kUTRhNTczVjA?oc=5",
-   "source": "朝日新聞",
-   "at": "2026-12-24T18:09+09:00"
-  },
-  {
-   "title": "エフ・コード、提供終了の「hachidori basic」にサイバー攻撃 メールアドレス 8,383件漏洩の恐れ、規約に削除時期の定めなし",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTGZua29LUFhxdWI3bzNPUHRTZThpbkItbzBUZy1WNFRBQVBacmVjVUNrMThNSFFNVENNTkJGUTVDUFZadWNjWElmMXdGQ2d5OUVpVUd6enVMclNETVhDTlpzTkdUY0RfT0hfZGtuemotWEZjeVlSVDFKS0c0RWVDVWhjd3c5dHRsV0ViYmRCQUtYbVY2bGQ5TldpcVFSeWpZTjFrXzEwSjM3dw?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-24T18:00+09:00"
-  },
-  {
-   "title": "ベーシック[519A]：当社サービス「ferret One」への不正アクセスによる外部サービス連携用認証情報の不正取得および 個人情報の漏えいに関するお知らせ（第二報） 2026年12月24日(適時開示) ：日経会社情報DIGITAL",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zVDhGUGpiYXJ3RGE3aUY0VGN6dkEyY2RjWmpsWU10S1l0c1FNVDRPcHZRY2dDYWtiN1l5Z2JfYWdLSTB6bERsMVZzTWV2NEljaGNoN1kwZEM1VHhYZk1GR1VmdzltU0QydGc?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-24T18:00+09:00"
-  },
-  {
-   "title": "KDDI系ライブポケット、メアド1039万件流出 委託先に不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96UE9rWnd3akFKejNRclZTVWE4LUJMNU9pRW9EWHFjYldEcTRFWDNmMHgyeHFHdU9VZEItODdfSE5lWjFEUk44cURRX2M4YkxEcFA0OXVhdmRpNHBzd294aGxsLTVWdkVvNFY0bA?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-24T17:59+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
   {
+   "title": "クリスマス停戦開始も…ロシアとウクライナ、和平交渉は難航必至",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVckFBWTNwcmVrU3VoYVp3eTZhNlR1azFlRldNZjd3SXBhRFVZRHJYRFI1SzFBYXd6VV9hQ2lsTE1GbEdKWmQyem1fVVpQV1o1eDRUeEthcm00clkwQW5tTFFraEZIM0lr?oc=5",
+   "source": "毎日新聞",
+   "at": "2026-12-24T18:34+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "プーチン氏はだまされているのか 現実とかけ離れた「戦果」、ロシア軍自身の足かせにも",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tV0xpQmJ1R2dqTWZNMW82Ym9Vemg4UUVTTkJ3RmxrNlA3UURKZ2x4Ry1sUDdaUnQ2aFJIRGRyaUE4dDlCWG5Za3RNT25jbm45QXhDVnUwM1I?oc=5",
+   "source": "NewSphere",
+   "at": "2026-12-24T18:33+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "ウクライナが停戦違反＝ロシア国防省",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Ebmd6SnAwQ2NIRkNBZnJmNXlNMVBqQ0pHTjVybVRhcGxVNjFGN1VVRHlNWHo4S1JBTlBOVmNUWmtSRHJMYWk5MDd0T2JLYVJ4UDk1Yw?oc=5",
    "source": "時事通信ニュース",
    "at": "2026-12-24T18:23+09:00",
    "topic": "ロシア"
+  },
+  {
+   "title": "中国・廈門翔安空港が来年開港 顧立雄・国防部長「空域の安全と戦備を確保」",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DR1Q1QjdjdEhqVWpWZWJUdHgtM1VjaGF3YUl6bUpSOGFtUTRnWWhNV3lrRGZrc09WSm13cWNGajFicUdUa0d6QkptNDFYenFkSGZqUWc4QlhNMUJY?oc=5",
+   "source": "Rti 中央廣播電臺",
+   "at": "2026-12-24T18:18+09:00",
+   "topic": "中国・台湾"
   },
   {
    "title": "48時間のクリスマス停戦始まる 停戦前には…ウクライナでロシア軍による大規模攻撃、少なくとも20人死亡",
@@ -476,20 +497,6 @@
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6b1QzMTI3R0o0VDB1N2lpelQzNzV6TUVubm1UYmxXaTNTWTd4MzlHRFAwT1VCOHFZTHF4NmNfRHZYOG4yNjRhd2JLc3NvTHNNdTl5dQ?oc=5",
    "source": "日本経済新聞",
    "at": "2026-12-24T17:38+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "ロシア軍へのタイ人勧誘、死亡男性の息子「選択の余地なかったのだろう」",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5seDFPOFR1MmRTRmtqN3hSVTJid2xIajhnTUtJTW83WUJQR280WmViQWgwcURQVmlfRFdVbUl6Wk8wRm9zR3ptVkRtZTZfODdXenB2Ng?oc=5",
-   "source": "時事通信ニュース",
-   "at": "2026-12-24T17:07+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "和平協議に手詰まり感漂う ロシアとウクライナ",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XZDBJTF9SQVhQV1diR0ZrcE5zX1NUSWVQSnR4UlpLQzFyUTh4Y1lKRmZoSWttMThJQl9sRjdVVDhxZjgwUzZNaDFwNnE4clB3TGNOTnE1cmltZw?oc=5",
-   "source": "北海道新聞デジタル",
-   "at": "2026-12-24T16:31+09:00",
    "topic": "ロシア"
   },
   {
@@ -543,7 +550,7 @@
   },
   {
    "title": "北朝鮮・金正恩総書記の随行回数、軍関係者3人が3位以内…核・ミサイル増強と通常兵器の近代化に注力",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkYxdUdCSFcyd2hXMUNzM2Zjbk12RmktZnJXaW1LOGtmeEdfbWY4S3J2UW5fNS1HQW8yeThubEpYTHppNHk4RDdLa3QySk40TFNXeTQ0X0xqdnAzQ2xqMGFHeENoai1ELWVfdm93ZXRoN1ZzSzVndm5RdzdEcjFBRw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43cWMwN3oyd2lFM01UOTUtX0o5VkhVVXFnbi05NmJqRlVXdGh1cHh0WTRQVHBITkJKRjZfWWpTT0VPa3ZDY0tEdnIwRm9Sc05XQ05MaDhNd2x3bjNKbXFzTXpfX1B0OFZ4RlozSVNIVDJkM2NZLVV0SG1VWnREM00?oc=5",
    "source": "AFPBB News",
    "at": "2026-12-24T11:33+09:00",
    "topic": "北朝鮮"
@@ -582,20 +589,13 @@
    "source": "Yahoo!ニュース",
    "at": "2026-12-24T08:06+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "原油価格が3%超の大幅下落、トランプ大統領がイランへの軍事行動を否定",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxMF9Dd3l4aEE3U1Q2VDR5eFozazFON2NrY2V4SGVObWZUV0hhUFhYdkxTSk5KTkFpMTNWc1A4OFJmclQ4N25aNW5oeE5JaWMtYUswOU1HOVg4YVFVUFgySUYtTkhhemVsbmhzajg4TENqODV4bzZmUjZBRQ?oc=5",
-   "source": "VOCO News",
-   "at": "2026-12-24T07:33+09:00",
-   "topic": "イラン・アメリカ"
   }
  ],
  "status": {
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "「総務省、NTTドコモを厳重注意 3度の通信障害 「緊急通報に影響なし」の誤案内も」"
+    "「ドコモの通信障害が3回続いた原因 1回目の復旧作業で設定まで削除、総務省が厳重注」"
    ]
   },
   "japan": {
@@ -621,7 +621,7 @@
     },
     {
      "title": "北朝鮮・金正恩総書記の随行回数、軍関係者3人が3位以内…核・ミサイル増強と通常兵器の近代化に注力",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkYxdUdCSFcyd2hXMUNzM2Zjbk12RmktZnJXaW1LOGtmeEdfbWY4S3J2UW5fNS1HQW8yeThubEpYTHppNHk4RDdLa3QySk40TFNXeTQ0X0xqdnAzQ2xqMGFHeENoai1ELWVfdm93ZXRoN1ZzSzVndm5RdzdEcjFBRw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43cWMwN3oyd2lFM01UOTUtX0o5VkhVVXFnbi05NmJqRlVXdGh1cHh0WTRQVHBITkJKRjZfWWpTT0VPa3ZDY0tEdnIwRm9Sc05XQ05MaDhNd2x3bjNKbXFzTXpfX1B0OFZ4RlozSVNIVDJkM2NZLVV0SG1VWnREM00?oc=5",
      "source": "AFPBB News",
      "at": "2026-12-24T11:33+09:00"
     },
