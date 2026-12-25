@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-25T17:30+09:00",
- "errors": [
-  "world_topics",
-  "nankai",
-  "outage",
-  "japan",
-  "cyber",
-  "osaka"
- ],
+ "updated": "2026-12-25T17:45+09:00",
+ "errors": [],
  "warnings": {
   "area": "大阪市",
   "items": [
@@ -139,16 +132,16 @@
      "at": "2026-12-25T07:55+09:00"
     },
     {
+     "title": "米、イラン港湾「再封鎖」宣言 覚書機能不全、３夜連続攻撃",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95Tk5CTjdpYVpJV2xEdEtXRnV1UFItSW1YWnF6eFNESnUwS25BNjJQRk9WTGhNQ1lJaXBiV19FY0EzbHpjbE11RWhGOTdiRC1uYXJuVmdtNmJBVlI5NDlUR3BzTHo3SGFUeFRTQ28wY2pqVWdITGdUTmxJRnE?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-25T07:44+09:00"
+    },
+    {
      "title": "マクロン氏、イラン大統領と会談 対仏敵対行為を非難",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13amY1bF9rMzhaTm43TkRNdlR4WUItTXpCRTJka0RxUTBUdHRGbW5id19UZ1NldHE4OVdocVRnNFNCY28yWmxRdDdTek8yb25wLWh1SVhUN202YThHb0ZmZnVjQ3ZMQnBzWHNUQjZMY2h2RE5VZlJNN3lFLW5xZHM?oc=5",
      "source": "Reuters",
      "at": "2026-12-25T00:37+09:00"
-    },
-    {
-     "title": "革命防衛隊、イラン南東部で米軍無人機撃墜／ホルムズ海峡では無人艇も破壊",
-     "link": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxOWUY2aHdjdnAyUzJfSF92Q3RiemM5TWRfNHVVZDV4bGRiRXhWS0I1aUh3YVJEWXFHUnp4eENkRzlZYUdod2tDVGRjTU9pVUtKSVZDejhUaXFBQ3BndEw1QV9vYzNKNDVjSFk3UmJsQUROOHlveXRLSkpxcmZBMnI3eDA3Zi00dlpLZTllY3R0ZW1wSERaOVg4T2pJUWxHLXZNMnFBbHpVMjU0d3Uxczk1UHNXVUtsWHJVRFptSnZBWWhnVUMzamFiM3V1RGhWT0RsOVRPQkpsR05OVlB5UEZyay03d2xrZVNlOFdka1hLTGpTc0RYN2hTd3ZoaUpaY1NjZDhCRF9lR3F5cGFVRHB0cWJzcDFDbDcyYndvdTRQNlo1b3ZHZC15UFVyZW9FVzdVRTZYcEtxRnQ0VkFWNFRpdXcwTnJGbHM4WU1NVk5leUxmSWRIS1hmY3lNc2lHWnNIVU1kWG41UjlOUVFXbWF5bFRTMXZMRTFxN0FqaTVLT0h5TW9tSWdSNmw4cU9IaXFmZXZ0Nmx6VkFxTU1vOFpRdDJZMHdiTGpFNUt6TkVrU05ZNXlnS290RHpycVVQVGlVXzZXU21PaXdVd0g5eGo3eU1DaHpYQlFaV2pOUkQxaUIzQ0U?oc=5",
-     "source": "Parstoday English",
-     "at": "2026-12-24T23:04+09:00"
     }
    ]
   },
@@ -156,6 +149,12 @@
    "key": "china",
    "label": "中国・台湾",
    "items": [
+    {
+     "title": "【独自】中国軍、エヌビディア製半導体を「作戦立案」用に入手か...数百万件の入札記録から浮かぶ軍事利用の実態",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PZklfWlkyVVFJYWxtUGRKVFV0MThZRkdJYVg2WHpHOXVxLXgtbEVqbVMwOUhGb0pLay0zcmRLT01NcGdKanFydGkwNHlnNGdUUlByNW04RDVnb2UwcllxZ1BEcDRabFJxb09yV1dtSmJfN1BTTUx6aDdjaTlTdHM?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-25T17:30+09:00"
+    },
     {
      "title": "ロシア外務省報道官「ロシアと中国は共に軍国主義に反対」",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93c2thZWhPSVJoT2NyYVhNNVNGR1otMGJXSjRHbUxXQjUwQzk5RjdqWlJlZTBFQUJZdDVPYlNLM2NJaVNTMnZtTGdpZGVNOXFCRkgza0plNmxVTEI2NXMwQS1sZTdaUlE?oc=5",
@@ -185,12 +184,6 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fdjNxRm00NXlUNGduTE85ZnVZQkw4UmxVY2E5N3dEUm13dzVlZlR3Tnc1Qlo4N0N2b2l3c0VGY0tzWWdiZDFRejZaZw?oc=5",
      "source": "47NEWS",
      "at": "2026-12-24T22:05+09:00"
-    },
-    {
-     "title": "台湾総統「平和守るには実力必要」 陸海空軍の実弾演習を視察 米国から購入の戦車も",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoVkljYy04OXlFZUY2RldKTk52SVhvQl96QnVwMnJiSzJTNkFpeFZKT3dIeXdSYXUtLTVPUnJOS2xheW5NMUVCY2NXSDhXUFIxdUxlcFpWQklNQjQ?oc=5",
-     "source": "ABEMA",
-     "at": "2026-12-24T18:31+09:00"
     }
    ]
   },
@@ -199,9 +192,9 @@
    "label": "北朝鮮",
    "items": [
     {
-     "title": "国会関係者・記者ら信用させ…サイバー攻撃相次ぐ 北朝鮮ハッカー集団か（日テレNEWS NNN）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40WkJCNUNkcmJaM0xzSTFyMEthSERjNTdhWC1jRTBrdDN0dUNZNjRTX2d2Nk1IY3M4bWhvNWdwRG5RdEpFRUJjNDdwSWdBQ2dINzl0XzdrcHhpTkFTbFB6aERCZXNRYVhHTFBMSXI3V2VCaWk4REQ1RDRBYmdTWlk?oc=5",
-     "source": "Yahoo!ニュース",
+     "title": "国会関係者・記者ら信用させ…サイバー攻撃相次ぐ 北朝鮮ハッカー集団か（2026年12月24日掲載）｜日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX20wZ0ZhaUFNNFNkV29ydFFCSVcxWnRHUTFMbUFmZkhaSV9qVzVwdEt0TmI1ZGVZdVBIZVR1bUJwRS05cXo0N2lJSnphTWNoSmN3eWZTNlV3NlZtZ1pfbHhYMy04X29ITXVhSU0zVDlmMWpoeDlHQmZOdnZBY2lmSW5QeTY?oc=5",
+     "source": "日テレNEWS NNN",
      "at": "2026-12-25T16:56+09:00"
     },
     {
@@ -353,10 +346,10 @@
    "at": "2026-12-25T10:50+09:00"
   },
   {
-   "title": "南海トラフ地震、大分県の関連死1454人と初推計 避難者を18万人と見立て",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZZUJmYmdhZ0xLWExyWlhySWUwME02Z0VHMmhPNjhDUWVmb094cXlGSDFxMktkNVNsS0o4MVVtRXdFTmNNRWJ1LUhTZG1tTVpfWWhLZW5iNnJXVV9HcDVzM1Z5aGdZSE93WnNjeGFNNU92SC1mSjV3Sg?oc=5",
-   "source": "Excite エキサイト",
-   "at": "2026-12-25T07:35+09:00"
+   "title": "じつは地震の「震源」は原理的に完璧には決められない!? 南海トラフの複雑な地下構造と観測の限界に挑む、高速震源位置推定ツール「HypoNet Nankai」の驚きの発想【南海トラフ研究最前線】",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10eE02dVRsSElIbktZaHlRQ2R2b2Y1Z1BQX1JRMUliQm94eWFFTWpTM1E2a0lVR2d0OVNBcV9oSHFBT2RNdTNTXzlsdldtV1U?oc=5",
+   "source": "現代ビジネス",
+   "at": "2026-12-25T06:16+09:00"
   }
  ],
  "outage": [
@@ -395,6 +388,48 @@
    "at": "2026-12-25T15:46+09:00"
   },
   {
+   "title": "関西テレビの社内システムに不正アクセス メディア関係者含む228人の氏名やメールアドレスなどの漏えい判明 視聴者の個人情報は登録されていないシステム これまでのところ不正利用は確認されず",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnTnUxRWtYTFkyaXQ3dEs3MDhjUzNMaWtpRkVpOUxyOThmQV9YZG84bXRFQi1KX1pWV05JeWstZXFwODhWMHdRbHdQdWhXb056RGlVXw?oc=5",
+   "source": "ktv.jp",
+   "at": "2026-12-25T17:40+09:00"
+  },
+  {
+   "title": "NET119システムにおける不正アクセスに伴う対応経過",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTWFmakpyOVVTOVl1NFpDN2M5MkhoLXhFaFlneEU0TmNpX2hSXzZIUVc0MmFzY1NDRzBjR2Z0U2s3WGswbThTcVUtMmgwaXIyTl90MkptZDVjVlBEZWwya3VhcHVwUWtTTklBWTZLb2VQalpoYUFOREJBN2xoMlN1Z09QZ1YtZlRX?oc=5",
+   "source": "恵庭市",
+   "at": "2026-12-25T17:33+09:00"
+  },
+  {
+   "title": "TISIのAIチャット作成基盤、不正アクセスで約1500件情報漏洩か",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvNXUwREJwNVpYdW5rbDBhb3l3V1FOUjVhVUs5UWVqb2FyNmdmSW40Ny1YUXB6ZFA2QkFKM3BIa2lYbkdjcXpJSzJOX05XTEp1eG1WSHFKZkNRRnl6X1FCRGFWLWdpeXJCNkJKeQ?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-25T17:31+09:00"
+  },
+  {
+   "title": "不正アクセスで「マイナポータル」約30万人分の個人情報流出か マイナンバーや口座番号も",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zeTZXNm15LXdEMFdvcmJ3ajVLLVBmekQ4OG1UMWY1U3VXcUEzTnpweHdLdlpIWUhNaENYOHJHZnhvbUw5eHdFZUdEMA?oc=5",
+   "source": "TVer",
+   "at": "2026-12-25T17:19+09:00"
+  },
+  {
+   "title": "「マイナポータル」へ不正アクセス マイナンバー含む30万人分の個人情報漏えいか 二次被害は確認されず デジタル庁",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBteXBCaWM1bTlIYjdDb3ZVRFNDV01SUGpvcTVjVnY1VnRlOE1PeXdBNjhQXzZNV0N6RG1ZYm0yMHVORmdtSi1BckttNUVPX2JlU1lXb1A4RQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-25T17:19+09:00"
+  },
+  {
+   "title": "【更新中】マイナンバーなど約30万人分の情報漏洩か 「セカスト」ではクレカ情報5万4千件流出 高市総理「国民への影響が最小限となるように…」 “サイバー攻撃”めぐる情報まとめ",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kdVhJZXlvX2JzcUI3WHVvVV9wSWdoWmJwYm5wdEJoSDdaUjNzUWJGVkZjNWlWRnBXYVFVTkZUejVQVXhZYUJoekpJMzB6ZGRNUFhfZzdqMWdWTkVzSV9Uc3ZqT0czQUJsVTJ6c1pnUXBoWUQybEpWTFlLbw?oc=5",
+   "source": "テレ朝NEWS",
+   "at": "2026-12-25T17:17+09:00"
+  },
+  {
+   "title": "オンラインオートサロン、不正アクセスで個人情報流出の恐れ 二次被害は確認されず（日刊自動車新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRajJsMXNTeHZaZllkTGUyaFhoUm9DX3ZFWVBkWjhUYjEyaE9QZzJkV0RpOWhTUmFKbmQ1WUx3SnRnM0stN0l2YU1LUUg0NGVfaWxrSDdGVXNTNDh0Y21UOGtaVzhRNUhCSGh2VXZtTTdfaUItbHZlODROV1laZ0k?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-25T17:10+09:00"
+  },
+  {
    "title": "マイナポータルを利用した電子申請システムへの不正アクセスによる個人情報の漏えいの可能性について",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vYUljeXJQZlRwUXBnRVBYd3R4anB6SVdwRDV0ZVdxYUtjWE1Jam4tbmJCOWhsQ05SRFFzTER2dndXMUVUNTI3OENpclRUZjZXclJROWZHZlhXMXpOTkYxdHE2bzI?oc=5",
    "source": "ふじみ野市",
@@ -402,7 +437,7 @@
   },
   {
    "title": "マイナカードや保険証は使える？利用できないサービス、復旧はいつ？ [情報漏洩・個人情報流出の最新ニュース]",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNamk2bTBQUFpfR01EMXRxNlEwUmc2YUFxTnppNG9uLXN6YmROaWt2cVREeHpscVJsSW9QcmlHOVp0NXRzelFlOUxYbjl5OHJPWUdSWWExc2ZLNkRSbnE1ZkpNSzhZdm1FTHQtbDdleEdYZ2pPaXZDOUhOUkVOZHBiMHVPbVFSLTA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52dGRRd0xqQ0xjdV95QWg0dXY5RDBsV0pFWDZmbXhQeXFTYTlhRnRvT3ZiVDZ4b1R1TTUyWkdKc2kyMi01cThSWHkwYUg2MFNlT29ueXJTY0xZbTJ3bFV4WWtibmRpaGc?oc=5",
    "source": "朝日新聞",
    "at": "2026-12-25T17:04+09:00"
   },
@@ -410,6 +445,12 @@
    "title": "当社システムへの不正アクセスについて",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZT2I1R19WVGwtcXpwQWk3a282eHFyVkZLSG1KSkFpZjZfVWtkRWR1N0s1Yk52NmNVZUNJTUNBMjY4ZVg5UXBXb0I0YjJaUk1XMUVZYmpYeU9WQQ?oc=5",
    "source": "ktv.jp",
+   "at": "2026-12-25T17:03+09:00"
+  },
+  {
+   "title": "セカスト、マイナポータル…不正アクセス相次ぐ セカストはクレカ全桁流出 | スマートニュース",
+   "link": "https://news.google.com/rss/articles/CBMihwRBVV95cUxObDNNZnVYRk04bjY1d0tUZmxLV1FzMHh6a3VkaGV0eUxHUFE3UWg4bjhQV05qTGlqcUJGTUQxVThaOTFuM0g1WWpsMDZCXy01eXNNYW5ISDRQMEhocGlNQXlyaWRaODdWV0NMY1pmR25VbWp5QVVESm1vR0dMVTVMY2dFNG1uWGJDVnZQcFpwTkNkbGpnRmFQVUdBbmdkZUhyZnRwcWE4WE1WNWJ5alp5SXRFN3B6MER4cXZRVnRjU1pqZHhvOE80RTZPWTk3QjVLcHAzdmlPczd1cVNjVXlENlZsdC1CTlUwcWhnaTFYMlV1REpuUmZNX2FhWC1GSzlJLW5vNDNqTmswUmtqdXVWYnV2bmJhVTVEM3BKenpzME0yVjJsamo3OFFFWjhveTRQUWQyUFhENVJzUUhVNlAxckZDaVVrSnh6Z0FybUJUWWZTVVdPTXZUbDJMVllCUEU1Z0dleVl2THczMmZwYXRmbGllZzZzUk1ETG5JOTduVFVTOUVfbVlNcjZkZ2o0QUp2MVJHajBQbjgtV3dlRnl2N0lDR3owSk53bkhHZ004UkJmelU5dV9aNFVfNEJSVmJqVEFJenlEeV9ySDRBMTFXSXh5RVFpWHIwSjhGNWxxOXdRSkRnNlVJdkhic3hJR3YwMjFDYkloZS15RXUtazUwaXFJaUs2V0k?oc=5",
+   "source": "SmartNews",
    "at": "2026-12-25T17:03+09:00"
   },
   {
@@ -423,63 +464,22 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX20wZ0ZhaUFNNFNkV29ydFFCSVcxWnRHUTFMbUFmZkhaSV9qVzVwdEt0TmI1ZGVZdVBIZVR1bUJwRS05cXo0N2lJSnphTWNoSmN3eWZTNlV3NlZtZ1pfbHhYMy04X29ITXVhSU0zVDlmMWpoeDlHQmZOdnZBY2lmSW5QeTY?oc=5",
    "source": "日テレNEWS NNN",
    "at": "2026-12-25T16:56+09:00"
-  },
-  {
-   "title": "インド銀行、サイバー脅威の高まりを受けオンライン送金を停止",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wdHMzYmhNcWtTNkxiYlFZdDE4ZzBmN1cxekMxVDBlczFuSEhoUEZ0TG1hdlYyQ3cxdjlPbEEzS3AzNWZBMUR6cEtWMGdaYk8xRDJhUFZ6UDh0eklabFQ3QTB0dEVZV0xxWUdaR3VyQks2TVN1?oc=5",
-   "source": "BigGo ファイナンス",
-   "at": "2026-12-25T16:55+09:00"
-  },
-  {
-   "title": "Cygames、サイバー攻撃で停止していた「ウマ娘」「グラブル」「プリコネR」を再開 3タイトルでゲームデータの改ざん確認されず",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY1M1M3A3Y1hDdEh5VVF0TnB2SDd1R2lyemhxVkp6UTEzWDBoUDk0SFNobjNucEt2TV96MHVneWtqZE5jTUZSNE9vS25mYjFQUGF2M2htd3VZdHNUTUxJRXBVQmw1emF5NUpWSmxINVlqX3pHNXNrcmxDcjg5RzJMUHVQcE42WFYzR2VVTV9MMWk5TjJPQlN2SXVvZWs?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-25T16:50+09:00"
-  },
-  {
-   "title": "マイナポータル、３０万人分の情報流出か＝不正アクセス、マイナンバー９０００人分",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15dUs2REEzSGVsOEQ4Q19KakNLcUZfZHY0SHBrVkJSRW9Ib1J3ODVIM0dFajdUT2FqeGIxbktRMW0xck9pbFZjZXAtY0VzSG5nSmVqZQ?oc=5",
-   "source": "Nippon.com",
-   "at": "2026-12-25T16:47+09:00"
-  },
-  {
-   "title": "日本ゴルフ協会にサイバー攻撃、プロ・アマ約1万2,400人の個人情報漏洩 賞金振込先の銀行口座情報も流出",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd3g0aHJaOXpJeWItYUdveVlJYzg3cTEtbUdzeU8waGpfYjJqdExLLTBjd0QyRHB4VXVoTVlpcTU4aGRMaFUtcWV5TUVEbHM2VS1ac1RhTHJYeGhOVjlRbzNlQmpXY2tCNkw5NDJCMDI0Mmg1b1VrWFpFM0Y3YW9ELVpMd0JUOGdabjJPTmhKXzFGaXBFcWxSdGVvb1ItajB0ZmJYUnNjZktIUDl0d3Azbi1vLUk?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-25T16:45+09:00"
-  },
-  {
-   "title": "ベーシック[519A]：当社サービス「ferret One」への不正アクセスによる外部サービス連携用認証情報の不正取得および 個人情報の漏えいに関するお知らせ（第三報） 2026年12月25日(適時開示) ：日経会社情報DIGITAL",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81aE1aakFwUmI1QmI4bF9JZEhvVmdncEhHWGs3aW1IcS1JVjBkc20ySkpTZml1bDNMZjN1ZVdGaFRjWjdZYVc1YzBkaGxUdG9yMjJsVjRtbUpZX0VsNWJQcnpwT0RJcThfZkE?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-25T16:30+09:00"
-  },
-  {
-   "title": "30万人分漏洩か、マイナンバーも 「マイナポータル」不正アクセス [情報漏洩・個人情報流出の最新ニュース]",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fS183bHdvQ1JyZjgwZktXYno3WVhkbEV4QktPYmxwN2RoWGxvUWlEM1Z3WFlaaEVRbzZ2a1NOVDkxTkpCSEFqSU9JaVlKZk9sb18zSFZsd0JIb1pmaVVyZFh0QnRWLWM?oc=5",
-   "source": "朝日新聞",
-   "at": "2026-12-25T16:29+09:00"
-  },
-  {
-   "title": "マクロン氏、イラン大統領に「敵対的行為」の停止要求 冷蔵庫への大規模サイバー攻撃めぐり",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlU2VWQWZjWUtNTHMwOXZrVUU5YWgzRmVoUkxycHZfaHhudTNfWGctbUZHRHl6a1FmSFdELVF0bVZHQmNiUWE1dXRPYlhjeExDMF9uVVY5SWk4cUwzZ2xOS3FteXROUQ?oc=5",
-   "source": "時事ドットコム",
-   "at": "2026-12-25T16:26+09:00"
-  },
-  {
-   "title": "不正アクセスで「マイナポータル」約30万人分の個人情報流出か マイナンバーや口座番号も（日テレNEWS NNN）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TajBIbmRmVGM0bWRLd084TUE1YVNkampkd2ZKbll0b2UzRnc1VHhRaUM2V0NQd0NMUGxNQUlpOU92Q1I4NjdxNDFRQkhYbDBqaVc2Q2QzU2R4dGpoV3BQLTFmQVZTNlA0U1VUOEllb2lNMnZLbzNzMUlLVjVoWHc?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-25T16:25+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
   {
-   "title": "国会関係者・記者ら信用させ…サイバー攻撃相次ぐ 北朝鮮ハッカー集団か（日テレNEWS NNN）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40WkJCNUNkcmJaM0xzSTFyMEthSERjNTdhWC1jRTBrdDN0dUNZNjRTX2d2Nk1IY3M4bWhvNWdwRG5RdEpFRUJjNDdwSWdBQ2dINzl0XzdrcHhpTkFTbFB6aERCZXNRYVhHTFBMSXI3V2VCaWk4REQ1RDRBYmdTWlk?oc=5",
+   "title": "【独自】中国軍、エヌビディア製半導体を「作戦立案」用に入手か...数百万件の入札記録から浮かぶ軍事利用の実態",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PZklfWlkyVVFJYWxtUGRKVFV0MThZRkdJYVg2WHpHOXVxLXgtbEVqbVMwOUhGb0pLay0zcmRLT01NcGdKanFydGkwNHlnNGdUUlByNW04RDVnb2UwcllxZ1BEcDRabFJxb09yV1dtSmJfN1BTTUx6aDdjaTlTdHM?oc=5",
    "source": "Yahoo!ニュース",
+   "at": "2026-12-25T17:30+09:00",
+   "topic": "中国・台湾"
+  },
+  {
+   "title": "国会関係者・記者ら信用させ…サイバー攻撃相次ぐ 北朝鮮ハッカー集団か（2026年12月24日掲載）｜日テレNEWS NNN",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX20wZ0ZhaUFNNFNkV29ydFFCSVcxWnRHUTFMbUFmZkhaSV9qVzVwdEt0TmI1ZGVZdVBIZVR1bUJwRS05cXo0N2lJSnphTWNoSmN3eWZTNlV3NlZtZ1pfbHhYMy04X29ITXVhSU0zVDlmMWpoeDlHQmZOdnZBY2lmSW5QeTY?oc=5",
+   "source": "日テレNEWS NNN",
    "at": "2026-12-25T16:56+09:00",
    "topic": "北朝鮮"
   },
@@ -608,13 +608,6 @@
    "source": "Infoseek",
    "at": "2026-12-25T08:02+09:00",
    "topic": "中国・台湾"
-  },
-  {
-   "title": "トランプ氏はイランに対する即時の軍事行動を排除、ブレント原油は90ドルの大台を堅持、供給遮断リスクは依然として存在",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTHdmMGQyWlkyekFwWjVQaENTMU9iaDRkbE5Udkd2ak51T3l5dlhSb09WOWF0UTlxLWh4UncwZkNhdUY5aTVLN1BmSm14V0ZvbFZHMHRmWk84dVd2V0Y3bHB3WmtyV3FFN0c0dVZET0xhV0FEeFJHS2ZUSW9EZC13bXFpaXRvdGhPVy0yb21FRXpTN3p6QkswOWFTSkVtams4VWtKOU9OV3pwOUlHNmFzQk1vOA?oc=5",
-   "source": "Moomoo",
-   "at": "2026-12-25T07:55+09:00",
-   "topic": "イラン・アメリカ"
   }
  ],
  "status": {
@@ -633,7 +626,7 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「封鎖」1件",
+    "イラン・アメリカ：「攻撃」「封鎖」2件",
     "北朝鮮：「攻撃」2件",
     "ロシア：「侵攻」1件",
     "欧州・NATO：「攻撃」「ミサイル」2件"
@@ -646,9 +639,9 @@
      "at": "2026-12-25T08:45+09:00"
     },
     {
-     "title": "国会関係者・記者ら信用させ…サイバー攻撃相次ぐ 北朝鮮ハッカー集団か（日テレNEWS NNN）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40WkJCNUNkcmJaM0xzSTFyMEthSERjNTdhWC1jRTBrdDN0dUNZNjRTX2d2Nk1IY3M4bWhvNWdwRG5RdEpFRUJjNDdwSWdBQ2dINzl0XzdrcHhpTkFTbFB6aERCZXNRYVhHTFBMSXI3V2VCaWk4REQ1RDRBYmdTWlk?oc=5",
-     "source": "Yahoo!ニュース",
+     "title": "国会関係者・記者ら信用させ…サイバー攻撃相次ぐ 北朝鮮ハッカー集団か（2026年12月24日掲載）｜日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX20wZ0ZhaUFNNFNkV29ydFFCSVcxWnRHUTFMbUFmZkhaSV9qVzVwdEt0TmI1ZGVZdVBIZVR1bUJwRS05cXo0N2lJSnphTWNoSmN3eWZTNlV3NlZtZ1pfbHhYMy04X29ITXVhSU0zVDlmMWpoeDlHQmZOdnZBY2lmSW5QeTY?oc=5",
+     "source": "日テレNEWS NNN",
      "at": "2026-12-25T16:56+09:00"
     },
     {
