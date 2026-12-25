@@ -1,24 +1,30 @@
 {
- "updated": "2026-12-26T04:15+09:00",
+ "updated": "2026-12-26T04:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
   "items": [
    {
+    "code": "14",
+    "name": "雷注意報",
+    "level": 2,
+    "status": "発表"
+   },
+   {
     "code": "15",
     "name": "強風注意報",
     "level": 2,
-    "status": "発表"
+    "status": "継続"
    },
    {
     "code": "16",
     "name": "波浪注意報",
     "level": 2,
-    "status": "発表"
+    "status": "継続"
    }
   ],
   "headline": "大阪府では、強風に注意してください。",
-  "reported": "2026-12-25T15:32:00+09:00"
+  "reported": "2026-12-26T04:26:00+09:00"
  },
  "quakes": [
   {
@@ -132,16 +138,16 @@
      "at": "2026-12-25T07:55+09:00"
     },
     {
+     "title": "米、イラン港湾「再封鎖」宣言 覚書機能不全、３夜連続攻撃",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95Tk5CTjdpYVpJV2xEdEtXRnV1UFItSW1YWnF6eFNESnUwS25BNjJQRk9WTGhNQ1lJaXBiV19FY0EzbHpjbE11RWhGOTdiRC1uYXJuVmdtNmJBVlI5NDlUR3BzTHo3SGFUeFRTQ28wY2pqVWdITGdUTmxJRnE?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-25T07:44+09:00"
+    },
+    {
      "title": "マクロン氏、イラン大統領と会談 対仏敵対行為を非難",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13amY1bF9rMzhaTm43TkRNdlR4WUItTXpCRTJka0RxUTBUdHRGbW5id19UZ1NldHE4OVdocVRnNFNCY28yWmxRdDdTek8yb25wLWh1SVhUN202YThHb0ZmZnVjQ3ZMQnBzWHNUQjZMY2h2RE5VZlJNN3lFLW5xZHM?oc=5",
      "source": "Reuters",
      "at": "2026-12-25T00:37+09:00"
-    },
-    {
-     "title": "革命防衛隊、イラン南東部で米軍無人機撃墜／ホルムズ海峡では無人艇も破壊",
-     "link": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxOWUY2aHdjdnAyUzJfSF92Q3RiemM5TWRfNHVVZDV4bGRiRXhWS0I1aUh3YVJEWXFHUnp4eENkRzlZYUdod2tDVGRjTU9pVUtKSVZDejhUaXFBQ3BndEw1QV9vYzNKNDVjSFk3UmJsQUROOHlveXRLSkpxcmZBMnI3eDA3Zi00dlpLZTllY3R0ZW1wSERaOVg4T2pJUWxHLXZNMnFBbHpVMjU0d3Uxczk1UHNXVUtsWHJVRFptSnZBWWhnVUMzamFiM3V1RGhWT0RsOVRPQkpsR05OVlB5UEZyay03d2xrZVNlOFdka1hLTGpTc0RYN2hTd3ZoaUpaY1NjZDhCRF9lR3F5cGFVRHB0cWJzcDFDbDcyYndvdTRQNlo1b3ZHZC15UFVyZW9FVzdVRTZYcEtxRnQ0VkFWNFRpdXcwTnJGbHM4WU1NVk5leUxmSWRIS1hmY3lNc2lHWnNIVU1kWG41UjlOUVFXbWF5bFRTMXZMRTFxN0FqaTVLT0h5TW9tSWdSNmw4cU9IaXFmZXZ0Nmx6VkFxTU1vOFpRdDJZMHdiTGpFNUt6TkVrU05ZNXlnS290RHpycVVQVGlVXzZXU21PaXdVd0g5eGo3eU1DaHpYQlFaV2pOUkQxaUIzQ0U?oc=5",
-     "source": "Parstoday English",
-     "at": "2026-12-24T23:04+09:00"
     }
    ]
   },
@@ -234,12 +240,6 @@
    "label": "ロシア",
    "items": [
     {
-     "title": "停戦合意の裏で違反3210回の泥仕合、ロシア大統領府が延長拒否で年末年始の和平構想に暗雲",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52Y1JPa3RLUS1zaU1sTTlocmNuQlc2Q05ZUnY0NkJCNWVoN1dibWFuT0RKdHJma3hKaXRSRGlSMkszMGRSR0N6OFNfUTR0V1BMeHFfdmdIc2pDbm1lM2xBREtoYlVBdzNB0gFuQVVfeXFMT0lCd1NCZFhMT2FNRnJYNFBJek42bW5RdU41ZEZMMkkzQ2JEaWdXTlhjU3pfNVo5MkJmYUk0ODV4blBUaVVFSUlGbmg4bWRMZE4yVFZzLUg2cDg3aWdyR3h5OEFQVEE4WmVDLXNfVHc?oc=5",
-     "source": "Infoseek",
-     "at": "2026-12-26T01:45+09:00"
-    },
-    {
      "title": "ウクライナを支援するフィンランドに「無人飛行物体」、ロシアの巡航ミサイルか…空軍が撃墜",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aSVQtMmtvTXBkVW4wa3pkcWVwWFpiZmtRSmJwc0VVSmJsbEVMMHVZd29kVjRYNHhoWUpGUGN5TmxGTmR5RHN1SkdVelgwdHllZmhKekZ3RWFOSjRfb0w0R0tB?oc=5",
      "source": "読売新聞",
@@ -256,6 +256,12 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrVUxrSDB6WTI3SjcxZHAwazZsNmF6dFk5Q3pMNjJnTlpycjhjQXgxdGx2T1oxa2pVODBrMjQ5VnFsYjJKb2RrazhobmFpcVRway1INzVYV0JfUQ?oc=5",
      "source": "北海道新聞デジタル",
      "at": "2026-12-25T23:55+09:00"
+    },
+    {
+     "title": "ＮＡＴＯ事務総長、フィンランドでのロシアのものとみられるミサイルの撃墜にコメント",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLXA1aE5iUVU5aFlBcWtibHNzZmFZN1FaeXNHX1E2QW9hV2dheUk3SWhoR19Vamt0X0V2WVoyd204MURWOXpyOG1WUWhWc3NvRnRqTXBkWE5NS3NnQ2FheG9id2VVR2xkUW9kQXpJRmhMaEdQRmpDWENWMkFlTlJabUJzUHROWlhReWh5THhnWjFPVDN4SVVPQXBSSTdvSUdyOUNEYW5GaXBzNG5DM0p3eC01d3JTb2k2S0R4aVVXWWRJQVBiZHFsd2VRNNIB0AFBVV95cUxPeXRtUFFRQWZNM1hTY1pGaFhkWUNtTHppaWt5TEVSSkJ4ekloeXRrVEpGZ3d5OTl6aU9ZcWJZR2JwVTZYVWJpVlpzVE9zQ0ZXOVdyMURuYTYwVHhzUndxUTNGcG1JZ1kwWkt3MnNWQUpHY2hrT3NnZnN5RHBMNU1fQVpVd253c1RMalY0UGtBYk9NNUdfcmYxdk81b0hmU3dkZkVvcE5peDQ4RWhqcHFkcko4SnBZX2p0djFjTFl1WWFGdExTTldGM3RRZzNfYl9u?oc=5",
+     "source": "ウクルインフォルム通信",
+     "at": "2026-12-25T22:56+09:00"
     },
     {
      "title": "フィンランド撃墜の物体、ロシア巡航ミサイルか 深刻かつ異例とストゥブ大統領",
@@ -306,10 +312,10 @@
      "at": "2026-12-25T23:35+09:00"
     },
     {
-     "title": "フィンランドが撃墜した無人飛行物体、ロシアの巡航ミサイルだった可能性「非常に高い」",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtNjBSYWJSVDRzM2w0ejVIdjh6S3c4eXl2bXRkbG1zanh3ZUpJakFWTkpqWHJOeWxkVnAwMkUxRTZGdFp4NkFDTjE2UkFYblBFZ3Iw?oc=5",
-     "source": "CNN.co.jp",
-     "at": "2026-12-25T22:54+09:00"
+     "title": "ＮＡＴＯ事務総長、フィンランドでのロシアのものとみられるミサイルの撃墜にコメント",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLXA1aE5iUVU5aFlBcWtibHNzZmFZN1FaeXNHX1E2QW9hV2dheUk3SWhoR19Vamt0X0V2WVoyd204MURWOXpyOG1WUWhWc3NvRnRqTXBkWE5NS3NnQ2FheG9id2VVR2xkUW9kQXpJRmhMaEdQRmpDWENWMkFlTlJabUJzUHROWlhReWh5THhnWjFPVDN4SVVPQXBSSTdvSUdyOUNEYW5GaXBzNG5DM0p3eC01d3JTb2k2S0R4aVVXWWRJQVBiZHFsd2VRNNIB0AFBVV95cUxPeXRtUFFRQWZNM1hTY1pGaFhkWUNtTHppaWt5TEVSSkJ4ekloeXRrVEpGZ3d5OTl6aU9ZcWJZR2JwVTZYVWJpVlpzVE9zQ0ZXOVdyMURuYTYwVHhzUndxUTNGcG1JZ1kwWkt3MnNWQUpHY2hrT3NnZnN5RHBMNU1fQVpVd253c1RMalY0UGtBYk9NNUdfcmYxdk81b0hmU3dkZkVvcE5peDQ4RWhqcHFkcko4SnBZX2p0djFjTFl1WWFGdExTTldGM3RRZzNfYl9u?oc=5",
+     "source": "ウクルインフォルム通信",
+     "at": "2026-12-25T22:56+09:00"
     }
    ]
   }
@@ -375,16 +381,22 @@
    "at": "2026-12-25T22:18+09:00"
   },
   {
-   "title": "カバヤ食品、23日に出荷を再開 不正アクセスによるシステム障害発生から7日目で（食品新聞）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YLXZUekhBMFpSVXQ5UUlpbGdVeTRaMjdyeFM4ZGg2aEFNY0o3S2ZzcE1OZk1uVkY2QmlEalFINENHVFJ2WC1VX3Atc0VqdkhFb2daOXVyX014d3I0VzZZVWNndnpGOG5vYmRPV203U1B5RE1QT0tjODVWRGh5UVk?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-25T21:29+09:00"
-  },
-  {
    "title": "【競輪】和田真久留「天候なら読めるけどシステム障害は初めて」気を取り直して特選に挑む～平塚Ｆ１ナイター",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oU2pXZVlRcGpYdzFMaXVRd2J4MjRpTEtjS0ZMVGt5cy14MkRybFV0TVZoSkxmU2Jhd0pfS2FKcWlPNkpMNWRnLU0zMkY2bVQxLTM0RGFjLXNQclhfWV8tTThR?oc=5",
    "source": "スポーツ報知",
    "at": "2026-12-25T20:38+09:00"
+  },
+  {
+   "title": "日本ゴルフ協会 不正アクセス被害…プロ・アマ1万2400人の個人情報流出（スポニチアネックス）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzNkZEb2l6aVJ2YkF2OEtXQ2QwNEFKb18yVGFNckNCRnlBS3hNXzB4TlBlR3plUGIzNU5zeFM0WDJpNGhubm5RRFFlSGNkTnY2Uzk3N1VKell1RmFBemNndEhKdTMxVGprOUhMeW0xSk1nUmpSTkRGaVhGV2x4N28?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-26T04:17+09:00"
+  },
+  {
+   "title": "■藤田医大に不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5bFpaTnlMZWt4bV9CREJzc2prSUtQYUI3S0xvUEhqZFI5VTBJTngyeXVka0pHSFNnMlFBMWJaeVlCaDhEMUVrZ2RaN3c5dEZFTGlEbEtxQXRIaTZkWUE?oc=5",
+   "source": "沖縄タイムス社",
+   "at": "2026-12-26T03:57+09:00"
   },
   {
    "title": "AMEDの評価システムに不正アクセス、約15.6万ファイル漏えい 評価委員の生年月日も",
@@ -451,12 +463,6 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LSkhhTmcwSjE1Qmw3NUs2MUJBRURwa18taVlmeHJQcmdTd3N2dU1mSnowYS1hOG9LUlRoODVpTVp2N2NvZkttZXNyTnVzQi1CdzN6OGFaOU9ZTkpGWjJEM2NFdkUwMUZwUzVKWTVfN1BVel81ekc4bVJ4Q0huY1U?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-25T23:14+09:00"
-  },
-  {
-   "title": "日本野球機構（NPB）、公式オンラインショップ利用者の個人情報漏洩の恐れ 佐川急便へのサイバー攻撃で",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOUtHRmVyWDU5RkkyckJiRDVYRlZJMGRCMGloR1BNNzhZLVZyNlBkTFR1a01JQjZqOFJ0amxteHlKZUI0MEpTMVFhN1RwRlR3eUhCRUR6LXlMV0x2MzBoUDBwQ3Q4UHVwdWVLN3pkSzBza0g1emRCOVJ2R0tpWWFUR0JJZE43LU10MGpqc3huWnVPSW44XzhFdzdtNHNUOUZLMGlXYXNVUmI0UQ?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-25T23:00+09:00"
   }
  ],
  "tokyo": [],
@@ -468,13 +474,6 @@
    "source": "ｄメニューニュース",
    "at": "2026-12-26T02:45+09:00",
    "topic": "欧州・NATO"
-  },
-  {
-   "title": "停戦合意の裏で違反3210回の泥仕合、ロシア大統領府が延長拒否で年末年始の和平構想に暗雲",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52Y1JPa3RLUS1zaU1sTTlocmNuQlc2Q05ZUnY0NkJCNWVoN1dibWFuT0RKdHJma3hKaXRSRGlSMkszMGRSR0N6OFNfUTR0V1BMeHFfdmdIc2pDbm1lM2xBREtoYlVBdzNB0gFuQVVfeXFMT0lCd1NCZFhMT2FNRnJYNFBJek42bW5RdU41ZEZMMkkzQ2JEaWdXTlhjU3pfNVo5MkJmYUk0ODV4blBUaVVFSUlGbmg4bWRMZE4yVFZzLUg2cDg3aWdyR3h5OEFQVEE4WmVDLXNfVHc?oc=5",
-   "source": "Infoseek",
-   "at": "2026-12-26T01:45+09:00",
-   "topic": "ロシア"
   },
   {
    "title": "ダン・ネクラエスク氏、ロシアのミサイルがフィンランドの領空を侵犯したことを受けて反応：「私は、すべてのNATO同盟国の安全保障と領土保全に対するルーマニアの揺るぎないコミットメントを改めて表明する」",
@@ -533,11 +532,11 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "フィンランドが撃墜した無人飛行物体、ロシアの巡航ミサイルだった可能性「非常に高い」",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtNjBSYWJSVDRzM2w0ejVIdjh6S3c4eXl2bXRkbG1zanh3ZUpJakFWTkpqWHJOeWxkVnAwMkUxRTZGdFp4NkFDTjE2UkFYblBFZ3Iw?oc=5",
-   "source": "CNN.co.jp",
-   "at": "2026-12-25T22:54+09:00",
-   "topic": "欧州・NATO"
+   "title": "ＮＡＴＯ事務総長、フィンランドでのロシアのものとみられるミサイルの撃墜にコメント",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLXA1aE5iUVU5aFlBcWtibHNzZmFZN1FaeXNHX1E2QW9hV2dheUk3SWhoR19Vamt0X0V2WVoyd204MURWOXpyOG1WUWhWc3NvRnRqTXBkWE5NS3NnQ2FheG9id2VVR2xkUW9kQXpJRmhMaEdQRmpDWENWMkFlTlJabUJzUHROWlhReWh5THhnWjFPVDN4SVVPQXBSSTdvSUdyOUNEYW5GaXBzNG5DM0p3eC01d3JTb2k2S0R4aVVXWWRJQVBiZHFsd2VRNNIB0AFBVV95cUxPeXRtUFFRQWZNM1hTY1pGaFhkWUNtTHppaWt5TEVSSkJ4ekloeXRrVEpGZ3d5OTl6aU9ZcWJZR2JwVTZYVWJpVlpzVE9zQ0ZXOVdyMURuYTYwVHhzUndxUTNGcG1JZ1kwWkt3MnNWQUpHY2hrT3NnZnN5RHBMNU1fQVpVd253c1RMalY0UGtBYk9NNUdfcmYxdk81b0hmU3dkZkVvcE5peDQ4RWhqcHFkcko4SnBZX2p0djFjTFl1WWFGdExTTldGM3RRZzNfYl9u?oc=5",
+   "source": "ウクルインフォルム通信",
+   "at": "2026-12-25T22:56+09:00",
+   "topic": "ロシア"
   },
   {
    "title": "フィンランド撃墜の物体、ロシア巡航ミサイルか 深刻かつ異例とストゥブ大統領",
@@ -601,6 +600,13 @@
    "source": "東洋経済オンライン",
    "at": "2026-12-25T15:00+09:00",
    "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "ロシア外務省報道官「ロシアと中国は共に軍国主義に反対」",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91ZXNYZDFHaXdyWmJkZ0lySng2UHpseFYwNjAtWEdxR3ZiaTNOWjJ4ZGNiQ2tJWjRwNHBXakIxeUNhRWFBS1IwM0RjZHM3cW9FbjM3MkExb3BBeVprSmhZcjU2QVBweVI2?oc=5",
+   "source": "人民網日本語版",
+   "at": "2026-12-25T14:38+09:00",
+   "topic": "中国・台湾"
   }
  ],
  "status": {
@@ -619,9 +625,9 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「封鎖」1件",
+    "イラン・アメリカ：「攻撃」「封鎖」2件",
     "北朝鮮：「攻撃」2件",
-    "ロシア：「ミサイル」2件",
+    "ロシア：「ミサイル」3件",
     "欧州・NATO：「ミサイル」6件"
    ],
    "items": [
