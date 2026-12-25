@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:45+09:00",
+ "updated": "2026-12-25T14:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -339,14 +339,7 @@
    "at": "2026-12-25T07:35+09:00"
   }
  ],
- "outage": [
-  {
-   "title": "近畿の停電情報",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTYjNKZHJ5WjFfeDB6dDRyNFZqTmVJbDZpbU03UmU0VUkzRkxLOVFkVFVSWkc2SVoxNDJHcXJlSEhOaE9UNDVmdWRiVGhYUjFmRXVKakJDS2dkTTNa?oc=5",
-   "source": "ウェザーニュース",
-   "at": "2026-12-23T18:05+09:00"
-  }
- ],
+ "outage": [],
  "japan": [],
  "cyber": [
   {
@@ -366,6 +359,24 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03ampmYkZQc1BoWFo1UEFuNHpDaGZ6T3RDa0oyZ3lzY2RzOHFOYUpYN3lGcVdJRHJPR3psdVczYndjaWE5ekp4TzB0dGp2bXFLWkE?oc=5",
    "source": "山陽新聞",
    "at": "2026-12-25T10:46+09:00"
+  },
+  {
+   "title": "30万人分漏洩か、マイナンバーも 「マイナポータル」不正アクセス [情報漏洩・個人情報流出の最新ニュース]",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fS183bHdvQ1JyZjgwZktXYno3WVhkbEV4QktPYmxwN2RoWGxvUWlEM1Z3WFlaaEVRbzZ2a1NOVDkxTkpCSEFqSU9JaVlKZk9sb18zSFZsd0JIb1pmaVVyZFh0QnRWLWM?oc=5",
+   "source": "朝日新聞",
+   "at": "2026-12-25T13:51+09:00"
+  },
+  {
+   "title": "セカンドストリートにサイバー攻撃、5万4,059件の個人情報漏洩 カード番号全桁・セキュリティコードも流出、再発行費用は同社負担",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeHFsekZRUWJwa1ZXRVJuRExYVTFGVlpfbVlIUjEtVHNJM1B1V0pTRVBhekh4azl0YTJqa212SE5KWklhOVk4R2d6MTFzNVh1M1FBT0NGWTVoWG5xUVctWVRDd2lFcmVvdVJNUzhuZUFXY3I1XzF6MXA5WGFtVDVVdjg4SjN0TGNpYnA0WWN0empBZWsybnRfaDlWWHZaXzVKLUE?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-25T13:45+09:00"
+  },
+  {
+   "title": "ガンジラゲームズ、サイバー攻撃受け独自チェーン停止──ゲームは復旧",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rbjZLQWk4U1lzRWRSSS1CRExjWVB1WFZ0UGtUUHpCSWhnMzdnV1dCcnlzUU15TGw1UEtqZjREYmlzUnVjOUd4YnV6X096aXRoZTBJ?oc=5",
+   "source": "JinaCoin",
+   "at": "2026-12-25T13:42+09:00"
   },
   {
    "title": "マイナポータル 不正アクセス 約30万人分の個人情報漏えいか",
@@ -401,19 +412,13 @@
    "title": "サイバー攻撃の脅威と広報判断 何を、いつ、どこまで発信するか",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwb2dyTGlXOVRWNW1tSy1hcVNSNExCbWJIclZTMERkRVVEd0ZDN3ctQVN4X0hPa3pMSTJ3X05BSGRKS0VlWFVuSlM0T2pzNGt6elYtcUpuR2s0bTY0R3B3?oc=5",
    "source": "AdverTimes.（アドタイ） by",
-   "at": "2026-12-25T13:27+09:00"
+   "at": "2026-12-25T13:26+09:00"
   },
   {
    "title": "チューリッヒにサイバー攻撃、最大150万件の個人情報漏洩 証券番号や募集人登録番号も流出|情報漏洩のニュース",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV0Nza2c4NlFaNFhtbnNVNEtkb1pZUlVXaG54WU96cnBtYzNZOHdXaUFDWXNCMlBITTUwbGdpNWFzbGxOQjJONzh6TmJEX05rbFB5Y3VQN2hFWlRBd3RUcXBVNE5ZbzlqdzhPMjFOREtBaUdiZ2lpNkdoRl8ycTZ3Zms3VXRubmdRN0xQenJXTFN6Q3gwNnlvbXRTY2F2bDg1aEpR?oc=5",
    "source": "合同会社ロケットボーイズ",
    "at": "2026-12-25T13:26+09:00"
-  },
-  {
-   "title": "IT製品レビューサイト「ITreview」にサイバー攻撃、最大37万9,510件の個人情報漏洩の恐れ 勤務先・部署・職種も対象、標的型攻撃に警戒|セキュリティニュースのセキュリティ対策Lab",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWlRHNlppNnJFbGg1Vi1ha0VOM2lvMkxpa0kzX1ZNeGY2ZS0wc09XczNfMWVoNlZSakdsTEZXRVJiU1dDRktCNEF0a2Y3QTg2Q09pM3d5OVlrVE5zckstbWFPeW5tZ01BdHhRSnNObEVpcnhPbWVUTGlNazN1WWZnZzFFNHVlaTY4SktNZkxFZWMySzBnbmRwMGhRdmxSRkRSaTBBd1d3OFA?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-25T13:24+09:00"
   },
   {
    "title": "AIエージェントによるサイバー攻撃の実態をMicrosoftが数百台の攻撃用公開サーバーを分析して暴く、世界中の金融機関を標的とした5日間にわたる攻撃でも推論コストはわずか5000円未満",
@@ -426,18 +431,6 @@
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9mYldraWpxa3A0d1h2QWZ6Y004VUFNSVd4WWdJaEZacnd2a1Q3clc3cjlkQUVRZFJrU2Z1aVRndUZJNXl5cFlHdA?oc=5",
    "source": "みんかぶ",
    "at": "2026-12-25T13:13+09:00"
-  },
-  {
-   "title": "警察庁「サイバー脅威」予算3倍超に 能動的サイバー防御関連も",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pU3Q2NlJjcVlkbkVVaE45bFFDWU9JazNJd0UyZ2hUakY3c1JuTFZ3T0VzVGpiQzhWUkkyWnpWTFZidC00QWxrcE0wdmZYemZoQ3VQMkwyNDNvb2VrVE5V?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-25T12:55+09:00"
-  },
-  {
-   "title": "「マイナポータル」も…相次ぐサイバー攻撃 11月までに6億7000万件の情報流出か エストニアでは中高生にもIT教育 背景に“国家規模の攻撃”【報道の日】",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xNC0xNk42dU5HUXRiSEVaN1loSG5zQTBqRlFtajBOaDE0WTl2a2I4bkhaSXRKU1dvWGxjNmhPcXVIQjdNbFN0RkZ2OTJvMFhheEp4WXBkWQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-25T12:42+09:00"
   }
  ],
  "tokyo": [],
