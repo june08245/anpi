@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:00+09:00",
+ "updated": "2026-12-25T16:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -192,6 +192,12 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "【金正恩体制の変貌】拉致問題置き去りの危機…核保有誇示、過度な演出の裏にある北朝鮮の思惑",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oSTB3SGdQTW1DaUMzdzVtN3RIRTZ3LWFGeGxHQXB2aTRTZkl5N2hnT3RiVEdwV1FIMFkwcUZVWFdBcS1TakxOd3oyaER2SEdZWlRwRW12U2g0T0hEUUE?oc=5",
+     "source": "新潟日報",
+     "at": "2026-12-25T16:00+09:00"
+    },
+    {
      "title": "北朝鮮からロシアへの武器の海上輸送「ほぼ停止」の報道…ドローン戦の拡大で砲弾需要に変化か",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ORmIyM2NLcHphNWxKVUdPQXdrMHlQTXcwZ3N6WVRHdjI1Y2F3bmptaW8xM2hVQzlLcFJhc3JZdGlFM1NKZjhmUnpwNy1iSjRqY1HSAVRBVV95cUxOOG00dE56emc2Y2JlNi1FZDJuUVBSSnlqVkdaejJZUFhjTk1TcUlCTnFLckJmNGg5OUZVOXY3cUR6Q3MtcFZoS0NHVVNxbEhqbGxIU2M?oc=5",
      "source": "AFPBB News",
@@ -220,12 +226,6 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOHlsVWdxdjJvU1dFM1lGRkllbmFFU3RKNHlaM2RTaEI5MXJvNzVBT1ZDa0ZaRmllMjVnX2tDNDRVQnhpVkE2QU9tUkU4SHFBdGw1OTZGdWVkNEpJVUNHZ3BZQURMTl84Vk1PLTR5dU1WbUl1TFdBVUVKckNGeTBFRmtKOEwxZ2c?oc=5",
      "source": "TBS NEWS DIG",
      "at": "2026-12-25T09:29+09:00"
-    },
-    {
-     "title": "米国務省『ルビオ長官、イム長官と韓米日協力・北朝鮮非核化協議』",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeDhVRHJDSGxjc1JmUVdjUXROV3N1N3lmMS0ySUFDM0ZvYWxzbUk3R0tFSEFzQ3NBcjdneXQ5aE9vOUQ3SnF2QWxta2gzZUJfanRmWThCQ2hDbE9yUldWZHJmSmliNXdKYk9URkdiaTR2TVcybTBlSDM5bjJkbXBhMWlRNEc2b3Iw?oc=5",
-     "source": "조선일보",
-     "at": "2026-12-25T05:49+09:00"
     }
    ]
   },
@@ -355,6 +355,12 @@
  "outage": [],
  "japan": [
   {
+   "title": "四街道市で弾道ミサイル想定の住民避難訓練",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE42ZU5rbGpDa2ktYWc0amdnUW9tVlJnQjYwS2xzX1JsRlhEaHdPeXQtQ3habE9RU1FiYUlndnhER2MyRER1LXc4?oc=5",
+   "source": "Dellows News",
+   "at": "2026-12-25T14:00+09:00"
+  },
+  {
    "title": "弾道ミサイルを想定した住民避難訓練を実施します",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EY2V1QnBfSzVSQXFabnRHUjlUYUVwZG5fU2tYTXlOOHVBeXNMOEtHb1NVSUhkZUZlN3praWV4Ry1mV0FQSTNHYTMxdnVTMEFRZ2lwRUxPX2pTTEpUallkc05wbUJzWnJBLVRicDdUcnFrd2paT0UtYl9MVQ?oc=5",
    "source": "産経ニュース",
@@ -365,8 +371,32 @@
   {
    "title": "楽天市場アプリがアップデートできず使えない、iOS18.7.11以上が必要に",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xY21qaFZvcEdCM1M3UWF4ODB1blI1V2VKeDFEOGNaa1JxS3N2cFNXQkZkQ1JqN0Vrc0dDaHBkZmpnQTN6UmRUWGNFckFlLVhjVTFzRjJVY3JpT1hjNEpSdlgtdk1OMjd0MDB6NHMzMXFXOUE?oc=5",
-   "source": "sbapp.net",
+   "source": "https://sbapp.net/",
    "at": "2026-12-25T15:46+09:00"
+  },
+  {
+   "title": "製薬8社が「製薬ISAC」設立へ、業界横断でサイバーセキュリティ対策を強化",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPaWN1emZmRmJGYU94NEItOGstQUxoLUxoUi1hZGpGMjJNU1hSdkszdUV6RkF2dFQwSWpWRFJSRmxMM1p2aUlJQ1hfQ2JhcTZSMXVvYm1ndEd6TFNrZEgxOUhzTi1YNXg5?oc=5",
+   "source": "マイナビニュース",
+   "at": "2026-12-25T16:07+09:00"
+  },
+  {
+   "title": "太陽有限責任監査法人にサイバー攻撃、監査先6社の給与情報などが流出 外部ID連携基盤を経由して認証情報が窃取される",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZ0JQTWFhSHdqcl90YmtQYlpWR2NHX3VrOGs0ZThRSWhla2ItSnBsS0NNbGVBMV9RUkpwLU5FOWhaa0ZPOVlhUnN4Z1dGVTJha2NLTXdFbXgxMUMwQk5nWFFBcHpVUDlqX0x3Uzc5NHZ6NEgzSE5tMGxfaXdTZGhFOExJMmtVaHlFWDBtajNTSHV1NVJvWUpuSkg5QUZsZ2tkb2xiVXpGNlRCNWZsVzhKbUpvOE03N3NNblRRXzVWdzFJZDVWc2c?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-25T16:05+09:00"
+  },
+  {
+   "title": "「マイナポータル」への不正アクセス、約30万人の個人情報漏えいの可能性（ケータイ Watch）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jUTg2TmdpcnBteDdDNDNpRzNGTGw0bWJ4UzVIUTJ1TVdpR0JRSkI0SWFGazFPYXVBWGdqOUhXTUtSRTZLejMzZWdkM2MxNnFOTERrQ0hLTE5zWXJvam5XUGMtcWl2enZlcTVYeWpQTWJpNlVkZFBjczdZWVJzYUE?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-25T16:05+09:00"
+  },
+  {
+   "title": "住友生命、情報漏えいと「コイン」不正交換 委託先への不正アクセスで",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ib2dvQkJTa2NrVnhmMFRNX0RGRlFkOUVtUUJ3VzAzR0w1UjlTUjN0d2p3RnFYOVpyU0lSdkprRk90MHU3d0dSdExDQ1B2aUF2Vl9ZNDR3?oc=5",
+   "source": "ニッキンONLINE",
+   "at": "2026-12-25T16:04+09:00"
   },
   {
    "title": "フジッコの通販サイトにサイバー攻撃、243万4,597件の個人情報が漏洩したと判断 クレジットカード情報150件の参照記録も",
@@ -381,22 +411,10 @@
    "at": "2026-12-25T15:55+09:00"
   },
   {
-   "title": "デジタル庁の電子申請に不正アクセス、約30万人分漏えいか マイナンバー約0.9万人分（ビジネス＋IT）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zQmJubmxrMngwZ0hzSm1PTUExbHZRNWZyelBEOHRWQVlnUl96S0xkck5DNDl6NlZjT29XZFdaUHNoZlJ4MTF0NFdvWk5DaU5zOVZKNHhTMEE3RHV4em5TV0lXcS1DY2gtMkRDNVctVk1jYVFyYkdUUklqaTBPOWs?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-25T15:55+09:00"
-  },
-  {
    "title": "オープングループへのサイバー攻撃、最大8,868件の情報流出で調査完了 クラウド管理・運用体制の不備が原因",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLWRMaFNfSC1UekZQdmdnV0ZCbG5nTXB5NDl0bnVvcGxwUDd0ZWhReG9vT0FVcVlJOXl4Wjd4UWUzejNmU1dKTnBSSk5kLXNxemNZd2M5NG9VQ0JVNm13SFlNaEExSmVQWThOcmtBLW1RTUFIcTNHSWs3UzZVcTNSbkI2VzNfR19ienFiWXRDcVFVeHVDNE5JMUZMV0NhSzdhb0piejk4LVFrRGJIQ0pyUjdR?oc=5",
    "source": "合同会社ロケットボーイズ",
    "at": "2026-12-25T15:48+09:00"
-  },
-  {
-   "title": "オンラインクレーンゲーム「クラウドキャッチャー」にサイバー攻撃、認証キー流出の恐れ 全利用者の認証キーを無効化",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONmlJcjd5M19kVnoyVUhjdjVYXy1PWkJJWVNjTGpUSTdNS3VKSEFQckVNTmY1dElUZTV3M005b3B1RkN2TC03Xzd3LTY3LW10akw0UlZpNVUtd0tSZVU3d3AyYlBfNDQ0Q1dOYXh0QTdlVV81bzRuS0FmMDJMYUhUUWl5RDVPZ2VrWXRKZ29Fa3l1SThnV3c2d3pMREZDMVZGSFRsRTJhVzdFdlhpZmJIRi1kMm5QMWNWSUtTWkhn?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-25T15:46+09:00"
   },
   {
    "title": "住友生命保険、２万９０００人分の顧客情報が漏えい…「バイタリティ」関連サイトが不正アクセス",
@@ -417,16 +435,16 @@
    "at": "2026-12-25T15:43+09:00"
   },
   {
+   "title": "デジタル庁の電子申請に不正アクセス、約30万人分漏えいか マイナンバー約0.9万人分",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2ZG1tWHdyY0tTRlRCRF9FQjlhUHlSVTNKTTNLSWppMlNhY3pheXNRcjBlVzI3Y1BKa29EYlR4NFAtX1lwaC1MN3hxQzl3WHRScWtn?oc=5",
+   "source": "ビジネス+IT",
+   "at": "2026-12-25T15:43+09:00"
+  },
+  {
    "title": "ディノスのフジテレビフラワーネットに不正アクセス 個人情報漏えいのおそれ",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RUkZGQVNHVVZIMW5MN2pSSE5Mb29YR1VYdG1SVVdQcEtBYm1ZWnJGaXBwNk5oMkNCd3NSc29IOG42d3dySzNsZg?oc=5",
    "source": "株式会社アクト",
    "at": "2026-12-25T15:40+09:00"
-  },
-  {
-   "title": "「マイナポータル」への不正アクセス、約30万人の個人情報漏えいの可能性",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40V1ZUUnpTckVScVVYN0xOcnJ1WHJmdEo1UlBySHZqVlMySGRFajJpQlNGUlhVZ0RTMTFPZzllUlhUQ0VaWmQ3UUdWYTRtX0h6RVJOSHBlbnpWd0NhNUFjSnppTHVmYlk?oc=5",
-   "source": "ケータイ Watch",
-   "at": "2026-12-25T15:35+09:00"
   },
   {
    "title": "「マイナポータル」に不正アクセス、約30万人分の情報漏えいか 一部はマイナンバーや口座番号も",
@@ -439,23 +457,18 @@
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORklfa21PaV96TDNEc2FKT0M4dm1ud3lwakhTUjVlLTZPQUdOZHVqYVRyVnZSdmN1bWNhbmxrWVd4Q1BtRUQ3X1F2Vll5M0hRa3hQaFo4YW9reVJ3SmNXLTEyNFAyYlV3cUxGc3hSRG9pamE1TzVHZmhnV29uNkpUOXNXckpVZFEybmRyT3RVY2lfdw?oc=5",
    "source": "福岡県民新聞",
    "at": "2026-12-25T15:32+09:00"
-  },
-  {
-   "title": "マイナポータルのシステム障害 マイナンバー含む個人情報30万件流出か",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOT19GeExIZlNjUDBNRW1PbVNTbHVDLVNzSGlTc2JUbDNTek5xUFdsdVVfOFBaU0ZGZDNBMTFETHAyQ3pLeXN6LVdvRmdCR3NxZUgzUUVTcF9NS3Azazgyc3A1VWZTRk50QzgwcnBrUUVkeklfSll1MDNMT3g2RnkxYkUyMjl4akxsQy1XNUk2VlFpSUsyU0pfZHUxeWhtLU1fRVl3b09pOFdvQ25xdGdEb09CeWJaRFZBUEo2a2I3MEpHQ01vbnUyTUxzaWctRmgtTjhtSVo5ejA5LTJBMEJsYmNqMjVfVW4z?oc=5",
-   "source": "ABEMA",
-   "at": "2026-12-25T15:31+09:00"
-  },
-  {
-   "title": "【新番組】サイバー攻撃への備えに潜む「先送り」のリスク 情シスが知っておきたい、セキュリティとコストの両立",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Qb3c4WFBPQUxGNG80ZzdfWU5IVlJmdkRiMFQwNFdNWTdNZUJhNlBMT1ZRSEFUTVl4RDVBSG5LZ0V1V1lxRUs3TllOOEZ3VDA5NGlJeXNB?oc=5",
-   "source": "JBpress",
-   "at": "2026-12-25T15:30+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "【金正恩体制の変貌】拉致問題置き去りの危機…核保有誇示、過度な演出の裏にある北朝鮮の思惑",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oSTB3SGdQTW1DaUMzdzVtN3RIRTZ3LWFGeGxHQXB2aTRTZkl5N2hnT3RiVEdwV1FIMFkwcUZVWFdBcS1TakxOd3oyaER2SEdZWlRwRW12U2g0T0hEUUE?oc=5",
+   "source": "新潟日報",
+   "at": "2026-12-25T16:00+09:00",
+   "topic": "北朝鮮"
+  },
   {
    "title": "ローマ教皇、「クリスマスの平和」の拡大を祈る ウクライナとロシアの停戦続く中（BBC News）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IcDEwZ1BKOUZXTDBQZEJFdmhMYnFyOUZRSG5LWWdtWHVSclpDRDliZ1QzTy1yQ3dUZGZZUkNKZklKYUl4MnMzLXhWemMwTkpZSDRyeEZnbUJWVUhtTWNiR2Rja3ZGbUFHeXBLOW1nR1M0VWY4QnBMTUktOGZhcEE?oc=5",
@@ -588,13 +601,6 @@
    "source": "時事ドットコム",
    "at": "2026-12-25T08:02+09:00",
    "topic": "中国・台湾"
-  },
-  {
-   "title": "トランプ氏はイランに対する即時の軍事行動を排除、ブレント原油は90ドルの大台を堅持、供給遮断リスクは依然として存在",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTHdmMGQyWlkyekFwWjVQaENTMU9iaDRkbE5Udkd2ak51T3l5dlhSb09WOWF0UTlxLWh4UncwZkNhdUY5aTVLN1BmSm14V0ZvbFZHMHRmWk84dVd2V0Y3bHB3WmtyV3FFN0c0dVZET0xhV0FEeFJHS2ZUSW9EZC13bXFpaXRvdGhPVy0yb21FRXpTN3p6QkswOWFTSkVtams4VWtKOU9OV3pwOUlHNmFzQk1vOA?oc=5",
-   "source": "Moomoo",
-   "at": "2026-12-25T07:55+09:00",
-   "topic": "イラン・アメリカ"
   }
  ],
  "status": {
