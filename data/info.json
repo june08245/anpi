@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:45+09:00",
+ "updated": "2026-12-25T15:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -303,6 +303,12 @@
  ],
  "nankai": [
   {
+   "title": "対策本部の運営訓練 南海トラフ地震を想定、和歌山県田辺市",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1Y2llYVRjcTFGX2JNX0lqZVRxQ205TE5tdWJONXdIODZaOHIxdlF2OWx2Q1R3U2JvQUI4cE9oc2toRkI3MFhPaFFxWklPaWs?oc=5",
+   "source": "AGARA 紀伊民報",
+   "at": "2026-12-25T14:30+09:00"
+  },
+  {
    "title": "南海トラフ地震、大分県では直接死が最大１万４５１８人と推計…大分市など４市で最大震度６強の想定（読売新聞オンライン）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yMmNLZ1dENEhocWJ0VGRMWDVaR3U2TXBDc3hsdG9qY3Y4bVNISzk4Vmp2MC1Fa09lNlZ5UmtMcmQ4SnFLeS1jZGdPb1JHY195bHRYQXpGVTNlczZERzFDb1hFQ3VjNTZJQnVsbjljUGk5THY4cElNMm5ER0tiTVE?oc=5",
    "source": "Yahoo!ニュース",
@@ -331,15 +337,16 @@
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfNG93YnJwSnhnakNIYUY0NURkMDY4cGlnZDVMYVBORTBkRkp0cnZtX0s2UjhuczdSSWN4OFlKWW1waldISVJzakJNNVVEZlJWQXBHN2xmZ29jOUdaUXc?oc=5",
    "source": "ライブドアニュース",
    "at": "2026-12-25T09:23+09:00"
-  },
-  {
-   "title": "南海トラフ地震、大分県の関連死1454人と初推計 避難者を18万人と見立て",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZZUJmYmdhZ0xLWExyWlhySWUwME02Z0VHMmhPNjhDUWVmb094cXlGSDFxMktkNVNsS0o4MVVtRXdFTmNNRWJ1LUhTZG1tTVpfWWhLZW5iNnJXVV9HcDVzM1Z5aGdZSE93WnNjeGFNNU92SC1mSjV3Sg?oc=5",
-   "source": "Excite エキサイト",
-   "at": "2026-12-25T07:35+09:00"
   }
  ],
- "outage": [],
+ "outage": [
+  {
+   "title": "近畿の停電情報",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTYjNKZHJ5WjFfeDB6dDRyNFZqTmVJbDZpbU03UmU0VUkzRkxLOVFkVFVSWkc2SVoxNDJHcXJlSEhOaE9UNDVmdWRiVGhYUjFmRXVKakJDS2dkTTNa?oc=5",
+   "source": "ウェザーニュース",
+   "at": "2026-12-23T18:05+09:00"
+  }
+ ],
  "japan": [],
  "cyber": [
   {
@@ -353,6 +360,18 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wVEVQVndvX2ZBelYwRFNYWmdFdWpKTU9DaHM4WW0wdFhjb3EydzhtZ3lEXzhLNWd2N0RlT2tzcDU2YkI0SkJzWUJ0LU1lNU85MDAxQVFnQVZqMTlJUTlTM2VuZkoyNk1YM0lQZw?oc=5",
    "source": "日本経済新聞",
    "at": "2026-12-25T13:21+09:00"
+  },
+  {
+   "title": "日本情報クリエイト、電子入居申込サービスにサイバー攻撃 年末年始に電子契約など複数サービスを停止へ",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRXN0UDNlUW9KakdJRkZfdV9ZN1BiMjNhNE9xOE1fSWFJSnYzSnEzSXRJZGZPT3d1YlVLanlQS3lSblRNa2hERW5kVUR6dFFEN29TMkpQbnFpQWozMS10SS05UEZQTGJMX01PNjk4WS1IQWJONzR4Z3Mwb3NUSlVJUWhQeXRYdGxJbktKVkhZTUU5R1R1enF1eVZGdVhSYmV3Z1llUUtXR0RjM3hDREk4Sm16Z2JRX19iNTR0VkZwVF96eU9vVTdoZzBFNU9LOVk?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-25T14:50+09:00"
+  },
+  {
+   "title": "セカンドリテイリング---大幅反落、不正アクセスによる個人情報漏洩を発表",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iQkZtWExrRVR2M0k4ZzhUV0NsZDNJdm5HaEgzZFBhaGgyejJ2LUZydndHbUJXa0tfR3VFLTBQSXpWSWtFX1NKZjBKR0tsMjBGWmhtNTVMWGpyYjhXb1VCYg?oc=5",
+   "source": "株探",
+   "at": "2026-12-25T14:49+09:00"
   },
   {
    "title": "「熱中症ゼロへ」公式サイトへの不正アクセスに伴う個人情報漏えいの可能性について",
@@ -373,15 +392,21 @@
    "at": "2026-12-25T14:37+09:00"
   },
   {
+   "title": "マイナンバー漏洩か、個人情報約30万人分 システムに不正アクセス 外部と通信遮断",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tbXBEcnZYSFJmTUpFSGZXMUhPMHEtX1RjYjM5T25uMnk3YW5YV25JN0pweVhPdlRWRTBBZGhSNmFicU4wUEJJd2hqWFNnQ1M4TkowWklnelNlY3A1Y0M0a3hXenljSU1YR0RVYjdObnJ2eDU1ZGc?oc=5",
+   "source": "産経ニュース",
+   "at": "2026-12-25T14:35+09:00"
+  },
+  {
    "title": "選手情報、1万人以上流出 ゴルフ協会、不正アクセス",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rZy10bU1wd1ZCRFc0cXVUenlsdGNLdi03blcyaWhLRm91TlRIUVRVMFJwQk01MWJYRFRxYzFDem9KNTFhc2lLcDBHX2hnX3NsXzBPQ2lzd2xJUQ?oc=5",
    "source": "北海道新聞デジタル",
    "at": "2026-12-25T14:32+09:00"
   },
   {
-   "title": "選手情報、１万人以上流出 ゴルフ協会、不正アクセス | | 全国のニュース",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxbW1BNWlaRE8yRDU4Q0JSN1k4R0cyZVhjbnJ6N29TbHV2TldVd2VLMmhHSWNqeHozeTdVZjl4eVRscmg0Qmk0N2p1R3lMNjczUl8tTjln?oc=5",
-   "source": "佐賀新聞",
+   "title": "選手情報、１万人以上流出 ゴルフ協会、不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oWWNPZVBFV3UxN2JibFhRVUlBUnR2Ujc3YlBBMXFwOU4tT2J1SlRDTG5IcjZ1TWlhMDU5QV9IVThOUVlyWDhtbGpyZ0ZGNUdValFrMEhWeW85eS1zUFE?oc=5",
+   "source": "新潟日報",
    "at": "2026-12-25T14:23+09:00"
   },
   {
@@ -413,24 +438,6 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJb1dSQlE1ZnlkOEQ2Y1VOVk1jNTlpZFo3dXgzX2hERkNVV2tNOFUyUXg2ZlBYb196VUlRTFd1WFhIRnk2WldYa1NRZzNmLWhYTXY0dXJLWUFXZFhPRVNENHZvZmF2cVd3Qml3YzRzVjZUdWtHQU1KbVltdmJub0U?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-25T14:03+09:00"
-  },
-  {
-   "title": "【速報】デジタル庁は、マイナポータルへの不正アクセスで個人情報３０万人分が流出した可能性があると発表した",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WTWtRdWJYWHFZbl9pYS1ydEluUnJxT093dUtINTRKTXRSWF9PaVV1X2JfZTNFdkprRVJUdThnLVBvSU5IU1dPM0kwd1A1TlJFN1ZDUTJtOGQtX1gwUlc0NFh0WnZTUQ?oc=5",
-   "source": "時事ドットコム",
-   "at": "2026-12-25T14:00+09:00"
-  },
-  {
-   "title": "セカンドリテが後場に急反落､不正アクセスで個人情報漏洩と発表",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83cnZtZWJxaEJtRzI4RE10WUV0VXBlQ0hGT3IweGxEbUhHMnltZG5sUnBlaXUtMTZrQTJ0RDBvNHY5aXZPa1FPTUd2akFDM19rQ01FWmVaVQ?oc=5",
-   "source": "四季報オンライン",
-   "at": "2026-12-25T13:51+09:00"
-  },
-  {
-   "title": "30万人分漏洩か、マイナンバーも 「マイナポータル」不正アクセス（朝日新聞）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NMXhJeGs1ZlppbnRZTnpWem9lcjYyU1NaYlM0QUR5Q0RsVzR0TndqU0lGVGY3eU5UZzZCNnFORWRzTU5zaFV0R0M4Y0lwSEsxT0YyWVEya1JHQ3VnTldocmJxZVFSY19QQjcxNUR4STVIXzNaZnJ4b2M0Mmo4aE0?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-25T13:51+09:00"
   }
  ],
  "tokyo": [],
