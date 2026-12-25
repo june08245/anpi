@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:15+09:00",
+ "updated": "2026-12-25T13:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -149,12 +149,6 @@
      "at": "2026-12-25T08:02+09:00"
     },
     {
-     "title": "「本土防衛と中国抑止」注力 サイバー作戦、民間と連携強化―米戦略",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9OTXROOC11a2V5VlR1ZmpmN3ZrUmdPbDRhdUJTb0NaOXhfcFU3UkRpSUxLQjk3SkJQcDA2amRhRVNlUGRhMHhXdzdUQm1YdHpwRUdFbXRuamRKYUxSRmNZZ3VoOA?oc=5",
-     "source": "時事ドットコム",
-     "at": "2026-12-25T08:02+09:00"
-    },
-    {
      "title": "【珠海航空ショーのロボット兵はどこまで実力なのか？】ロボット兵の展示から宇宙関連実験報道まで――珠海航空ショーが映す中国の軍事技術競争と東アジア防衛・輸出管理の現実｜ポス鳥（ビジネス＆投資NEWS解説）おそらく日本で１番「事業の失敗例を載せているnoteアカ",
      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5VYS1Rc01hSlh6ZTNFYkVIaWtkVlhTX1BUNEx5QVNjcXc1cHFWcDNidVdObnFMRUplcHVz?oc=5",
      "source": "Howl.link",
@@ -165,6 +159,12 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Mc3hmM1ZRcGNXdU9GaFJuLURTcG82a0EzWGdMb2Joc2MxQ1RXN1BRR1FJczNFMzc3djA3MVdBbUJKZ1dfeFNzWXM0UQ?oc=5",
      "source": "47NEWS",
      "at": "2026-12-24T19:09+09:00"
+    },
+    {
+     "title": "台湾総統「平和守るには実力必要」 陸海空軍の実弾演習を視察 米国から購入の戦車も",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTXFpcmVEM0NReDYwSFE5X0dyV0N3b3Y5ajRlS093WElGbkFoQXNCTjUyWHN5LVJvYk5jY19ZRXlEYlVLdVYxUVduVEotUmhSVjNTa0RaUk5XdEJuLXgxbUE2b0lxdDU5bnQ0ZUNMZGdLMkNWaW1DZlRKRUJUNzhreno1TkRJNzdIVGIzbEt5SmZySlphRVdONXBQWFV1OENDcVYtcTNlN0tITjM3RWRGVFR1Wkc?oc=5",
+     "source": "ABEMA",
+     "at": "2026-12-24T18:31+09:00"
     },
     {
      "title": "中国・廈門翔安空港が来年開港 顧立雄・国防部長「空域の安全と戦備を確保」",
@@ -245,10 +245,10 @@
      "at": "2026-12-25T10:42+09:00"
     },
     {
-     "title": "ウクライナとロシア、クリスマス停戦おおむね順守 双方が違反を非難（ＡＦＰ＝時事）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CMzVBbHhpdmF2NFppN2hRTm5PcmMzNHJITThzU1MxaXJQZXAtWE13SWQzVloxVXF3Rlk2aUtCZFZjQm9jX1lJNFYyZEF0SzJicmgyRW9RdlFVSjdacVliQlZXTXhubUdqZFZPeUN5TzJldDZxWXlaWHk4WU5iNzA?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-25T10:40+09:00"
+     "title": "ウクライナとロシア、クリスマス停戦おおむね順守 双方が違反を非難",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PeExWRTI0aS1OX2tzaUx3aExRVi13MWdGY01vQi1VNXpIb1VFMTVjZV8zcVlFaEZTcUFMSVRjZlVzak1WMjZXbnpvbGdaWlJ2QWfSAVRBVV95cUxPNmNEVmVWck9Pd2FDRnZVZmNrNkFQeHE5YjEwSEp5b2F4eUtjd29XVlJ0V0F3b0g4UF84ZUNHcE5hNF9MQldtVlZPalB0bjFEeGduQVE?oc=5",
+     "source": "AFPBB News",
+     "at": "2026-12-25T10:35+09:00"
     },
     {
      "title": "プーチン氏、ウクライナとのクリスマス一時停戦「おおむね順守されている」",
@@ -343,16 +343,58 @@
  "japan": [],
  "cyber": [
   {
+   "title": "ドコモの3度の通信障害「再発防止徹底を」 厳重注意で総務相が見解",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wVEVQVndvX2ZBelYwRFNYWmdFdWpKTU9DaHM4WW0wdFhjb3EydzhtZ3lEXzhLNWd2N0RlT2tzcDU2YkI0SkJzWUJ0LU1lNU85MDAxQVFnQVZqMTlJUTlTM2VuZkoyNk1YM0lQZw?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-25T13:21+09:00"
+  },
+  {
    "title": "ドコモ、欠陥と判断ミス重なる ３度の通信障害で説明",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03ampmYkZQc1BoWFo1UEFuNHpDaGZ6T3RDa0oyZ3lzY2RzOHFOYUpYN3lGcVdJRHJPR3psdVczYndjaWE5ekp4TzB0dGp2bXFLWkE?oc=5",
    "source": "山陽新聞",
    "at": "2026-12-25T10:46+09:00"
   },
   {
-   "title": "国立精神・神経医療研究センターのAI研究システムにサイバー攻撃、44名の個人情報漏洩の恐れ 会話内容・評価も対象",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcWJOelR2YXh5Z3ctcWJaaGp3bklsNlVlazNHb05KbDJCMWhWMkxOWHNRb3d0SXdkbmJEQVdEQ1JTb2syYmVDN0x1V2JWRFlQSTJGUU5UWmJ1eXVDYTBoZ185TmVZeTNLdmVPY2JhYlVJY0tDSm4xS3NFaGdzTVFSd3htcjk5SmJFSncxWVdGUWNRQ054dFh5R3gyUTI?oc=5",
+   "title": "ベネッセに不正アクセス、個人・学校向けの全デジタルサービスを停止 進研ゼミなどでも案内、個人情報への影響は調査中",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY1dqSXRKNGZyRVlDTmI5Y3FfaU1vb1FKNWhUOTJCSmI0bEoyY0NPRmphRUJ6YzZKajRPOVZtZVV1Y2NKMF9sWkF0c0Q5M1JfR0tYNkx2bDNkQUVGVDhQbUFGeFBEUzlkaEVHcnRXR2FHWTRiSGFvZnJYTmI3WGRyb2Z4Um9JZklGM0tTN1lMREJseS1mbzZwNjh1TzA0c2J2Z1pLd2V1NE0?oc=5",
    "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-25T13:00+09:00"
+   "at": "2026-12-25T13:27+09:00"
+  },
+  {
+   "title": "サイバー攻撃の脅威と広報判断 何を、いつ、どこまで発信するか",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwb2dyTGlXOVRWNW1tSy1hcVNSNExCbWJIclZTMERkRVVEd0ZDN3ctQVN4X0hPa3pMSTJ3X05BSGRKS0VlWFVuSlM0T2pzNGt6elYtcUpuR2s0bTY0R3B3?oc=5",
+   "source": "AdverTimes.（アドタイ） by",
+   "at": "2026-12-25T13:27+09:00"
+  },
+  {
+   "title": "チューリッヒ生命にサイバー攻撃、最大150万件の個人情報漏洩 証券番号や募集人登録番号も流出",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV0Nza2c4NlFaNFhtbnNVNEtkb1pZUlVXaG54WU96cnBtYzNZOHdXaUFDWXNCMlBITTUwbGdpNWFzbGxOQjJONzh6TmJEX05rbFB5Y3VQN2hFWlRBd3RUcXBVNE5ZbzlqdzhPMjFOREtBaUdiZ2lpNkdoRl8ycTZ3Zms3VXRubmdRN0xQenJXTFN6Q3gwNnlvbXRTY2F2bDg1aEpR?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-25T13:26+09:00"
+  },
+  {
+   "title": "IT製品レビューサイト「ITreview」にサイバー攻撃、最大37万9,510件の個人情報漏洩の恐れ 勤務先・部署・職種も対象、標的型攻撃に警戒|セキュリティニュースのセキュリティ対策Lab",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWlRHNlppNnJFbGg1Vi1ha0VOM2lvMkxpa0kzX1ZNeGY2ZS0wc09XczNfMWVoNlZSakdsTEZXRVJiU1dDRktCNEF0a2Y3QTg2Q09pM3d5OVlrVE5zckstbWFPeW5tZ01BdHhRSnNObEVpcnhPbWVUTGlNazN1WWZnZzFFNHVlaTY4SktNZkxFZWMySzBnbmRwMGhRdmxSRkRSaTBBd1d3OFA?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-25T13:24+09:00"
+  },
+  {
+   "title": "AIエージェントによるサイバー攻撃の実態をMicrosoftが数百台の攻撃用公開サーバーを分析して暴く、世界中の金融機関を標的とした5日間にわたる攻撃でも推論コストはわずか5000円未満",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRVNmaUluY3RZc3JBQmVNV2FPMGljVmt0UTNybnVzcEEtMmhGTUtGbjFWUWhibGFDN1hIRkhvSHQ2eTZBUjdYYWtJbTNBcGxISHJwam9sdUpWZzRjWGtMUnZnZlItV1BheHRoWlpwY0x1WUpKLUJnZVJSVFJPUXVsYVZVVmVUZw?oc=5",
+   "source": "GIGAZINE",
+   "at": "2026-12-25T13:19+09:00"
+  },
+  {
+   "title": "セカリテが後場大幅安、不正アクセスによる５万４０５９件のクレカ情報漏洩を発表",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9mYldraWpxa3A0d1h2QWZ6Y004VUFNSVd4WWdJaEZacnd2a1Q3clc3cjlkQUVRZFJrU2Z1aVRndUZJNXl5cFlHdA?oc=5",
+   "source": "みんかぶ",
+   "at": "2026-12-25T13:13+09:00"
+  },
+  {
+   "title": "警察庁「サイバー脅威」予算3倍超に 能動的サイバー防御関連も",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pU3Q2NlJjcVlkbkVVaE45bFFDWU9JazNJd0UyZ2hUakY3c1JuTFZ3T0VzVGpiQzhWUkkyWnpWTFZidC00QWxrcE0wdmZYemZoQ3VQMkwyNDNvb2VrVE5V?oc=5",
+   "source": "NHKニュース",
+   "at": "2026-12-25T12:55+09:00"
   },
   {
    "title": "セカンドストリートに不正アクセス、5万4059件のカード情報漏えい セカンドリテイリングが再発行費用を負担",
@@ -367,9 +409,9 @@
    "at": "2026-12-25T12:42+09:00"
   },
   {
-   "title": "チューリッヒ生命保険 最大150万件漏えい 不正アクセスで 口座情報などは含まず（テレビ朝日系（ANN））",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fNS1abWFyLW1lSGNscFUwX3gzc25NS0JiSkJwLXhzREF5QlItUWtjOURJZk44ajlzUmQ0NlFXcG5yVmZQSl90YXlCVXpNX2lGLVNjcnluUi10dDBUV3MwYlZjakxTWTc0ZEJiUjdnMDR5YlRsY1h6ZTVWcC1EaDQ?oc=5",
-   "source": "Yahoo!ニュース",
+   "title": "チューリッヒ生命保険 最大150万件漏えい 不正アクセスで 口座情報などは含まず",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE54WFh5V0RKWGEwMGloek5DemNVaDE4SWFkYS1la0JiNUxSNUFCcmhCWWRUQWJxLUk4XzlpTk5LOXgyUzNlZDdJcUJGaThEek9oYVVSZmhUckJiTUdmYk9nZzlLMndreFRCR0I1RC1NbGtnUQ?oc=5",
+   "source": "テレ朝NEWS",
    "at": "2026-12-25T12:22+09:00"
   },
   {
@@ -389,48 +431,6 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0Y3EyczFKcG1IdDA1VUktRk1qNmRUVkNwakhLOWNLVGcwbUJSV2p3Znd1eUtxMHZnTFp4LURmdVFfQ1pCckd6Ukh0ZU9iTkl3TFRpbzlmeG1KVEpubFJQT3NFaUtpb1I2d25xX3dZSEdMdy0wbWJGdG15ZDlvOWM?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-25T12:09+09:00"
-  },
-  {
-   "title": "ドスパラ運営のサードウェーブ、727万人分の個人情報漏洩の可能性。不正アクセスで",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SdFlKeUFCRVZ2ajI1clQ1OG5IYUdoMlRuNDZINTdwUHFjTjNfa2xBZmdXbmp2Z1g0ZTZxZFFQVFBmakhianU2QkdacnpIZkFHWjl1RmpzT0Zkc3lRV2Y4VW5Daw?oc=5",
-   "source": "PC Watch",
-   "at": "2026-12-25T12:07+09:00"
-  },
-  {
-   "title": "不正アクセス問題に揺れるサイバーエージェント、連続増収を死守できるか【メディア企業徹底考察 #335】",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10SU95X3hfd3BkQUl2bkJvYWVuRE9TeUdkakFVc1Jubk1aSU4tcXo5TGtBZ3VxaGhrdk9kMG4zN01qaEFKUTFIb0pNZXFMYTFXT3FsVHBvQnJrbFdfN2p4SFdCbUcxV1VvTGc?oc=5",
-   "source": "Media Innovation",
-   "at": "2026-12-25T12:00+09:00"
-  },
-  {
-   "title": "アルファ[4760]：「キャンペーンシステム」への不正アクセスに関するお知らせ 2026年12月25日(適時開示) ：日経会社情報DIGITAL",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfSkJQUDRCWmtyb0tURVhhV0d3d2VCelUtS29ycHdCY3lwY2w0aDllX0w0MUZxcEpTVWktWGQ1R1dlZUFSTkhOWXRxYTNNejVKUGU5WHVEY0ZqRTJQdmhuUWp2S3Z6UzJjRkE?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-25T12:00+09:00"
-  },
-  {
-   "title": "日本ゴルフ協会が不正アクセス被害 1万2000人超の個人情報流出",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IeXhIODhBdDlGQkhtWU5HWHcxLU80RGU4TFE0d3k4WVoxUnZQUDZrNm1fNzAzRHFrdkRWXzZlX01heVNyN3JZZTFVRjJ4THpsNDNZWlFxVE51a1oxdk1r?oc=5",
-   "source": "千葉テレビ放送株式会社",
-   "at": "2026-12-25T11:59+09:00"
-  },
-  {
-   "title": "Ｊストリーム、「Webinar Stream」へ不正アクセス 利用者情報とアンケート回答が流出",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83ZkpiaXRDZHhnMUxwN3MxUm54ZXU5bHBkVkI3RDNRb3JWcEdwbFdmaGF3Rm5INjhld0JhZVcyTlM1bzhHVlJoOXFUMWkxTE9EQlVZ?oc=5",
-   "source": "ビジネス+IT",
-   "at": "2026-12-25T11:55+09:00"
-  },
-  {
-   "title": "【独自】“北朝鮮のハッカー集団”サイバー攻撃か 国会関係者やジャーナリストら標的に相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3a3lqa0JSR2pWanIxTkw4My1QQ3BoNVpwQm1pVnVkN3BkbVFVYVZCRE5CcVBLQ2lWQjNDX1VXTG5RdjhkVHJ0bVhya0JGNG5iVFg2Y3BhRU5MZmxKLWpzUldjZ05RLVVEdGNESUJDbXlMczRYWGZOZFJ4UUQ?oc=5",
-   "source": "日テレNEWS NNN",
-   "at": "2026-12-25T11:49+09:00"
-  },
-  {
-   "title": "サイバー攻撃対処に241億円、「能動的防御」の機材整備 警察庁予算案",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fTWZXOTB3cVV2RnloVFQ5NHFKUDdOc0M0MWFuVlRsUnBFWEtKNDZKZ0xGTVNvMk0tVnJzUEpmamZaZUo0V25IX3pBOXlSNWlGMS16N3JvMzF6bEg2VnctSzdzTmRaSmFOQzFPaA?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-25T11:30+09:00"
   }
  ],
  "tokyo": [],
@@ -493,10 +493,10 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "ウクライナとロシア、クリスマス停戦おおむね順守 双方が違反を非難（ＡＦＰ＝時事）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CMzVBbHhpdmF2NFppN2hRTm5PcmMzNHJITThzU1MxaXJQZXAtWE13SWQzVloxVXF3Rlk2aUtCZFZjQm9jX1lJNFYyZEF0SzJicmgyRW9RdlFVSjdacVliQlZXTXhubUdqZFZPeUN5TzJldDZxWXlaWHk4WU5iNzA?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-25T10:40+09:00",
+   "title": "ウクライナとロシア、クリスマス停戦おおむね順守 双方が違反を非難",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PeExWRTI0aS1OX2tzaUx3aExRVi13MWdGY01vQi1VNXpIb1VFMTVjZV8zcVlFaEZTcUFMSVRjZlVzak1WMjZXbnpvbGdaWlJ2QWfSAVRBVV95cUxPNmNEVmVWck9Pd2FDRnZVZmNrNkFQeHE5YjEwSEp5b2F4eUtjd29XVlJ0V0F3b0g4UF84ZUNHcE5hNF9MQldtVlZPalB0bjFEeGduQVE?oc=5",
+   "source": "AFPBB News",
+   "at": "2026-12-25T10:35+09:00",
    "topic": "ロシア"
   },
   {
@@ -549,13 +549,6 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "「本土防衛と中国抑止」注力 サイバー作戦、民間と連携強化―米戦略",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9OTXROOC11a2V5VlR1ZmpmN3ZrUmdPbDRhdUJTb0NaOXhfcFU3UkRpSUxLQjk3SkJQcDA2amRhRVNlUGRhMHhXdzdUQm1YdHpwRUdFbXRuamRKYUxSRmNZZ3VoOA?oc=5",
-   "source": "時事ドットコム",
-   "at": "2026-12-25T08:02+09:00",
-   "topic": "中国・台湾"
-  },
-  {
    "title": "トランプ氏はイランに対する即時の軍事行動を排除、ブレント原油は90ドルの大台を堅持、供給遮断リスクは依然として存在",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTHdmMGQyWlkyekFwWjVQaENTMU9iaDRkbE5Udkd2ak51T3l5dlhSb09WOWF0UTlxLWh4UncwZkNhdUY5aTVLN1BmSm14V0ZvbFZHMHRmWk84dVd2V0Y3bHB3WmtyV3FFN0c0dVZET0xhV0FEeFJHS2ZUSW9EZC13bXFpaXRvdGhPVy0yb21FRXpTN3p6QkswOWFTSkVtams4VWtKOU9OV3pwOUlHNmFzQk1vOA?oc=5",
    "source": "Moomoo",
@@ -575,13 +568,20 @@
    "source": "WSJ",
    "at": "2026-12-25T05:00+09:00",
    "topic": "欧州・NATO"
+  },
+  {
+   "title": "マクロン氏、イラン大統領と会談 対仏敵対行為を非難",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13amY1bF9rMzhaTm43TkRNdlR4WUItTXpCRTJka0RxUTBUdHRGbW5id19UZ1NldHE4OVdocVRnNFNCY28yWmxRdDdTek8yb25wLWh1SVhUN202YThHb0ZmZnVjQ3ZMQnBzWHNUQjZMY2h2RE5VZlJNN3lFLW5xZHM?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-25T00:37+09:00",
+   "topic": "イラン・アメリカ"
   }
  ],
  "status": {
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "「ドコモ、欠陥と判断ミス重なる ３度の通信障害で説明」"
+    "「ドコモの3度の通信障害「再発防止徹底を」 厳重注意で総務相が見解」"
    ]
   },
   "japan": {
