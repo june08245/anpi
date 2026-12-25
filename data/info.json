@@ -1,6 +1,9 @@
 {
- "updated": "2026-12-25T12:45+09:00",
- "errors": [],
+ "updated": "2026-12-25T13:00+09:00",
+ "errors": [
+  "nankai",
+  "outage"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -98,7 +101,7 @@
      "title": "イラン革命防衛隊「ホルムズ海峡で米軍の無人艇を破壊」と主張（中央日報日本語版）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xX2M3MzN6X2tHTWJwc3hYdjBSeFJ2aTZrQzJjRGpJcTV5SDhTeTJjUmlTbDFkby1DZmd0SUZORW9XX3BlZ2hhNks5OXMwZHU3aUpDRXRLN2J5V2R4SXNXM2N5TWdxcklFb2Y3SzZiYmpQUFZZU0NRVWtRb1I3N2c?oc=5",
      "source": "Yahoo!ニュース",
-     "at": "2026-12-25T08:57+09:00"
+     "at": "2026-12-25T08:54+09:00"
     },
     {
      "title": "精密誘導弾が海に浮かぶ船に命中し立ち上る黒煙…イランへの“海上封鎖”を突破しようとした商船を米軍が攻撃→無力化の瞬間 乗組員にけがなし オマーン湾（ABEMA TIMES）",
@@ -113,6 +116,12 @@
      "at": "2026-12-25T07:55+09:00"
     },
     {
+     "title": "米、イラン港湾「再封鎖」宣言 覚書機能不全、３夜連続攻撃",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95Tk5CTjdpYVpJV2xEdEtXRnV1UFItSW1YWnF6eFNESnUwS25BNjJQRk9WTGhNQ1lJaXBiV19FY0EzbHpjbE11RWhGOTdiRC1uYXJuVmdtNmJBVlI5NDlUR3BzTHo3SGFUeFRTQ28wY2pqVWdITGdUTmxJRnE?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-25T07:44+09:00"
+    },
+    {
      "title": "マクロン氏、イラン大統領と会談 対仏敵対行為を非難",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13amY1bF9rMzhaTm43TkRNdlR4WUItTXpCRTJka0RxUTBUdHRGbW5id19UZ1NldHE4OVdocVRnNFNCY28yWmxRdDdTek8yb25wLWh1SVhUN202YThHb0ZmZnVjQ3ZMQnBzWHNUQjZMY2h2RE5VZlJNN3lFLW5xZHM?oc=5",
      "source": "Reuters",
@@ -123,12 +132,6 @@
      "link": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxOWUY2aHdjdnAyUzJfSF92Q3RiemM5TWRfNHVVZDV4bGRiRXhWS0I1aUh3YVJEWXFHUnp4eENkRzlZYUdod2tDVGRjTU9pVUtKSVZDejhUaXFBQ3BndEw1QV9vYzNKNDVjSFk3UmJsQUROOHlveXRLSkpxcmZBMnI3eDA3Zi00dlpLZTllY3R0ZW1wSERaOVg4T2pJUWxHLXZNMnFBbHpVMjU0d3Uxczk1UHNXVUtsWHJVRFptSnZBWWhnVUMzamFiM3V1RGhWT0RsOVRPQkpsR05OVlB5UEZyay03d2xrZVNlOFdka1hLTGpTc0RYN2hTd3ZoaUpaY1NjZDhCRF9lR3F5cGFVRHB0cWJzcDFDbDcyYndvdTRQNlo1b3ZHZC15UFVyZW9FVzdVRTZYcEtxRnQ0VkFWNFRpdXcwTnJGbHM4WU1NVk5leUxmSWRIS1hmY3lNc2lHWnNIVU1kWG41UjlOUVFXbWF5bFRTMXZMRTFxN0FqaTVLT0h5TW9tSWdSNmw4cU9IaXFmZXZ0Nmx6VkFxTU1vOFpRdDJZMHdiTGpFNUt6TkVrU05ZNXlnS290RHpycVVQVGlVXzZXU21PaXdVd0g5eGo3eU1DaHpYQlFaV2pOUkQxaUIzQ0U?oc=5",
      "source": "Parstoday English",
      "at": "2026-12-24T23:04+09:00"
-    },
-    {
-     "title": "アメリカ中央軍航空機がパナマ船籍商船を精密誘導弾で攻撃する瞬間映像...イランに対する海上封鎖行うオマーン湾で",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHcTZpUkVQclE3T0dfWVozQkhSWC1yNVo4RUlBeVNLbV92TnMzMGM0d19WbUQySnBmLUNyaUNZU0xieVJ4T25VYW94bW94alJMZVo3QlJldWM?oc=5",
-     "source": "ABEMA",
-     "at": "2026-12-24T17:33+09:00"
     }
    ]
   },
@@ -177,44 +180,7 @@
   {
    "key": "nk",
    "label": "北朝鮮",
-   "items": [
-    {
-     "title": "北朝鮮からロシアへの武器の海上輸送「ほぼ停止」の報道…ドローン戦の拡大で砲弾需要に変化か",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ORmIyM2NLcHphNWxKVUdPQXdrMHlQTXcwZ3N6WVRHdjI1Y2F3bmptaW8xM2hVQzlLcFJhc3JZdGlFM1NKZjhmUnpwNy1iSjRqY1HSAVRBVV95cUxOOG00dE56emc2Y2JlNi1FZDJuUVBSSnlqVkdaejJZUFhjTk1TcUlCTnFLckJmNGg5OUZVOXY3cUR6Q3MtcFZoS0NHVVNxbEhqbGxIU2M?oc=5",
-     "source": "AFPBB News",
-     "at": "2026-12-25T12:10+09:00"
-    },
-    {
-     "title": "【独自】“北朝鮮のハッカー集団”サイバー攻撃か 国会関係者やジャーナリストら標的に相次ぐ",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3a3lqa0JSR2pWanIxTkw4My1QQ3BoNVpwQm1pVnVkN3BkbVFVYVZCRE5CcVBLQ2lWQjNDX1VXTG5RdjhkVHJ0bVhya0JGNG5iVFg2Y3BhRU5MZmxKLWpzUldjZ05RLVVEdGNESUJDbXlMczRYWGZOZFJ4UUQ?oc=5",
-     "source": "日テレNEWS NNN",
-     "at": "2026-12-25T11:49+09:00"
-    },
-    {
-     "title": "「北朝鮮を刺激する」と懸念…韓国軍、愛妓峰ツリー屋外点灯式認めず（朝鮮日報日本語版）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54NHUtZDFESFhRVHlibElRR2M3U2lONUhHaXNNTkN1VVg2TF93cHZEbGx3dmlpNGdXSE92SmJzNWVQTTlUbThURW1STzFRVm1Jc2FWWmNoRFFqV2VKNTBBWWpMbndYTEJhZF9xb1VBdnRpTDhNS0dsM3hxX0FUQ2s?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-25T10:41+09:00"
-    },
-    {
-     "title": "金正恩氏はなぜ飛行機に乗らないのか 44年ぶりの国賓訪中も専用列車で 「将軍様の列車」の中身とは（AERA DIGITAL）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PdnlocEpDb2FQWHZFYWNtLUxuUk9uN3RtU0dOYnFZdU9ucG9YbkhjQkJqaDJpOEhvdWo2MDF4clZhNng2WEtQSGF0aENpNHpkcTg4am9zMG9XYVFtQ0ZLMGZMU2N2RER1Z0ZVYW9aWmFpbVFOWnZDaWtKaEZiYWs?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-25T10:30+09:00"
-    },
-    {
-     "title": "戦場の需要、砲弾からドローンに変化か－北朝鮮のロシア向け武器輸送ほぼ停止",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOHlsVWdxdjJvU1dFM1lGRkllbmFFU3RKNHlaM2RTaEI5MXJvNzVBT1ZDa0ZaRmllMjVnX2tDNDRVQnhpVkE2QU9tUkU4SHFBdGw1OTZGdWVkNEpJVUNHZ3BZQURMTl84Vk1PLTR5dU1WbUl1TFdBVUVKckNGeTBFRmtKOEwxZ2c?oc=5",
-     "source": "TBS NEWS DIG",
-     "at": "2026-12-25T09:29+09:00"
-    },
-    {
-     "title": "米国務省『ルビオ長官、イム長官と韓米日協力・北朝鮮非核化協議』",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeDhVRHJDSGxjc1JmUVdjUXROV3N1N3lmMS0ySUFDM0ZvYWxzbUk3R0tFSEFzQ3NBcjdneXQ5aE9vOUQ3SnF2QWxta2gzZUJfanRmWThCQ2hDbE9yUldWZHJmSmliNXdKYk9URkdiaTR2TVcybTBlSDM5bjJkbXBhMWlRNEc2b3Iw?oc=5",
-     "source": "조선일보",
-     "at": "2026-12-25T05:49+09:00"
-    }
-   ]
+   "items": []
   },
   {
    "key": "russia",
@@ -245,10 +211,10 @@
      "at": "2026-12-25T10:42+09:00"
     },
     {
-     "title": "ウクライナとロシア、クリスマス停戦おおむね順守 双方が違反を非難 写真2枚 国際ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6SDhsWFRlakJ3VUVJR2FvSy1iaUZ0ZkNVWlVqZk1mUTJMM1FFT09ULUIyWXN2NUJfUmJvM2FCTGw1X0FZbW05QmpEYlVwMUtubTBNMW1teDk?oc=5",
-     "source": "AFPBB News",
-     "at": "2026-12-25T10:35+09:00"
+     "title": "ウクライナとロシア、クリスマス停戦おおむね順守 双方が違反を非難（ＡＦＰ＝時事）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CMzVBbHhpdmF2NFppN2hRTm5PcmMzNHJITThzU1MxaXJQZXAtWE13SWQzVloxVXF3Rlk2aUtCZFZjQm9jX1lJNFYyZEF0SzJicmgyRW9RdlFVSjdacVliQlZXTXhubUdqZFZPeUN5TzJldDZxWXlaWHk4WU5iNzA?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-25T10:40+09:00"
     },
     {
      "title": "プーチン氏、ウクライナとのクリスマス一時停戦「おおむね順守されている」",
@@ -264,7 +230,7 @@
    "items": [
     {
      "title": "トランプ米大統領、ウクライナに迎撃ミサイルを近く供給へ－NATO経由",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83UW9aZVVFcHRLOUdwcnJoQkpnS2tweVd6VmE0YjVMOU5DcWQwQjZJVEI5T01taXQ0VThmaXRJdEQ4RXl4d1J3V2tDTC03NjIyaHNpaWszcnJSMmFydTZBZDgzeHpxZzNQWi1TT0RiLXY1c2lCQmVj?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGN0bHQydTVZZ3hESjg3VnJXUGx0U05NdEJBdnhLN3lTMlBWYzNVbE1yWlhqSG8xT3BiYVRGWEJ0M2tpZWI1T2hZZnZDOXh6Y1ctdHhKZFRLSUFmT3JLejVrSUNDZ2oyZnVJblg0bkdkWFhkMW9jeEVkM2RJcFU2dW05NnhSbzhXUm03cEhn?oc=5",
      "source": "Bloomberg.com",
      "at": "2026-12-25T09:52+09:00"
     },
@@ -343,10 +309,10 @@
  "japan": [],
  "cyber": [
   {
-   "title": "ドコモ、欠陥と判断ミス重なる ３度の通信障害で説明",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03ampmYkZQc1BoWFo1UEFuNHpDaGZ6T3RDa0oyZ3lzY2RzOHFOYUpYN3lGcVdJRHJPR3psdVczYndjaWE5ekp4TzB0dGp2bXFLWkE?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-25T10:46+09:00"
+   "title": "総務省がドコモを厳重注意、11月の5G SA障害3件で延べ約495万人に影響 「緊急通報に影響なし」の案内も問題に",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03NnMtd2NUXzZUWTNsVjI3bk1iVW8xajNOdHJvbnRoUjJvOG5MUkI0Y0NIbEY0ZmpJUmdfaWp0VVpBb0xCMXhXR2dRWm5QUDlFdTZJSnBFdW5nbVZEMFF3WkNEQUNoZ2M?oc=5",
+   "source": "テクノエッジ TechnoEdge",
+   "at": "2026-12-25T09:19+09:00"
   },
   {
    "title": "チューリッヒ生命保険 最大150万件漏えい 不正アクセスで 口座情報などは含まず（テレビ朝日系（ANN））",
@@ -397,28 +363,10 @@
    "at": "2026-12-25T11:55+09:00"
   },
   {
-   "title": "【独自】“北朝鮮のハッカー集団”サイバー攻撃か 国会関係者やジャーナリストら標的に相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3a3lqa0JSR2pWanIxTkw4My1QQ3BoNVpwQm1pVnVkN3BkbVFVYVZCRE5CcVBLQ2lWQjNDX1VXTG5RdjhkVHJ0bVhya0JGNG5iVFg2Y3BhRU5MZmxKLWpzUldjZ05RLVVEdGNESUJDbXlMczRYWGZOZFJ4UUQ?oc=5",
-   "source": "日テレNEWS NNN",
-   "at": "2026-12-25T11:49+09:00"
-  },
-  {
-   "title": "チューリッヒ生命保険、第三者の不正アクセスで氏名や住所など最大150万件漏えい",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SUTZpMDdBR2pMTzNGRTgzNi1PQjdIQVdwOWhhb253a3ZrdG9VVUNSZGRKYktFUENKeUItNFpBYXVhSWJ6RVBnUndxdElaMnBHajNwNjZydXZDSUtDa25WWWVFdk9sanNHcmIxVVRCei1nTFg5UkE?oc=5",
-   "source": "サンスポ",
-   "at": "2026-12-25T11:40+09:00"
-  },
-  {
-   "title": "サイバー攻撃対処に241億円、「能動的防御」の機材整備 警察庁予算案",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fTWZXOTB3cVV2RnloVFQ5NHFKUDdOc0M0MWFuVlRsUnBFWEtKNDZKZ0xGTVNvMk0tVnJzUEpmamZaZUo0V25IX3pBOXlSNWlGMS16N3JvMzF6bEg2VnctSzdzTmRaSmFOQzFPaA?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-25T11:30+09:00"
-  },
-  {
-   "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者（画像）（1/2枚目）",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xMWFja3Z1bFVORXZSVzJEbkZoakY4ckhaMlVxUm8waURkeDZvWHVPNk8xd1o5c2RkZk5CMVlYRHltVFhpVS1Ma1o3a25oYXdWUzZvUUFxTnNuOC00eWlQZHpJVHZMTk1OdE9wYXVRdG9QNUJrLUs3V21xVms5dw?oc=5",
-   "source": "ITmedia",
-   "at": "2026-12-25T11:02+09:00"
+   "title": "チューリッヒ生命、不正アクセスで情報流出 最大150万件、過去の契約者や資料請求者も（写真・画像 1/1）",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZlE4bm5CZmVoQjlXVEdoMnhZcVZacTk3ZDh4R1FxTDAzN1VxUHB0TlQzd1FGZ2hfNUNNOVFFajZnNGJSVzF6azlqSW1HQnRic1RqWWFLX2ZOV29QR1d5eEhmTVNnWGxWenJPdXJ0Zlp4T1B0XzVvZXZzNVBYS0J0OEQ3UzR1aTc5SmJFZG9wUFlOem5xRUtGTWptUEU5T0dIekE?oc=5",
+   "source": "産経ニュース",
+   "at": "2026-12-25T11:15+09:00"
   },
   {
    "title": "メメントモリでのau PAY決済でPontaポイント最大15％還元",
@@ -427,35 +375,39 @@
    "at": "2026-12-25T11:02+09:00"
   },
   {
-   "title": "【競輪】12/25（木）の8開催が中止に【不正アクセスおよび個人情報漏えいの可能性を受けて】",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FUGtnTUpPdXVrclE5dTdWN1dQeEtQeUJXcld3S2F3UHIwRXJiREtudEprdXI1TkhNT1J1WU81bTV6MzlYemxoN29BckJvZE9rVkhjUzRycEpuek5WNFJSUmZnVkNUTXpQZENqS1VKZ2hjSzdH?oc=5",
-   "source": "netkeirin",
-   "at": "2026-12-25T11:00+09:00"
+   "title": "J・フロントリテイリング株が続落 大丸松坂屋に不正アクセスと発表",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wTjRYMGhHSHd0YjJPV3VJVUI1dGdkaTRmZXVyQUNxTkFkc2NSekRaVEZVMnplaVlXZkRjNkoyRzBlMTZncWt0Y1hsTUhKeFVKNlZ6MVZBZFlWWDBzdEhZX2lvYTNIZVlSRVgxTg?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-25T10:32+09:00"
+  },
+  {
+   "title": "ビットコイン決済は日本でできる？使える場面と支払い方法、注意点を解説",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5RX0MtY1VmLWwtbS1QYktjQnI3d0J4aTdoMDhnZW9mZ2JBUUxyb0ZXSjV1ZExUa1UyXzJHbklXRElBbk0ydjJlZlUxd0k?oc=5",
+   "source": "Coincheck",
+   "at": "2026-12-25T10:28+09:00"
+  },
+  {
+   "title": "福島県内企業16％に不正アクセス 東京商工リサーチ調査",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XRTdfRUg2dzBaVkFqNlR5NG4yeHJLNG5TZHRzV3pvdThyamFPSFRXZE1yRV9Ob0Z4OV8yWnp5dzdIR1dBZ1dLd0FnbEZmX1k?oc=5",
+   "source": "福島民報デジタル",
+   "at": "2026-12-25T10:00+09:00"
+  },
+  {
+   "title": "シンプルかつ堅牢なランサムウェア対策の実現に向け、押さえておくべき3つのポイントとは?",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkSWoxanhHMzVFeFpjT2puMndXclZLVzAzUS1Jb3pIMEpKaWZiM1lWMTBxUDdrMXJkM3NXZWVTc25Vcjl6ZlVHTy1Ra01YR252N0pwQS1GOE11SklqNEVpTTRxUXlRV0E?oc=5",
+   "source": "マイナビニュース",
+   "at": "2026-12-25T10:00+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
   {
-   "title": "北朝鮮からロシアへの武器の海上輸送「ほぼ停止」の報道…ドローン戦の拡大で砲弾需要に変化か",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ORmIyM2NLcHphNWxKVUdPQXdrMHlQTXcwZ3N6WVRHdjI1Y2F3bmptaW8xM2hVQzlLcFJhc3JZdGlFM1NKZjhmUnpwNy1iSjRqY1HSAVRBVV95cUxOOG00dE56emc2Y2JlNi1FZDJuUVBSSnlqVkdaejJZUFhjTk1TcUlCTnFLckJmNGg5OUZVOXY3cUR6Q3MtcFZoS0NHVVNxbEhqbGxIU2M?oc=5",
-   "source": "AFPBB News",
-   "at": "2026-12-25T12:10+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "中国の軍備増強の波紋 日本は原子力活用に踏み出すのか | 中国共産党 | 高市政権",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pZjFyWWtmVnp5UTNpa1A5WF9xTi1GNElTX2k4aGVFdlhrb0M1cWotTzZUb3lrZkJ4TU9aNE5PYWt6SEZOUEh1UmloZ0NCNHBkaHZKbENOOEM?oc=5",
    "source": "大紀元 エポックタイムズ",
    "at": "2026-12-25T12:01+09:00",
    "topic": "中国・台湾"
-  },
-  {
-   "title": "【独自】“北朝鮮のハッカー集団”サイバー攻撃か 国会関係者やジャーナリストら標的に相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3a3lqa0JSR2pWanIxTkw4My1QQ3BoNVpwQm1pVnVkN3BkbVFVYVZCRE5CcVBLQ2lWQjNDX1VXTG5RdjhkVHJ0bVhya0JGNG5iVFg2Y3BhRU5MZmxKLWpzUldjZ05RLVVEdGNESUJDbXlMczRYWGZOZFJ4UUQ?oc=5",
-   "source": "日テレNEWS NNN",
-   "at": "2026-12-25T11:49+09:00",
-   "topic": "北朝鮮"
   },
   {
    "title": "ロシア新たに日本企業幹部ら16人を無期限入国禁止に ウクライナ支援行う「テラドローン」社長も",
@@ -486,17 +438,10 @@
    "topic": "ロシア"
   },
   {
-   "title": "「北朝鮮を刺激する」と懸念…韓国軍、愛妓峰ツリー屋外点灯式認めず（朝鮮日報日本語版）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54NHUtZDFESFhRVHlibElRR2M3U2lONUhHaXNNTkN1VVg2TF93cHZEbGx3dmlpNGdXSE92SmJzNWVQTTlUbThURW1STzFRVm1Jc2FWWmNoRFFqV2VKNTBBWWpMbndYTEJhZF9xb1VBdnRpTDhNS0dsM3hxX0FUQ2s?oc=5",
+   "title": "ウクライナとロシア、クリスマス停戦おおむね順守 双方が違反を非難（ＡＦＰ＝時事）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CMzVBbHhpdmF2NFppN2hRTm5PcmMzNHJITThzU1MxaXJQZXAtWE13SWQzVloxVXF3Rlk2aUtCZFZjQm9jX1lJNFYyZEF0SzJicmgyRW9RdlFVSjdacVliQlZXTXhubUdqZFZPeUN5TzJldDZxWXlaWHk4WU5iNzA?oc=5",
    "source": "Yahoo!ニュース",
-   "at": "2026-12-25T10:41+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "ウクライナとロシア、クリスマス停戦おおむね順守 双方が違反を非難 写真2枚 国際ニュース",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6SDhsWFRlakJ3VUVJR2FvSy1iaUZ0ZkNVWlVqZk1mUTJMM1FFT09ULUIyWXN2NUJfUmJvM2FCTGw1X0FZbW05QmpEYlVwMUtubTBNMW1teDk?oc=5",
-   "source": "AFPBB News",
-   "at": "2026-12-25T10:35+09:00",
+   "at": "2026-12-25T10:40+09:00",
    "topic": "ロシア"
   },
   {
@@ -507,31 +452,17 @@
    "topic": "ロシア"
   },
   {
-   "title": "金正恩氏はなぜ飛行機に乗らないのか 44年ぶりの国賓訪中も専用列車で 「将軍様の列車」の中身とは（AERA DIGITAL）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PdnlocEpDb2FQWHZFYWNtLUxuUk9uN3RtU0dOYnFZdU9ucG9YbkhjQkJqaDJpOEhvdWo2MDF4clZhNng2WEtQSGF0aENpNHpkcTg4am9zMG9XYVFtQ0ZLMGZMU2N2RER1Z0ZVYW9aWmFpbVFOWnZDaWtKaEZiYWs?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-25T10:30+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "トランプ米大統領、ウクライナに迎撃ミサイルを近く供給へ－NATO経由",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83UW9aZVVFcHRLOUdwcnJoQkpnS2tweVd6VmE0YjVMOU5DcWQwQjZJVEI5T01taXQ0VThmaXRJdEQ4RXl4d1J3V2tDTC03NjIyaHNpaWszcnJSMmFydTZBZDgzeHpxZzNQWi1TT0RiLXY1c2lCQmVj?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGN0bHQydTVZZ3hESjg3VnJXUGx0U05NdEJBdnhLN3lTMlBWYzNVbE1yWlhqSG8xT3BiYVRGWEJ0M2tpZWI1T2hZZnZDOXh6Y1ctdHhKZFRLSUFmT3JLejVrSUNDZ2oyZnVJblg0bkdkWFhkMW9jeEVkM2RJcFU2dW05NnhSbzhXUm03cEhn?oc=5",
    "source": "Bloomberg.com",
    "at": "2026-12-25T09:52+09:00",
    "topic": "欧州・NATO"
   },
   {
-   "title": "戦場の需要、砲弾からドローンに変化か－北朝鮮のロシア向け武器輸送ほぼ停止",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOHlsVWdxdjJvU1dFM1lGRkllbmFFU3RKNHlaM2RTaEI5MXJvNzVBT1ZDa0ZaRmllMjVnX2tDNDRVQnhpVkE2QU9tUkU4SHFBdGw1OTZGdWVkNEpJVUNHZ3BZQURMTl84Vk1PLTR5dU1WbUl1TFdBVUVKckNGeTBFRmtKOEwxZ2c?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-25T09:29+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "イラン革命防衛隊「ホルムズ海峡で米軍の無人艇を破壊」と主張（中央日報日本語版）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xX2M3MzN6X2tHTWJwc3hYdjBSeFJ2aTZrQzJjRGpJcTV5SDhTeTJjUmlTbDFkby1DZmd0SUZORW9XX3BlZ2hhNks5OXMwZHU3aUpDRXRLN2J5V2R4SXNXM2N5TWdxcklFb2Y3SzZiYmpQUFZZU0NRVWtRb1I3N2c?oc=5",
    "source": "Yahoo!ニュース",
-   "at": "2026-12-25T08:57+09:00",
+   "at": "2026-12-25T08:54+09:00",
    "topic": "イラン・アメリカ"
   },
   {
@@ -563,11 +494,11 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "米国務省『ルビオ長官、イム長官と韓米日協力・北朝鮮非核化協議』",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeDhVRHJDSGxjc1JmUVdjUXROV3N1N3lmMS0ySUFDM0ZvYWxzbUk3R0tFSEFzQ3NBcjdneXQ5aE9vOUQ3SnF2QWxta2gzZUJfanRmWThCQ2hDbE9yUldWZHJmSmliNXdKYk9URkdiaTR2TVcybTBlSDM5bjJkbXBhMWlRNEc2b3Iw?oc=5",
-   "source": "조선일보",
-   "at": "2026-12-25T05:49+09:00",
-   "topic": "北朝鮮"
+   "title": "米、イラン港湾「再封鎖」宣言 覚書機能不全、３夜連続攻撃",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95Tk5CTjdpYVpJV2xEdEtXRnV1UFItSW1YWnF6eFNESnUwS25BNjJQRk9WTGhNQ1lJaXBiV19FY0EzbHpjbE11RWhGOTdiRC1uYXJuVmdtNmJBVlI5NDlUR3BzTHo3SGFUeFRTQ28wY2pqVWdITGdUTmxJRnE?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-25T07:44+09:00",
+   "topic": "イラン・アメリカ"
   },
   {
    "title": "欧州、エネルギー網の防衛急ぐ 相次ぐ攻撃受け",
@@ -575,13 +506,48 @@
    "source": "WSJ",
    "at": "2026-12-25T05:00+09:00",
    "topic": "欧州・NATO"
+  },
+  {
+   "title": "マクロン氏、イラン大統領と会談 対仏敵対行為を非難",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13amY1bF9rMzhaTm43TkRNdlR4WUItTXpCRTJka0RxUTBUdHRGbW5id19UZ1NldHE4OVdocVRnNFNCY28yWmxRdDdTek8yb25wLWh1SVhUN202YThHb0ZmZnVjQ3ZMQnBzWHNUQjZMY2h2RE5VZlJNN3lFLW5xZHM?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-25T00:37+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "【珠海航空ショーのロボット兵はどこまで実力なのか？】ロボット兵の展示から宇宙関連実験報道まで――珠海航空ショーが映す中国の軍事技術競争と東アジア防衛・輸出管理の現実｜ポス鳥（ビジネス＆投資NEWS解説）おそらく日本で１番「事業の失敗例を載せているnoteアカ",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5VYS1Rc01hSlh6ZTNFYkVIaWtkVlhTX1BUNEx5QVNjcXc1cHFWcDNidVdObnFMRUplcHVz?oc=5",
+   "source": "Howl.link",
+   "at": "2026-12-24T23:59+09:00",
+   "topic": "中国・台湾"
+  },
+  {
+   "title": "革命防衛隊、イラン南東部で米軍無人機撃墜／ホルムズ海峡では無人艇も破壊",
+   "link": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxOWUY2aHdjdnAyUzJfSF92Q3RiemM5TWRfNHVVZDV4bGRiRXhWS0I1aUh3YVJEWXFHUnp4eENkRzlZYUdod2tDVGRjTU9pVUtKSVZDejhUaXFBQ3BndEw1QV9vYzNKNDVjSFk3UmJsQUROOHlveXRLSkpxcmZBMnI3eDA3Zi00dlpLZTllY3R0ZW1wSERaOVg4T2pJUWxHLXZNMnFBbHpVMjU0d3Uxczk1UHNXVUtsWHJVRFptSnZBWWhnVUMzamFiM3V1RGhWT0RsOVRPQkpsR05OVlB5UEZyay03d2xrZVNlOFdka1hLTGpTc0RYN2hTd3ZoaUpaY1NjZDhCRF9lR3F5cGFVRHB0cWJzcDFDbDcyYndvdTRQNlo1b3ZHZC15UFVyZW9FVzdVRTZYcEtxRnQ0VkFWNFRpdXcwTnJGbHM4WU1NVk5leUxmSWRIS1hmY3lNc2lHWnNIVU1kWG41UjlOUVFXbWF5bFRTMXZMRTFxN0FqaTVLT0h5TW9tSWdSNmw4cU9IaXFmZXZ0Nmx6VkFxTU1vOFpRdDJZMHdiTGpFNUt6TkVrU05ZNXlnS290RHpycVVQVGlVXzZXU21PaXdVd0g5eGo3eU1DaHpYQlFaV2pOUkQxaUIzQ0U?oc=5",
+   "source": "Parstoday English",
+   "at": "2026-12-24T23:04+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "台湾総統、実戦力強化を指示 陸海空軍の統合演習視察",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Mc3hmM1ZRcGNXdU9GaFJuLURTcG82a0EzWGdMb2Joc2MxQ1RXN1BRR1FJczNFMzc3djA3MVdBbUJKZ1dfeFNzWXM0UQ?oc=5",
+   "source": "47NEWS",
+   "at": "2026-12-24T19:09+09:00",
+   "topic": "中国・台湾"
+  },
+  {
+   "title": "中国・廈門翔安空港が来年開港 顧立雄・国防部長「空域の安全と戦備を確保」",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DR1Q1QjdjdEhqVWpWZWJUdHgtM1VjaGF3YUl6bUpSOGFtUTRnWWhNV3lrRGZrc09WSm13cWNGajFicUdUa0d6QkptNDFYenFkSGZqUWc4QlhNMUJY?oc=5",
+   "source": "Rti 中央廣播電臺",
+   "at": "2026-12-24T18:18+09:00",
+   "topic": "中国・台湾"
   }
  ],
  "status": {
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "「ドコモ、欠陥と判断ミス重なる ３度の通信障害で説明」"
+    "「総務省がドコモを厳重注意、11月の5G SA障害3件で延べ約495万人に影響 「」"
    ]
   },
   "japan": {
@@ -594,7 +560,6 @@
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「攻撃」「封鎖」2件",
-    "北朝鮮：「攻撃」1件",
     "ロシア：「報復」1件",
     "欧州・NATO：「攻撃」「ミサイル」2件"
    ],
@@ -606,16 +571,16 @@
      "at": "2026-12-25T08:45+09:00"
     },
     {
-     "title": "【独自】“北朝鮮のハッカー集団”サイバー攻撃か 国会関係者やジャーナリストら標的に相次ぐ",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3a3lqa0JSR2pWanIxTkw4My1QQ3BoNVpwQm1pVnVkN3BkbVFVYVZCRE5CcVBLQ2lWQjNDX1VXTG5RdjhkVHJ0bVhya0JGNG5iVFg2Y3BhRU5MZmxKLWpzUldjZ05RLVVEdGNESUJDbXlMczRYWGZOZFJ4UUQ?oc=5",
-     "source": "日テレNEWS NNN",
-     "at": "2026-12-25T11:49+09:00"
-    },
-    {
      "title": "ロシア「日本の制裁へ報復」 日本人ら16人の入国永久禁止",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00VXJrN3ktbkxQbVhmV205RFBnemRmYW4yOHFTLTlabWZqeXJudW52R2t5d2xhODBiNWM4QnYyZDVkcldLRjFBLWEwa1pLTnZVNHlOWnllMDNCb2RMTG84alZwbjJQS1NN?oc=5",
      "source": "HOME広島ホームテレビ",
      "at": "2026-12-25T11:34+09:00"
+    },
+    {
+     "title": "トランプ米大統領、ウクライナに迎撃ミサイルを近く供給へ－NATO経由",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGN0bHQydTVZZ3hESjg3VnJXUGx0U05NdEJBdnhLN3lTMlBWYzNVbE1yWlhqSG8xT3BiYVRGWEJ0M2tpZWI1T2hZZnZDOXh6Y1ctdHhKZFRLSUFmT3JLejVrSUNDZ2oyZnVJblg0bkdkWFhkMW9jeEVkM2RJcFU2dW05NnhSbzhXUm03cEhn?oc=5",
+     "source": "Bloomberg.com",
+     "at": "2026-12-25T09:52+09:00"
     }
    ]
   }
