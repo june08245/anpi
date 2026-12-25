@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:30+09:00",
+ "updated": "2026-12-25T12:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -185,9 +185,9 @@
      "at": "2026-12-25T12:10+09:00"
     },
     {
-     "title": "【独自】“北朝鮮のハッカー集団”サイバー攻撃か 国会関係者やジャーナリストら標的に相次ぐ（日テレNEWS NNN）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJcnBNYnZuU2g0bnJFQUt0NFZMaVFMaDYyRjFNbzZKR2V1Vk1XZEw3LU9xSHFkcGNPRi1VSllTbWJqSC1TaDV1RVMxSVpwOFM1UmpxLWkxMTVnZVFVbnE1ZzFfalJ4bmNJU0E3UkFLeXVDd0pRSUNmeFBnTktocEU?oc=5",
-     "source": "Yahoo!ニュース",
+     "title": "【独自】“北朝鮮のハッカー集団”サイバー攻撃か 国会関係者やジャーナリストら標的に相次ぐ",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3a3lqa0JSR2pWanIxTkw4My1QQ3BoNVpwQm1pVnVkN3BkbVFVYVZCRE5CcVBLQ2lWQjNDX1VXTG5RdjhkVHJ0bVhya0JGNG5iVFg2Y3BhRU5MZmxKLWpzUldjZ05RLVVEdGNESUJDbXlMczRYWGZOZFJ4UUQ?oc=5",
+     "source": "日テレNEWS NNN",
      "at": "2026-12-25T11:49+09:00"
     },
     {
@@ -264,7 +264,7 @@
    "items": [
     {
      "title": "トランプ米大統領、ウクライナに迎撃ミサイルを近く供給へ－NATO経由",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGN0bHQydTVZZ3hESjg3VnJXUGx0U05NdEJBdnhLN3lTMlBWYzNVbE1yWlhqSG8xT3BiYVRGWEJ0M2tpZWI1T2hZZnZDOXh6Y1ctdHhKZFRLSUFmT3JLejVrSUNDZ2oyZnVJblg0bkdkWFhkMW9jeEVkM2RJcFU2dW05NnhSbzhXUm03cEhn?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83UW9aZVVFcHRLOUdwcnJoQkpnS2tweVd6VmE0YjVMOU5DcWQwQjZJVEI5T01taXQ0VThmaXRJdEQ4RXl4d1J3V2tDTC03NjIyaHNpaWszcnJSMmFydTZBZDgzeHpxZzNQWi1TT0RiLXY1c2lCQmVj?oc=5",
      "source": "Bloomberg.com",
      "at": "2026-12-25T09:52+09:00"
     },
@@ -339,14 +339,7 @@
    "at": "2026-12-25T07:35+09:00"
   }
  ],
- "outage": [
-  {
-   "title": "近畿の停電情報",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTYjNKZHJ5WjFfeDB6dDRyNFZqTmVJbDZpbU03UmU0VUkzRkxLOVFkVFVSWkc2SVoxNDJHcXJlSEhOaE9UNDVmdWRiVGhYUjFmRXVKakJDS2dkTTNa?oc=5",
-   "source": "ウェザーニュース",
-   "at": "2026-12-23T18:05+09:00"
-  }
- ],
+ "outage": [],
  "japan": [],
  "cyber": [
   {
@@ -356,9 +349,15 @@
    "at": "2026-12-25T10:46+09:00"
   },
   {
-   "title": "チューリッヒ生命保険 最大150万件漏えい 不正アクセスで 口座情報などは含まず",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE54WFh5V0RKWGEwMGloek5DemNVaDE4SWFkYS1la0JiNUxSNUFCcmhCWWRUQWJxLUk4XzlpTk5LOXgyUzNlZDdJcUJGaThEek9oYVVSZmhUckJiTUdmYk9nZzlLMndreFRCR0I1RC1NbGtnUQ?oc=5",
-   "source": "テレ朝NEWS",
+   "title": "チューリッヒ生命保険 最大150万件漏えい 不正アクセスで 口座情報などは含まず（テレビ朝日系（ANN））",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fNS1abWFyLW1lSGNscFUwX3gzc25NS0JiSkJwLXhzREF5QlItUWtjOURJZk44ajlzUmQ0NlFXcG5yVmZQSl90YXlCVXpNX2lGLVNjcnluUi10dDBUV3MwYlZjakxTWTc0ZEJiUjdnMDR5YlRsY1h6ZTVWcC1EaDQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-25T12:22+09:00"
+  },
+  {
+   "title": "ドスパラ運営のサードウェーブ、727万人分の個人情報漏洩の可能性。不正アクセスで（PC Watch）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11Z1JqN1NoTHJwbG4xbk9qX3BzQU9pVTV0TXJ3c2JZU0RSUHhhNWRRTG1KV3dfTVQ5eWRZcnNSQmdmMFdXTVRrdWtya0RKVm1LMUNtOWhxcTh2ejltNEszSVBNVjNHVDA4aTMwY3VxZDc1MHJNaC0ycWgteFVnNVE?oc=5",
+   "source": "Yahoo!ニュース",
    "at": "2026-12-25T12:22+09:00"
   },
   {
@@ -374,12 +373,6 @@
    "at": "2026-12-25T12:11+09:00"
   },
   {
-   "title": "チューリッヒ生命、不正アクセスで最大150万件の顧客情報が漏えい 過去の契約者や資料請求者も対象、マイページは停止中",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0Y3EyczFKcG1IdDA1VUktRk1qNmRUVkNwakhLOWNLVGcwbUJSV2p3Znd1eUtxMHZnTFp4LURmdVFfQ1pCckd6Ukh0ZU9iTkl3TFRpbzlmeG1KVEpubFJQT3NFaUtpb1I2d25xX3dZSEdMdy0wbWJGdG15ZDlvOWM?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-25T12:09+09:00"
-  },
-  {
    "title": "不正アクセス問題に揺れるサイバーエージェント、連続増収を死守できるか【メディア企業徹底考察 #335】",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10SU95X3hfd3BkQUl2bkJvYWVuRE9TeUdkakFVc1Jubk1aSU4tcXo5TGtBZ3VxaGhrdk9kMG4zN01qaEFKUTFIb0pNZXFMYTFXT3FsVHBvQnJrbFdfN2p4SFdCbUcxV1VvTGc?oc=5",
    "source": "Media Innovation",
@@ -392,16 +385,22 @@
    "at": "2026-12-25T12:00+09:00"
   },
   {
+   "title": "日本ゴルフ協会が不正アクセス被害 1万2000人超の個人情報流出",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IeXhIODhBdDlGQkhtWU5HWHcxLU80RGU4TFE0d3k4WVoxUnZQUDZrNm1fNzAzRHFrdkRWXzZlX01heVNyN3JZZTFVRjJ4THpsNDNZWlFxVE51a1oxdk1r?oc=5",
+   "source": "千葉テレビ放送株式会社",
+   "at": "2026-12-25T11:59+09:00"
+  },
+  {
    "title": "Ｊストリーム、「Webinar Stream」へ不正アクセス 利用者情報とアンケート回答が流出",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83ZkpiaXRDZHhnMUxwN3MxUm54ZXU5bHBkVkI3RDNRb3JWcEdwbFdmaGF3Rm5INjhld0JhZVcyTlM1bzhHVlJoOXFUMWkxTE9EQlVZ?oc=5",
    "source": "ビジネス+IT",
    "at": "2026-12-25T11:55+09:00"
   },
   {
-   "title": "日本ゴルフ協会が不正アクセス被害 1万2000人超の個人情報流出（ゴルフダイジェスト・オンライン（GDO））",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85NjJqWnpUc1U5dFFySEpPdmFIeWVQNGVKMnlwRENBQkp1cmtVSnY3dlhYbnNhS3hwcjdvaVQ2SjVyaUNKYk1ZVG1BQk9zcnFfZmdRZGstV3JRYkVLeXpWcUhGYTNDeWkxVzk5dmJKYXVsM3p3OHVvV1ZsY0N1Skk?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-25T11:50+09:00"
+   "title": "【独自】“北朝鮮のハッカー集団”サイバー攻撃か 国会関係者やジャーナリストら標的に相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3a3lqa0JSR2pWanIxTkw4My1QQ3BoNVpwQm1pVnVkN3BkbVFVYVZCRE5CcVBLQ2lWQjNDX1VXTG5RdjhkVHJ0bVhya0JGNG5iVFg2Y3BhRU5MZmxKLWpzUldjZ05RLVVEdGNESUJDbXlMczRYWGZOZFJ4UUQ?oc=5",
+   "source": "日テレNEWS NNN",
+   "at": "2026-12-25T11:49+09:00"
   },
   {
    "title": "チューリッヒ生命保険、第三者の不正アクセスで氏名や住所など最大150万件漏えい",
@@ -416,28 +415,22 @@
    "at": "2026-12-25T11:30+09:00"
   },
   {
+   "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者（画像）（1/2枚目）",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xMWFja3Z1bFVORXZSVzJEbkZoakY4ckhaMlVxUm8waURkeDZvWHVPNk8xd1o5c2RkZk5CMVlYRHltVFhpVS1Ma1o3a25oYXdWUzZvUUFxTnNuOC00eWlQZHpJVHZMTk1OdE9wYXVRdG9QNUJrLUs3V21xVms5dw?oc=5",
+   "source": "ITmedia",
+   "at": "2026-12-25T11:02+09:00"
+  },
+  {
    "title": "メメントモリでのau PAY決済でPontaポイント最大15％還元",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NaWN6ZmdHb1oycUF1eW1wdHc3LW1Fb0dSVkNJQlVjWUlLWTBkTS1aS0taQkVZVkJpeUZ2MGRkZGVJWnhLR1ZJWXdwNk1FYUlya3NEVTVIUlVsRFdPV2c?oc=5",
    "source": "au PAY magazine",
    "at": "2026-12-25T11:02+09:00"
   },
   {
-   "title": "IMGコネクションにサイバー攻撃、延べ520件の情報流出 パスワードや問い合わせ内容も",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2M4ZzI3MzFKWEVxTmNRQS1EeVFkZzUtMkNFMGt2YWhoYTdzSTRCclJaVDkxRWlueWRXWVB2bFFZcXdkWENfV3NpRkxzVVplV2dIam4tcnkxbzJTekFqZ1dwWnZMREFNX2N5dFc4ZGJUcDNiTmRGYWNiS2hEa2RTS0hMNFJ6X0Y4YlhUcWtlQlhkbGIxNXFyWExSRV9wMjRIVHc?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-25T10:45+09:00"
-  },
-  {
-   "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MNEpkRGFWREhMYXVwQjhrTkxRRXQwTm85eUVFYnZtcWhubFNkcHVPVnJVUk1wanRfZGxKandQcUxBT19sdUdPaEpjdnhFUk53b1lnUXpmdWlEN25MTGJuOFVNTGhOQjdCeElXLURvRE1RVTVPT3c?oc=5",
-   "source": "Infoseek",
-   "at": "2026-12-25T10:41+09:00"
-  },
-  {
-   "title": "J・フロントリテイリング株が続落 大丸松坂屋に不正アクセスと発表",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wTjRYMGhHSHd0YjJPV3VJVUI1dGdkaTRmZXVyQUNxTkFkc2NSekRaVEZVMnplaVlXZkRjNkoyRzBlMTZncWt0Y1hsTUhKeFVKNlZ6MVZBZFlWWDBzdEhZX2lvYTNIZVlSRVgxTg?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-25T10:32+09:00"
+   "title": "【競輪】12/25（木）の8開催が中止に【不正アクセスおよび個人情報漏えいの可能性を受けて】",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FUGtnTUpPdXVrclE5dTdWN1dQeEtQeUJXcld3S2F3UHIwRXJiREtudEprdXI1TkhNT1J1WU81bTV6MzlYemxoN29BckJvZE9rVkhjUzRycEpuek5WNFJSUmZnVkNUTXpQZENqS1VKZ2hjSzdH?oc=5",
+   "source": "netkeirin",
+   "at": "2026-12-25T11:00+09:00"
   }
  ],
  "tokyo": [],
@@ -458,9 +451,9 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "【独自】“北朝鮮のハッカー集団”サイバー攻撃か 国会関係者やジャーナリストら標的に相次ぐ（日テレNEWS NNN）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJcnBNYnZuU2g0bnJFQUt0NFZMaVFMaDYyRjFNbzZKR2V1Vk1XZEw3LU9xSHFkcGNPRi1VSllTbWJqSC1TaDV1RVMxSVpwOFM1UmpxLWkxMTVnZVFVbnE1ZzFfalJ4bmNJU0E3UkFLeXVDd0pRSUNmeFBnTktocEU?oc=5",
-   "source": "Yahoo!ニュース",
+   "title": "【独自】“北朝鮮のハッカー集団”サイバー攻撃か 国会関係者やジャーナリストら標的に相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3a3lqa0JSR2pWanIxTkw4My1QQ3BoNVpwQm1pVnVkN3BkbVFVYVZCRE5CcVBLQ2lWQjNDX1VXTG5RdjhkVHJ0bVhya0JGNG5iVFg2Y3BhRU5MZmxKLWpzUldjZ05RLVVEdGNESUJDbXlMczRYWGZOZFJ4UUQ?oc=5",
+   "source": "日テレNEWS NNN",
    "at": "2026-12-25T11:49+09:00",
    "topic": "北朝鮮"
   },
@@ -522,7 +515,7 @@
   },
   {
    "title": "トランプ米大統領、ウクライナに迎撃ミサイルを近く供給へ－NATO経由",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGN0bHQydTVZZ3hESjg3VnJXUGx0U05NdEJBdnhLN3lTMlBWYzNVbE1yWlhqSG8xT3BiYVRGWEJ0M2tpZWI1T2hZZnZDOXh6Y1ctdHhKZFRLSUFmT3JLejVrSUNDZ2oyZnVJblg0bkdkWFhkMW9jeEVkM2RJcFU2dW05NnhSbzhXUm03cEhn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83UW9aZVVFcHRLOUdwcnJoQkpnS2tweVd6VmE0YjVMOU5DcWQwQjZJVEI5T01taXQ0VThmaXRJdEQ4RXl4d1J3V2tDTC03NjIyaHNpaWszcnJSMmFydTZBZDgzeHpxZzNQWi1TT0RiLXY1c2lCQmVj?oc=5",
    "source": "Bloomberg.com",
    "at": "2026-12-25T09:52+09:00",
    "topic": "欧州・NATO"
@@ -613,9 +606,9 @@
      "at": "2026-12-25T08:45+09:00"
     },
     {
-     "title": "【独自】“北朝鮮のハッカー集団”サイバー攻撃か 国会関係者やジャーナリストら標的に相次ぐ（日テレNEWS NNN）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJcnBNYnZuU2g0bnJFQUt0NFZMaVFMaDYyRjFNbzZKR2V1Vk1XZEw3LU9xSHFkcGNPRi1VSllTbWJqSC1TaDV1RVMxSVpwOFM1UmpxLWkxMTVnZVFVbnE1ZzFfalJ4bmNJU0E3UkFLeXVDd0pRSUNmeFBnTktocEU?oc=5",
-     "source": "Yahoo!ニュース",
+     "title": "【独自】“北朝鮮のハッカー集団”サイバー攻撃か 国会関係者やジャーナリストら標的に相次ぐ",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3a3lqa0JSR2pWanIxTkw4My1QQ3BoNVpwQm1pVnVkN3BkbVFVYVZCRE5CcVBLQ2lWQjNDX1VXTG5RdjhkVHJ0bVhya0JGNG5iVFg2Y3BhRU5MZmxKLWpzUldjZ05RLVVEdGNESUJDbXlMczRYWGZOZFJ4UUQ?oc=5",
+     "source": "日テレNEWS NNN",
      "at": "2026-12-25T11:49+09:00"
     },
     {
