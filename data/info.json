@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-25T21:45+09:00",
- "errors": [],
+ "updated": "2026-12-25T22:00+09:00",
+ "errors": [
+  "nankai"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [
@@ -21,6 +23,16 @@
   "reported": "2026-12-25T15:32:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-25T21:49:00+09:00",
+   "place": "熊本県球磨地方",
+   "mag": "3.9",
+   "maxi": "3",
+   "maxiRank": 3,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-25T17:09:00+09:00",
    "place": "熊本県天草・芦北地方",
@@ -85,16 +97,6 @@
    "at": "2026-12-24T10:45:00+09:00",
    "place": "宮城県沖",
    "mag": "3.8",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-24T07:23:00+09:00",
-   "place": "岩手県沖",
-   "mag": "3.6",
    "maxi": "1",
    "maxiRank": 1,
    "osaka": "",
@@ -180,10 +182,10 @@
      "at": "2026-12-24T23:59+09:00"
     },
     {
-     "title": "台湾総統、実戦力強化を指示 陸海空軍の統合演習視察",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fdjNxRm00NXlUNGduTE85ZnVZQkw4UmxVY2E5N3dEUm13dzVlZlR3Tnc1Qlo4N0N2b2l3c0VGY0tzWWdiZDFRejZaZw?oc=5",
-     "source": "47NEWS",
-     "at": "2026-12-24T22:05+09:00"
+     "title": "中国J-20、レーダー探知距離3倍と報道 無人機を束ねる航空戦の中核に",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwQk9yRlVkbENadFY1WW1uTzJCTEd0RGFiT0lwdGdKVExvQXlmX1pBNWpCcEtYYmRYV3JGaGtwc3NZbzNSNEFTVEE2ZmYwRjVMNFdsME54c2s0bUlSRkY3ZDZPNV84RGhKd1BfVzVkOXhVZw?oc=5",
+     "source": "Meta-Defense",
+     "at": "2026-12-24T23:00+09:00"
     }
    ]
   },
@@ -252,16 +254,16 @@
      "at": "2026-12-25T20:40+09:00"
     },
     {
+     "title": "ロシア軍、ヘルソン州で原付に乗っていた男性を無人機で攻撃　集合住宅への攻撃も",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQM0FnSWRGVkYzQUQ4d3ZRUXFXTGZIYlpwV2w5ODVTOE9HQzlOTlpMRXlqSHJycjJqa19RNV9kdE9BMENFVUZJdFJfSVduV1NPd1VXM19KVy1sT0dCZm5pWWFtTlpIOVMxZjRueXFiNnl0RWtKVzlaSFdqYVhvZkh0cHp2bndnbGRPQjVZT19xMHJrNnNzYlRNN01SSVpJRFNqZ2plM0dBVGFkaHQ5bWVnY2VLaHFTUnVlUU5rMFNyc2tWRjJSZV9aNEpIXzc2MWtkWUlqY3F2RS0wYy1mTFVhSVNrNFRNODk3dEHSAe8BQVVfeXFMT3dFOU9tYTNsTzJYZFY0YTVLMDhvQ3RzNEdjd2Vud2VCWlBVWXdNVVVMbVB6QU1JdzFOZFlVaVhFQm9xYjQ0TkVxSDNibXZlNHRBdEVpdlY3TVUwYzBIZzdTNENfUG1CSE4xRG5WTmoxd2dBdmFlbUZTeEhYNDllWEgyTEdKaXJuaVYtUUpwclNTM0JfakVnR1V2cHlSemJESkswbGNVTklKVEtZOUVmZ3lydXNEZUNLVDBxeEE4OGNKZkZXSWp1eDZHMUJlN3pGRF9pZXpYZkdlVWRBUmxGYi1DdUFMbUE1VnRyVTZfUWc?oc=5",
+     "source": "ウクルインフォルム通信",
+     "at": "2026-12-25T20:12+09:00"
+    },
+    {
      "title": "ロシア・ウクライナ、Ｘマス停戦維持 違反指摘も「おおむね順守」",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UOEl5RUliUGxTUVhsLWt1YWdYTmxJUHktSUQ5b0k0Mkk5dVIxd2RxUGE1a01aWElkVGM4Yjc3Uk9lYW1qemFpci02TC04RWNCdVE4Q1hDS01xQ0htcFFzLWFaMA?oc=5",
      "source": "時事ドットコム",
      "at": "2026-12-25T20:08+09:00"
-    },
-    {
-     "title": "だまされてロシア軍に…東南アジア各国で訴え相次ぐ 死亡例も報告 “東南アジア出身者480人がロシア軍と契約”",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Oc1UyOHl3eER3LWVLenN6ajZOb3cwUGZyUjdhVHg5VkpBNldwLVlGRnRjbmNOcVdZUjJCSUM5OG9Gc2RBT1BXV2ZJVjBTVUI2Ql9uU0dqdk9jV09ucjlkMWVxYXZvbWN5V1M0NzdrRmFRVWM?oc=5",
-     "source": "Excite エキサイト",
-     "at": "2026-12-25T18:56+09:00"
     },
     {
      "title": "【写真・画像】ロシア、ウクライナＸマス停戦 直前に攻撃、実効性不透明 | | 全国のニュース",
@@ -359,6 +361,12 @@
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE42ZU5rbGpDa2ktYWc0amdnUW9tVlJnQjYwS2xzX1JsRlhEaHdPeXQtQ3habE9RU1FiYUlndnhER2MyRER1LXc4?oc=5",
    "source": "Dellows News",
    "at": "2026-12-25T14:00+09:00"
+  },
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IRkJIeUU1YkN2QjdvN2VUcWxGTEVWOXVIQnZGRU1FUV96Sk1JcTFERnNOWUp4ajNoTE5DUHVrOEVmeW4yUUlBc21WaHdTdlBfMC1fQ3FFVzdzeVp4UVZwdnpObnlMOUlyYllNVGtsQm5HNWs?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-25T07:35+09:00"
   }
  ],
  "cyber": [
@@ -367,12 +375,6 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YLXZUekhBMFpSVXQ5UUlpbGdVeTRaMjdyeFM4ZGg2aEFNY0o3S2ZzcE1OZk1uVkY2QmlEalFINENHVFJ2WC1VX3Atc0VqdkhFb2daOXVyX014d3I0VzZZVWNndnpGOG5vYmRPV203U1B5RE1QT0tjODVWRGh5UVk?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-25T21:29+09:00"
-  },
-  {
-   "title": "【競輪】和田真久留「天候なら読めるけどシステム障害は初めて」気を取り直して特選に挑む～平塚Ｆ１ナイター",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oU2pXZVlRcGpYdzFMaXVRd2J4MjRpTEtjS0ZMVGt5cy14MkRybFV0TVZoSkxmU2Jhd0pfS2FKcWlPNkpMNWRnLU0zMkY2bVQxLTM0RGFjLXNQclhfWV8tTThR?oc=5",
-   "source": "スポーツ報知",
-   "at": "2026-12-25T20:38+09:00"
   },
   {
    "title": "不正アクセスで中止された競輪、西武園などで再開…「ＫＥＩＲＩＮ．ＪＰ」では車券を販売せず（読売新聞オンライン）",
@@ -403,6 +405,12 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lRk9qR1pTS3drRUY1bUllbjFzSHlrRmhZLUlYTlJ2SUZMTDNfTWJnSG1oRW1WQ19abUEzaFhUczZEaDNjdnE1TjZqMFdsbTlGRVRwZDRDRU56QQ?oc=5",
    "source": "北海道新聞デジタル",
    "at": "2026-12-25T20:25+09:00"
+  },
+  {
+   "title": "AMEDに不正アクセス、研究開発提案書など約15万6千件が流出",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPMUNpVEt6RS1Jd1VPZHk4WTY2Y0wxM085MElncGRGRnNyU1VJcFpIOGF3QTdyeGROTjdVc0JIbl9ENnktSDU4c3FvV3pvUzZwRG8wa0o4a3A0VWs4a29PVmlOWlAyNmoyYXRzT0Zn?oc=5",
+   "source": "朝日新聞",
+   "at": "2026-12-25T20:10+09:00"
   },
   {
    "title": "デジタル庁で不正アクセス 約30万人の情報漏えい可能性 | スマートニュース",
@@ -478,17 +486,17 @@
    "topic": "ロシア"
   },
   {
+   "title": "ロシア軍、ヘルソン州で原付に乗っていた男性を無人機で攻撃　集合住宅への攻撃も",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQM0FnSWRGVkYzQUQ4d3ZRUXFXTGZIYlpwV2w5ODVTOE9HQzlOTlpMRXlqSHJycjJqa19RNV9kdE9BMENFVUZJdFJfSVduV1NPd1VXM19KVy1sT0dCZm5pWWFtTlpIOVMxZjRueXFiNnl0RWtKVzlaSFdqYVhvZkh0cHp2bndnbGRPQjVZT19xMHJrNnNzYlRNN01SSVpJRFNqZ2plM0dBVGFkaHQ5bWVnY2VLaHFTUnVlUU5rMFNyc2tWRjJSZV9aNEpIXzc2MWtkWUlqY3F2RS0wYy1mTFVhSVNrNFRNODk3dEHSAe8BQVVfeXFMT3dFOU9tYTNsTzJYZFY0YTVLMDhvQ3RzNEdjd2Vud2VCWlBVWXdNVVVMbVB6QU1JdzFOZFlVaVhFQm9xYjQ0TkVxSDNibXZlNHRBdEVpdlY3TVUwYzBIZzdTNENfUG1CSE4xRG5WTmoxd2dBdmFlbUZTeEhYNDllWEgyTEdKaXJuaVYtUUpwclNTM0JfakVnR1V2cHlSemJESkswbGNVTklKVEtZOUVmZ3lydXNEZUNLVDBxeEE4OGNKZkZXSWp1eDZHMUJlN3pGRF9pZXpYZkdlVWRBUmxGYi1DdUFMbUE1VnRyVTZfUWc?oc=5",
+   "source": "ウクルインフォルム通信",
+   "at": "2026-12-25T20:12+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "ロシア・ウクライナ、Ｘマス停戦維持 違反指摘も「おおむね順守」",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UOEl5RUliUGxTUVhsLWt1YWdYTmxJUHktSUQ5b0k0Mkk5dVIxd2RxUGE1a01aWElkVGM4Yjc3Uk9lYW1qemFpci02TC04RWNCdVE4Q1hDS01xQ0htcFFzLWFaMA?oc=5",
    "source": "時事ドットコム",
    "at": "2026-12-25T20:08+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "だまされてロシア軍に…東南アジア各国で訴え相次ぐ 死亡例も報告 “東南アジア出身者480人がロシア軍と契約”",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Oc1UyOHl3eER3LWVLenN6ajZOb3cwUGZyUjdhVHg5VkpBNldwLVlGRnRjbmNOcVdZUjJCSUM5OG9Gc2RBT1BXV2ZJVjBTVUI2Ql9uU0dqdk9jV09ucjlkMWVxYXZvbWN5V1M0NzdrRmFRVWM?oc=5",
-   "source": "Excite エキサイト",
-   "at": "2026-12-25T18:56+09:00",
    "topic": "ロシア"
   },
   {
@@ -605,9 +613,9 @@
    ]
   },
   "japan": {
-   "level": "green",
+   "level": "yellow",
    "reasons": [
-    "大きな地震やミサイルの報道なし"
+    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本海に数発、２日連続）"
    ]
   },
   "world": {
@@ -615,7 +623,7 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」「封鎖」1件",
     "北朝鮮：「攻撃」2件",
-    "ロシア：「攻撃」「ミサイル」2件",
+    "ロシア：「攻撃」「ミサイル」3件",
     "欧州・NATO：「攻撃」「ミサイル」3件"
    ],
    "items": [
