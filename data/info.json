@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:15+09:00",
+ "updated": "2026-12-25T15:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -340,7 +340,14 @@
   }
  ],
  "outage": [],
- "japan": [],
+ "japan": [
+  {
+   "title": "四街道市で弾道ミサイル想定の住民避難訓練",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE42ZU5rbGpDa2ktYWc0amdnUW9tVlJnQjYwS2xzX1JsRlhEaHdPeXQtQ3habE9RU1FiYUlndnhER2MyRER1LXc4?oc=5",
+   "source": "Dellows News",
+   "at": "2026-12-25T14:00+09:00"
+  }
+ ],
  "cyber": [
   {
    "title": "総務省、ドコモに行政指導 11月の5G SA通信障害3件で",
@@ -355,6 +362,36 @@
    "at": "2026-12-25T13:21+09:00"
   },
   {
+   "title": "前田建設工業、Miletosへのサイバー攻撃で取引先情報9,629件が漏洩 2万7,389件の口座名義なども閲覧・取得の恐れ",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ1pKMkZwR2c5Y2x0d29XNHFhd3FrOERwdUFIMnRoUmVmeXJEa1UybDJpekF2cGhaakt6RzhQSWhmTFk0eTQtWkxYRUxIbTRqc2g2QVpVeTNYZ29zRTZLM1pRTG8yRmhiVnFaSDV1ajFKSVE4WkFIcVlMRFo2Mk1sd2hIZlFSbWRDSzZYVHprMW5YUWpOOU02TlZ3SVRPYWl0?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-25T15:25+09:00"
+  },
+  {
+   "title": "国土交通省にサイバー攻撃、職員のメールの一部が第三者に閲覧される 個人情報漏洩の恐れ|情報漏洩のニュース",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbmZ4UkptdUlMYjY4enplRHRabXZJVGgyWUYxejJPbnpyRUFuU1hpYlhvVFRqSmQyRTJMdWFYdEp3Q3l2dWVVSU5pQ09lMzJqakVJd2E2VFA5aU0xU3I5dXpCR2t3UmRoTXFMN183X3J6OENmRmZKRkNqSU4xNUZ0aDJFek9xTHFVWENYTnF6b3IwUkszSG1mYjRyeWdpcEF1ZWtSeGJEYw?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-25T15:22+09:00"
+  },
+  {
+   "title": "マイナポータル電子申請システム等へ不正アクセス 約30万人分の個人情報漏えいの可能性",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvX0NNb0ZSeVI2d09yV0VzaDZTd0RSUlRHQkZGcExocmZfVlZaaGxnRFlaNmRQZjkzNkFTUzg3NmdTZjRDNjVvWmhaRFlDeGNEb3dmXzRBbUtCd3FPd29aMFVxaER5cWFxbmNieg?oc=5",
+   "source": "ScanNetSecurity",
+   "at": "2026-12-25T15:20+09:00"
+  },
+  {
+   "title": "【競輪】不正アクセスで岸和田は開催打ち切り 24日は中止、25日は順延していた（日刊スポーツ）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wUEdYUk5WNUFPdGUzekRwV25vZ1ZiWHItV3Z1REl3LUx6QktMVWRtdFhWOVhzRVZaRUJmMmVTNlBISVpnaVBCaUdOcmZWV05EYXFHRUlIOG96QWVWMXZxQmV2bFNoMHVGYWF4MHI5NDMtM3Y4N2JabEkzUUZtX3c?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-25T15:18+09:00"
+  },
+  {
+   "title": "【速報】マイナポータルへ不正アクセス 約30万人分の個人情報が外部漏えいの可能性 古川デジタル大臣が明らかに",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HbnRhRFp4VkNuOEZLbjNUaWJvQjVXdU1Rbm9GSVdTVTY1WHhHM0VaMzRZWTE2MUtITXphOEMyQUZEdlZNU3BzeUY5NUFCMUJwb3FKSk83aw?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-25T15:12+09:00"
+  },
+  {
    "title": "松井証券社長：不正アクセスの対策徹底＝ゆうちょ銀と提携、認知度向上狙う(時事通信)",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLXpJRE5iRXlSdUZRZFY1SWNmR3lTQkNNejR0MlFpT3piVUdHT2FTSm9iNDVDU2haLUdSdGE5eGF0dlZVa0tjOElBeHZaRS1PX2VIWERNU1lLaHJoSVdNYndHZGR3NkxEeWZQZHJRSGoxaUhRaGJoOVRrcWdXTlNaczhQUXQxSG8?oc=5",
    "source": "Yahoo!ファイナンス",
@@ -365,6 +402,12 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQbnhVcjBjakZNM2RzbU1jSDcwUC12TTdpc2dfUkxsZmRVNmJBSE5sRHJabml5anFscDdJVlJyU29kU0J2WkkwN0tMcDBEYWNqRGRIRjMtaEpPQUxfTktF?oc=5",
    "source": "NHKニュース",
    "at": "2026-12-25T15:07+09:00"
+  },
+  {
+   "title": "配送委託先の佐川急便への不正アクセスに伴うお客様情報漏えいの可能性について",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uMjY4OVVsWW55SzFVS0JsZ3JMS0lEMkdIekJGbjVic1R5RzVBTjBseFI2SElVTjFOd3AzWHpINl9TZmVhYW04ZUJPTQ?oc=5",
+   "source": "株式会社カインズ",
+   "at": "2026-12-25T15:04+09:00"
   },
   {
    "title": "業務委託先が利用する外部サービスへの不正アクセスによる個人情報流出の可能性について",
@@ -379,15 +422,9 @@
    "at": "2026-12-25T15:00+09:00"
   },
   {
-   "title": "日本情報クリエイト、電子入居申込サービスにサイバー攻撃 年末年始に電子契約など複数サービスを停止へ",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRXN0UDNlUW9KakdJRkZfdV9ZN1BiMjNhNE9xOE1fSWFJSnYzSnEzSXRJZGZPT3d1YlVLanlQS3lSblRNa2hERW5kVUR6dFFEN29TMkpQbnFpQWozMS10SS05UEZQTGJMX01PNjk4WS1IQWJONzR4Z3Mwb3NUSlVJUWhQeXRYdGxJbktKVkhZTUU5R1R1enF1eVZGdVhSYmV3Z1llUUtXR0RjM3hDREk4Sm16Z2JRX19iNTR0VkZwVF96eU9vVTdoZzBFNU9LOVk?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-25T14:50+09:00"
-  },
-  {
-   "title": "セカンドリテイリング---大幅反落、不正アクセスによる個人情報漏洩を発表",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iQkZtWExrRVR2M0k4ZzhUV0NsZDNJdm5HaEgzZFBhaGgyejJ2LUZydndHbUJXa0tfR3VFLTBQSXpWSWtFX1NKZjBKR0tsMjBGWmhtNTVMWGpyYjhXb1VCYg?oc=5",
-   "source": "株探",
+   "title": "セカンドリテイリング---大幅反落、不正アクセスによる個人情報漏洩を発表 執筆 Fisco",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NZmhPX1RYTGRCVVZGOGJKdENvVEM5SWwzVjZZbnl4LUp0c21wQzU1M3NRN0xaMlRocGZJVjh6TFdXRzB2OXJ2X2pYMFE5a1BTY0ZHLWk1R3NIWjZBOUZtaEJLMXBKU3BlM1VkQnlQdmc?oc=5",
+   "source": "Investing.com - FX",
    "at": "2026-12-25T14:49+09:00"
   },
   {
@@ -401,36 +438,6 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iQVV6ckZlZXpmaVZHb3F2VkJyQnRJQ3p3MTRIOURnY0QxcGUxUHk1SnE5S1U1NVdHdmtnQWRkdFBDRFRaRm1GdDJoaDV3ZzBwY3Jlb2JJZUFQQ2drTnNpUV9DeGxWcEplc0EwT2ZBVHdMVjBLSGRoLUNvMjJoVDA?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-25T14:39+09:00"
-  },
-  {
-   "title": "にとう泰明【自民党・新宿区】マイナポータル不正アクセス続報！約30万人分の情報漏洩か",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KTUFwSWdZZEtrTFFCaGF4VEV5azRJb0Y2eG9kc3EzWDN2UzRmdnR0UFZzZ3EwczhlZXRIb2cwczZkQ1BWeFVvbkxxckplTzJWbWpIS19lTl9CN2RJTVpV?oc=5",
-   "source": "選挙ドットコム",
-   "at": "2026-12-25T14:37+09:00"
-  },
-  {
-   "title": "マイナンバー漏洩か、個人情報約30万人分 システムに不正アクセス 外部と通信遮断",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tbXBEcnZYSFJmTUpFSGZXMUhPMHEtX1RjYjM5T25uMnk3YW5YV25JN0pweVhPdlRWRTBBZGhSNmFicU4wUEJJd2hqWFNnQ1M4TkowWklnelNlY3A1Y0M0a3hXenljSU1YR0RVYjdObnJ2eDU1ZGc?oc=5",
-   "source": "産経ニュース",
-   "at": "2026-12-25T14:35+09:00"
-  },
-  {
-   "title": "選手情報、1万人以上流出 ゴルフ協会、不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rZy10bU1wd1ZCRFc0cXVUenlsdGNLdi03blcyaWhLRm91TlRIUVRVMFJwQk01MWJYRFRxYzFDem9KNTFhc2lLcDBHX2hnX3NsXzBPQ2lzd2xJUQ?oc=5",
-   "source": "北海道新聞デジタル",
-   "at": "2026-12-25T14:32+09:00"
-  },
-  {
-   "title": "選手情報、１万人以上流出 ゴルフ協会、不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oWWNPZVBFV3UxN2JibFhRVUlBUnR2Ujc3YlBBMXFwOU4tT2J1SlRDTG5IcjZ1TWlhMDU5QV9IVThOUVlyWDhtbGpyZ0ZGNUdValFrMEhWeW85eS1zUFE?oc=5",
-   "source": "新潟日報",
-   "at": "2026-12-25T14:23+09:00"
-  },
-  {
-   "title": "マイナポータルに不正アクセス、約30万人分の個人情報漏洩の恐れ マイナンバーは約9,000人分が情報漏洩",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMkYxa18tRWVpZ01YS29Kd1ZGSHp5aGp4bmpDSWlNRnU2RU92RGRkY2tRSEVqSnJiMUhlckdGMG55YzhabktkeTJSRngwbEZuOUx4S0lsVUtCUlE3OFhjVWdtM3FrV1JKLXZybUMzVUJ0VkF0dElydlJiYXp2SVc4VDRXV2dxckZNLW9QdXc0WEw?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-25T14:22+09:00"
   }
  ],
  "tokyo": [],
