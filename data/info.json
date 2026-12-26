@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-27T04:15+09:00",
+ "updated": "2026-12-27T04:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
   "items": [
    {
-    "code": "13",
-    "name": "風雪注意報",
-    "level": 2,
-    "status": "発表"
-   },
-   {
-    "code": "14",
-    "name": "雷注意報",
+    "code": "15",
+    "name": "強風注意報",
     "level": 2,
     "status": "発表"
    },
@@ -23,8 +17,8 @@
     "status": "継続"
    }
   ],
-  "headline": "大阪府では、大雪に注意してください。",
-  "reported": "2026-12-26T22:33:00+09:00"
+  "headline": "大阪府では、強風に注意してください。",
+  "reported": "2026-12-27T04:21:00+09:00"
  },
  "quakes": [
   {
@@ -126,6 +120,12 @@
      "at": "2026-12-26T15:39+09:00"
     },
     {
+     "title": "米、６日連続でイラン攻撃 覚書違反主張、協議は継続",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XVnpLNDE2b1dLcmRTYUs5V1Y0NWVYWkREM3VYa2RPZjZwaFZ5RTdabDFVVno2bnk4NDBuQ2lvOUozTFNyYWp4eGRaZzQyamVVcDBFU3BNVHpIdw?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-26T13:27+09:00"
+    },
+    {
      "title": "米、２日連続でイラン空爆 また攻撃応酬、情勢悪化",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CWGpMTDdVdjlNR240OHE2TGJVUHhyUDBCR01JX3Y5bU5mVURqdFF0OHotaGQ0QktSYnBMR1M3SnhoUUZHalBrS1pkazlRcXJ0U3BiSERCTm1nTkxmQjBZNy01dFZmem1ZalpaNkxXVTJSUVhxTEpuQTQwelk?oc=5",
      "source": "山陽新聞",
@@ -142,12 +142,6 @@
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rTDUwYjI3QXR2a1BDQnEzQVVncmZzRzVrQy04dlBtM1gtWlB4RzI2TnNPcmxsQXBaRGkxMUtzYldGX05Tazh1bXh3NXZKSUt6NVJFSS16dVNMZmdjZ2FUcnpmSmVGa1BPMVFzQnpWZw?oc=5",
      "source": "山陽新聞",
      "at": "2026-12-26T11:42+09:00"
-    },
-    {
-     "title": "対イラン戦闘再開「可能性低い」 米大統領、中間選大敗が影響か",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81QnRKVklmUkpBNEgxZG45cUVTR0pXQ1ltWUJEQzJvMWprQTdMVGY4N1NSUDhxOEpydHdUQk8zekZmM0EyZlA3cHZXMER4NFpaNHJsVWx0dkI2SE1ZSTFTR2JEYlo4RFNFUHZ5aUNMb0xxOEJM?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-26T11:18+09:00"
     }
    ]
   },
@@ -160,6 +154,12 @@
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PZ1BRai00M21JXzR3NHJyZXJ0eVE0VmdmbWs5ZjZJTUVwZzhxbFZOZ0x6blUyajlqd3BNZGdLNkl4c3RqX2xzdDl4QUpRLVh2SHF0MVdBc1dCYUJHSXZ1VVN3dUdGcmszWnZvbGtQMlppSm5OTFE?oc=5",
      "source": "産経ニュース",
      "at": "2026-12-26T17:30+09:00"
+    },
+    {
+     "title": "台湾問題の位置づけは 異例の4回、米中首脳会談を台湾の識者が分析",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HZHFDRnJqX1R1VlY3ZlBKbkxaZGgxVi1QeXFlWERRcHBia3hkclZlN2NlYjBpRkw5TzhUd0REU2ZRYjFyM0hySnBPTi1mWVQwMzctSVZacGFPVEt0ck1KQ3VqXzJfYkU?oc=5",
+     "source": "朝日新聞",
+     "at": "2026-12-26T11:00+09:00"
     },
     {
      "title": "中国軍の最高幹部の失脚で台湾統一への影響は？(宮崎紀秀)へのコメント",
@@ -184,12 +184,6 @@
      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBHcndLdGMwRDZKTXNKNHpsZHZoc0RhekxLenozVjF4ZW9XVXpWRmRFSUJobVhQb0JBbjdB?oc=5",
      "source": "Howl.link",
      "at": "2026-12-25T19:31+09:00"
-    },
-    {
-     "title": "【独自】中国軍、エヌビディア製半導体を「作戦立案」用に入手か...数百万件の入札記録から浮かぶ軍事利用の実態",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaVRPWUJpYVZKSG81RzRCMnRPbW9KRy1IY1FyMTBqeUZUZTh1ZXk1VU5aRDN5dHNLc016MWZuQmtnaDhXUjNpRm42VGdKSmFna2IxZ0U2MlYzNUYtV09DcGxDNXB0TWtsT1dEUDdsZEMxTWNrZThYSmR2bXh1aUVqUUpJVWx1VXVCQVQwSnJn?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-25T18:01+09:00"
     }
    ]
   },
@@ -228,10 +222,10 @@
      "at": "2026-12-26T15:09+09:00"
     },
     {
-     "title": "金正恩氏、初の国賓訪中へ 習主席と首脳会談、対米協議か",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBhRDc1c3AxTlF6WGJXVVZfWTJqZVY3MkdaX044OVFwbmZ4eW1Zb2ZMSXdFazI5YXRnOXVMOENHSF8weXI3aUttVFZ6OGRONURyQmR1RU1hUk9ZVF9tdWF1T25WY21sQkJvbEh1NXBDWTkyT1ZoZXdn?oc=5",
+     "title": "北朝鮮製ミサイル使用か ロシア軍、ウクライナに",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YWE9hd2hEaEtTWTJkWk1FYTNXcHVMV1I5VHdfdlA5MV9lUHRsNkRrWDJtRDRXaGx5NzRtXy0tVW5TcE9NZUlXdGgxWXhnd01IcUVWd19tR3VNZw?oc=5",
      "source": "山陽新聞",
-     "at": "2026-12-26T15:03+09:00"
+     "at": "2026-12-26T11:37+09:00"
     }
    ]
   },
@@ -411,22 +405,22 @@
    "at": "2026-12-26T15:12+09:00"
   },
   {
-   "title": "ドコモ、欠陥と判断ミス重なる ３度の通信障害で説明",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoTzJzYV9GdnB0UDVlcllVa0NwZmxvZUJHb19SLTBHV2NtNng4QUs2RVpURmRaODMtdDlSZEg1ZVhzZlF5TWNDM0ZJOVdSeVdqUmF5NENCZnM4YlBGMmNWRGNhRTJhYS0xZWlIUjhOMA?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-26T14:37+09:00"
-  },
-  {
    "title": "重賞3鞍予想！【現在GI6連続的中継続中】ストマック限界突破予想！重賞無双モード全開で挑む中山大障害＋阪神C＋ホープフルS｜ストマック",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9MbFp0dXRFN1VCdjdmeTJRZFNKZnlXdG9LRHd1MWlYNllrU3YxOG53N19CYUtONTFZTDh3?oc=5",
    "source": "Howl.link",
    "at": "2026-12-26T13:46+09:00"
   },
   {
-   "title": "イタリアの決済会社Nexiがサイバー攻撃を確認／一部カードのデータが盗まれ、当局は詐欺に警戒するよう呼びかけ",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVnh6ZWZyZy1GUzF1UGhDM0NIQzdsSm1aelgtY0dCaTVTZjR3WjRFazJVeGRJVXFtM2N2SmhZei1UWFJlTWpqTE1tcklSNWViVGtLR3V4RE5OOUJUQTdiU2pYRklCSk1zZDU0VzM1anBtb2IyU2tlUmU4ZnhjWDd1NmxOTklnUEJQeEJEZ0g0UE5XM2tacmpZZHlSRl9xaGQ1dTRVU0Z3?oc=5",
-   "source": "Informat.ro",
-   "at": "2026-12-27T03:57+09:00"
+   "title": "クレカ、一時利用できず 国際ブランドで障害発生",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hWDRVREtOUlpZLXpxQVFwX2xhRVRWU0JYeFRsdE43V2oxTGRIcXE3Z2k5OWMyN1c3dHlXLW5ZV2ZYY2ktcTFQSkFwOEdaN29iYjBhdVpDdFhwY2xXbXQtWV9GSWpMSElmdTFybklpNjc4WlBh?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-26T13:26+09:00"
+  },
+  {
+   "title": "スエズにサイバー攻撃、フランスの水道利用者向けサイトが停止",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLUVKYXhncTczMTRzckZiZ1JhdTZaYXdqN0hianZrQllqNURIbXRJb0IwYkFuWGFlNFg5RHBUSWhRODFFZGpJNDk5T19GSmlaZmRnWG9VRnA4R1ZKQkZ4dTNLWndJaGZTYXV5Ri1zaEgzUWNCMG5RQTRVN2I1Q1dpVFQydGc0aXVucG1xbVVId2w?oc=5",
+   "source": "Pasquale Pillitteri",
+   "at": "2026-12-27T04:20+09:00"
   },
   {
    "title": "佐川急便の不正アクセス、年末に通販や自治体から相次ぐお詫び 3カ月前の事件がなぜ今届くのか",
@@ -477,16 +471,16 @@
    "at": "2026-12-26T21:00+09:00"
   },
   {
-   "title": "『マイナポータル』の電子申請システムなどへの不正アクセスで約30万人分の個人情報が漏えいした可能性、マイナンバー0.9万人分も含む",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UYmktMTRWNGhuM2xPeHhWME9YZDJkV1lURnRfTjdhNm55TmJ2cVJFZU9JemRrMnVCTWNhaUlPNmhkQnNfdWlDV2ZSVXpZOUloeVlfWV9hdExCemFfNk5Xc2NCQVBGcEVsY1E?oc=5",
-   "source": "AppBank",
-   "at": "2026-12-26T20:55+09:00"
-  },
-  {
    "title": "佐川急便不正アクセス、Zoffも顧客情報流出の可能性 シャープ・東京都に続き委託先への影響拡大",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQOEFDa09MZVZabkdMSzFvOXVtby0wMmN0TGhzbF9ia0RVRy1neDdNYlF6aGZVMUN6NUxjSmI4LTdIa3VlUDhpTUdJN3djSGYtN2Z6ZXUwc0F6alVXOTE1SDllVWw5U0ZTM0ZIY1lNcURhUjNB?oc=5",
    "source": "BigGo ファイナンス",
    "at": "2026-12-26T20:05+09:00"
+  },
+  {
+   "title": "Zoffやシャープ、東京都に波及 佐川急便の不正アクセス、委託元の流出可能性が相次ぐ（ビジネス＋IT）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CWGVlaDZmOXFfcktrckZDOXpwOFZ1cUY4UU05Q04yNWN2U0dGd3N0bC03S1Jkc3FCNGN1VjFaVnpGMWwzM053OXIzQkZhcHZRd2JFd1AyQk15MlBRaEhXRk1QNHhnc0ZIekZqM19PaXFWendfQkdoSkJhZGh0Qnc?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-26T19:55+09:00"
   }
  ],
  "tokyo": [],
@@ -591,11 +585,11 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "金正恩氏、初の国賓訪中へ 習主席と首脳会談、対米協議か",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBhRDc1c3AxTlF6WGJXVVZfWTJqZVY3MkdaX044OVFwbmZ4eW1Zb2ZMSXdFazI5YXRnOXVMOENHSF8weXI3aUttVFZ6OGRONURyQmR1RU1hUk9ZVF9tdWF1T25WY21sQkJvbEh1NXBDWTkyT1ZoZXdn?oc=5",
+   "title": "米、６日連続でイラン攻撃 覚書違反主張、協議は継続",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XVnpLNDE2b1dLcmRTYUs5V1Y0NWVYWkREM3VYa2RPZjZwaFZ5RTdabDFVVno2bnk4NDBuQ2lvOUozTFNyYWp4eGRaZzQyamVVcDBFU3BNVHpIdw?oc=5",
    "source": "山陽新聞",
-   "at": "2026-12-26T15:03+09:00",
-   "topic": "北朝鮮"
+   "at": "2026-12-26T13:27+09:00",
+   "topic": "イラン・アメリカ"
   },
   {
    "title": "ロシアの「全方位」ハイブリッド戦に直面するルーマニア 黒海沿岸で激化するドローン攻撃、国内では破壊工作",
@@ -635,9 +629,9 @@
  ],
  "status": {
   "osaka": {
-   "level": "yellow",
+   "level": "green",
    "reasons": [
-    "「ドコモ、欠陥と判断ミス重なる ３度の通信障害で説明」"
+    "警報なし・大きな揺れや停電の報道なし"
    ]
   },
   "japan": {
@@ -649,8 +643,8 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「空爆」5件",
-    "北朝鮮：「攻撃」「ミサイル」1件",
+    "イラン・アメリカ：「攻撃」「空爆」6件",
+    "北朝鮮：「攻撃」「ミサイル」2件",
     "ロシア：「攻撃」「ミサイル」6件",
     "欧州・NATO：「攻撃」「ミサイル」5件"
    ],
