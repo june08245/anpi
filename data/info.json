@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-26T10:45+09:00",
- "errors": [],
+ "updated": "2026-12-26T11:00+09:00",
+ "errors": [
+  "world_topics",
+  "nankai",
+  "outage",
+  "japan",
+  "cyber",
+  "osaka"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [
@@ -27,6 +34,16 @@
   "reported": "2026-12-26T10:09:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-26T10:54:00+09:00",
+   "place": "大隅半島東方沖",
+   "mag": "4.2",
+   "maxi": "2",
+   "maxiRank": 2,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-26T09:32:00+09:00",
    "place": "山口県中部",
@@ -91,16 +108,6 @@
    "at": "2026-12-24T13:06:00+09:00",
    "place": "千葉県南東沖",
    "mag": "4.9",
-   "maxi": "2",
-   "maxiRank": 2,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-24T10:55:00+09:00",
-   "place": "愛媛県南予",
-   "mag": "4.0",
    "maxi": "2",
    "maxiRank": 2,
    "osaka": "",
