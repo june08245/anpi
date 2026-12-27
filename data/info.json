@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:48+09:00",
+ "updated": "2026-12-27T12:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -21,6 +21,16 @@
   "reported": "2026-12-27T04:21:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-27T11:53:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "mag": "1.6",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-27T06:06:00+09:00",
    "place": "茨城県北部",
@@ -87,16 +97,6 @@
    "mag": "2.6",
    "maxi": "1",
    "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-25T08:00:00+09:00",
-   "place": "神奈川県東部",
-   "mag": "4.3",
-   "maxi": "3",
-   "maxiRank": 3,
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
@@ -258,16 +258,16 @@
      "at": "2026-12-27T10:14+09:00"
     },
     {
-     "title": "ロシア、大規模攻撃を準備か 年末停戦前とウクライナ大統領",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYkQzbGFoUkxNZU1HRENWWVhtWHNyOU5Fb3lRa284WTY4a2JXZVVDTkZyam94U3kyNXpWNm03NllkMXBpU2o1c21jcXd0elJfT2JwRjJaR3lLNVlsOERiSkIzM3hGUEw5SUtxcHdPdEpFUzFtMkhjMDNpcll3NENTc19Hbm1fZXkx?oc=5",
-     "source": "北海道新聞デジタル",
-     "at": "2026-12-27T10:13+09:00"
-    },
-    {
      "title": "ロシアを絞り上げるウクライナのドローン攻撃、たまらず企業接収に動くプーチン、その時機に電撃訪露したCIA長官",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uejdtWFNxVVJwMjJZYnZ1X0F0Y08weWg1MVdwVHFjTVY2S0tjTURUNVAzZWJHb1JoS3REQWNXNWFEdE9tWmlkQTR0eEhFNkhYRXkzV0o5NXQyMjhHbklJS2Q4TmRHQWY0?oc=5",
      "source": "JBpress",
      "at": "2026-12-27T10:07+09:00"
+    },
+    {
+     "title": "ロシア無人機がポーランド領空を侵犯、約20キロ飛行し墜落 被害なし",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVXJnM0VDT2hjY19qZTdTNVI1MmFVQ3lBZ3IzRVhfaDlDcDR2YUpaNUtqblZCc1M0cjlLdzdSelpWa05SZzRHOUJrRG5zVVVsbUh0ZC1VRjQxUHRoX240cy1mXzliVF9wRDJrWXp5eThNa3pqaU13SFVONGFmSzB1QWVGaVBMUQ?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-27T09:55+09:00"
     }
    ]
   },
@@ -288,12 +288,6 @@
      "at": "2026-12-27T09:55+09:00"
     },
     {
-     "title": "バルト海攻撃に沿岸国懸念 ウクライナ、ロシア船を標的",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5udkFsYkRuTHR6NTltdmVJa01hY2lCZXUzWEJWcUhuT2t2SWNqcWZoN0FtTEl6UWtVSF9manRsSzloTXlLWFVCdDBqaFdKOEdSNk5SZ0F2Zl8zQQ?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-27T09:03+09:00"
-    },
-    {
      "title": "ハイブリッド攻撃、狙われる欧州 破壊工作とサイバー連動、イランやロシア関与か",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QekpKbmdBbWNCbWF4X2ZKMGYzVmZBRDBjVm9aVlZLQ0NoS1RJd2tmaFZMZ0VDWm1OMVhBOWhGQk9FX0NUZXV6Rm8wbWtTamJKNjlCblRsbjlyMk5O?oc=5",
      "source": "朝日新聞",
@@ -310,6 +304,12 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LaXRnZ21IczRMSlF3a1RhSkl3c1J1TW90Y0hkRFJhSnRnNzd0QVBiRHhIbGhiU3QtUkZjSkxMMVZJLVVXaUNzTjBmUXJqTm53Wkt6U1RWUTJUOUk0REJN?oc=5",
      "source": "千葉テレビ放送株式会社",
      "at": "2026-12-26T12:41+09:00"
+    },
+    {
+     "title": "フィンランドがロシア製Kh-101巡航ミサイルとみられる物体を撃墜、NATOが東翼のリスクに警告",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tcmFER2g1QUJuQjl2clUtc0lZY0tnc1lMS0w5Q3FqdjBMNTA0QVJuY2xZSUJseGo5UUVfdm45T2M4cWV3N19RYzl6RlktQk5GcmNNZExhTENWT0F1YWRJcmJaaktmNFlwNTkyRHdRTGZoZk1YZGw3aDZlQQ?oc=5",
+     "source": "VOCO News",
+     "at": "2026-12-26T11:41+09:00"
     }
    ]
   }
@@ -334,12 +334,6 @@
    "at": "2026-12-25T18:24+09:00"
   },
   {
-   "title": "【株式会社ヤマサ】本社を高知県高知市に移転 BCP対策で南海トラフ地震備え高台の工業団地に倉庫・社屋を",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zYjZfejRRdTdDOWVuY2ZFb0U2d2lHNkVXYWU5cGpCbmxkSWJ6Sm5MWEpKaUR1Wm43RDBDd2pKdkNMWlFXRUxfbG94RTJUWERjNWc?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-25T17:00+09:00"
-  },
-  {
    "title": "対策本部の運営訓練 南海トラフ地震を想定、和歌山県田辺市 (紀伊民報)",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPenNndU9DVnI3SEN2cHBtSV84T3d1NU80YjluVTFtTXFKNDVyTXdzMkFIdnZqX2xyT2tTT3lFQWJHV2FwVl9abVIwNjZCcUZLREhlckJZUkJva0pETzU1NWhscVAzN01FeVJGdkNzeHBXX1l3S19yZlN3RGxnNnRVZG5JZTc2QV9PeUpsRTFR?oc=5",
    "source": "Yahoo!ニュース",
@@ -350,6 +344,12 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uend5QnFyNFR3LVhBaTJ4a1NPc2ZkMndDQ0RJTlBwb2NHRzlJUHhDQUhEUk53UDVublVMQWtDeEZGSDBFVGhCVXZEcFFMY3Y4S3VXaGplb2dTWlZYdXZENjR6SGFPcVdfQjJObElYYXdjQWNMTkhKZnYtMEJKYUU?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-25T15:45+09:00"
+  },
+  {
+   "title": "南海トラフ地震、大分県では直接死が最大１万４５１８人と推計…大分市など４市で最大震度６強の想定（読売新聞オンライン）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yMmNLZ1dENEhocWJ0VGRMWDVaR3U2TXBDc3hsdG9qY3Y4bVNISzk4Vmp2MC1Fa09lNlZ5UmtMcmQ4SnFLeS1jZGdPb1JHY195bHRYQXpGVTNlczZERzFDb1hFQ3VjNTZJQnVsbjljUGk5THY4cElNMm5ER0tiTVE?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-25T12:26+09:00"
   }
  ],
  "outage": [
@@ -386,30 +386,24 @@
    "at": "2026-12-26T19:47+09:00"
   },
   {
+   "title": "写真：クリスマス停戦終了で攻撃再開 キーウに弾道ミサイル、１人死亡",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TQUs1QUlRRHlyYXNNWWFsRXdaUVQ1VDFVNjVyTWxjTFgxNFMycTF3WHlfZUVSNE0xeUtWRmhxZ3BYZ0txQkJhUTVMZy1Vdy1Ic0MyQ3BLb1ROS2J0eS1vdDlEdWNRZw?oc=5",
+   "source": "沖縄タイムス社",
+   "at": "2026-12-26T17:48+09:00"
+  },
+  {
    "title": "クリスマス停戦終了で攻撃再開／キーウに弾道ミサイル、１人死亡",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45NDhEeElEeDJIejFINTBBVE9rcGQ1U0RQSmZxOGdYMVZDMld1NkNacXU2clNPTVduMF9RREhiNDEyT05Lc2lRSHdvVGh6N0ktUHphR3dmNEk4Uzd4QkROUkVtYXBSOWc0SHB6Z3FqZ1gyY0U?oc=5",
    "source": "四国新聞",
    "at": "2026-12-26T17:48+09:00"
-  },
-  {
-   "title": "クリスマス停戦終了で攻撃再開 キーウに弾道ミサイル、１人死亡",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vZ3JFdGFwOTJFS2xGM1FOczU5eGFxY3FhQVhmS0cxdEFJT3VYOE1kazJQVjVGVWxHM0M5MmVldG1XX3JWYUI1TWVSbWJKZWxr?oc=5",
-   "source": "日本海新聞",
-   "at": "2026-12-26T15:13+09:00"
   }
  ],
  "cyber": [
   {
-   "title": "障害福祉現場向けDXアプリ「AI支援さん」、クレジットカード決済に対応！月ごとの利用内訳や請求書もアプリ画面内で完結・確認可能に",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE14cVFkaTZWYm1Wd1UzYy1oc01NYTd4N0gzdXRVWjM5Mm1BWlFtS2otaGhaREdwZmRHeW1lczFadXpMQmpsVFBBMHVtNkVfLTZrSVp0d3hfd0lsWDZvekltdzdsMlljNmM0N2FybjBqcDY1enlyV194bWJHQQ?oc=5",
-   "source": "産経ニュース",
-   "at": "2026-12-27T09:00+09:00"
-  },
-  {
-   "title": "NTTドコモ、全国で通信障害 復旧の見込みは「改めてお知らせ」",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQmZaWHpCNFBDU09sMW1pY3Atc0pZN2Mwdkw2LXBwSWt6NWNLd1dLeFZOb2hmdUFQZkU4VFVWNUtmUWR4VlBpc1pJVEhITFA0aTdHUkhMVnR5OXpyZ1ZQWENKbmU2WnRZdjFsUU94SUtLeWRVWXFjbTM4ZGQySTdIUk5ZaE4?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-27T06:33+09:00"
+   "title": "プレスリリース：障害福祉現場向けDXアプリ「AI支援さん」、クレジットカード決済に対応！月ごとの利用内訳や請求書もアプリ画面内で完結・確認可能に（PR TIMES）",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01cHoyOXY1UEFxcHQ3NDAwWWhUU1ZnVjNTVEM3RWhvOTR5Z3FhSlRYSWhqVk1ibGRkaUFuNzdqX2V4ZHQxV0E1WnEzdHpPYkVGdGdxMFphYTJrTktLWTE4OFRrazExS1pj?oc=5",
+   "source": "毎日新聞",
+   "at": "2026-12-27T10:52+09:00"
   },
   {
    "title": "【地域この1年2026】奈良市 市立病院でシステム障害",
@@ -422,6 +416,12 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMZElvRXIzcmdMVFp1UmNNOXlYdEtKNHpid29lYlJkMFp0STVEcWtPbTBpTjFId2wzTFNFMDAtYWJSb2FyeUJnOG5PNWlUV3V4dFBRUk95SUlVZw?oc=5",
    "source": "北海道新聞デジタル",
    "at": "2026-12-27T05:00+09:00"
+  },
+  {
+   "title": "【令和8年熊本地震】“アイラップ炊飯”公式が紹介 通信障害などの可能性も踏まえ「各自、画像を保存しておいて下さい」",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SVWJpaXpYX2dzNDVKRFMxMnVhdy01S0VlWVdsUktnOXFzT3k2TjRmZGl6ek5pOF9mNUV4VWsxY3JBbWJxRmd3R2FjT3ZmV3g1NkFfWlNJWFYxMExFSlE?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-27T00:44+09:00"
   },
   {
    "title": "メガネのZoff、顧客の個人情報漏洩の恐れ 配送委託先の佐川急便へのサイバー攻撃で｜情報漏洩のニュース",
@@ -529,13 +529,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "ロシア、大規模攻撃を準備か 年末停戦前とウクライナ大統領",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYkQzbGFoUkxNZU1HRENWWVhtWHNyOU5Fb3lRa284WTY4a2JXZVVDTkZyam94U3kyNXpWNm03NllkMXBpU2o1c21jcXd0elJfT2JwRjJaR3lLNVlsOERiSkIzM3hGUEw5SUtxcHdPdEpFUzFtMkhjMDNpcll3NENTc19Hbm1fZXkx?oc=5",
-   "source": "北海道新聞デジタル",
-   "at": "2026-12-27T10:13+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "ロシアを絞り上げるウクライナのドローン攻撃、たまらず企業接収に動くプーチン、その時機に電撃訪露したCIA長官",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uejdtWFNxVVJwMjJZYnZ1X0F0Y08weWg1MVdwVHFjTVY2S0tjTURUNVAzZWJHb1JoS3REQWNXNWFEdE9tWmlkQTR0eEhFNkhYRXkzV0o5NXQyMjhHbklJS2Q4TmRHQWY0?oc=5",
    "source": "JBpress",
@@ -547,14 +540,7 @@
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVXJnM0VDT2hjY19qZTdTNVI1MmFVQ3lBZ3IzRVhfaDlDcDR2YUpaNUtqblZCc1M0cjlLdzdSelpWa05SZzRHOUJrRG5zVVVsbUh0ZC1VRjQxUHRoX240cy1mXzliVF9wRDJrWXp5eThNa3pqaU13SFVONGFmSzB1QWVGaVBMUQ?oc=5",
    "source": "Reuters",
    "at": "2026-12-27T09:55+09:00",
-   "topic": "欧州・NATO"
-  },
-  {
-   "title": "バルト海攻撃に沿岸国懸念 ウクライナ、ロシア船を標的",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5udkFsYkRuTHR6NTltdmVJa01hY2lCZXUzWEJWcUhuT2t2SWNqcWZoN0FtTEl6UWtVSF9manRsSzloTXlLWFVCdDBqaFdKOEdSNk5SZ0F2Zl8zQQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-27T09:03+09:00",
-   "topic": "欧州・NATO"
+   "topic": "ロシア"
   },
   {
    "title": "米エネ省長官「核合意不成立も」 対イラン、外交交渉停滞",
@@ -632,14 +618,27 @@
    "source": "山陽新聞",
    "at": "2026-12-26T20:19+09:00",
    "topic": "北朝鮮"
+  },
+  {
+   "title": "イラン革命防衛隊総司令官；「全ての段階で敵を粉砕」/米外交誌；「ホルモズ海峡での以前の秩序は回復しない」",
+   "link": "https://news.google.com/rss/articles/CBMi9ARBVV95cUxNWGtEWkVmNFR3Y2hEajFidzNqclQ4Zk9RSFdWWWdCQU9pUmJWanlOZzhOMVZDdjB2WTIxY09QN21TakR6ak91dWdJLThxR2xNSWwtUHFZQzBqMDNuNDZ2Vm1tVGpzMy12VVZKcnhpbzZFOEtqYzJlWmVGOEVEX3FiSDZzNlN1alVsckhlWFgzbGlkWk5rQTlaNWhvX2NPUUpETDMtTzhieDdLVDFfeHpVMDJsYl9nT09LTE5pNFJOYXVCbkJ6bm1lTEJTZW02T2NTMU1KaFN5QWc1WFhUMGZxVzlhVURtaF8yUU9CS005Y280dlRaSVVnX21uNU5PZ3BLZ3NFMndTYS1yQ3pINHdLUXZEWTE0REtkeVdGSVJpQXlXWThCLUNtTXRnWWlsXzZMNkNYUm01bWV0ZUhpWS0tVlFvV1h1WnV1VG8yTzhxeXY0clZoTTZaWTllSEFPUVY3WnlITElUX0kxQ2VXMlBmWnBpbUotZ3ROTEp0Mm1vcWNid3o4b01DTVJwb0p5RzAxWXlZbE54bUphUTU1R0doTU84aldmZzQ4VFJFTmVDTzN6bjFLTGhCU2RZV2RveHBOS3o2OUU1cWNNVzZMWFp1NGpOX2lseHRyc0dOZmwtYnRWMmFCMlJodlFVSEJvVGxWWmdUTkZuTVlJRkdYTUp6cXVQVjdLbk51TjZ0NjV6QTNuZFRERjRhRldBamk3ODU1Y09FaThxMl9jUFlkVVFMcXRsNkViQWdQWnNIYl9VYzd4OGkxeVB2TWJkZE5xU0tJRHdGN1AzZkN2c2tBMlFRLUJnOWVGTEppWjQ3U3owNjA3OEk4?oc=5",
+   "source": "Parstoday English",
+   "at": "2026-12-26T19:27+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "イラン外相；「米国は軍事的圧力に失敗」/イラン革命防衛隊、228件のハイジャック阻止を報告",
+   "link": "https://news.google.com/rss/articles/CBMimARBVV95cUxONG1lajJiUkRfVmh6eFhoWUZCcm5TNUFjOEYxOVhHS2hDeG9qSVEyS1lMTFlkQlZMNWVCRTFPUnZlWXdSZFlyODk3NGhoNzdRazdqTjlYTHhDUWhLejV0dkVOSWIwVGZaNEg0YzdxcmtpVnJlUWZZMUhNMTZ1cmJLMzUyOXBTUHpydHNBc3dtdV9maFNSbGV6cnZfRjc4YWtEOUwzSE14Y3BEZlZrS1J3QVhJRXNJTlVBeHVfblJ3aWhDS3J0Q2lSdG1CQ2k4WmJydXYtVGhHNmJJbkxOdGlDT1lJTUdSeFBReTkzRkduTTJrV3dIUjV3X0puQkZtV0hVX3EwTWNoVmdUc21oMEJPSlZQel9uWDJCQ2RhNHlxTEc3eE9iREcyM2RkYjJMb2UzdkFWZ25DcDdDOHRjaXQ3TWx6R2F4UW5SQnk1Y1VXWlFIQ3V0dTNKTUxRaXZpa3FBeGxRZkE1aFE1MDFyM2Q1RjU3TVZRRHhIWURBZk51R3hidHpoUzNTVzNTSk13YTRxeWo3Q05fUmJJbm5tUFJHZnl0YkY3UW11MFk0UWpKZ3lkRVZyZjFVNkRralk3V2FSMWc5cE8wRWxOaTVfVTVqd19KcFFCSDc5UktTaHczN09JdEhZTzdGSnZKUF9Tb2VuamRJR09DS3ROWi01Zy1INlQxNG1Md0JOb25ZYUM1UTFsbWxLSHV0Nw?oc=5",
+   "source": "Parstoday English",
+   "at": "2026-12-26T18:24+09:00",
+   "topic": "イラン・アメリカ"
   }
  ],
  "status": {
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "停電の報道（【速報】奈良 東吉野村で停電 約1010軒 関西電力）",
-    "「NTTドコモ、全国で通信障害 復旧の見込みは「改めてお知らせ」」"
+    "停電の報道（【速報】奈良 東吉野村で停電 約1010軒 関西電力）"
    ]
   },
   "japan": {
@@ -653,8 +652,8 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」1件",
     "北朝鮮：「攻撃」「ミサイル」2件",
-    "ロシア：「攻撃」5件",
-    "欧州・NATO：「攻撃」「ミサイル」4件"
+    "ロシア：「攻撃」4件",
+    "欧州・NATO：「攻撃」「ミサイル」3件"
    ],
    "items": [
     {
