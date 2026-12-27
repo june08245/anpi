@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-27T10:15+09:00",
- "errors": [],
+ "updated": "2026-12-27T10:30+09:00",
+ "errors": [
+  "nankai"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [
@@ -222,10 +224,10 @@
      "at": "2026-12-26T15:51+09:00"
     },
     {
-     "title": "金正恩氏、初の国賓訪中へ 習主席と首脳会談、対米協議か",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBhRDc1c3AxTlF6WGJXVVZfWTJqZVY3MkdaX044OVFwbmZ4eW1Zb2ZMSXdFazI5YXRnOXVMOENHSF8weXI3aUttVFZ6OGRONURyQmR1RU1hUk9ZVF9tdWF1T25WY21sQkJvbEh1NXBDWTkyT1ZoZXdn?oc=5",
+     "title": "北朝鮮製ミサイル使用か ロシア軍、ウクライナに",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HNm83MlpZT0g4bk5rOWxPZnVuSllOcTB5TkJ1d0NrNEk2YXB0NENIck44RS1tZTJsVm5rc3VQX2plcFozdE1ISlZOX3E5S1Q0Vng0d3FxVUI4UWc?oc=5",
      "source": "山陽新聞",
-     "at": "2026-12-26T15:03+09:00"
+     "at": "2026-12-26T14:08+09:00"
     }
    ]
   },
@@ -234,10 +236,22 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "ロシアによるさらなる攻撃、ゼレンスキー氏が警告 キーウで広範囲の停電・断水被害（CNN.co.jp）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xcERLQzBsYUFwMENmRy1uOTg1eTVhdXgwZllmMS1yYkVhM2JfaVIwaVM2TVB5UEJzZnRMMG5lYzlDa1ZSbndDWFJNcG5XOWREVzZMVGVCLWZrdVpWcElvU3Z2REVCMmxWNlYwXzRqODBudUJIVmZ1MkFCcEtaV1E?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-27T10:20+09:00"
+    },
+    {
      "title": "ロシアを絞り上げるウクライナのドローン攻撃、たまらず企業接収に動くプーチン、その時機に電撃訪露したCIA長官",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93WmlzVWhfYWwtQ21VZWxpRVV4bk5wWE5Ydi1YOVgtXzAtMjRmSFJ2YUQtNDNhcjFNckg5ZnREYVkzZFdmaDJydVAweFpuY1ZIX0tya1lR?oc=5",
      "source": "JBpress",
      "at": "2026-12-27T10:00+09:00"
+    },
+    {
+     "title": "ロシアがウクライナに大規模攻撃準備か 年末年始の停戦前にゼレンスキー大統領が警告",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjM1ZPcjhUTXRYZmJHXzZPTUMzSHZlLWRaSUpLQ0J2TmZKYnRyYTBla2NIR05sSUV0TllIbnZ4TVRPN2FYLXhuNHhTMy1BN2FMajV4YlBDVFFpQkFqOVo5LThmUFpSaGhoWndvN1J2eHJzX3JuYjFMUTZ3?oc=5",
+     "source": "テレ朝NEWS",
+     "at": "2026-12-27T09:56+09:00"
     },
     {
      "title": "ロシア無人機がポーランド領空を侵犯、約20キロ飛行し墜落 被害なし",
@@ -246,28 +260,16 @@
      "at": "2026-12-27T09:55+09:00"
     },
     {
-     "title": "領空侵犯疑いはロシア軍輸送機 フィンランド沖で2分間 ミサイル撃墜されたばかり",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsVEhNczM4QVl5aTJmTXlwWWpMZ21Ja0pEcEw1Qk9mcGhPR19abmRMVjZONUNmSGVpa3hVU0JGUUI3QlZFNEdGUWw3eW84bUlVemNLNHBkOVVDZUZZUmVydW53bEo1OWwzMzhBOUFEOUdLckNidlE?oc=5",
-     "source": "産経ニュース",
+     "title": "領空侵犯疑いはロシア軍輸送機　フィンランド沖で2分間　ミサイル撃墜されたばかり",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XVFM5ekRxQk5FT3JoRXl1ZElJdWl5dC1rUUhIaG5SdGNzLUFpSmJOTl8tTjZER0lKWTAwYjl0cDRNQ2x1eVRXcllwM2hETC1HNlpPVFMtamt1OVQzZC14TXdHaXNDc1NoV2NmVGxpTTRaeTRi0gGIAUFVX3lxTE9RUGRfRkJELTVPQUxvb1RFQ1ByUk5FR29VZWpid2JBVmpLSUNNS09qTDE4M1Jwd1o3MWczQnlacmZwSmtRRk41Y2JFbndsY3VFei1SSmtBMDUwbGZ5X3F2a1VXTjZDNEVTbHM4T0dvOGhwYmk0Sl9seHJNS1RTODRaZTJoTHdNS1M?oc=5",
+     "source": "イザ！",
      "at": "2026-12-27T09:43+09:00"
     },
     {
      "title": "フィンランドに続きポーランドでも ロシアのドローンが領空侵犯 周辺国に広がるウクライナ侵攻の影響",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nWEtQY3p4TVlkR0xCWlVycTF6UW9jY0I1eXpNNWF4RW1IMVFQVlpMUkR4THA1UnFOeThtaWRKOWFzZDlSekJmMnpCblpIdw?oc=5",
-     "source": "FNNプライムオンライン",
-     "at": "2026-12-27T09:41+09:00"
-    },
-    {
-     "title": "ロシア軍が小規模浸透に固執する理由 狙いは領土よりウクライナの消耗",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GSTQ0QUhyYlhfYkk4QVVKeFh2RnZHY0w4NFVQZEZsS3c1TXotVHVDQWtyby04ZjZMVXRyRms4NTZQUEpxWi1pbWJQUjctRWFIUm9iSWNyYUNCUQ?oc=5",
-     "source": "Forbes JAPAN",
-     "at": "2026-12-27T09:02+09:00"
-    },
-    {
-     "title": "ゼレンスキー大統領「ロシアが年末の一時停戦前に大規模攻撃を準備」",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EU21UaXVYT2xhS08ta0ZaYjdSTlg2Tkd5UUlCWlZicEFxQi1IMTZJVExJOUMtSHZqaW43bjAzb204ZDdYa2EyMTgzd1lfbXk5SWFMNC1VT1p4Z09PZDBLNHEyamFQZDQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "at": "2026-12-27T08:58+09:00"
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80bW9xaG1HU1UwSjhhdDRWX3Z6V1BpVm5hd05TT01qWldRSjFXV0ZVNkF2emJIVG4zOWxTNnZ2X3l2MV9KN0tmbUwyMW1RaDlkdHhRa3VaZnRSU1ZZb0FNUHJGTEtfd2UtX0JsY2xqRU1UbnM1QmJUa0NYTVNrZEE?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-27T09:42+09:00"
     }
    ]
   },
@@ -400,12 +402,6 @@
  ],
  "cyber": [
   {
-   "title": "NTTドコモ、全国で通信障害 復旧の見込みは「改めてお知らせ」",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQmZaWHpCNFBDU09sMW1pY3Atc0pZN2Mwdkw2LXBwSWt6NWNLd1dLeFZOb2hmdUFQZkU4VFVWNUtmUWR4VlBpc1pJVEhITFA0aTdHUkhMVnR5OXpyZ1ZQWENKbmU2WnRZdjFsUU94SUtLeWRVWXFjbTM4ZGQySTdIUk5ZaE4?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-27T06:33+09:00"
-  },
-  {
    "title": "【地域この1年2026】奈良市 市立病院でシステム障害",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jVWQwdTJRVy1pd0N5a3c5WUlXZEsyRmszTkxNWWItd21jT2MwM3VEV2x2OTR0NXlSTUdvOEI4dzFxWkdSenBDYU9ZSU1XdW01TG1zNTQ4ZFRSa1JZVlV3?oc=5",
    "source": "奈良新聞",
@@ -418,10 +414,28 @@
    "at": "2026-12-27T05:00+09:00"
   },
   {
-   "title": "西宮市立図書館のホームページが一時停止してる。不正アクセスかも",
-   "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBlVE9pdFJKSU5HZ0lNZm8wRGg4b0RWZGFVa1JXbWJzd3RXRUR2a0ZZNEkwT3BuWmZzaWE3TmJ3?oc=5",
-   "source": "西宮つーしん",
-   "at": "2026-12-27T10:06+09:00"
+   "title": "【令和8年熊本地震】“アイラップ炊飯”公式が紹介 通信障害などの可能性も踏まえ「各自、画像を保存しておいて下さい」",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SVWJpaXpYX2dzNDVKRFMxMnVhdy01S0VlWVdsUktnOXFzT3k2TjRmZGl6ek5pOF9mNUV4VWsxY3JBbWJxRmd3R2FjT3ZmV3g1NkFfWlNJWFYxMExFSlE?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-27T00:44+09:00"
+  },
+  {
+   "title": "9日付の新聞テレビ欄が緊急版に差し替え 日刊スポーツのシステム障害で岩手の複数紙に発生 10日も影響続く見込み(9日午後1時55分現在)",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vS21sWVFWb1U0Z0JLZnlSV1BsVEVKTlVhczVBSkt4Z3ZGMHZIX0RCUHpMeGU5Tjk5ZklyajMyN2t4ZWNmQm1yY1Bib19QWnZRZVoyMnR3R3lYUG90WEpv?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-26T16:35+09:00"
+  },
+  {
+   "title": "ドコモ、復旧作業が次の通信障害を招く 延べ495万人に影響、総務省が厳重注意 (アスキー)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcE5Lb21mcV9xSUdzYkRLUWViWnczMjJIMHVRYmNXczFwcGJFTGhqYVNqdGJEczczVGFMM1djcGowRlBha3RpTnpFbDlHMEVLMUUtZEs2cHQyYVFZUW1SMUVMdWNyeFhMMVFTSHBMay16YWFFNWU3TlJqTzVFSVo4d0JBZC1kUFF3Qjl6YXN3?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-26T12:57+09:00"
+  },
+  {
+   "title": "射水ケーブルネットワークにサイバー攻撃、最大3,953件の顧客番号と姓が漏洩 デジタルギフト対象者へのなりすましに注意",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUU05YU95ZUZ6S0RWbzNfV0xHMDNtWlF0YnRtYmtVYWRvR0oySk44a3ZWUXV6TTVoXzRXRGVFWGFLNi1wbVpabzR2RXg3QzRqSm10dGxTZE5zQTJGSU1SUUk5MzdPT2NjMmhzbkVBSWJIM1l6ZnNlMm1obHAzdy1HSm80NXA3TGVDcE5JWUItYnVRMlMwN3NFa0RWem1qZ2RBMXVzcVY3a0ZpZw?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-27T10:00+09:00"
   },
   {
    "title": "「これだけ個人情報が漏えいすると “パーフェクトデータ”になっていく」サイバー攻撃で漏洩した情報は…“闇市場”の実態 複数の情報から個人が”丸裸”に「自分より詐欺師の方が自分のことを知っている」",
@@ -430,9 +444,9 @@
    "at": "2026-12-27T10:00+09:00"
   },
   {
-   "title": "射水ケーブルネットワークにサイバー攻撃、最大3,953件の顧客番号と姓が漏洩 デジタルギフト対象者へのなりすましに注意",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUU05YU95ZUZ6S0RWbzNfV0xHMDNtWlF0YnRtYmtVYWRvR0oySk44a3ZWUXV6TTVoXzRXRGVFWGFLNi1wbVpabzR2RXg3QzRqSm10dGxTZE5zQTJGSU1SUUk5MzdPT2NjMmhzbkVBSWJIM1l6ZnNlMm1obHAzdy1HSm80NXA3TGVDcE5JWUItYnVRMlMwN3NFa0RWem1qZ2RBMXVzcVY3a0ZpZw?oc=5",
-   "source": "合同会社ロケットボーイズ",
+   "title": "無防備すぎますそのパスワード 123456 password [情報漏洩・個人情報流出の最新ニュース]",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04Q05zZVdzdFhBM29QdE01V29UVTRYUXlNN2h0cGg5bEppNHEtRm5Rcmw1TlI3cHphNXVTZzNUOWZRTE1hTC03dFdvME8xNTNBZkYxVkMtNFJ2VXZqeUFPSnNyNUYxUjg?oc=5",
+   "source": "朝日新聞",
    "at": "2026-12-27T10:00+09:00"
   },
   {
@@ -442,62 +456,64 @@
    "at": "2026-12-27T08:53+09:00"
   },
   {
-   "title": "アパレルのコーエン（coen）、通販の業務システムに不正アクセス 会員情報漏洩の恐れ、サイト・アプリは運営継続",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVkk2Q3NELWtDUDBIa3FpOUI3VGZLUUdsYzVPeTNnTkhFaU5mZV9keEg1cjFFenlNdnB6M29jSDJQZ1VFTzhrTmR4SmFWeGlkYUhISTliOERFYXdENnBNT0Y3ZzM1bjV4bDFfYlJVMWx6OGZWMVpWaDc1TU1EamduMFVBUGdGWVFlcWl0NmV5elZLeDRoNmVlTUlvLVdFLXRkSmJYNGFzYjZzYjcwcEx0NXpBZw?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-27T08:45+09:00"
+   "title": "年末年始にサービス停止、サイバー攻撃に備え 大東建託やソフトバンク",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wOWhiUDh2SUEtb3hBd0FGWXk2ZnJ0NTA1WDdxc0VNTVBpbVNLak5FUU9PT1FMVDQyb0I1ZDlkTDNNMXNneGZXZzZfY1FnUDV1bTN4UFNHYTRhZkRaQzRGTmhzQ1hLYlF3QXZJTw?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-27T05:00+09:00"
   },
   {
-   "title": "オリエンタルランドなど3社が委託先eventosの不正アクセスで個人情報漏えいの可能性",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lNWZpaVdRS05NZFN6MHA0R2ZCanlOOUhYOUIxZEFaRHlSY2N1UXNpUXNUWG5uNmZXQW9kbkhwa2N2RF9pZVljaFR4NXVQZk5kUXc?oc=5",
-   "source": "サイバーセキュリティ.com",
-   "at": "2026-12-27T08:44+09:00"
+   "title": "ハイブリッド攻撃、狙われる欧州 破壊工作とサイバー連動、イランやロシア関与か",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QekpKbmdBbWNCbWF4X2ZKMGYzVmZBRDBjVm9aVlZLQ0NoS1RJd2tmaFZMZ0VDWm1OMVhBOWhGQk9FX0NUZXV6Rm8wbWtTamJKNjlCblRsbjlyMk5O?oc=5",
+   "source": "朝日新聞",
+   "at": "2026-12-27T05:00+09:00"
   },
   {
-   "title": "REALITYのアバター配信アプリに不正アクセス、ユーザーID最大700万788件が流出",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wNUVoY3lIWlU5SU9pSHlxc21qVi1VekxTbmoyRG9lVlc0YzlCUmptM3QwTVZWQkh3c2U1bDVXYXBield3cGNOanhvRElRY3Q5Wnc?oc=5",
-   "source": "サイバーセキュリティ.com",
-   "at": "2026-12-27T08:36+09:00"
+   "title": "最先端AIでサイバーリスク増大 事前の備えと対応力向上急げ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfSU1tRzRTc3BRSW8wTEY2NzBzY05ZSWxoUGExbkZQeUdOMEJ6Z19tZjk1WHBOSlljUzVSSTEzZzhjN1pGLTJzT1MyYjNpdmdDRlhyVTBzWmVjUHJSdGMxOURrbk90bTQtQWhWTQ?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-27T05:00+09:00"
   },
   {
-   "title": "イケア・ジャパンの委託先が不正アクセス被害 会員約288万人分の情報漏えいの可能性",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4cFdZZDBWdjJPa3l6NnJHSEpxamJpRUJEcmdXTVJ2R3dZUTliaXk5SGNZemdDYlU5R1ZVM2dQaUVGNk1iZEIxV3hZWk9UZ3Q3SlE?oc=5",
-   "source": "サイバーセキュリティ.com",
-   "at": "2026-12-27T08:35+09:00"
+   "title": "サイバークライシス～備えよ能動的サイバー防御～ 見えない攻撃解決編",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PSVF0YUFLWFFqWkk1M01fY3FucnJRakNmN3ZMWW5VdEtBVk5wcDVpWExjVjVRQ0R3eWhrTUJnTU93YXczZXIzN1hOWFM2YWEzRmZvc3JUeEV0R01tektqNmQyUF90c3ZXQ3E2cFVlVHg?oc=5",
+   "source": "locipo.jp",
+   "at": "2026-12-27T04:48+09:00"
   },
   {
-   "title": "チューリッヒ生命のシステムに第三者の不正アクセス、契約者や募集人の情報 最大150万件が漏えいした可能性",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1vdmJtQXZMVGh2NWJfYXJ1MzR6UVhma09zd3dEMlRlal8xRjdzMUxuMUExZmg5RXB5TV8w?oc=5",
-   "source": "Howl.link",
-   "at": "2026-12-27T08:32+09:00"
+   "title": "スエズにサイバー攻撃、フランスの水道利用者向けサイトが停止",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLUVKYXhncTczMTRzckZiZ1JhdTZaYXdqN0hianZrQllqNURIbXRJb0IwYkFuWGFlNFg5RHBUSWhRODFFZGpJNDk5T19GSmlaZmRnWG9VRnA4R1ZKQkZ4dTNLWndJaGZTYXV5Ri1zaEgzUWNCMG5RQTRVN2I1Q1dpVFQydGc0aXVucG1xbVVId2w?oc=5",
+   "source": "Pasquale Pillitteri",
+   "at": "2026-12-27T04:20+09:00"
   },
   {
-   "title": "GMOのレンタルサーバ2サービスが全面再開。不正アクセスによる約1週間の停止から復旧",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsMmVWaG56SkJCbWJzU3FoXzhVR0IzenFEY0FFcHJzbW15R29sYzVadmw4ck95c1VLNHlkdF9OQ1FOd1paZ011RzB3UUVNYXoyMlJRVUtNVDBsUlRjbFVN?oc=5",
-   "source": "株式会社マイナビ",
-   "at": "2026-12-27T07:35+09:00"
-  },
-  {
-   "title": "「冬休みなのに勉強ができない」--ベネッセ、全デジタルサービス停止で保護者困惑 不正アクセス影響",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oTUtUX2NtbWZacHFadUVwSXFFaWVqZjE5cXJDb19wa01yUG1Rb2xEcTk4WFc4UFZqMk5MNFFKYzBDV3R4QlVOSnVVQ2lDZjVpVnc?oc=5",
-   "source": "CNET Japan",
-   "at": "2026-12-27T06:04+09:00"
-  },
-  {
-   "title": "「冬休みなのに勉強ができない」 ベネッセ、全デジタルサービス停止で保護者困惑 不正アクセス影響",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXVHJ3dnlNODZqblpqZ1pOamxEZWtEeUxrdnNESDJiejN6QzdybGNMUG1DUnNwc1lfZkJZVE1hRXgzdHdfWE9TNi1DU1BwR2ZlV25KdU1sQVFsSVcwR0FjQ2lGT1ljbjUxd3FpbGJB?oc=5",
-   "source": "au Webポータル",
-   "at": "2026-12-27T06:04+09:00"
+   "title": "イタリアの決済会社Nexiがサイバー攻撃を確認／一部カードのデータが盗まれ、当局は詐欺に警戒するよう呼びかけ",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVnh6ZWZyZy1GUzF1UGhDM0NIQzdsSm1aelgtY0dCaTVTZjR3WjRFazJVeGRJVXFtM2N2SmhZei1UWFJlTWpqTE1tcklSNWViVGtLR3V4RE5OOUJUQTdiU2pYRklCSk1zZDU0VzM1anBtb2IyU2tlUmU4ZnhjWDd1NmxOTklnUEJQeEJEZ0g0UE5XM2tacmpZZHlSRl9xaGQ1dTRVU0Z3?oc=5",
+   "source": "Informat.ro",
+   "at": "2026-12-27T03:57+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
   {
+   "title": "ロシアによるさらなる攻撃、ゼレンスキー氏が警告 キーウで広範囲の停電・断水被害（CNN.co.jp）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xcERLQzBsYUFwMENmRy1uOTg1eTVhdXgwZllmMS1yYkVhM2JfaVIwaVM2TVB5UEJzZnRMMG5lYzlDa1ZSbndDWFJNcG5XOWREVzZMVGVCLWZrdVpWcElvU3Z2REVCMmxWNlYwXzRqODBudUJIVmZ1MkFCcEtaV1E?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-27T10:20+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "ロシアを絞り上げるウクライナのドローン攻撃、たまらず企業接収に動くプーチン、その時機に電撃訪露したCIA長官",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93WmlzVWhfYWwtQ21VZWxpRVV4bk5wWE5Ydi1YOVgtXzAtMjRmSFJ2YUQtNDNhcjFNckg5ZnREYVkzZFdmaDJydVAweFpuY1ZIX0tya1lR?oc=5",
    "source": "JBpress",
    "at": "2026-12-27T10:00+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "ロシアがウクライナに大規模攻撃準備か 年末年始の停戦前にゼレンスキー大統領が警告",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjM1ZPcjhUTXRYZmJHXzZPTUMzSHZlLWRaSUpLQ0J2TmZKYnRyYTBla2NIR05sSUV0TllIbnZ4TVRPN2FYLXhuNHhTMy1BN2FMajV4YlBDVFFpQkFqOVo5LThmUFpSaGhoWndvN1J2eHJzX3JuYjFMUTZ3?oc=5",
+   "source": "テレ朝NEWS",
+   "at": "2026-12-27T09:56+09:00",
    "topic": "ロシア"
   },
   {
@@ -508,31 +524,17 @@
    "topic": "ロシア"
   },
   {
-   "title": "領空侵犯疑いはロシア軍輸送機 フィンランド沖で2分間 ミサイル撃墜されたばかり",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsVEhNczM4QVl5aTJmTXlwWWpMZ21Ja0pEcEw1Qk9mcGhPR19abmRMVjZONUNmSGVpa3hVU0JGUUI3QlZFNEdGUWw3eW84bUlVemNLNHBkOVVDZUZZUmVydW53bEo1OWwzMzhBOUFEOUdLckNidlE?oc=5",
-   "source": "産経ニュース",
+   "title": "領空侵犯疑いはロシア軍輸送機　フィンランド沖で2分間　ミサイル撃墜されたばかり",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XVFM5ekRxQk5FT3JoRXl1ZElJdWl5dC1rUUhIaG5SdGNzLUFpSmJOTl8tTjZER0lKWTAwYjl0cDRNQ2x1eVRXcllwM2hETC1HNlpPVFMtamt1OVQzZC14TXdHaXNDc1NoV2NmVGxpTTRaeTRi0gGIAUFVX3lxTE9RUGRfRkJELTVPQUxvb1RFQ1ByUk5FR29VZWpid2JBVmpLSUNNS09qTDE4M1Jwd1o3MWczQnlacmZwSmtRRk41Y2JFbndsY3VFei1SSmtBMDUwbGZ5X3F2a1VXTjZDNEVTbHM4T0dvOGhwYmk0Sl9seHJNS1RTODRaZTJoTHdNS1M?oc=5",
+   "source": "イザ！",
    "at": "2026-12-27T09:43+09:00",
    "topic": "ロシア"
   },
   {
    "title": "フィンランドに続きポーランドでも ロシアのドローンが領空侵犯 周辺国に広がるウクライナ侵攻の影響",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nWEtQY3p4TVlkR0xCWlVycTF6UW9jY0I1eXpNNWF4RW1IMVFQVlpMUkR4THA1UnFOeThtaWRKOWFzZDlSekJmMnpCblpIdw?oc=5",
-   "source": "FNNプライムオンライン",
-   "at": "2026-12-27T09:41+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "ロシア軍が小規模浸透に固執する理由 狙いは領土よりウクライナの消耗",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GSTQ0QUhyYlhfYkk4QVVKeFh2RnZHY0w4NFVQZEZsS3c1TXotVHVDQWtyby04ZjZMVXRyRms4NTZQUEpxWi1pbWJQUjctRWFIUm9iSWNyYUNCUQ?oc=5",
-   "source": "Forbes JAPAN",
-   "at": "2026-12-27T09:02+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "ゼレンスキー大統領「ロシアが年末の一時停戦前に大規模攻撃を準備」",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EU21UaXVYT2xhS08ta0ZaYjdSTlg2Tkd5UUlCWlZicEFxQi1IMTZJVExJOUMtSHZqaW43bjAzb204ZDdYa2EyMTgzd1lfbXk5SWFMNC1VT1p4Z09PZDBLNHEyamFQZDQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-27T08:58+09:00",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80bW9xaG1HU1UwSjhhdDRWX3Z6V1BpVm5hd05TT01qWldRSjFXV0ZVNkF2emJIVG4zOWxTNnZ2X3l2MV9KN0tmbUwyMW1RaDlkdHhRa3VaZnRSU1ZZb0FNUHJGTEtfd2UtX0JsY2xqRU1UbnM1QmJUa0NYTVNrZEE?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-27T09:42+09:00",
    "topic": "ロシア"
   },
   {
@@ -639,7 +641,7 @@
    "level": "yellow",
    "reasons": [
     "停電の報道（【速報】奈良 東吉野村で停電 約1010軒 関西電力）",
-    "「NTTドコモ、全国で通信障害 復旧の見込みは「改めてお知らせ」」"
+    "「ドコモ、復旧作業が次の通信障害を招く 延べ495万人に影響、総務省が厳重注意 (」"
    ]
   },
   "japan": {
@@ -652,8 +654,8 @@
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「攻撃」2件",
-    "北朝鮮：「攻撃」「ミサイル」1件",
-    "ロシア：「攻撃」「ミサイル」4件",
+    "北朝鮮：「攻撃」「ミサイル」2件",
+    "ロシア：「攻撃」「ミサイル」5件",
     "欧州・NATO：「攻撃」「ミサイル」5件"
    ],
    "items": [
@@ -670,10 +672,10 @@
      "at": "2026-12-27T02:30+09:00"
     },
     {
-     "title": "ロシアを絞り上げるウクライナのドローン攻撃、たまらず企業接収に動くプーチン、その時機に電撃訪露したCIA長官",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93WmlzVWhfYWwtQ21VZWxpRVV4bk5wWE5Ydi1YOVgtXzAtMjRmSFJ2YUQtNDNhcjFNckg5ZnREYVkzZFdmaDJydVAweFpuY1ZIX0tya1lR?oc=5",
-     "source": "JBpress",
-     "at": "2026-12-27T10:00+09:00"
+     "title": "ロシアによるさらなる攻撃、ゼレンスキー氏が警告 キーウで広範囲の停電・断水被害（CNN.co.jp）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xcERLQzBsYUFwMENmRy1uOTg1eTVhdXgwZllmMS1yYkVhM2JfaVIwaVM2TVB5UEJzZnRMMG5lYzlDa1ZSbndDWFJNcG5XOWREVzZMVGVCLWZrdVpWcElvU3Z2REVCMmxWNlYwXzRqODBudUJIVmZ1MkFCcEtaV1E?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-27T10:20+09:00"
     }
    ]
   }
