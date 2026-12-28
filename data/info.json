@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:00+09:00",
+ "updated": "2026-12-28T10:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -144,6 +144,12 @@
    "label": "中国・台湾",
    "items": [
     {
+     "title": "台湾・澎湖諸島で無人潜水機か、中国防衛企業名の物体発見",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbVRtNlF0aEczSllaeTZyd0huRUw1b0t4QlU2aXVWcXg1ekF6VkI1UFRPZjg1UnFtWjhaUFA3b3hYM3ZSelExdXZOb3QtbmR4RGNlQjZnQWpUeE15emNTTkxwckNDWWlfalcyMFREU2Fvd20zYlBkcDJMZzR6S29xb2QwNExTbjR60gGcAUFVX3lxTE5wRUZHWWZYVVJMNkRKNWx6clJudjJJdnhodktfZExDdTh6d1ViaHdaSmsyaFVNOEQtSHdvT3RYd3JESmRpQ0RQZ3BpdE1yRFpyUE1QNmFmOXE4WkF4SFhGTkUwX1NyMTJsaWxfUGRtSG84d29BN0RmUm00aTd0Sy0yUG9hSEVjMWs0OF9LbFFlaGFQdnc5ckY4OFFOVg?oc=5",
+     "source": "Chosunbiz",
+     "at": "2026-12-28T10:07+09:00"
+    },
+    {
      "title": "空自機が「異様な中国軍機」の鮮明な姿を捉える 背中に“デカすぎる箱”を載せた新鋭機が飛来",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBnM1VSeGZ4bnRaSFdmZ2JiRUlqYlluV2N6ZDlzdWFDMkUxb3VadkdkZWFybFplSjlGa0ZFN1djd3E3ZHJacXJJbTJB?oc=5",
      "source": "乗りものニュース",
@@ -172,12 +178,6 @@
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUEtXWXRsQlFHUFZSQzJSMlpCS0F6MFotcHFTRkJ3WkdyWHVMZ2xVRnYyQnlPdWxlQmJ5QVBRTkQxb3laVllTOE9tTUlDdGhtTmtNVGhhZWpvMzJoaFlnME5kdjRnR2RKbGZhSlctTWN3a2NSVFFRUFBSZk9pQnpESmdfRTB0b05pMTNEdA?oc=5",
      "source": "産経ニュース",
      "at": "2026-12-27T16:02+09:00"
-    },
-    {
-     "title": "中国軍「日本挑発」に対応 東シナ海上空、異例名指し",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5zVWJsSDNYS2ZtWWh0WVF1a0w2bWJFOVB4a21zcW50eVdGTzZ4dVlWYmx6NkdIOFJ3WjZJOEJMRTA2c2xBNzAxcF9YdjQ5WjlKRmJjZmtHUE1Ob291djVUd1dFUWNwMVRmbmR5YUZYNFZGNXdRcGxoM19mTlE?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-27T16:00+09:00"
     }
    ]
   },
@@ -204,22 +204,22 @@
      "at": "2026-12-27T14:05+09:00"
     },
     {
-     "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fbVNydlZnR0FxS3JiV3RzVzBfM2UzejZyTDYxU2hrbXZyZzVPcnNHSTJKU3FDZVNpZDhfQzd3M2hOUzdpY3Zua1F2NzJHMWhRMmpkVWRONDM1ODFzSDlNbmcwR25EaGQ4ZkJHbWV5dw?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-27T13:34+09:00"
-    },
-    {
      "title": "ロシアと北朝鮮の絆の銅像除幕式 越境攻撃撃退したクルスク州",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mU0l3X1k1TjUxZ3RIbDA0aHpOU1lYbHJmUE5wLXZLdkJqdG5tVFFOY2Roa2RvTlZSUXJ4QlltZy1LOERYdVdoRTEyd05nT2lLLVE?oc=5",
      "source": "山陽新聞",
      "at": "2026-12-27T13:24+09:00"
     },
     {
-     "title": "金正恩氏と娘、戦死者の墓訪問 朝鮮戦争休戦７３年で",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yclBjMU1ZU0hsbFVYeWVyMmdUNE5BR3ozTXZCbWZ5c01kMXE2MjU5SmNlN2pYeFptX1FmbTdxdnVLZEZSWExuMFBVWHhVYUNRdEh2c1k3Qm8?oc=5",
+     "title": "金正恩氏「国家核態勢を強化」 敵対勢力を抑止、日本念頭か",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WTU1JVlpNWU53cG1nTFpJb1Q1OFBLS3A2dldEeEh2ZEVLNmVwd3FVbVU2bHJtX050a3pmNkwwemlqaG1mZ1otR0ExQUg5dUhsRTVoNGlIVnl4Zw?oc=5",
      "source": "山陽新聞",
-     "at": "2026-12-27T11:05+09:00"
+     "at": "2026-12-27T13:23+09:00"
+    },
+    {
+     "title": "韓国軍、米韓演習短縮を発表 北朝鮮、縮小の動向注視か",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DSW9BNDJOXzJteTNsQUg1T21tYkNGYmNCQmxvUDZvcndfT25PWGZnRkp0RkJWemhSa2hINDJra0VUVTBHMmZFU1Q0UXdKLW53OHBwYkpVMjVZbUxYdFpSTmh3SXN3SUZoWldlckFReHBoaTA?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-27T13:10+09:00"
     }
    ]
   },
@@ -228,8 +228,14 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "ウクライナ製の弾道ミサイル、ロシア領内の目標を初めて攻撃 ゼレンスキー大統領が発表(1/2)",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2TUZZVnJBcHZjbVJMMWk2RmV1M3QzYkJfTlJKRElXdUJJVGJzUnhQQ2szTkFIVjJRT0J5R2xYU2ZzT3hnUnRhdXFjNVhrUTlWb2xZ?oc=5",
+     "source": "CNN.co.jp",
+     "at": "2026-12-28T10:06+09:00"
+    },
+    {
      "title": "クリスマス停戦終了から2日 ロシアの無人機がキーウの住宅を攻撃、少なくとも1人死亡",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZdFFwazlqRDhsdk1wTjFjb21EN2JDa0wyNG9LUldHaDlkb2FWaVN4NTZ2b3IxX0RlejlTNEhLWkVSaXdHQks1OUl2X2V0VkdRVk1BVjl2NWxzVENLbDhvYWU4UkNmOWtYaFF4d2lFdk5tbVY2aGxEalVpOFNDZw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTGphYjE1N2ZfYzZYRUdPQTc5OE5sYV9rRGJJLVpwZ3RyZVRRUnVNb0ZKcWlzdTVjdHAxMFBkTnlGazZCYkJIbGVhLTJMME5icGlvRHY3QkRXUmlzMXB6ODRYTHNhVWZkRDk5R2hRUVZMa2pxRURjUVJ6UW4xNGZYVFNMSHczWHp5d056LXVTU0FMTEJNUmJHN1gxNXRueThZUGtHb1pTQ3ZhRldaMXY4SlFzeDQ?oc=5",
      "source": "Reuters",
      "at": "2026-12-28T09:40+09:00"
     },
@@ -244,12 +250,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKbjFxLXUxRVlNd1VMMnVLemY2V094ZFlXVkM1VTk5bVJpZC03RnRCQTkzbXdWaDktOU9LRTZzVDAtMWVUS1FEejRtdm9GNlQtdy1PTHZGbndxMmtGUGlHYjluZHpiR0htclhndklfMURXWktiWGpBQlU1R0FSNXc?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-28T08:46+09:00"
-    },
-    {
-     "title": "ウクライナ領内から発射された巡航ミサイル「フラミンゴ」＝26日（AP＝共同） - ロシア領にウクライナ製弾道弾 長距離攻撃の応酬再開 - 写真・画像(2/2)",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WWm9IUG1sd29OUlp5NThhQ0lsWG52THl5YmJJaW9uS251UE94Tzg1SjBldGFXQ0RteTBnVVQ4MmVPRTBLLW93WnFwRXZxdHJ6UHhfWnNIYw?oc=5",
-     "source": "西日本新聞me",
-     "at": "2026-12-28T08:24+09:00"
     },
     {
      "title": "ロシア企業家ら「戦争はあと2年」…プーチン大統領は終戦時期に言及せず（中央日報日本語版）",
@@ -334,16 +334,16 @@
    "at": "2026-12-26T12:44+09:00"
   },
   {
-   "title": "備前市、ハザードマップ５年ぶり更新 南海トラフ新想定受け対応",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CVWtibVluSUpJVldBTGdWTkVrWGxocmduS1l1bmVnQzgzOE92SzhmajRxMzBVSlBqcURkeUxrSGRoTnp5WVdkLS1BM0hxa24yMmc?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-25T17:00+09:00"
-  },
-  {
    "title": "対策本部の運営訓練 南海トラフ地震を想定、和歌山県田辺市 (紀伊民報)",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPenNndU9DVnI3SEN2cHBtSV84T3d1NU80YjluVTFtTXFKNDVyTXdzMkFIdnZqX2xyT2tTT3lFQWJHV2FwVl9abVIwNjZCcUZLREhlckJZUkJva0pETzU1NWhscVAzN01FeVJGdkNzeHBXX1l3S19yZlN3RGxnNnRVZG5JZTc2QV9PeUpsRTFR?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-25T16:25+09:00"
+  },
+  {
+   "title": "大分県に関わる7つの地震 震度・津波・ライフライン被害想定一覧 最大被害は中央構造線断層帯で死者数約1万8000人、次いで南海トラフ（OBS大分放送）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uend5QnFyNFR3LVhBaTJ4a1NPc2ZkMndDQ0RJTlBwb2NHRzlJUHhDQUhEUk53UDVublVMQWtDeEZGSDBFVGhCVXZEcFFMY3Y4S3VXaGplb2dTWlZYdXZENjR6SGFPcVdfQjJObElYYXdjQWNMTkhKZnYtMEJKYUU?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-25T15:45+09:00"
   }
  ],
  "outage": [
@@ -362,12 +362,6 @@
    "at": "2026-12-28T09:15+09:00"
   },
   {
-   "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fbVNydlZnR0FxS3JiV3RzVzBfM2UzejZyTDYxU2hrbXZyZzVPcnNHSTJKU3FDZVNpZDhfQzd3M2hOUzdpY3Zua1F2NzJHMWhRMmpkVWRONDM1ODFzSDlNbmcwR25EaGQ4ZkJHbWV5dw?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-27T13:34+09:00"
-  },
-  {
    "title": "クリスマス停戦終了で攻撃再開 キーウに弾道ミサイル、 １ 人死亡",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ueEswckNHNjBxMEJxV3pnd0Yzc1F1dlNoaEwtczl0SHpZZDJXMUFJMGZackVkOUppMFROdUtQNllIZFktNDlIamMySkx1WEhpNV9lU3luTlJ4NHBqZHZ0S21NYnJfRlhnT0tiOEV1ZE1YZ1NkQzNDZC14Vk8?oc=5",
    "source": "山陽新聞",
@@ -376,10 +370,40 @@
  ],
  "cyber": [
   {
-   "title": "2027年は停電やネット停止、金融システム障害など「社会が一時的に麻痺する」リスクが高い…フィグマCEOが警鐘",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaEYxTlFHbDJZbjYxZWVDUTdua1dkc2h3Q3JJTm9OaURPOUJUYnlFNnduMldoSzJzYVFFUWFleVRCa3hxUmQ4NFpNM3pRT1BMWDlPR25ZN3Jxell0NWVTOVZnblpKbWNPVEM5WEE5WFBHcE9KVS1pdFIyNXBGdUFUNkJOOEJSTXhSZTI3LWFFLUtsQ0dK?oc=5",
-   "source": "Business Insider Jap",
-   "at": "2026-12-28T06:00+09:00"
+   "title": "【令和8年熊本地震】“アイラップ炊飯”公式が紹介 通信障害などの可能性も踏まえ「各自、画像を保存しておいて下さい」",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51X1RzME9sV2ZHUEFxS0pnVERCT3ltdFhDM0RxNVNFNXFVR0lzZ25SR2k2Q3Vodldsbjhjb2E1UUxIQXhOQjdPcFFfbWYwbzVmcXRELTUtdVpPZ0ZxRGx0cDlLVk94dEJXQ051YmZxc3lhNE1o?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-28T06:27+09:00"
+  },
+  {
+   "title": "浜学園の会員サイトに不正アクセス、最大約27万人分の電話番号と続柄が漏えい 一部は成績や支払い履歴も、マイページは停止中（テクノエッジ）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tTWViZzdKeWZfRXM1RXlfWmhIcjJyaU1rS1IteVdZejlUaE9lZUxFanRlTGUxd1JOXzlhcGp4SXRsYmhMRjNBNm5rbE5KSDY5NUxuWnlGSlI3WXJaV3l3NGlFb1lRaUhoWjhqSE5PaU5SMDVsSWhSeHd4WmZYZWs?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-28T10:10+09:00"
+  },
+  {
+   "title": "【2026年11月 マルウェアレポート】不正アクセスを引き起こす原因について",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU3V6WVNpVUNyOXNWUWc0MklRQ2VJUUlWX1ZSYlFfV0kxYlhnZlRPdHdEUWtxdFpFTFQ5SzRsVE1mLXNwbEdwY0k3aTZEbGd5YThILXExcFVVbU56elEzazNNZmVOcWVwVWdieUpvYnRKQzBFUl95Sm9VQmZ3LWlRbEZXck95bTdSNHc?oc=5",
+   "source": "キヤノン",
+   "at": "2026-12-28T10:05+09:00"
+  },
+  {
+   "title": "【不正アクセス】流出情報使い詐欺メール 来年以降、インフラ実害も（共同通信）",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRTklDZlp1UW1YZDVZNWdBb1V0SnlhczRqTjRrWGJELVBaZTc5ODJxSGdsTENPOGNjUVRZaU0wb1dkbXJoeDVfcGxOeW1fRVk?oc=5",
+   "source": "熊本日日新聞社",
+   "at": "2026-12-28T10:05+09:00"
+  },
+  {
+   "title": "【不正アクセス】流出情報使い詐欺メール",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lUzdhbldLU2hBdkcwMk5UZm9waERmV3BUOU43TU1QNFZOY1B5M29BSFlfU1VrMkRlTDE1Ty1jejFCZmxWRk1xN0c2Q0dlVnpQU1ZtOGNuQzYyM2M?oc=5",
+   "source": "山陰中央新報デジタル",
+   "at": "2026-12-28T10:01+09:00"
+  },
+  {
+   "title": "スリーシェイク代表・吉田が「PIVOT」に出演 辻伸弘氏と語る「AI時代のサイバー防御」",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fSUVlSFJJZWlRckhUNEQwTjRzM3oxRDdEMjJkaDdwU3YyTmg5UzlUS2VfS2FGVjZCZ1R5YU5VdGJtMG9MQTZ4RkpoeUZKd0x6RXhB?oc=5",
+   "source": "ZDNET Japan",
+   "at": "2026-12-28T10:00+09:00"
   },
   {
    "title": "Blackboard、不正アクセスでLMSを世界で約35時間停止 復旧開始後24～36時間の見通し（ビジネス＋IT）",
@@ -388,10 +412,22 @@
    "at": "2026-12-28T09:55+09:00"
   },
   {
+   "title": "LG CNS、技術支援システムに不正アクセス 個人情報漏えいの恐れ",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTVByQXVqQmg0aUkxcHR3WE1RaGE5TlF1emFwMkdfWTdwMll5YW9Obkl5aHB4WTBhYmtJbUxVMlBIYTB0bU5LZHNHQzFPZldxSGdGOVdBMGE5UXFVUl9mTkZEa29RQ1NnUWx5Ti1FLTdRQVUtVmtXQ0FJYnlNaDZCeGJpSmxJVUJCTy1kd1o5Y3BuRHYwc0JkakM1SnNwNjBKZEctMGM1RWxXLS1qQWR3?oc=5",
+   "source": "디지털투데이",
+   "at": "2026-12-28T09:35+09:00"
+  },
+  {
    "title": "イケア、約288万人の会員情報漏えいの可能性 委託先に不正アクセス",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fNFcyOFlXMlBtYURubFNUQzNBcElEcC1FVlBWTmpWdjVvbkxlY0M4UmNyU3lUVGU4Vm9TajJhOFdfT3VBS3RELVhabUVEcGVxZmhtSHBMUnBXQk40YTNhMEtaLVh2TnczQUE?oc=5",
    "source": "ITmedia",
    "at": "2026-12-28T09:35+09:00"
+  },
+  {
+   "title": "AIがハッカーを支援、12月に10カ国超がサイバー攻撃被害 セキュリティ支出の制約は予算上限から損失上限へ",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByWkFtWWV5ZzFmVkVwRncwTklvYm5nOTRHSndMdUJYZURMam0yc2ZYZDJrWEF0clVIVzVjQWlJYTZQWWUwZ251MnEtZmtWRXZZT3pzMjd1QTNzVWRibjBJblpqNC00M3FQWElveHFEMHNMSkxx?oc=5",
+   "source": "BigGo ファイナンス",
+   "at": "2026-12-28T09:25+09:00"
   },
   {
    "title": "TOTOグループの配送管理サーバーに不正アクセス 4,493名分の個人情報漏えい",
@@ -407,8 +443,8 @@
   },
   {
    "title": "ECプラットフォーム「ショップサーブ」が不正アクセスで停止、再開は未定。年末商戦のEC事業者に打撃",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdzV0U1BFc2d4UFJucGNEUnFLaElpYVdReG0tYmtGSGNERTFQMHVfSUtIcTZMMTFkXy1TSEJuSUlVb0lwRERhWENpd3h2TzBGVUgzSGtOXzV3MEI2QzFuLXNHU196SGV5S2ZSbkozSVBocjBNUHF1RVNaRm5NYWYzMnhwSGJ4bko5eXhlRm1lMkp0WmVtVUF4RkQ4ZkFPNUh5eDdWMDF2LW0xVkR3eHg4?oc=5",
-   "source": "ｄメニューニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XTHdTekwtSnJBQXktanhTRzRzU2xhbndNVzBqTkVJdTd5RjVtSXNUc21wcDNoSkVZR3VBQ1NUNlpYeFVyNjA1MmsyS3djTDVLRl94Wm9RWFBDSHhwaUFzRGRPM295Zl9razlleExqVGZiWnIxaW40Z2V2cFU5QUE?oc=5",
+   "source": "Yahoo!ニュース",
    "at": "2026-12-28T09:19+09:00"
   },
   {
@@ -422,53 +458,25 @@
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rMnM1WU4tOUtnZ1RWZFJuWWJPSmN4VUduazlaUXZLNmt2RVhwZy14VmZLUm0xUHB5NjZVdlprbnZ3SG5fQ2FYTHFMWjNJVHdrb1JrcQ?oc=5",
    "source": "https://kabu-ir.com/",
    "at": "2026-12-28T09:06+09:00"
-  },
-  {
-   "title": "『【情シス・インフラ担当向け】ランサムウェアにバックアップまで狙われたら、データを戻せますか？』というテーマのウェビナーを開催",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UNm83RUkyc2E0VWRYWUstSVhiS29QRUdUUTdDQ1I1Y3BEcmh6eFJrTy13VXlnajQ1dTdVY0hDN2wyY096RFEtbnBseklsUXJnZ1hydDRwSGhsVl9XZlZmbGVwNV9lUjk0ejVj?oc=5",
-   "source": "PR TIMES",
-   "at": "2026-12-28T09:00+09:00"
-  },
-  {
-   "title": "MBSに不正アクセスで関係者の情報漏えい 放送や視聴者の個人情報に影響なし (2026年12月27日掲載)",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1EWEtsNkIxQjZUMkZ6VWVNSXNRdWdBTU5qRmowM3J2VGlfaTlhVmJTX1ROUnlEOHN0ZzE5RzlZTTRWcWNtX1djNzFQSTNORHg0RlZwRllJRmxVWWdXZ1E?oc=5",
-   "source": "ライブドアニュース",
-   "at": "2026-12-28T08:35+09:00"
-  },
-  {
-   "title": "【2026年 情報漏洩・サイバー被害 公表事例調査】情報漏えい371件の3件に1件は「委託先・外部サービス」から、2つのサービスで60件の被害公表が連鎖",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PZC1yWlIyYk5DUkNaZXRfRUN4TkhlZktHMnBaRmxrWkFpSng4R2o2aC00RkZ3eE1PbjFSb0I5Sko4U0l1ZzY2YnBDRFc3WXhUMWxLUDUxR3Vaem5KVHVzRVZkc295b3phMm5z?oc=5",
-   "source": "PR TIMES",
-   "at": "2026-12-28T08:30+09:00"
-  },
-  {
-   "title": "Coinbase（コインベース）にサイバー攻撃、入金処理のバグ悪用で企業資金流出 8,600万ドル超の出金も観測",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNanh5bjItWHJXczdhRHVXN3FVZmdNSUJXbFgxY0tWVFBwRGJEeElRMkxYem5Sd2U4ZlBib182eDNuOXpjX2VIeDlWMS0tSkpHT19PdEx3bFp5NENBYXlCbnJMQmdUVWo1bHl5MVQ4Zmt5VU1NdU0zbXhLTmQ3cnJDdHZ0Z3ZGakFlOThacWZBbzl6YWllVk16cUtvZVBlUGRNdFR0a3A2VldVS0hYNF9lOVhaLUJMcHhVVW92dVVVczVhZTdFanhzRG5B?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-28T08:30+09:00"
-  },
-  {
-   "title": "「冬休みの宿題ができない」――ベネッセ、不正アクセス検知で全デジタルサービス停止 小学校の宿題も「メンテ中」",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTZVd1aGRDYzNOeUUxUkVwZnliN2tENlJzaXdxZkZpY1BwMWdGSkZNTWJ4d2JkaFNXdEM4aEtkRDAzaTBJMHJUZTFyaUEyUko0SXFMZ1JRTzR5ZnBTTnQxd0dBa1VyclNrc0E?oc=5",
-   "source": "ITmedia",
-   "at": "2026-12-28T08:29+09:00"
-  },
-  {
-   "title": "年末年始は不正アクセスに要警戒！ ポイント不正利用事件から見える企業の「監視の隙」とは #エキスパートトピ",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSm0xYmJEZmxyd2EwdXhSSUhNMWZHMWVpNm45c0h3LXhuUnhaendXanFyTjJNR24wUWVxZEYzeUVpYUFMZ2RDdUdYdC0zSXZWSEc3MWlmbkdWN09SWXFnZ3ZTdHE0Q1hfM0dYODdXUkx4ZUlMLUZsUGpNT1JhUXNWZmEyNEZDSjBK?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-28T08:19+09:00"
-  },
-  {
-   "title": "「お名前.com デスクトップクラウド」12月24日付でサービス終了、不正アクセスの影響でデータ返却も不可",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxX1gwX2xYWUs2Tk9HRjVwYVQ1Tkw0U21mcC1SMTU1a0tTenpNQjBxUzNCaktlVkYxMkdJYWNhdzhQMHF3UnNwSVpKa05HSmNQTzhTdGZsOHNGV3J6QXIyX2FvRHpXeEdE?oc=5",
-   "source": "ScanNetSecurity",
-   "at": "2026-12-28T08:05+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "台湾・澎湖諸島で無人潜水機か、中国防衛企業名の物体発見",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbVRtNlF0aEczSllaeTZyd0huRUw1b0t4QlU2aXVWcXg1ekF6VkI1UFRPZjg1UnFtWjhaUFA3b3hYM3ZSelExdXZOb3QtbmR4RGNlQjZnQWpUeE15emNTTkxwckNDWWlfalcyMFREU2Fvd20zYlBkcDJMZzR6S29xb2QwNExTbjR60gGcAUFVX3lxTE5wRUZHWWZYVVJMNkRKNWx6clJudjJJdnhodktfZExDdTh6d1ViaHdaSmsyaFVNOEQtSHdvT3RYd3JESmRpQ0RQZ3BpdE1yRFpyUE1QNmFmOXE4WkF4SFhGTkUwX1NyMTJsaWxfUGRtSG84d29BN0RmUm00aTd0Sy0yUG9hSEVjMWs0OF9LbFFlaGFQdnc5ckY4OFFOVg?oc=5",
+   "source": "Chosunbiz",
+   "at": "2026-12-28T10:07+09:00",
+   "topic": "中国・台湾"
+  },
+  {
+   "title": "ウクライナ製の弾道ミサイル、ロシア領内の目標を初めて攻撃 ゼレンスキー大統領が発表(1/2)",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2TUZZVnJBcHZjbVJMMWk2RmV1M3QzYkJfTlJKRElXdUJJVGJzUnhQQ2szTkFIVjJRT0J5R2xYU2ZzT3hnUnRhdXFjNVhrUTlWb2xZ?oc=5",
+   "source": "CNN.co.jp",
+   "at": "2026-12-28T10:06+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "イラク、海軍・防空軍司令官を交代 親イラン組織との緊張高まる",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOazJNb21EeWZjTW9YUEZfaEg0YklEd1E2ekN0cjVoUzd5dWxyRzZSYUhzVE9uN0VVWlltc19jMEJsZkhLVk1CSjhXM19IdF9KNnNSdXVfXzN6TUowc256cGUwN1R1c3psU0NUNm5GNEllUWtHZ2JuSGlwRk9NNWczWjAzYjlKRzg?oc=5",
@@ -478,7 +486,7 @@
   },
   {
    "title": "クリスマス停戦終了から2日 ロシアの無人機がキーウの住宅を攻撃、少なくとも1人死亡",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZdFFwazlqRDhsdk1wTjFjb21EN2JDa0wyNG9LUldHaDlkb2FWaVN4NTZ2b3IxX0RlejlTNEhLWkVSaXdHQks1OUl2X2V0VkdRVk1BVjl2NWxzVENLbDhvYWU4UkNmOWtYaFF4d2lFdk5tbVY2aGxEalVpOFNDZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTGphYjE1N2ZfYzZYRUdPQTc5OE5sYV9rRGJJLVpwZ3RyZVRRUnVNb0ZKcWlzdTVjdHAxMFBkTnlGazZCYkJIbGVhLTJMME5icGlvRHY3QkRXUmlzMXB6ODRYTHNhVWZkRDk5R2hRUVZMa2pxRURjUVJ6UW4xNGZYVFNMSHczWHp5d056LXVTU0FMTEJNUmJHN1gxNXRueThZUGtHb1pTQ3ZhRldaMXY4SlFzeDQ?oc=5",
    "source": "Reuters",
    "at": "2026-12-28T09:40+09:00",
    "topic": "ロシア"
@@ -540,13 +548,6 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "ウクライナ領内から発射された巡航ミサイル「フラミンゴ」＝26日（AP＝共同） - ロシア領にウクライナ製弾道弾 長距離攻撃の応酬再開 - 写真・画像(2/2)",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WWm9IUG1sd29OUlp5NThhQ0lsWG52THl5YmJJaW9uS251UE94Tzg1SjBldGFXQ0RteTBnVVQ4MmVPRTBLLW93WnFwRXZxdHJ6UHhfWnNIYw?oc=5",
-   "source": "西日本新聞me",
-   "at": "2026-12-28T08:24+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "元米軍将校がNATOとロシアの直接衝突の危険性を警告",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaG93al80OEV5RE5xWXB6WTBHMU4tcVZRM3VtYnNSMm1nVzZtbWhZU2FFZ3ZvT3VmY0tIODhDcnJFSFhKV3BrVzVDa0tDSDBxM1RidDdxWmdtcHFIWU0ya1JsSDdlVUdoeUd2ekl1eVNVS09zamZEN3JtTmUzMXpjVE5UeFV6MkNSVXhVQWdCRXhZZ3E5bmFhV0NnWHY0c0pGUU1Cd015QVJKZw?oc=5",
    "source": "Laodong.vn",
@@ -601,13 +602,6 @@
    "source": "조선일보",
    "at": "2026-12-28T00:39+09:00",
    "topic": "欧州・NATO"
-  },
-  {
-   "title": "中国軍艦の日本周辺海峡通過が急増 太平洋での作戦領域を拡大",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XYnZreGRLbXlGNUN0U21XLWpYOG5uUEVKeHZJQTMxMGlqZHY4bHhTaUFlX3ptN1ZlUzQxanFIMG9RcE1rek9jeWFCVlRIcXhxbDk0Tml5VXFFUmdVbGVnSWlxYw?oc=5",
-   "source": "재경일보",
-   "at": "2026-12-27T22:55+09:00",
-   "topic": "中国・台湾"
   }
  ],
  "status": {
@@ -618,16 +612,16 @@
    ]
   },
   "japan": {
-   "level": "yellow",
+   "level": "green",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本海に数発、２日連続）"
+    "大きな地震やミサイルの報道なし"
    ]
   },
   "world": {
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「ミサイル」1件",
-    "北朝鮮：「攻撃」「ミサイル」3件",
+    "北朝鮮：「攻撃」「ミサイル」2件",
     "ロシア：「攻撃」「ミサイル」5件",
     "欧州・NATO：「空爆」「ミサイル」3件"
    ],
@@ -645,10 +639,10 @@
      "at": "2026-12-27T17:54+09:00"
     },
     {
-     "title": "クリスマス停戦終了から2日 ロシアの無人機がキーウの住宅を攻撃、少なくとも1人死亡",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZdFFwazlqRDhsdk1wTjFjb21EN2JDa0wyNG9LUldHaDlkb2FWaVN4NTZ2b3IxX0RlejlTNEhLWkVSaXdHQks1OUl2X2V0VkdRVk1BVjl2NWxzVENLbDhvYWU4UkNmOWtYaFF4d2lFdk5tbVY2aGxEalVpOFNDZw?oc=5",
-     "source": "Reuters",
-     "at": "2026-12-28T09:40+09:00"
+     "title": "ウクライナ製の弾道ミサイル、ロシア領内の目標を初めて攻撃 ゼレンスキー大統領が発表(1/2)",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2TUZZVnJBcHZjbVJMMWk2RmV1M3QzYkJfTlJKRElXdUJJVGJzUnhQQ2szTkFIVjJRT0J5R2xYU2ZzT3hnUnRhdXFjNVhrUTlWb2xZ?oc=5",
+     "source": "CNN.co.jp",
+     "at": "2026-12-28T10:06+09:00"
     }
    ]
   }
