@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:00+09:00",
+ "updated": "2026-12-29T06:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -15,6 +15,16 @@
   "reported": "2026-12-29T04:32:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-29T06:03:00+09:00",
+   "place": "長野県南部",
+   "mag": "2.9",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-28T17:36:00+09:00",
    "place": "和歌山県北部",
@@ -81,16 +91,6 @@
    "mag": "2.8",
    "maxi": "3",
    "maxiRank": 3,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-27T22:13:00+09:00",
-   "place": "熊本県熊本地方",
-   "mag": "1.9",
-   "maxi": "1",
-   "maxiRank": 1,
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
@@ -186,6 +186,18 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "ウクライナ戦争に必死に学ぶ北朝鮮、日米韓との圧倒的な戦力差を埋める新たな戦い方",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HbmQxaXRCdmp4b1BpNWd0NWRRQ3lEUTJpU19kUGJDdEpHNTdJcWNqWU41Z095QTJlbC13a0Q1MUJVajB0SVhDU3dwTlg2THNtTGwxZGxn?oc=5",
+     "source": "JBpress",
+     "at": "2026-12-29T06:00+09:00"
+    },
+    {
+     "title": "【写真・画像】北朝鮮、党重要会議始まる 対米、核開発方針が焦点 | | 全国のニュース",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02OHBTWFFUbVFqZnN5SzdLNmlUOTNXMDZ1VktyZU9VYzZNR0RnRWEyUDdTTGJoUEVmb3lXRDlaLVdSQ191MDA1UTBRSlh4NTV3RDVTa3FhTXlxbDNMZ0NKNUlmenI?oc=5",
+     "source": "佐賀新聞",
+     "at": "2026-12-29T02:41+09:00"
+    },
+    {
      "title": "米国が標的としたキューバのドローン、北朝鮮の設計とは一致しない模様＝専門家",
      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPMUpOaGlOZmxiY01EVzZzYXdhSDJ4UXpqbUdEemZqWXVyMG91R0d4a3R2Z1RxYjhUR2pvdkxnRUp6Y3ktZzFvMGd6cHlVcXdiTzdBbFlla2otQVpmbExhNzRPXy1tN3ZfOWkzdW5sYlA4OXE2OWV6dVFVNUF3NXZfdFlkRkZIb2RxbGJlSGdtTXFHVGdxSXF6SUFsQjl6SmFMUHFOUk9Wd2t2dm9rcF9XNXRUb19xdWRhOGFDeGNLdzJkYklBczVrWnN5Ums0WGotQldFVm9Ka2xqVkZ1dVNxT254azM2ZFU5T0owa1JoQ3JfNElxN2FCYmFHVEZtS1hIdkdXVHdUR0diQkc2b0VNYUtNRlY4bXRJZVRnN0lhSHptY0x5WHdjVVFGNEVaNkdjMHFFNjhNYVd0OVdoWWZtRHpLQ1FITlhGYmNFVWttcXdkZFU?oc=5",
      "source": "NK News",
@@ -208,18 +220,6 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVE5CR0Z5SUk5TDRxRXhfektiQ2xxeVVtQ1BPSXR3dDR0Uk5PeFh5SE5FbFR1eDFaSW8wZzY4V3B6QUpBY3NLdUI0S3R0Mm5sb2FGYU1ROHBoeDU1d1NNUFlPQVFLZmVUZXlidWg3SWdxWWptekc5V3IxU3hWVlBfZU1kZklTazNt?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-28T16:00+09:00"
-    },
-    {
-     "title": "韓国海軍、潜水艦探知訓練にAI導入へ…北朝鮮の原潜開発を背景に対潜戦能力強化（KOREA WAVE）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DdkFaejYxanZtQ3ZueVAxLUV3MWtlelNvdzZZSUlxQXVDYi05WDNxalVDcUhPOTgyYVpaMFFpc0RhdE90MEJHSVNXNUlJSFUtbnc5cDYzUEZjb0pMUEUwam9lc3hTZ012M2ZJcGZjUlBObE1vVFdmNUN2WjBrNWs?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-28T13:03+09:00"
-    },
-    {
-     "title": "「今後も日本にサイバー攻撃を続けます。増加し、質的にも精巧になるだろう」 元北朝鮮サイバー分野担当者が語った“深層” エリート集団を作る国策 サイバー攻撃の“背後”を徹底取材",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pa0U4SEhpVHNnb2VDaDNIQzJKQ2d6MDhST0Rua25CaG5SbGxTNzl4VElOM1BmejBSc0N0endnNXdpQmZmYkMzMnRDWmV0Zw?oc=5",
-     "source": "FNNプライムオンライン",
-     "at": "2026-12-28T12:44+09:00"
     }
    ]
   },
@@ -227,6 +227,12 @@
    "key": "russia",
    "label": "ロシア",
    "items": [
+    {
+     "title": "フィンランドがロシアの巡航ミサイルを撃墜、事故か挑発か…NATO加盟国にじわじわ迫るウクライナの戦火",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zLWJJbGY0MGxpa1dNc3NnV1VyeTh6cDZ3OHhiM3ZyTFdma1ZhdHdoNWxQMWhqWGl0WGRENWFfUlB4UGEyTEU5UGdNcVlVbVFLZ2tJdHNB?oc=5",
+     "source": "JBpress",
+     "at": "2026-12-29T06:00+09:00"
+    },
     {
      "title": "ミサイルの領空侵入認める プーチン大統領「技術的不具合」｜全国のニュース",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YZVg2dy00SnRwcW9OZnlHS2VCSHloYmtSc2d6UkR3S3lTeFNIRk1uSmJaSUpiXzZOZHBXM09wSV9PTlFWbnJqdm1ZMW1ENXUyczNLdnFLaw?oc=5",
@@ -256,12 +262,6 @@
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRbElvS3diZHJya2ljYTBMOW8zRURocTUwXzVxaDJaLXRYekE0LUZudEc1ZzRKSzZoZzRhRjdTblpwTzhqbnRXRkVtRFF1c28?oc=5",
      "source": "매일경제",
      "at": "2026-12-28T20:44+09:00"
-    },
-    {
-     "title": "ウクライナを先制攻撃したロシアがダブルスタンダード…「米国によるキューバ攻撃は正当性のない侵略行為」",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PMTBBakNQd1dlaDFPcC1IVF84dUZ5MTFubE5QRjJoY0QwRFU0MDJxaTNveGlaQzcxTUt3eFJMd2QwUjRTdmtSOENFRW1OTDQ?oc=5",
-     "source": "매일경제",
-     "at": "2026-12-28T19:30+09:00"
     }
    ]
   },
@@ -269,6 +269,12 @@
    "key": "europe",
    "label": "欧州・NATO",
    "items": [
+    {
+     "title": "フィンランドがロシアの巡航ミサイルを撃墜、事故か挑発か…NATO加盟国にじわじわ迫るウクライナの戦火",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zLWJJbGY0MGxpa1dNc3NnV1VyeTh6cDZ3OHhiM3ZyTFdma1ZhdHdoNWxQMWhqWGl0WGRENWFfUlB4UGEyTEU5UGdNcVlVbVFLZ2tJdHNB?oc=5",
+     "source": "JBpress",
+     "at": "2026-12-29T06:00+09:00"
+    },
     {
      "title": "ロシア大使ウラジーミル・リパエフはNATOを攻撃し、ルーマニアの同盟への加盟は国にとって脅威だと主張",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLURFTFlGX3RnN1dPWFRBSTYxemtZbzUyV1lNXzU1eVRuVFY0Z3QySlF4MWFBbHNpdlVFYVZGMGJrZTRGNjJma2F1dHNvZUlBMEZIMl9ySFRUUzRHUkFRWGVyUjFFWTJDVFp0VkwxSjdMeXBEZlgwTEVPSV8xS2xsUDl1ejNKb1IyOS1GMDR5enhqY2pNS2FHc3JyZlBvUXgzUUhn?oc=5",
@@ -298,12 +304,6 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xUVhuVExvcUlDeWJwLXNBMWd0M1pLNE8xbEs3eWdYSUZCaDh3blB0ZHhkaVNEelNkMUVvRFVhOGpGRF9jbjRtZkdjcjJUUUhhRW5wQS1PQTllemlHaUV3SjA0MmZLdHM?oc=5",
      "source": "ニューズウィーク日本版",
      "at": "2026-12-28T16:10+09:00"
-    },
-    {
-     "title": "ロシア製ミサイルを撃墜したフィンランド、二日後にロ軍機が領空侵犯（朝鮮日報日本語版）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IWkkzTktoTmxaRDNpaFZ0QlF3aVhuQmxhTWtmTl8tWXBpSFJwbjBZdEI1bThGSUthS1JYemwwSlJpOFVEUlpCRDJCZVR1bEFIaEJhc1RLbklMbkNEUzlMVFRSbkp1RjJ6blBJemU4WVREdVRuOTRhclFOMU9aMjg?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-28T15:40+09:00"
     }
    ]
   }
@@ -311,9 +311,9 @@
  "nankai": [
   {
    "title": "和歌山県独自の南海トラフ被害想定と行動指針を公表へ",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KZE5tZERUR0lYNU9XdzZRSklVV2VaaDJ4N2tCUWI1Uml4OG9WalhwR0ozMjJ5N3g4QUg1dlhQT3hLbTBIZS1laDNHc1ZIM2Z2ZzV4REFucFN1QXQyVHRB?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12LWFLVDN0YTE5dHJQaDVZRmRGTkl5elZRbVBuaVNYbUZDbHBpNzlxWUxLT2t6ZS1HYVdDN0FtM2c5elI4cU1fblpRWWRBMW91YmpZejg2d0NncDJ6R2lF?oc=5",
    "source": "NHKニュース",
-   "at": "2026-12-29T05:55+09:00"
+   "at": "2026-12-29T05:59+09:00"
   },
   {
    "title": "展望２０２７香川　リーダーに聞く（４）金田義行香川大地域強靱化研究センター長　南海トラフ地震　自発的に備えを進めて｜四国新聞WEB朝刊",
@@ -374,10 +374,10 @@
    "at": "2026-12-28T08:38+09:00"
   },
   {
-   "title": "ウクライナ、ロシア領に自国製弾道ミサイル 長距離攻撃の応酬再開",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41WFdjYUxWTVEyY1FtU05RNUdOUFFJZ3A0ek90N2RFeUdQVWk5UEo0cGswUjBIRVhQTXBFVXhEU05wc3Q3TlFvLVcxZHhVWmRvUms3UG4wMWxwZG1CYVFqYWs4VFNSZVJWMnlseQ?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-28T06:06+09:00"
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DZVBtWXVKYkpOZWVSZFhfSmRRY2MyVDgxaGZBMVlXOF9kdGxYQW1YZ3NJVEpidTZGU2hzalpXVldUX1Z1dUtnTHR1YUtLd0NzUTdvRDhGZ2RoTkJEWGp2MGc2cw?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-28T07:00+09:00"
   }
  ],
  "cyber": [
@@ -388,10 +388,28 @@
    "at": "2026-12-28T22:25+09:00"
   },
   {
-   "title": "天地人への不正アクセス、福島市は最大延べ12.9万件 大分県・下関市も漏えいの可能性",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oWjEySHl1Ml84RXJ6MmJfTFNKUEZQZ2hNRG9VZ2RYSlZ3UDdUV1Jpci1Wci1ka1NrWk1mc2JKWDA0elRzSHNtZFdPTVZxbHV2R2VV?oc=5",
-   "source": "ビジネス+IT",
-   "at": "2026-12-29T05:46+09:00"
+   "title": "イオンネットスーパー、不正アクセスでサイト停止 クレカ情報は対象外",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqWTdpOHY3SHlWRmVwelM4Yng5VGtxVnduTnFrQ293b01KeUJRQlNCSnBVZVlmX05ldFBvMGdMUXJfc21ZVXVaVC1nSmtMUXJ4UGc?oc=5",
+   "source": "CNET Japan",
+   "at": "2026-12-29T06:06+09:00"
+  },
+  {
+   "title": "メール1通から“スマホ乗っ取り”も…AI隆盛の陰で相次ぐサイバー攻撃・情報漏えい セキュリティ先進国エストニアにみる「いずれ漏れる」前提の情報管理の最前線【＃報道の日 2026】（TBS NEWS DIG Powered by JNN）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yd2V2dWZOZWd4aDZRMndTODhtWHJqMTlwa2RIY3pLSWhDRHZrdGwzdU5fOVF6ZEtWRElBTUt0QjdqcEN4MFJZdjJnOHBNbDBHUWp2VlhqTEVNZzZlR1JrZnpaWEM2aEtpWFdZSFF4d2pjVFBidlVqVTY3QTNuVmc?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-29T06:05+09:00"
+  },
+  {
+   "title": "天地人への不正アクセス、福島市は最大延べ12.9万件 大分県・下関市も漏えいの可能性（ビジネス＋IT）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9taW52MktYaG15MTh2ZXJEOUlLWHdtLW90dkZtMWdzWWducXVzMlJ5bHJUTGRGQ0V6WmN6d1BxNnU1ZFZPNlFnOVk4ZXZqRUFGYUtyOG5HQldBRXkyQ2owbnJsRDZ0czRlRTh4eHZwQ0pfdVYyaWNENS16b1d6TzQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-29T06:01+09:00"
+  },
+  {
+   "title": "なぜ「送信していない」個人情報が漏れるのか、マイナポータル関連システムの不正アクセスで浮かんだ盲点 「念のため取っておこう」が招く個人情報漏えいのリスク、企業も問われる「どう守るか」の手前にある「いつ消すか」",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kYXBhRzBQT2hlRDEtYmVNcHlQTnVySk00ZUlLY3d0MjJ5b2FCUmNhV2VoYUhUX2lnTDNRQ0NmMlZPX3RYRjl6cmVEbU1ub0NmalZ2NGNR?oc=5",
+   "source": "JBpress",
+   "at": "2026-12-29T06:00+09:00"
   },
   {
    "title": "マイナポータル不正アクセス 住民電子申請、停止続く",
@@ -452,29 +470,25 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVTl4akR2dmJudEtPT2M1eG9Mb3ZzUFNRSmtUdnJ0WmI0TFQ5NlpmVkxUb1JRa1JtLXhxYnBHb3VVbmVPT1piSFBMQW5RX1BuYVk0VXJsbUZIc1VfaXpzNmVBQmU4NG9HRUFuV3dZLWoybEVYTjZFVVpNMHBST0xBSVYtWlp5TktHRGFDenVoSGZlM0pnb3c?oc=5",
    "source": "和泉市",
    "at": "2026-12-29T03:54+09:00"
-  },
-  {
-   "title": "シュプリンガー・ネイチャー、サイバー攻撃でプラットフォーム停止 NatureやSpringerLinkが数日間オフラインに",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Md0NsUkdtUXlLRkZGSW55bFlXUDBTMVpVcGF1OU5WUkR5VWJLYkVjU3hrQUphWlZzY0xTeVpiaDF2WlJiU3lLQktSZDJoRVhQcUNlRzRxcVhUVWJyajZ6R0hnc1A5RkxmSWJ1bHhOQjMwcWc2?oc=5",
-   "source": "BigGo ファイナンス",
-   "at": "2026-12-29T02:55+09:00"
-  },
-  {
-   "title": "サイバー攻撃、２倍超１２８５件　２６年企業や自治体　ＡＩ悪用本格化　セキュリティー会社集計｜四国新聞WEB朝刊",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16QkVpVUo0V1Byb0lMY0xjV3d2SGlOV1MwYjRPakdwY01UWlRidTZEelJyWXI3Vk9ZMmxtbEU1aUJsdktmd2JQa2xueVI1WkNmcUNNY1ExTm92Wk51ZzNWdHo1MzJVc1VnN3Y0YVYzZ2NGdXpIZnln0gF8QVVfeXFMTUZBOUcyOFRHTlhaWlpjTWxaS05SZVo1c0RFcUtFOUdOSXN1UlNmOFBPVjBTT2NULU9OZHdqenFjT0YzeDJteXhUU2h6SnZGZlFBOGp0TDNleXBJRkpGQm5GNi15dVA1QnprcVN5SjF6Q0JFQ0hrQzdHWUhkVA?oc=5",
-   "source": "四国新聞",
-   "at": "2026-12-29T00:47+09:00"
-  },
-  {
-   "title": "不正アクセスは防げなくても、説明まで止めてよいのか #エキスパートトピ（森井昌克） - エキスパート",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZG5FNXJLdGVCRTBmdkMtNFZaOHdiXzAwSXhqbXF5eU1PWElwdnlNdlFfWG5NYVYzNElMekR5UXh4THY3T3JkTi1LNEVvZjRtZWN6Zmx0TU91bzB2S01pX1B5V1RoVjZQakZ0dzhNRkJudWVlQVFTMndFOGM2ZnNsLTduYVdubkR1?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-29T00:03+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "ウクライナ戦争に必死に学ぶ北朝鮮、日米韓との圧倒的な戦力差を埋める新たな戦い方",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HbmQxaXRCdmp4b1BpNWd0NWRRQ3lEUTJpU19kUGJDdEpHNTdJcWNqWU41Z095QTJlbC13a0Q1MUJVajB0SVhDU3dwTlg2THNtTGwxZGxn?oc=5",
+   "source": "JBpress",
+   "at": "2026-12-29T06:00+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "フィンランドがロシアの巡航ミサイルを撃墜、事故か挑発か…NATO加盟国にじわじわ迫るウクライナの戦火",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zLWJJbGY0MGxpa1dNc3NnV1VyeTh6cDZ3OHhiM3ZyTFdma1ZhdHdoNWxQMWhqWGl0WGRENWFfUlB4UGEyTEU5UGdNcVlVbVFLZ2tJdHNB?oc=5",
+   "source": "JBpress",
+   "at": "2026-12-29T06:00+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "【本日の材料と銘柄】キューバ攻撃、台湾を巡る発言で地政学リスクが高まる(フィスコ)",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSVlPeW9vUU1WWkxJUmNCSUg3Uk9MNnNsUTBZb0kxZkdRdE9pUG5rSFpDa0Q4ZDg4cVdaUXBtWldBUzFCZGk2bEZDYmFyWHE5YzRFY25ESzU3SjJoQjhhWjg1b0R5eW5ZRHpuNUpsU0JjbmV3XzlSZndNbFB6eTFpd0RJMURtNGM?oc=5",
@@ -502,6 +516,13 @@
    "source": "北海道新聞デジタル",
    "at": "2026-12-29T03:40+09:00",
    "topic": "ロシア"
+  },
+  {
+   "title": "【写真・画像】北朝鮮、党重要会議始まる 対米、核開発方針が焦点 | | 全国のニュース",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02OHBTWFFUbVFqZnN5SzdLNmlUOTNXMDZ1VktyZU9VYzZNR0RnRWEyUDdTTGJoUEVmb3lXRDlaLVdSQ191MDA1UTBRSlh4NTV3RDVTa3FhTXlxbDNMZ0NKNUlmenI?oc=5",
+   "source": "佐賀新聞",
+   "at": "2026-12-29T02:41+09:00",
+   "topic": "北朝鮮"
   },
   {
    "title": "イラン、米国のキューバ軍事侵略を非難/外務省報道官、国際法秩序の崩壊について警告",
@@ -593,27 +614,6 @@
    "source": "Reuters",
    "at": "2026-12-28T21:03+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "ロシア外相「ウクライナとの恒久停戦はない」",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRbElvS3diZHJya2ljYTBMOW8zRURocTUwXzVxaDJaLXRYekE0LUZudEc1ZzRKSzZoZzRhRjdTblpwTzhqbnRXRkVtRFF1c28?oc=5",
-   "source": "매일경제",
-   "at": "2026-12-28T20:44+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "川崎重工 利益を支えるのは米が軍事企業とみなす中国の合弁相手 (2026年12月28日掲載)",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nck9lNXpJdV9pbXBUa2p3TXlXdjZGSUdIUDA4RG02TndRTEVxRkY1RWpPTDNxVl9lcjRBcWVLaE9PeURuSDRZdTE5TmZhdFcyVjhrOW9aMlZSQTVpQ3c?oc=5",
-   "source": "ライブドアニュース",
-   "at": "2026-12-28T20:21+09:00",
-   "topic": "中国・台湾"
-  },
-  {
-   "title": "ウクライナを先制攻撃したロシアがダブルスタンダード…「米国によるキューバ攻撃は正当性のない侵略行為」",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PMTBBakNQd1dlaDFPcC1IVF84dUZ5MTFubE5QRjJoY0QwRFU0MDJxaTNveGlaQzcxTUt3eFJMd2QwUjRTdmtSOENFRW1OTDQ?oc=5",
-   "source": "매일경제",
-   "at": "2026-12-28T19:30+09:00",
-   "topic": "ロシア"
   }
  ],
  "status": {
@@ -634,7 +634,7 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」「封鎖」4件",
     "中国・台湾：「攻撃」「空爆」4件",
-    "北朝鮮：「攻撃」「ミサイル」2件",
+    "北朝鮮：「ミサイル」1件",
     "ロシア：「攻撃」「ミサイル」4件",
     "欧州・NATO：「攻撃」「ミサイル」5件"
    ],
