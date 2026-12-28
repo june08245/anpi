@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:45+09:00",
+ "updated": "2026-12-28T14:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -15,6 +15,16 @@
   "reported": "2026-12-28T09:54:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-28T13:45:00+09:00",
+   "place": "埼玉県北部",
+   "mag": "3.3",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-28T11:44:00+09:00",
    "place": "徳島県南部",
@@ -84,16 +94,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-27T13:23:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "mag": "2.3",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -114,12 +114,6 @@
      "at": "2026-12-28T11:49+09:00"
     },
     {
-     "title": "原油先物が下落、米イラン直接協議への動きで緊張緩和期待",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUTZWS0Z1WEVUTWlyMUdoemRVWWU5WnRGSjNmWlVYSXlYTFBUMTJTbmhBcHRmWlBEQnBqbm5XVFJYcTFYelBGWW9DWWZxVVRldEFnalRmNHBqcHNpZS1MWGY3bmc2MGlZMkdra014eDJVWEVVRUk5X0VidDdVWi02cXUxSQ?oc=5",
-     "source": "Reuters",
-     "at": "2026-12-28T11:47+09:00"
-    },
-    {
      "title": "米空軍、イラン戦の準備不足　秘密報告書、弾薬量を過小評価",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON0ttVElSb3JXS1laWTRWc0R1YWlqNzJhWEhtX0x4NXZ1bk01YTBOZlN3Q2dFcmRVRXNPT1k5aVRHNkxnaW1jMGJVaVF6eE1wZHk2VFRyc3U5Snh3RFFFWktQOTE4djY0enA5YVc5NW9HamxCaE9uY29naXRZUmUtRTBqMVA0NlpEUWfSAY8BQVVfeXFMUHUtLVFhM3VOb2dnbmgzdzNCLVRETFoycTlqTzZKc1RxSVFobWZyVjIyRENBc19VZnRfOWhIMGp0THVoaVR0Qk54VXgyTm5TSEJxTjRUZDFuUGVTWG9CeGtNVGdMamluR003VFhadTAyQXRvN1pzM1QxX0dZQWNEbnAtdFdIOGtsNy1JbkVJNnM?oc=5",
      "source": "ｄメニューニュース",
@@ -136,6 +130,12 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbGpMeVFBLWw3S2tnUlRzbl8yeFJveU1ueHo2Rk1pcVBCTFI2M2NPMHYtSVMtOUlDN2YtalBidWNRa3NFanl3ZzV6eGg2RDdCN3NoNU1PbmVRRUVYYkxGcDdlamJZQUJOVDNTOExWaW91RG5pYzZ2bU9fa1JUeVdEWlJ5cHF3TWM?oc=5",
      "source": "Reuters",
      "at": "2026-12-28T09:00+09:00"
+    },
+    {
+     "title": "米 イランに直接協議を提案か イラン側の返答なし – Quebee キュエビー",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Jb1pDdVN2b0hZZzEyZHlhc1JFcWZNaGNPWTZuckptWW81NlNzYjdrQU9WeU5wSE95ZFRCSmctUE55eExYVEhDTWU2aWdJdVk2T2VWejl1ZFA?oc=5",
+     "source": "QAB 琉球朝日放送",
+     "at": "2026-12-28T08:30+09:00"
     }
    ]
   },
@@ -151,7 +151,7 @@
     },
     {
      "title": "トランプ氏、法案成立なら中国の台湾攻撃「不可避」と警告　米報道",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSVd3UkdIWlFKbGFPN3dkM2NYbllyUU9ZbExXbUJrZ3kwZW5lc3RpVXRibzJpZDY2MFR0NjZ3YVh3N01lRlBwWXNqVm8yX2k2OGJBQ18tbVIwcXlQejVQa0dkMERISnBqRUE2LVBjX0ptMHJTNHpHZmZyZ1ZyTkJneE5nLVQ0SS02bkt0cEdlbzYwOHVpVmZYeUcxZFJwRUU3ZmNYNlpBdDZnX3ZCLVRxMjJuUC1FMnBXZTJ2WE1zTzNEeHJvUWNiNzJqY3dXVFEwQllJ0gGDAUFVX3lxTE5JdzNPWEl4RldWT1JLaXhuc21vcXowalliZEJ3V1NSeWtKclBoU3c1c1RmZ1RGZHUtRjlMSk8yZ3FQN1BqeHF4bndKNDg4S2JWdnNBWUVuU2hzZU5nME56RGVkd0p6R05lcC1lY09vVHVZRldhdnA3dGMtNnVXSlFKREJ3?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lUGhKUG04blFLamU4SjFuSmVDNDBBWlpGdFc0UXZKdnhLcmFnbGZ3OEJCNWxjczJobkZsU0RuTXA4cjdVaG54ODRnczhfa2ZsclgtaW5TWXpaQkN0VWgxbk9Gd1VIWjhnXzlKMEM2T3pGRVFOdm83WmZOOUJjQdIBgwFBVV95cUxOSXczT1hJeEZXVk9SS2l4bnNtb3F6MGpZYmRCd1dTUnlrSnJQaFN3NXNUZmdURmR1LUY5TEpPMmdxUDdQanhxeG53SjQ4OEtiVnZzQVlFblNoc2VOZzBOekRlZHdKekdOZXAtZWNPb1R1WUZXYXZwN3RjLTZ1V0pRSkRCdw?oc=5",
      "source": "ｄメニューニュース",
      "at": "2026-12-28T11:14+09:00"
     },
@@ -168,16 +168,16 @@
      "at": "2026-12-28T10:07+09:00"
     },
     {
+     "title": "高市政権が「中国憎し」のあまり防衛費問題でアメリカの言うがまま状態に陥っている可能性(マネー現代)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXNEVkhRSFN5bHB5N2hJMDdCb2tpY2ZHeHEzb2ZRVDBQeGp0d0xBdW12N2NLZkVRNmNaRklOSmRQWndxTUx2ZlVOaS1OaVJZWHNDcDFTLTBNTGpJb0hhV01uMlFKdGkwSkFJaU83SjEya3Y3Tlg1LTg3R3NSMHZEbFdzTjdqTWc?oc=5",
+     "source": "Yahoo!ファイナンス",
+     "at": "2026-12-28T07:03+09:00"
+    },
+    {
      "title": "空自機が「異様な中国軍機」の鮮明な姿を捉える 背中に“デカすぎる箱”を載せた新鋭機が飛来",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBnM1VSeGZ4bnRaSFdmZ2JiRUlqYlluV2N6ZDlzdWFDMkUxb3VadkdkZWFybFplSjlGa0ZFN1djd3E3ZHJacXJJbTJB?oc=5",
      "source": "乗りものニュース",
      "at": "2026-12-28T06:12+09:00"
-    },
-    {
-     "title": "中国軍艦の日本周辺海峡通過が急増 太平洋での作戦領域を拡大",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XYnZreGRLbXlGNUN0U21XLWpYOG5uUEVKeHZJQTMxMGlqZHY4bHhTaUFlX3ptN1ZlUzQxanFIMG9RcE1rek9jeWFCVlRIcXhxbDk0Tml5VXFFUmdVbGVnSWlxYw?oc=5",
-     "source": "재경일보",
-     "at": "2026-12-27T22:55+09:00"
     }
    ]
   },
@@ -187,7 +187,7 @@
    "items": [
     {
      "title": "韓国海軍、潜水艦探知訓練にAI導入へ…北朝鮮の原潜開発を背景に対潜戦能力強化",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52elE1TGlxM25mVnBWNlNUT2tDVEIya2F6UkpKaVlQZVl5TnFQTG85ZWJsbnE0VVhiVWE2QkZmNlF3bVJhUk5iYUx1dHJVUDdBaGhTUlNuRjJGM19uSVhTcXpVN29wWUtGWWpJSEFHcmd0UdIBVEFVX3lxTFBBdld5VmZFY2pKVEpCVnJCNU9tbnZCVU15Mk0wZ24zcTNYWFR1TUoxMFVBT0xCWmQzd01RU1RKUnRXQ3FIT2c0M3E4UV9BTy1rTFkzWQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBdld5VmZFY2pKVEpCVnJCNU9tbnZCVU15Mk0wZ24zcTNYWFR1TUoxMFVBT0xCWmQzd01RU1RKUnRXQ3FIT2c0M3E4UV9BTy1rTFkzWdIBVEFVX3lxTFBBdld5VmZFY2pKVEpCVnJCNU9tbnZCVU15Mk0wZ24zcTNYWFR1TUoxMFVBT0xCWmQzd01RU1RKUnRXQ3FIT2c0M3E4UV9BTy1rTFkzWQ?oc=5",
      "source": "AFPBB News",
      "at": "2026-12-28T13:07+09:00"
     },
@@ -228,6 +228,12 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "フィンランド 23日撃墜の飛行物体をロシア軍ミサイルと断定",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pdWVxVW9veTVyOFlMSGJNZmpRZUp2WDkwREhLTWhzVkJwNFVERlhDQVBvM2ZRTzkycFlmamVxVGJ1RUFTTXhXTlZRZjZka2hhNWFyVFpMZw?oc=5",
+     "source": "TBS NEWS DIG",
+     "at": "2026-12-28T13:47+09:00"
+    },
+    {
      "title": "ウクライナ産弾頭ミサイル ロシア領内の軍事目標に初めて命中 年末停戦前に双方の攻撃激化",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDcGN3OTNULWY0TnhUR240OXNTanMtRm5Rd29aQ2VrZzE5c1ZaZDdUSzdteHRIZDhnTWVFdU1OeUpwSWp2NVpxU2FPTU9lZUFtQU5xQ1ROUHhHU2g1UGdXcW05T2VlNS1lYm16Rjd3?oc=5",
      "source": "au Webポータル",
@@ -256,12 +262,6 @@
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSHRuM2dSNzVWaXNGY2Fna2hQejRlcGhDQnduNDQzYklldVUwRzJ1Q3RKbkdlbnIxMm1MTm4zSElXbk9xTkRqelJadTVJR1RSVXphQXBQSFhNaTR5emFYUExrZ1ZLcXdRWlJ4Ni1xc1JFSXE1STYtclRyV1ZXM05LQmhNZkJSUQ?oc=5",
      "source": "Reuters",
      "at": "2026-12-28T12:48+09:00"
-    },
-    {
-     "title": "フィンランド、ロシア軍輸送機の領空侵犯疑いを調査 撃墜した飛行物体はロシアの巡航ミサイルと確認",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pNWRHMGdOV0hZSThySWNUbEk4VTZaZ1Q2OHhmUjFtVXh0N0huaEpuS1pmNWlSei1hNTBobmdqQnBpQU11Z2RfekhwdVNsTzM5MG03UE4tUUM3QVlidFZwUzNzWFNEMm40b3paMEFsZDY?oc=5",
-     "source": "NOVAIST",
-     "at": "2026-12-28T12:40+09:00"
     }
    ]
   },
@@ -277,7 +277,7 @@
     },
     {
      "title": "ポーランド・フィンランドへの領空侵犯にキーウ空爆まで…一線を越えるロシア、欧州安保に「警告灯」（2）",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdjJCSm9PN2hVb3VtbGVOcVduMmVJeWhoSEpvZ2sxSTVhc1RDUlpRaVdMdWFYbTdINnlIaGU2aGRpcFhnQU5RN2xfS0dXMW9YNTZOWkxyVENnZTJqVXJiS01FSDJsbXdFbTl1M1J3VFRuaWR4eGlHVmZZZnZCOGJPMXNvQmdoR2_SAYwBQVVfeXFMUHNYRThZMXVXdFRnRkFRQlFQemhfektGT2xQOE9MUThuQ3ZBcjI2Q3hYMmg1ejhWazlONm4xNk84SmZMZjYxMnlHQlU1RUJsWEJhNGZlOVpVRU9NQWRSb1NmeEc1aGpOdU4tdlVlcExXX2FmUk93VFd2NDlON1VJZjNfVndRcm0yOUZyVHA?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc1hFOFkxdVd0VGdGQVFCUVB6aF96S0ZPbFA4T0xROG5DdkFyMjZDeFgyaDV6OFZrOU42bjE2TzhKZkxmNjEyeUdCVTVFQmxYQmE0ZmU5WlVFT01BZFJvU2Z4RzVoak51Ti12VWVwTFdfYWZST3dUV3Y0OU43VUlmM19Wd1FybTI5RnJUcNIBjAFBVV95cUxQc1hFOFkxdVd0VGdGQVFCUVB6aF96S0ZPbFA4T0xROG5DdkFyMjZDeFgyaDV6OFZrOU42bjE2TzhKZkxmNjEyeUdCVTVFQmxYQmE0ZmU5WlVFT01BZFJvU2Z4RzVoak51Ti12VWVwTFdfYWZST3dUV3Y0OU43VUlmM19Wd1FybTI5RnJUcA?oc=5",
      "source": "ｄメニューニュース",
      "at": "2026-12-28T09:29+09:00"
     },
@@ -366,9 +366,27 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OUG1EcFVEZDhNN2d1Y1otdlZaSHAwVkRjbWVqdzd5US1iVWJLUXJySXAxR1d3MUwtdWNOaFJqMER5Unc3VUxUUzMzSjlQaTl0VmNoQS16ZG95QnFqckdUb1dlOGJPV2dUQTNKMkU3S3NYLWVGVjYzcXBR?oc=5",
    "source": "テレ朝NEWS",
    "at": "2026-12-28T09:15+09:00"
+  },
+  {
+   "title": "ウクライナ、国産弾道ミサイルで初のロシア領内攻撃 ゼレンスキー氏",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZNE9yXzZvOWZ5b0gtUXlVVm03Y3ZqdkhLWlpDWS14YzdvTVdjMUt2c1dIY1c5UUh5Wk9SaHJNODdkOExOQ0RjMEI4MEhOcDJyMnBaQy1EVVM3Vm9LQS0yVXJ1eWVudkpTVy1UWkFZV1ppMWPSAXhBVV95cUxPcGt6d244dlo0TkpfOFE4U2R3TkhCODNfd3BDTk9ieUxMa0sxS2VqekYwMkprRXdGelhoeDdJV3dfSHNBczN5TlNJYkpEWGNHcVpDZ3JXbWpPTUdKYWZodEFqQmZLVjktUlM4NUhFN1lqRzEwNzRRTk0?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-28T08:38+09:00"
+  },
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DZVBtWXVKYkpOZWVSZFhfSmRRY2MyVDgxaGZBMVlXOF9kdGxYQW1YZ3NJVEpidTZGU2hzalpXVldUX1Z1dUtnTHR1YUtLd0NzUTdvRDhGZ2RoTkJEWGp2MGc2cw?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-28T07:00+09:00"
   }
  ],
  "cyber": [
+  {
+   "title": "イオンネットスーパー 注文などできず 「システム障害」で復旧めど立たず",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QdlBhMlduTU5DbXh4RmZiLTlQTTlYN1g5YmoydTdNLWlqQnJ5ZEFCYXBNU3VIZkR4SVEySTdZOVo5OExJNXExRGY0Ym1nWlpDVk1HbUp6aWhEN2h0czBiS01uLUc2YVZDV2d4QXlNdXEzdw?oc=5",
+   "source": "テレ朝NEWS",
+   "at": "2026-12-28T13:41+09:00"
+  },
   {
    "title": "小売り大手イオンネットスーパーでシステム障害が発生 注文などできず（テレビ朝日系（ANN））",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41aF9Vd1U5TWFndGxIT0J0QV9icUtUelZwNXlVMmUxYzR4VXRYU2JDSktQalowX2dSdE13ZVo2dkNfOFhSalZwX0NhTmo5dHQxdFNGczFoS0VzQVVjb2dxZTJjOThnSWZyQklGR3BVSGJGeUlZVm16TlFJejlORkU?oc=5",
@@ -392,6 +410,12 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81OHNGZHgwQXA1T3ZkdGZMSUhFYUpVNFlhU3U4ZUR2ckg2WF9qdGJhR1VfbVFBUnBHaTZfZDlsY09kMm5pT29xcTlRcW9Oc2VIeHNvSl9sS1k0b3VnRXE1OThQa0k?oc=5",
    "source": "NICE TV",
    "at": "2026-12-28T11:14+09:00"
+  },
+  {
+   "title": "AIでサイバー攻撃低コスト化、金融機関25カ所標的に",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HcUJabER0N3R0VEZGZE9zcm53bVEzT3NqRFJCcVNoUTVpZDdKVGFqV2tzVDVWeExEZy0yRXBrcnY4WVhKdUlfaUdqVEFpYWZEWXo0OFZka1gzRTZ3aDdHV2FqZzFQOXp0S1hzbkwwS2s1RHl6bFI2T1N30gGOAUFVX3lxTE1obVBpdlBaNHJrVU9Ob2hMT29JeE55b0tZdS11c2F6VHJwX0ZzbWo0eFprOUJ0RDhZMFhYZXFUY1k0WEh4X3M1T2JtckVXOTBhNTlKay1kTmxFRE1NVk1iWW82cWwySWFINVo5dHQwbWVUY1Q1d2FQLXV2aHVrUzdoMnBJTnJRN2Q1NWN4TFE?oc=5",
+   "source": "Chosunbiz",
+   "at": "2026-12-28T13:40+09:00"
   },
   {
    "title": "ミストラルAI、Vibeの一部作業環境に不正アクセス 対象顧客に直接通知",
@@ -446,23 +470,18 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcU9nZ1Q2OWNEZnpPWEdROUNzdjZkTVVRUkpJaF90MnJWRUd4MEJma0FEbEN0dlR5aW4ybWduaEpvUXRuLWoyMVphR2F6bFhTSF95TmF4ZUo4YlV2VFNMU0g4NzZlNFZGaFB2MXJYVmJBZVByWjhiaDlZQnIwSTM5TEk0ZW5zU1haUFVCamJR?oc=5",
    "source": "Bloomberg.com",
    "at": "2026-12-28T12:59+09:00"
-  },
-  {
-   "title": "ベネッセ、不正アクセスで「こどもちゃれんじ」「進研ゼミ」など停止（Impress Watch）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rRnpldVMtcURLRXlwUUNYdjFwUlJRMWwySFlLTEwwV1I2dDdSTE83WFIzQWZXVHJlc3YtbG5lX0JrV0xoMmlSNFJLQUo5TVZfYXA3cWt5RHFGMTUzN0pyLVdaOGxlZDdNMWpkR05YR2FGS0NfcUFKRURkdUVrUVE?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-28T12:58+09:00"
-  },
-  {
-   "title": "年末年始に“予防的サービス停止”相次ぐ 不正アクセスに備え ソフトバンクや電力会社・クオカード・新宿区など各自治体",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VRDZjMnVPeWRxbkZ2RVMyYmVod2JXaEdDWlVfaUlzWnpoSjdxNGhheDBfMmxoa2xDaHZLZlRGTTNheGZDaV9NWnY2QW1vdjdVZ1E3MTh4aw?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-28T12:50+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "フィンランド 23日撃墜の飛行物体をロシア軍ミサイルと断定",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pdWVxVW9veTVyOFlMSGJNZmpRZUp2WDkwREhLTWhzVkJwNFVERlhDQVBvM2ZRTzkycFlmamVxVGJ1RUFTTXhXTlZRZjZka2hhNWFyVFpMZw?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-28T13:47+09:00",
+   "topic": "ロシア"
+  },
   {
    "title": "ウクライナ産弾頭ミサイル ロシア領内の軍事目標に初めて命中 年末停戦前に双方の攻撃激化",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDcGN3OTNULWY0TnhUR240OXNTanMtRm5Rd29aQ2VrZzE5c1ZaZDdUSzdteHRIZDhnTWVFdU1OeUpwSWp2NVpxU2FPTU9lZUFtQU5xQ1ROUHhHU2g1UGdXcW05T2VlNS1lYm16Rjd3?oc=5",
@@ -486,7 +505,7 @@
   },
   {
    "title": "韓国海軍、潜水艦探知訓練にAI導入へ…北朝鮮の原潜開発を背景に対潜戦能力強化",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52elE1TGlxM25mVnBWNlNUT2tDVEIya2F6UkpKaVlQZVl5TnFQTG85ZWJsbnE0VVhiVWE2QkZmNlF3bVJhUk5iYUx1dHJVUDdBaGhTUlNuRjJGM19uSVhTcXpVN29wWUtGWWpJSEFHcmd0UdIBVEFVX3lxTFBBdld5VmZFY2pKVEpCVnJCNU9tbnZCVU15Mk0wZ24zcTNYWFR1TUoxMFVBT0xCWmQzd01RU1RKUnRXQ3FIT2c0M3E4UV9BTy1rTFkzWQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBdld5VmZFY2pKVEpCVnJCNU9tbnZCVU15Mk0wZ24zcTNYWFR1TUoxMFVBT0xCWmQzd01RU1RKUnRXQ3FIT2c0M3E4UV9BTy1rTFkzWdIBVEFVX3lxTFBBdld5VmZFY2pKVEpCVnJCNU9tbnZCVU15Mk0wZ24zcTNYWFR1TUoxMFVBT0xCWmQzd01RU1RKUnRXQ3FIT2c0M3E4UV9BTy1rTFkzWQ?oc=5",
    "source": "AFPBB News",
    "at": "2026-12-28T13:07+09:00",
    "topic": "北朝鮮"
@@ -520,13 +539,6 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "フィンランド、ロシア軍輸送機の領空侵犯疑いを調査 撃墜した飛行物体はロシアの巡航ミサイルと確認",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pNWRHMGdOV0hZSThySWNUbEk4VTZaZ1Q2OHhmUjFtVXh0N0huaEpuS1pmNWlSei1hNTBobmdqQnBpQU11Z2RfekhwdVNsTzM5MG03UE4tUUM3QVlidFZwUzNzWFNEMm40b3paMEFsZDY?oc=5",
-   "source": "NOVAIST",
-   "at": "2026-12-28T12:40+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "北朝鮮の弾道ミサイル発射は3.5倍に 金正恩総書記の思惑は 2027年米朝首脳会談実現か 専門家が指摘する日本へのリスク",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zam1yeHBPNUZaMVZaa0ZBMllTTFZHOVRpSzNkd2htU3p2V2VYT20xUTIycGl6RG50S2VObWNZeE5XMzJXR3lRYUlrS29ELXA3OGEwblF3T2d4Uk1lSy1WY2wxWDRjRUxmZWd0dWlBQXNhU0pzMVY1REFuLWhNUGs?oc=5",
    "source": "Yahoo!ニュース",
@@ -548,13 +560,6 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "原油先物が下落、米イラン直接協議への動きで緊張緩和期待",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUTZWS0Z1WEVUTWlyMUdoemRVWWU5WnRGSjNmWlVYSXlYTFBUMTJTbmhBcHRmWlBEQnBqbm5XVFJYcTFYelBGWW9DWWZxVVRldEFnalRmNHBqcHNpZS1MWGY3bmc2MGlZMkdra014eDJVWEVVRUk5X0VidDdVWi02cXUxSQ?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-28T11:47+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
    "title": "【またプーチン暴挙】ロシアがセルビアに続いてフィンランド「爆薬保管倉庫群」にミサイルを撃った「ついにNATOに宣戦布告」",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hT2NhOU5Wd3FqTlZncjAxTi1yRGFNcUpuTmhrZ2pCZldQUGVHOTZMWk1pZnRPMzc0bFBOd3BJQnFyQTNKeTlQQmFWNTZ3Zw?oc=5",
    "source": "アサ芸プラス",
@@ -563,7 +568,7 @@
   },
   {
    "title": "トランプ氏、法案成立なら中国の台湾攻撃「不可避」と警告　米報道",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSVd3UkdIWlFKbGFPN3dkM2NYbllyUU9ZbExXbUJrZ3kwZW5lc3RpVXRibzJpZDY2MFR0NjZ3YVh3N01lRlBwWXNqVm8yX2k2OGJBQ18tbVIwcXlQejVQa0dkMERISnBqRUE2LVBjX0ptMHJTNHpHZmZyZ1ZyTkJneE5nLVQ0SS02bkt0cEdlbzYwOHVpVmZYeUcxZFJwRUU3ZmNYNlpBdDZnX3ZCLVRxMjJuUC1FMnBXZTJ2WE1zTzNEeHJvUWNiNzJqY3dXVFEwQllJ0gGDAUFVX3lxTE5JdzNPWEl4RldWT1JLaXhuc21vcXowalliZEJ3V1NSeWtKclBoU3c1c1RmZ1RGZHUtRjlMSk8yZ3FQN1BqeHF4bndKNDg4S2JWdnNBWUVuU2hzZU5nME56RGVkd0p6R05lcC1lY09vVHVZRldhdnA3dGMtNnVXSlFKREJ3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lUGhKUG04blFLamU4SjFuSmVDNDBBWlpGdFc0UXZKdnhLcmFnbGZ3OEJCNWxjczJobkZsU0RuTXA4cjdVaG54ODRnczhfa2ZsclgtaW5TWXpaQkN0VWgxbk9Gd1VIWjhnXzlKMEM2T3pGRVFOdm83WmZOOUJjQdIBgwFBVV95cUxOSXczT1hJeEZXVk9SS2l4bnNtb3F6MGpZYmRCd1dTUnlrSnJQaFN3NXNUZmdURmR1LUY5TEpPMmdxUDdQanhxeG53SjQ4OEtiVnZzQVlFblNoc2VOZzBOekRlZHdKekdOZXAtZWNPb1R1WUZXYXZwN3RjLTZ1V0pRSkRCdw?oc=5",
    "source": "ｄメニューニュース",
    "at": "2026-12-28T11:14+09:00",
    "topic": "中国・台湾"
@@ -602,6 +607,13 @@
    "source": "Chosunbiz",
    "at": "2026-12-28T10:07+09:00",
    "topic": "中国・台湾"
+  },
+  {
+   "title": "このニュース、おぼえてますか？ 「米とイランめぐる軍事対立 エネルギーも危機に」|中学受験情報 朝日みつかるナビ",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UVzVzR3YyYmtHMklMZUFqU01XeU9OanVFVHVENm9ud1VfbUZVMlM0ZzlIamdpMDlpREYwYnZhVUJHSkNGRTBoTTdrQks0bFVYejBNQWVfbnVkdE9iQmpDTnVXdGlxSEU?oc=5",
+   "source": "朝日新聞",
+   "at": "2026-12-28T09:30+09:00",
+   "topic": "イラン・アメリカ"
   }
  ],
  "status": {
