@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:30+09:00",
+ "updated": "2026-12-28T17:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -15,6 +15,16 @@
   "reported": "2026-12-28T09:54:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-28T17:36:00+09:00",
+   "place": "和歌山県北部",
+   "mag": "1.8",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-28T15:35:00+09:00",
    "place": "熊本県熊本地方",
@@ -84,16 +94,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-27T19:34:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "mag": "2.7",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -144,6 +144,12 @@
    "label": "中国・台湾",
    "items": [
     {
+     "title": "高市政権また大失点！ 中国が自衛隊「私的訓練」死を「軍拡政策の犠牲者」と高市批判の絶好のチャンスに",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUDJNNWVGU2pzSFZaZjRiZ2JOZkJXUkRPZE53UERnaFl2NG9kTy0zS0MwUHZjbGtGdjZ3Tk85Q2JmUkhwTzQ3ZkVVbnBtRFFRNDFDRHpfVXdMeE9QY2lpVWdkVzMzVG9wWlhQbG1Ea0c3X3o2UUk1RVFZRDhtNGk5RW10Um1FQzVN?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-28T17:42+09:00"
+    },
+    {
      "title": "トランプ氏「台湾は中国だ」 台湾攻撃は「不可避」と警告、 半導体輸出規制で揺れる米台関係",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJcXRna3M1X0tIaEttV0Q0WGI0blgzODQzcXlzQzlHcEU3ME1kSzhyVGNfaWltMFZKeGJtNTIzblpEc3BwTWdCV1RvdEdnRVZH?oc=5",
      "source": "風傳媒日本語版",
@@ -172,12 +178,6 @@
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQm9ySlZRUENUN21uZEpGN29FZWFGNzZ2MDNTOTBxYzg5MHlTVXNScS1mcWhBYThRSlRhdlFCZXRLSm9HNUlSejZPWXRNU1I1emZZQkNSdW4zVDlzZzBtY1ByemsyMl9ieDNXb2JOakxMaTJRbFJLbmQxbERxbmctcVNsUEhGS1FCaWRHVmRzUkPSAYMBQVVfeXFMTkl3M09YSXhGV1ZPUktpeG5zbW9xejBqWWJkQndXU1J5a0pyUGhTdzVzVGZnVEZkdS1GOUxKTzJncVA3UGp4cXhud0o0ODhLYlZ2c0FZRW5TaHNlTmcwTnpEZWR3SnpHTmVwLWVjT29UdVlGV2F2cDd0Yy02dVdKUUpEQnc?oc=5",
      "source": "ｄメニューニュース",
      "at": "2026-12-28T11:14+09:00"
-    },
-    {
-     "title": "中国、米国債を売却し金を備蓄――台湾海峡の緊張高まる中で",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HamJzX25CeGdZdDAySk5ta0FiS0psRGV0T29hRnpDR1JjdjkyRU5Oa0xrdUN3WHowci1jOW5Jck9PN3ZRV1FwNElrclZyVzZyNUR3Z0FiLUhGS1BDMXNoOVJrNGVodW1odGN1MnVOOGxEM2dl?oc=5",
-     "source": "BigGo ファイナンス",
-     "at": "2026-12-28T11:06+09:00"
     }
    ]
   },
@@ -198,10 +198,10 @@
      "at": "2026-12-28T16:00+09:00"
     },
     {
-     "title": "韓国海軍、潜水艦探知訓練にAI導入へ…北朝鮮の原潜開発を背景に対潜戦能力強化",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBdld5VmZFY2pKVEpCVnJCNU9tbnZCVU15Mk0wZ24zcTNYWFR1TUoxMFVBT0xCWmQzd01RU1RKUnRXQ3FIT2c0M3E4UV9BTy1rTFkzWdIBVEFVX3lxTFBBdld5VmZFY2pKVEpCVnJCNU9tbnZCVU15Mk0wZ24zcTNYWFR1TUoxMFVBT0xCWmQzd01RU1RKUnRXQ3FIT2c0M3E4UV9BTy1rTFkzWQ?oc=5",
-     "source": "AFPBB News",
-     "at": "2026-12-28T13:07+09:00"
+     "title": "韓国海軍、潜水艦探知訓練にAI導入へ…北朝鮮の原潜開発を背景に対潜戦能力強化（KOREA WAVE）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DdkFaejYxanZtQ3ZueVAxLUV3MWtlelNvdzZZSUlxQXVDYi05WDNxalVDcUhPOTgyYVpaMFFpc0RhdE90MEJHSVNXNUlJSFUtbnc5cDYzUEZjb0pMUEUwam9lc3hTZ012M2ZJcGZjUlBObE1vVFdmNUN2WjBrNWs?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-28T13:03+09:00"
     },
     {
      "title": "「今後も日本にサイバー攻撃を続けます。増加し、質的にも精巧になるだろう」 元北朝鮮サイバー分野担当者が語った“深層” エリート集団を作る国策 サイバー攻撃の“背後”を徹底取材",
@@ -252,16 +252,16 @@
      "at": "2026-12-28T16:16+09:00"
     },
     {
+     "title": "ロシア軍、２８日未明にキーウ市を無人機で攻撃",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV1JhYmoxSjRXMkdsQUFKMGZ0SG9vNVhQVlVoYWlxLUJxWHpWR3NFdV9lemNLellJUXFKNkQ5ajBYRGg5cHd2NjRCTm5BQm5OSldjbzFXWlFQSy1SV0lORll3MDRTc2U1MFBGSlVMeUdpZXJSY0I1YWpZUnpYbzlHSVhxSUFzcVdNZjhJYzNmSU4zcjhEeFRGZmpQWUIwSV9iTUs00gGoAUFVX3lxTE9Qc19DVEtKUFgxQjNZcWFkLThCQS13WWpHQUl2dVo3WlJaNmdQSEU0U1doU2Z1Q0oxR0RsZDZvNWxBQ29aWWVsNHNvSXRGaGRWa2ZVa2o0c1VEcVhFMVl4VGNESVRjZS0yOEY4Wmp5TWFuUWRkSGpxZG45TVEtWTZHaWxFMmVTbGFrQVBGNmI0R18zR0hfYUpTZThjUWUya0RyM2I5Z2JhQg?oc=5",
+     "source": "ウクルインフォルム通信",
+     "at": "2026-12-28T16:11+09:00"
+    },
+    {
      "title": "ポーランドの領空を侵犯したロシア製ドローンは弾頭を搭載していた──NATO加盟国に迫る戦争の脅威",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EemdmLVJZZ0g4Sm1aUXFqcFlMTXNMY05nQWFQUjFySXBPd3NBa0Npd3E4TERDd1A4c1NlVDB1VkFqeHRoYmRwNFNGNVlTdkVsWjhRSGpPRG9BQQ?oc=5",
      "source": "ニューズウィーク日本版",
      "at": "2026-12-28T16:10+09:00"
-    },
-    {
-     "title": "国産弾道弾でロシア初攻撃 ウクライナ大統領、戦果誇示：時事ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EZ1JKUnFtUjF6dkktYnQyUE82ODVXd01hTnFXVmdWOEFKeXBFYXFmelRIRW5nQURwSkhIT0JiYWV5SzJzcGp5Q0xsNHItY2FVX2lPSlFLTGZsTERsY0ZpR0ZTdw?oc=5",
-     "source": "時事ドットコム",
-     "at": "2026-12-28T14:04+09:00"
     }
    ]
   },
@@ -375,18 +375,18 @@
   },
   {
    "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DZVBtWXVKYkpOZWVSZFhfSmRRY2MyVDgxaGZBMVlXOF9kdGxYQW1YZ3NJVEpidTZGU2hzalpXVldUX1Z1dUtnTHR1YUtLd0NzUTdvRDhGZ2RoTkJEWGp2MGc2cw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mbVBjTzItdjlLbTM2LTlyR1A0aEtZUkZWVFhWSTZ0SzhCNTlyazc2SFF4RlkxQ1AyWG5Eak5zOFBDM2EyS2M4eWF1bU9vVnZ3Tmg2TzZDT2UzblR4NDU0Rm1CQU41eklBano2OURPb1JWLVE?oc=5",
    "source": "山陽新聞",
-   "at": "2026-12-28T07:00+09:00"
-  },
-  {
-   "title": "初めてウクライナ製弾道ミサイルのみでロシア国内の標的を攻撃＝ゼレンシキー宇大統領",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa0xEUFlYd0JvU05xdzROQ1JCNXlkcEU0VHRsTnFRc041VVJGRzc2aS04b3g1NGM4QWNBZzFOekxnaHVnekJPcmhBdDhKVk11MDBWOWNjRXpueHJqUGk2eFNROXhxZnFMUDlpZk15dXdoLWtjQnRLS2RvWDdvRUFEcjVPaEFGTGhvTEJ6czlyd1JXdU5uR3prZEpVTDRFUXIyeDhaZWZJbHk5NnBGeU1xM3I1N3JPVE1SQmozZmJJY1FrQWhzdTFObjZzXzhhS3RKT1RoZWVLX2xwT3l1eG4tY19fUdIB6AFBVV95cUxNTXZ4eXVRb3pvM0psOE9CbEJJTEVHUkRaTUFyY3paenRhWnRDWThDRkQxeGdaZE5rQW9vejF1S19KQ0oyUnFoYTZuMFkxcHNpem1uU2dHekN4OEdRbzFpT2laR3Q2SWxHbGwweDlnckFXLW1vcXBtTWZqbWx4T0x0NUV2OEYwVVY1V0doMkJydjIyOGlndmk2eWxScW9wZFhEQXNGOUFRU2hyZEJMR2pZekg3bWRnUDdhUzlDc0JSUUNrdVp5MGtZc1RXWGdZU2N2NHJ6T2swWmpYQmpyN293ZzQyTkVGUUxE?oc=5",
-   "source": "ウクルインフォルム通信",
-   "at": "2026-12-28T01:11+09:00"
+   "at": "2026-12-28T06:04+09:00"
   }
  ],
  "cyber": [
+  {
+   "title": "イオンネットスーパーでシステム障害 新たな注文などできず (2026年12月28日掲載)",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfbTJ0Z2ZHelVHay1PMHIxUjJESE8zVXlmOVNzN2xCZmhHLXl5bnVvSlFWSzNBVDhTeDQ5eDRONzQ2SmtMZldsM3Q2OU1oSG9yUE1JNVk1Q3dvMF9LLUE?oc=5",
+   "source": "ライブドアニュース",
+   "at": "2026-12-28T17:30+09:00"
+  },
   {
    "title": "インテリックスホールディングス[463A]：不正アクセスによるシステム障害発生のお知らせ（第１報） 2026年12月28日(適時開示) ：日経会社情報DIGITAL",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FZExPSHVUN1A1WkhFZHBMOWZCejN5OUFlRmdmbzRiZDJpRzBCcDNjUmVOMHNTYU9FZDRlUnpJdmVoREpKTnR1cDNtX2NNaXZOU0hGNmhiMzdjcER2Xzhtb216MkNzdHUxaXc?oc=5",
@@ -406,10 +406,34 @@
    "at": "2026-12-28T15:45+09:00"
   },
   {
-   "title": "イオンネットスーパー 注文などできず 「システム障害」で復旧めど立たず",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40bHg3WGxxZ2x6Z2dTb1BOcEFnSkNXNDB2UVdOdTNLalhuOHAyOW1EN3JnWlJqYlNDa2RxRGpxOTVGdGtSRER6ZFQyUklGQmpuVmpEQ3VjcjRtUkE?oc=5",
-   "source": "ABEMA",
-   "at": "2026-12-28T15:22+09:00"
+   "title": "ミンカブに不正アクセス 法人向けサービスで個人情報が漏えい",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sQmxhbGZ3dzhRMUs3b25ibGczd2pRZFlfT0cxem12TlZCd2J1VFVrTzJQR3ZWVWZQT2taQzFhUmFBNVhjdEVkUE4zTF9XRktaVDJJNExDR0RvLW9PeUF3?oc=5",
+   "source": "NHKニュース",
+   "at": "2026-12-28T17:39+09:00"
+  },
+  {
+   "title": "マイナポータルを利用したオンライン申請システムへの不正アクセスについて",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVTl4akR2dmJudEtPT2M1eG9Mb3ZzUFNRSmtUdnJ0WmI0TFQ5NlpmVkxUb1JRa1JtLXhxYnBHb3VVbmVPT1piSFBMQW5RX1BuYVk0VXJsbUZIc1VfaXpzNmVBQmU4NG9HRUFuV3dZLWoybEVYTjZFVVpNMHBST0xBSVYtWlp5TktHRGFDenVoSGZlM0pnb3c?oc=5",
+   "source": "和泉市",
+   "at": "2026-12-28T17:37+09:00"
+  },
+  {
+   "title": "井村屋、キャンペーン委託先アルファへのサイバー攻撃で852件のメールアドレス流出 WEB応募の受付停止",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ2xWWDZlQnRuX2tsdTN4cExCU2RBYUpCaWpHUTIyTXcydlJSZ2RmWUZCMEpmb25sSGVkNGh2YnRNVF9OWV9Gb1FZaVM1MFhoay1WMGh0NWhnNEo3ZXJic0ktXzZEb3hQcWtZZTRIN1FiQUtrbDk3UThiMkNKcGY1T1lWM3JPaEVnUnQyb2lFdjRGSVdCYV9OMHREQkg5TllXTlV3cQ?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-28T17:30+09:00"
+  },
+  {
+   "title": "イオンリテール、ネットスーパーを一時停止＝不正アクセスで(時事通信)",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNGwta3ctOEE0eUxQbzg1TFB5RDFlQzd5QWNMSm1lSk03NXZKZDVodU4zWW9Rb3FSYmxFMWxoeHRncXB3ZzVGWlVDdU5SNXdRWkd5NFUtZ3lrRWNVUm9hc09xUmE1S0lwOVo3TzJla3lSUzlpc1VMVGlhcnRQdEJrRnc4TnhOelE?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "at": "2026-12-28T17:29+09:00"
+  },
+  {
+   "title": "GCバイオファーマにサイバー攻撃、内部文書流出",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY1ZkM0JiUU1rYmVyNGpFMWdqYjQtZ2w3MnNkRXRqUmc1UnhHUTZjSEMzeUNGT2Q0XzlLeVhZZm9ldTFpckd1WUl0ZDVqdWl2ZlFaZUExbVJvc0JmWEhNeDRLQ0llNkhSWF9yOHBxR2I0TkdzOEdub0Q5WjdMc0dwVw?oc=5",
+   "source": "Chosunbiz",
+   "at": "2026-12-28T17:27+09:00"
   },
   {
    "title": "大林組、発注者らの個人情報漏洩 システム開発委託先に不正アクセス",
@@ -430,6 +454,12 @@
    "at": "2026-12-28T17:00+09:00"
   },
   {
+   "title": "配達先を勝手に変更 ネット注文の高額商品盗まれる被害 | NHKニュース | サイバー攻撃、ＡＩ・ネット・ＩＴ、企業・経営",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NdVk0SXRpeC1DS0xEcXJ6RDRqRGRva1pYdTV4NkNGTmxjZm5OdDd3Mk9iSG1kVm8yc3RkejFnS2xHVzBhRDdGZ01ja0N3clpOM1dnRU1Ic05BMHY2TjVF?oc=5",
+   "source": "NHKニュース",
+   "at": "2026-12-28T16:56+09:00"
+  },
+  {
    "title": "イオンネットスーパーに不正アクセス、サービスを一時停止 影響範囲は調査中",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WaS1USkRQTVJEcXhCZWtHTUtPVW9Cdm51SHJBMzFmSzFVcjVLaGlMM3NEZWI0MWxtMDlwR0hEX1loeGFGSjJCc004X2tJMjRldFcyZHhnOWxxTHBPNWVpeWhJUmJfTlplZFE?oc=5",
    "source": "ITmedia",
@@ -440,47 +470,18 @@
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9INk5ONjRLRFBoOEJqSFJlSzd4QnNsUzQtSTBTZWxaSVM4VXcxUWQxbGpIaFVxaTJ6Tk9FMW50RXNjQ0pHV3JVOU9xRHR6Tnc1aHpFeFdWaFo?oc=5",
    "source": "ビジネス+IT",
    "at": "2026-12-28T16:52+09:00"
-  },
-  {
-   "title": "東邦ガス、顧客情報流出 不正アクセスで261件",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WYXV2RFdCUmlDcjBBdGxHeHJlTUtIYU9raUZoTHc0N0trb0I5T0JlSzBzelhwZ3FqTEsxWTExc2F5cEM2YzRVaXMzQ0h0aTJLSlU1aWJ2UWFzZw?oc=5",
-   "source": "北海道新聞デジタル",
-   "at": "2026-12-28T16:46+09:00"
-  },
-  {
-   "title": "徳洲会の野田総合病院に不正アクセスの疑い、遠隔読影システムの端末がロック 外来・入院診療は通常通り",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU244d2ZpLUZfcW04Wk9Iai1hZXhMLU5ncjdzcEFVMVhfNWI1bWc1N2FuaXZwcWFwZWNqU3VwZ3I2YTRRRkU4aFR3UjRha3RiV0RyMFhCTC1oVlU3VmZaZnFfLWQyVUZfNE5STEtyVTU1elk5VkZ6eEd5Uy1QZmctQkdLNEw5bWk1dHU5VzNMN2ZiUENKU2YtYThjZFd4cVVwMXBoMi1OWWtIZXVyV2tfNjluVFY?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-28T16:43+09:00"
-  },
-  {
-   "title": "WILLERS社提供「mobiシステム」に対する不正アクセスによる個人情報漏えいについて",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZEZ2QUo4SGM3b3pRUF90NGZabC1Hb1lZMjZzMllnRXdzU1pDUU8zNU1Rd1FzQVVpbk1kNHlWRGVqYzZEdVhncmZldnNOWl9PNDZuRkZ5UG84aTVwZmZCYmY1OXlyenZJTG9GcHRVQkFwUzNCVGlJUlJDQUtpTDZESDNWZllmM29PMk1oN0NZT1J6dnc?oc=5",
-   "source": "利府町",
-   "at": "2026-12-28T16:42+09:00"
-  },
-  {
-   "title": "東邦ガス、顧客情報流出",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OU3piT0lkTzAxSTZIRWlNWWEzaEFyQnl6THl4Sl9XcHZVU0ctU0ZtXzU4ODRlWEJBQ1NfT2xMUHYybGZScEpBUEI0eUlJRGd3QWxtZGZ4RzJidDg?oc=5",
-   "source": "京都新聞デジタル",
-   "at": "2026-12-28T16:39+09:00"
-  },
-  {
-   "title": "BASE子会社のEストアーにサイバー攻撃、6サービス停止で個人情報漏洩の恐れ ショップサーブは全店舗の月額利用料を減額",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaE15N1dsaS1VV0pyMHlmOWZzOHZPbm5kLUVfeVRQRmNWeUViUzQ4ZHBLa096YUJPbFdRdmZ2UUxVZHM5eEJGaUdVNC1yYzV4ZzlXSF9hTXBkdE5lQTAtWDZIOGxuZ1VILTY4b1EyMEZSNFlrNm5tQko5UlVKY213bG9iQzlBUXNBTnM4MThOVXF0OTlsaUFoQ1RLdXk2SncwMjZFRFFLWldwRjdnSTl3QWszOUNac1Vi?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-28T16:37+09:00"
-  },
-  {
-   "title": "中国でAI悪用金融サイバー攻撃、決済50社超が被害",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53TE9Tb2ZSb3d2VTBiZHRyaTkzVmdvcDhFZWl5MFVfbGljN1R0anFpZXdzLTRtZExvSkZHYmdzYkFGa1VOTzI0T3lqOURXLWxJQldHQ1lfNGZ1S2lwTjVFZ25uZEY1RVh5?oc=5",
-   "source": "亜州ビジネス中国",
-   "at": "2026-12-28T16:30+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "高市政権また大失点！ 中国が自衛隊「私的訓練」死を「軍拡政策の犠牲者」と高市批判の絶好のチャンスに",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUDJNNWVGU2pzSFZaZjRiZ2JOZkJXUkRPZE53UERnaFl2NG9kTy0zS0MwUHZjbGtGdjZ3Tk85Q2JmUkhwTzQ3ZkVVbnBtRFFRNDFDRHpfVXdMeE9QY2lpVWdkVzMzVG9wWlhQbG1Ea0c3X3o2UUk1RVFZRDhtNGk5RW10Um1FQzVN?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-28T17:42+09:00",
+   "topic": "中国・台湾"
+  },
   {
    "title": "スパイは普通の人、戦場は日常生活 「闇バイト化」するロシアの“影の戦争”",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LRXZaSWJKcVlFaUVHWDZOU2hoajFqOHBjVDM0aWt5TFg4UnJPaHN5MGNqaVgyOE1nV2VOVU9nR2ZScm1QeGJUd2xNblc0MXBJTHFUSmNzdXZfenduRUVOdTI0cWlMTk80SzR1Q2xn?oc=5",
@@ -531,6 +532,13 @@
    "topic": "ロシア"
   },
   {
+   "title": "ロシア軍、２８日未明にキーウ市を無人機で攻撃",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV1JhYmoxSjRXMkdsQUFKMGZ0SG9vNVhQVlVoYWlxLUJxWHpWR3NFdV9lemNLellJUXFKNkQ5ajBYRGg5cHd2NjRCTm5BQm5OSldjbzFXWlFQSy1SV0lORll3MDRTc2U1MFBGSlVMeUdpZXJSY0I1YWpZUnpYbzlHSVhxSUFzcVdNZjhJYzNmSU4zcjhEeFRGZmpQWUIwSV9iTUs00gGoAUFVX3lxTE9Qc19DVEtKUFgxQjNZcWFkLThCQS13WWpHQUl2dVo3WlJaNmdQSEU0U1doU2Z1Q0oxR0RsZDZvNWxBQ29aWWVsNHNvSXRGaGRWa2ZVa2o0c1VEcVhFMVl4VGNESVRjZS0yOEY4Wmp5TWFuUWRkSGpxZG45TVEtWTZHaWxFMmVTbGFrQVBGNmI0R18zR0hfYUpTZThjUWUya0RyM2I5Z2JhQg?oc=5",
+   "source": "ウクルインフォルム通信",
+   "at": "2026-12-28T16:11+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "ポーランドの領空を侵犯したロシア製ドローンは弾頭を搭載していた──NATO加盟国に迫る戦争の脅威",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EemdmLVJZZ0g4Sm1aUXFqcFlMTXNMY05nQWFQUjFySXBPd3NBa0Npd3E4TERDd1A4c1NlVDB1VkFqeHRoYmRwNFNGNVlTdkVsWjhRSGpPRG9BQQ?oc=5",
    "source": "ニューズウィーク日本版",
@@ -566,25 +574,18 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "国産弾道弾でロシア初攻撃 ウクライナ大統領、戦果誇示：時事ドットコム",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EZ1JKUnFtUjF6dkktYnQyUE82ODVXd01hTnFXVmdWOEFKeXBFYXFmelRIRW5nQURwSkhIT0JiYWV5SzJzcGp5Q0xsNHItY2FVX2lPSlFLTGZsTERsY0ZpR0ZTdw?oc=5",
-   "source": "時事ドットコム",
-   "at": "2026-12-28T14:04+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "韓国海軍、潜水艦探知訓練にAI導入へ…北朝鮮の原潜開発を背景に対潜戦能力強化",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBdld5VmZFY2pKVEpCVnJCNU9tbnZCVU15Mk0wZ24zcTNYWFR1TUoxMFVBT0xCWmQzd01RU1RKUnRXQ3FIT2c0M3E4UV9BTy1rTFkzWdIBVEFVX3lxTFBBdld5VmZFY2pKVEpCVnJCNU9tbnZCVU15Mk0wZ24zcTNYWFR1TUoxMFVBT0xCWmQzd01RU1RKUnRXQ3FIT2c0M3E4UV9BTy1rTFkzWQ?oc=5",
-   "source": "AFPBB News",
-   "at": "2026-12-28T13:07+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "高市政権が「中国憎し」のあまり防衛費問題でアメリカの言うがまま状態に陥っている可能性",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZNEctcS0taW4tTUZFTDEtSzRfMDBuT2FuZUFzWENWcHY2RnBpb19ESXE5MFpuRTZDcWJVaEpKZWJONG1zcDJOVERnem15OGFjTkNMSnAtQkM?oc=5",
    "source": "現代ビジネス",
    "at": "2026-12-28T13:05+09:00",
    "topic": "中国・台湾"
+  },
+  {
+   "title": "韓国海軍、潜水艦探知訓練にAI導入へ…北朝鮮の原潜開発を背景に対潜戦能力強化（KOREA WAVE）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DdkFaejYxanZtQ3ZueVAxLUV3MWtlelNvdzZZSUlxQXVDYi05WDNxalVDcUhPOTgyYVpaMFFpc0RhdE90MEJHSVNXNUlJSFUtbnc5cDYzUEZjb0pMUEUwam9lc3hTZ012M2ZJcGZjUlBObE1vVFdmNUN2WjBrNWs?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-28T13:03+09:00",
+   "topic": "北朝鮮"
   },
   {
    "title": "アメリカ政府高官らイランに直接協議を提案「事態の悪化を避ける」 イランは「まだ返答していない」",
@@ -613,13 +614,6 @@
    "source": "沖縄タイムス社",
    "at": "2026-12-28T11:56+09:00",
    "topic": "中国・台湾"
-  },
-  {
-   "title": "米バンス副大統領ら イランに“直接協議”求める書簡送付 軍事衝突再開の回避へ「仲介者通さず」も…制裁緩和は否定 イラン側は応じずか",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92dkRLVWdTQ0pqa0s0MGZiVUtDT0JFMzhhWlYxZ2YzcHdYUEl0Rk82OXM2dkZaaWtuQzcwSk05U2l3b21SUW5kRlpqVW1jZzZRRWJoeTg2OXdtZ0RiSmlSRXVuczlmSHpmYjNhUnRGT3J4aFdn?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-28T11:49+09:00",
-   "topic": "イラン・アメリカ"
   }
  ],
  "status": {
