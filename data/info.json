@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-29T04:30+09:00",
+ "updated": "2026-12-29T04:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
   "items": [
    {
-    "code": "14",
-    "name": "雷注意報",
+    "code": "21",
+    "name": "乾燥注意報",
     "level": 2,
     "status": "発表"
    }
   ],
-  "headline": "大阪府では、落雷に注意してください。",
-  "reported": "2026-12-28T09:54:00+09:00"
+  "headline": "大阪府では、空気の乾燥した状態が続くため、火の取り扱いに注意してください。",
+  "reported": "2026-12-29T04:32:00+09:00"
  },
  "quakes": [
   {
@@ -270,6 +270,12 @@
    "label": "欧州・NATO",
    "items": [
     {
+     "title": "ロシア大使ウラジーミル・リパエフはNATOを攻撃し、ルーマニアの同盟への加盟は国にとって脅威だと主張",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLURFTFlGX3RnN1dPWFRBSTYxemtZbzUyV1lNXzU1eVRuVFY0Z3QySlF4MWFBbHNpdlVFYVZGMGJrZTRGNjJma2F1dHNvZUlBMEZIMl9ySFRUUzRHUkFRWGVyUjFFWTJDVFp0VkwxSjdMeXBEZlgwTEVPSV8xS2xsUDl1ejNKb1IyOS1GMDR5enhqY2pNS2FHc3JyZlBvUXgzUUhn?oc=5",
+     "source": "Informat.ro",
+     "at": "2026-12-29T04:04+09:00"
+    },
+    {
      "title": "モスクワは、NATOがロシアに対する直接的な武力侵略を開始した場合、ルーマニアとポーランドが最初に攻撃を受けることになると脅迫している",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZDlSZDgtVmlWVTllaExQSEhtdk02WkROWHoxb2FHQVdleDdqZXFnUW05YVVXamJwcmhKYmg3WHRFM2pzNGdfZ3cxLS1EQ2tqMTFYYWdRNEpUS3M5SWVNRVZGQlpyU29QeXcyU0R4bnBHRkVJSUtMbzM5V1hVdjB3QTV3QzRVeEdId0RTdUVEOG5TaFJvV2g2cUpYUzJ3cXQ5Q2JESHdDMHYwRmJhOGo5dWNFcndIZEdLaEFDQk00ZWFVUkU?oc=5",
      "source": "Informat.ro",
@@ -298,12 +304,6 @@
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xZWJtU0FDN3hKY0pfNE9rZlVzczI0ZHQ2dEhNd0Y3X2g1VS1BTDJDeXIxcmphai05SUZFNTRTVDlMdUEweW9hLXZfTTd5bFJtSmh1cUp5TEpBdDVLUXBfcDNJanhnMUJXT2lWUFhR?oc=5",
      "source": "au Webポータル",
      "at": "2026-12-28T13:47+09:00"
-    },
-    {
-     "title": "ポーランド・フィンランドへの領空侵犯にキーウ空爆まで…一線を越えるロシア、欧州安保に「警告灯」（2）",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc1hFOFkxdVd0VGdGQVFCUVB6aF96S0ZPbFA4T0xROG5DdkFyMjZDeFgyaDV6OFZrOU42bjE2TzhKZkxmNjEyeUdCVTVFQmxYQmE0ZmU5WlVFT01BZFJvU2Z4RzVoak51Ti12VWVwTFdfYWZST3dUV3Y0OU43VUlmM19Wd1FybTI5RnJUcNIBjAFBVV95cUxQc1hFOFkxdVd0VGdGQVFCUVB6aF96S0ZPbFA4T0xROG5DdkFyMjZDeFgyaDV6OFZrOU42bjE2TzhKZkxmNjEyeUdCVTVFQmxYQmE0ZmU5WlVFT01BZFJvU2Z4RzVoak51Ti12VWVwTFdfYWZST3dUV3Y0OU43VUlmM19Wd1FybTI5RnJUcA?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-28T09:29+09:00"
     }
    ]
   }
@@ -406,6 +406,12 @@
    "at": "2026-12-29T02:55+09:00"
   },
   {
+   "title": "【写真・画像】競輪、不正アクセスで中止 ２５日も一部順延、打ち切り | | 全国のニュース",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10amRoT2xVWXF1ZUlXR2NORS0zbkhHQl92SGFtRkJMVjF6aXgxM01mRlY5cV9fUWI2TVB1RExud2FxcHMyUGh6UXFWUzFWUXFLNmo0SUgxOEI4MEFvUzFrWWxoQ0Y?oc=5",
+   "source": "佐賀新聞",
+   "at": "2026-12-29T02:33+09:00"
+  },
+  {
    "title": "Manaがサーバー向け不正アクセス検知サービス「ProbeOn」を提供開始",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NOU00RFIwdEFaNVdZWVhhNXdrcDBtTkNTY3BLVVNrUHlTNFJaQXdfREZnNjF5VU1JTmxaeVpKUlE3bFBMMG1jUk9naGRfYUJ0U3BfVVpoMU03U3pLYzdPSGZCM3pCNFBHWDdFVTRn?oc=5",
    "source": "au Webポータル",
@@ -476,17 +482,18 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjTzdJQXNOUWpWU21kMHd2NnJUc2JJUERTekxLODY0Ti1ha014SHJzTWZZXzlfSnl6dDNYSWtzNy1CVW5QMWwtZTlFc1BEZDVJcjljWWMyaXU2MUN3VVlXSG15a24?oc=5",
    "source": "Impress Watch",
    "at": "2026-12-28T21:30+09:00"
-  },
-  {
-   "title": "2026年情報漏えい8.7億件、前年の17.7倍 認証情報流出3.7億件で人口超え MM総研",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDdkRoZFVKZ05zTkZhbEpQWGUtNjl6ZTFPVEhsbFkyWlM0cHJvNzB2OGVNdlhTUGlWa1huVzlqTnVkUUQyZWhaZTZ5VTQyejNtMUp6eElWR3ZsY19JRGtWdV9uVmN5XzZOVGoxbmFPVUkwdTVZ?oc=5",
-   "source": "BigGo ファイナンス",
-   "at": "2026-12-28T20:55+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "ロシア大使ウラジーミル・リパエフはNATOを攻撃し、ルーマニアの同盟への加盟は国にとって脅威だと主張",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLURFTFlGX3RnN1dPWFRBSTYxemtZbzUyV1lNXzU1eVRuVFY0Z3QySlF4MWFBbHNpdlVFYVZGMGJrZTRGNjJma2F1dHNvZUlBMEZIMl9ySFRUUzRHUkFRWGVyUjFFWTJDVFp0VkwxSjdMeXBEZlgwTEVPSV8xS2xsUDl1ejNKb1IyOS1GMDR5enhqY2pNS2FHc3JyZlBvUXgzUUhn?oc=5",
+   "source": "Informat.ro",
+   "at": "2026-12-29T04:04+09:00",
+   "topic": "欧州・NATO"
+  },
   {
    "title": "イラン、米国のキューバ軍事侵略を非難/外務省報道官、国際法秩序の崩壊について警告",
    "link": "https://news.google.com/rss/articles/CBMilARBVV95cUxPcGlTNEh1VzFFYk9YdFNCM0hrTmM3Z3lKdUZFR2VBTzNEYTNNM2pkczRrcXQ3MGtCcldpYVNITFA0dWJKZl93QXdQUkhuSWlZOTFoaTJreEVmYjRsWGZSTHlYNUR0X2pkWHRlYTRBbEg5aVFZYmJHMXI1UUEzMHBCbmExbmVPZi0yNnNKT24tT1BkbDFMT0l0bVQ1LUpzOTdLX1FmaVJKMFRpSi1UMEx5RHkxNUgxYUQtVmhDNE5ONTFYZnplQnllcklUYUU3N2lRZkk1ZlFZZHVzUU45NzduSFJZWFI1YXlSdnFjSEo0ZGtZa0RvTEFiakJEck5oYWx6VllUYldLNVd6UkJkRGZXeGFhQ1dhRm8wOW9BOGdRQXdxR2xtcHA3SzZQUFhIWlN1TEZEdFR1ZW1qMm5BNWlIZUNmZWdQakpYaDJ6M2tfQmwydTRmWFV2cU5EUGNtbVlQS1N5TDdxajZhR0lVM2NjekdLOW4zMU9vVENkaEdhZmE1Sk5ZUE40YmdOU1dTRWtGbC1DRlFLdU9NTjkzQVY0WUFtRXc3VXd0VTdKVVYydjhXb21RUV94dzQ2Nk9jQzlobm4zaXJlRU9iSzB0MVFIQ09VV1V2WFQ1NGJtRnhIQzZGUXYxWlBnSC1GVjQyMF9oZGloLTNyWjgtSV84ZFpwRVhpT3h3cG5ubUFSMlhPMU5PV0lM?oc=5",
@@ -619,13 +626,6 @@
    "source": "Rti 中央廣播電臺",
    "at": "2026-12-28T19:18+09:00",
    "topic": "中国・台湾"
-  },
-  {
-   "title": "モスクワは、NATOがロシアに対する直接的な武力侵略を開始した場合、ルーマニアとポーランドが最初に攻撃を受けることになると脅迫している",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZDlSZDgtVmlWVTllaExQSEhtdk02WkROWHoxb2FHQVdleDdqZXFnUW05YVVXamJwcmhKYmg3WHRFM2pzNGdfZ3cxLS1EQ2tqMTFYYWdRNEpUS3M5SWVNRVZGQlpyU29QeXcyU0R4bnBHRkVJSUtMbzM5V1hVdjB3QTV3QzRVeEdId0RTdUVEOG5TaFJvV2g2cUpYUzJ3cXQ5Q2JESHdDMHYwRmJhOGo5dWNFcndIZEdLaEFDQk00ZWFVUkU?oc=5",
-   "source": "Informat.ro",
-   "at": "2026-12-28T18:40+09:00",
-   "topic": "欧州・NATO"
   }
  ],
  "status": {
@@ -648,7 +648,7 @@
     "中国・台湾：「攻撃」「空爆」3件",
     "北朝鮮：「攻撃」「ミサイル」2件",
     "ロシア：「攻撃」「ミサイル」4件",
-    "欧州・NATO：「攻撃」「空爆」5件"
+    "欧州・NATO：「攻撃」「ミサイル」5件"
    ],
    "items": [
     {
