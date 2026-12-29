@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:00+09:00",
+ "updated": "2026-12-30T00:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -15,6 +15,16 @@
   "reported": "2026-12-29T04:32:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-30T00:00:00+09:00",
+   "place": "北海道東方沖",
+   "mag": "4.1",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-29T17:43:00+09:00",
    "place": "静岡県中部",
@@ -84,16 +94,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-28T01:33:00+09:00",
-   "place": "石川県能登地方",
-   "mag": "2.4",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -108,10 +108,22 @@
      "at": "2026-12-29T21:14+09:00"
     },
     {
+     "title": "トランプのイラン戦争、中間選挙、そしてAI：2026年が教えてくれたこと｜The Prof G Pod",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fTmxEZUlaMzhhb3o1b0o4ajBfYVJYYmdmT09JcnhGTjNNdU8tRnRzU3E1Yld4VUxPc1BIc0Z5aG92MDA4Z3M1eUZvUTFlckk3b25WQzgzNTlTUkxPM0E?oc=5",
+     "source": "BigGo ファイナンス",
+     "at": "2026-12-29T21:00+09:00"
+    },
+    {
      "title": "米軍 キューバ攻撃後もイラン攻撃 「ホルムズ海峡で革命防衛隊の海上ドローン破壊」",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aVTltczdNNDA1dm56WTJQdXMydm1ndTBBWkpKX0cxbWUya2NTeV84SEtudTE5Mm5EVDhXTEpaRlVQTXNjai1JdFI4M001cGRoMXFZaHVSeWl4NFk?oc=5",
      "source": "ABEMA",
      "at": "2026-12-29T17:51+09:00"
+    },
+    {
+     "title": "トランプ氏、イラン・ピックアックス山へ「攻撃を検討している」…キューバ攻撃会見で改めて警告",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZN0p1bjZENk1ibWNfZEZndWFLbEdyTlRSWXNQRUxKVjJaTnlXcE5rYktCOFZZNkxPbHpfNzZOdjZtV0NtYUJSS28wVmdXSF9ac1FpeF9hbjU5UmFqcFZqWUZB?oc=5",
+     "source": "読売新聞",
+     "at": "2026-12-29T17:39+09:00"
     },
     {
      "title": "「キューバはイランではない」…米軍の空爆にも韓国株価指数5200回復、原油価格と金価格は下落（中央日報日本語版）",
@@ -124,18 +136,6 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcGt3aFBBUDA1TVh4ZE5QdVQ0UTJ3dVpXVlJMdUFKbkhMLURvQkIwa2hhNlN3LUJMcEZiQkk5YUdaTHRxMThWclBEeW1kVDhsQ0dQaWNhNjFaWDd2QXB4MGJaUldPX1NtODJXRzMwMmhYTXRRZ2liR19RQmhxSW1RNDRpdEZJLXBn?oc=5",
      "source": "조선일보",
      "at": "2026-12-29T14:03+09:00"
-    },
-    {
-     "title": "イランが米軍通信を無力化、商用通信アプリへの依存がF-15E誤射に繋がる",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNY1hxeUlaV0RmRHlkc2E1TXY5eHRHUXB4c050aDZrdWpDcFRGZVpYS0FTNFpBanlYTzZHMjk3bTF1U0pOWHZBNU1oNlI4VjA0MVJjNE5qdmpTOHJWeXRmZ1g4ZHB5OTc1bmtzQk5vUWxGdnJ6ZkZXNlcxMXBCZjAwb1F5X2pIamU1WXZwTVpndnQ2OWhGWFd1Rm84alNhTVZSZjRoamJQTks4S2lXbGowbFI3MWo5bndGOEdSV2NFM3M4eTRaRThXbkU1VXg4YVJhLVBwYmwxNzVESENJMVNCbXh1dnhzVmlJbElQRA?oc=5",
-     "source": "航空万能論GF",
-     "at": "2026-12-29T12:38+09:00"
-    },
-    {
-     "title": "米・イスラエルがイラン攻撃、史上初の米中露首脳会談　2026年海外10大ニュース",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa2Y0WTRzbnNuS2Q2c0t0TjFGc0VfRlI0UFNhM2Nqd1MwRlVrZGVZOTdXUXVmQ1hkVlF0elg4akRWSEpaQUZILThGWDVyUnBpVkp1Znl3dUNoTmF6a2U3b0NzejNDanZRMTVZQzFlbFRJMnBDcm43Z2w1QjdZOHRWZmJmeG0wUXZxV0tfNE9iQdIBlAFBVV95cUxQMHNIVWQ4ZlhZbHFPNTQ4bV9BdC1haTIxVzNLbkdycXlRNURxSmJCZTdJU2t0Z0ZQLVhkNUxDNHE1UVB4S29ZTlFxX1k3akJRalIwLU1yejZuNWlEdWV4STdYRS0xZ3E4WXp4VXQtbkNWZlV5dXh3Qms0MzN3WEhMSDVTWEFqSllPazN1ZURTQ1p0RDJq?oc=5",
-     "source": "Infoseek",
-     "at": "2026-12-29T12:00+09:00"
     }
    ]
   },
@@ -174,10 +174,10 @@
      "at": "2026-12-29T17:07+09:00"
     },
     {
-     "title": "中国軍が軍事用ロボットを大量にテスト中！ 米専門家「米国はすでに遅れている」",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uRXBQNkxnRTA4OVZXb2pFajBxWEljWFZRVUNyMjlmVEdNVElVVVpjMUFOVERZTEc2N3AzOC1mZVVBQ0JTd1Z1THZQNlFmZEpIVE5fQldPUmVTNGtzdWc5SGd0c2tncS1xa3Nnc2trVzRMTmNydzBGbXdDQQ?oc=5",
-     "source": "VOCO News",
-     "at": "2026-12-29T16:30+09:00"
+     "title": "米中首脳が1年で4回会談、関税休戦も延長 米中関係の「安定」は中国に有利か | 李忠謙（リー・チョンチエン） | ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nNXZZNjROZVc2M1dpU1B5UU80U1hGZG1mbEptN1NjTjVIUFZOblladFNuRTZSbTRjQUVtNHBIVTBCZlBVMEtnT2tQemgzbFVy?oc=5",
+     "source": "風傳媒日本語版",
+     "at": "2026-12-29T16:59+09:00"
     }
    ]
   },
@@ -270,6 +270,12 @@
    "label": "欧州・NATO",
    "items": [
     {
+     "title": "ドナルド・トゥスク氏は、捜査当局がポーランドに墜落したドローンのロシア起源を確認したと述べ、NATOに対するリスクについて警告している",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMFpncnQybGFFTko1NHZzU09ZcWhBSnB5QWtjRTJyVWdCTmNLUldpejZPZkluMEZ2VzB1ZFh6Uy1rMjZ0TUFBNk1sZy1WRVpQWG1BNDBMNjFTNUZQZm1kQ0JYZTlLcUoybENiazNGMmZtSE1UQlNGdFFwTWNaVTVlQ2xIblF5dHNfb2IzS04wM2k0OG1Bd0xHZXc0RDBnQWowZVc2QWxvaUpQX3VNN3ZZel9MMUtCWGVF?oc=5",
+     "source": "Informat.ro",
+     "at": "2026-12-30T00:00+09:00"
+    },
+    {
      "title": "ブカレスト駐在ロシア大使：「ルーマニアの大統領選挙は、候補者の誰一人として権力を握るエリート層に都合がよくなかったため、無効にされた。この状況にロシアの痕跡を探すのは無意味な試みだ」",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcFU1ajFUVnR6YVljWEhGY2NhdmFzX0puQzF1X2V5VEFUa0J4a3E5V3JjMGxmUUJRaUxlUTBnMHJseUdfdGEtcFl1M0kxWEpNMVFEX3U4TFZDNXBIbWZmTE41TjNESEtocHZIT3k2R0Zwc2ZIM3FUNDNDVWtpY19jUXc0clF0QVhEeE52X2ZhZ2xxQ1lzajBZZmhxZTlyWUc2NTBsM2FONkI2R1JiMVE?oc=5",
      "source": "Informat.ro",
@@ -298,12 +304,6 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zLWJJbGY0MGxpa1dNc3NnV1VyeTh6cDZ3OHhiM3ZyTFdma1ZhdHdoNWxQMWhqWGl0WGRENWFfUlB4UGEyTEU5UGdNcVlVbVFLZ2tJdHNB?oc=5",
      "source": "JBpress",
      "at": "2026-12-29T06:00+09:00"
-    },
-    {
-     "title": "ロシア大使ウラジーミル・リパエフはNATOを攻撃し、ルーマニアの同盟への加盟は国にとって脅威だと主張",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLURFTFlGX3RnN1dPWFRBSTYxemtZbzUyV1lNXzU1eVRuVFY0Z3QySlF4MWFBbHNpdlVFYVZGMGJrZTRGNjJma2F1dHNvZUlBMEZIMl9ySFRUUzRHUkFRWGVyUjFFWTJDVFp0VkwxSjdMeXBEZlgwTEVPSV8xS2xsUDl1ejNKb1IyOS1GMDR5enhqY2pNS2FHc3JyZlBvUXgzUUhn?oc=5",
-     "source": "Informat.ro",
-     "at": "2026-12-29T04:04+09:00"
     }
    ]
   }
@@ -381,15 +381,27 @@
    "at": "2026-12-29T20:22+09:00"
   },
   {
-   "title": "小学館に不正アクセス 228万人分の個人情報漏えいか（共同通信）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vdk02TzFuQXRuZEt0Y3NVWFlDSnRnZ0JEcVNtMGs1VU5tcGhNblY1bE9WNVZESUo5YW5HdGJocElxcDVpclRJbHJXTTJnZTdZYklScHNrMjdKT2ZMMnpYdUtEWG1zQ29TdkVlSlQtZ0FuZFJtS3l5Sm1UbU1lTFE?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-29T23:53+09:00"
+   "title": "小学館に不正アクセス 228万人分の個人情報漏えいか",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZQTFBYVJYSHpGdnV6TkUxclVCakptUFYtSHAxb2xPX0cyMk9xZDQ2VWVXWTVMcXJxbTFWaGRaa3JjbTJRYk9kU1ZVbUc1Wi1VZC1uQTZUalBYdw?oc=5",
+   "source": "北海道新聞デジタル",
+   "at": "2026-12-30T00:01+09:00"
+  },
+  {
+   "title": "グーグル、ジェミニモデルのテスト環境へのサイバー攻撃を公表",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BdVB6RWduY05yNnN1cmw0dG1yM195ZUVVVWszQlJybjJyMEc4UHRNTnRqSXV4a2R5OGNWZTlOSTJ0UF9TZ2xVNVY1YXdvbjhMOXQzNU8yUlpZdmFPZFNVU2FZZVNiREl1U3ZXVVR5NHE?oc=5",
+   "source": "Investing.com - FX",
+   "at": "2026-12-29T23:56+09:00"
   },
   {
    "title": "小学館に不正アクセス ２２８万人分の個人情報漏えいか",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHS0FrMWxlaVIwd20tMlBWcVdYeTlrQXFTTElEOENKWXp2SzFXNlNXbE9PdXFHaGpVeWZrVEpKLXJJQ280Z3VqZ3JnV2pEUzlOUWFCbloxN2JsNjlkcVNQY2EwZ21CT3h3TEE?oc=5",
    "source": "南日本新聞",
+   "at": "2026-12-29T23:53+09:00"
+  },
+  {
+   "title": "小学館に不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYMXZGSXVhcU41TlJDeGNuU2Z3amdob2lwMENLbzhBUk03Sk5QcVlXZXgyYlhSOE4zQzVDVXRzM3FOSTFxaWlzM29ENWFSVXZKbmc1TU9QUkJQRzQ?oc=5",
+   "source": "下野新聞社",
    "at": "2026-12-29T23:53+09:00"
   },
   {
@@ -445,23 +457,18 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlRWNtOExQWXZRSVlvaTNlcGNyTWpSU2c1bFo3cVdfQ1I2SWNzbzYtM1BuYUJOeHNFS0FIT3JuNW4zSFJ2RVA5bnhRYk9EWTVrZjA2SWVFMG1VTnR1WFVqSnVUM1BlbzM1QnNleUtMNlBYVlBDNG4yZDFsamFlM0E?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-29T21:05+09:00"
-  },
-  {
-   "title": "不正アクセスで不審メール アルカディア利用自治体に | 全国のニュース",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WLWJ0a0hnZHNncFh6ZzEwREVWbEZ4TzNMSHZhTE1TSjNnT29SR2VQN2lNUjVsM3dGRlREdURLczFCMXRMaXNDME1SSFplUy1VVWFONE13LVc5dVQ4d1hfVHBYNWRvUVRWY0ZmSA?oc=5",
-   "source": "福井新聞社",
-   "at": "2026-12-29T21:04+09:00"
-  },
-  {
-   "title": "NTT系、クラウドに不正アクセス 731契約分の顧客情報流出か",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16aFBfS0FLUWdlUDhGRmxsZzc3Q291dndMLXNWaXRhc1ZjeEJmeEZabUMzQk9odmZfV1JQTmZGTnZRcWhUTFFTQzVhak9ndC1vQkNZaXoydEFlYXFaaWFkaTVBOHpiTHJDYW5TTg?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-29T20:49+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "ドナルド・トゥスク氏は、捜査当局がポーランドに墜落したドローンのロシア起源を確認したと述べ、NATOに対するリスクについて警告している",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMFpncnQybGFFTko1NHZzU09ZcWhBSnB5QWtjRTJyVWdCTmNLUldpejZPZkluMEZ2VzB1ZFh6Uy1rMjZ0TUFBNk1sZy1WRVpQWG1BNDBMNjFTNUZQZm1kQ0JYZTlLcUoybENiazNGMmZtSE1UQlNGdFFwTWNaVTVlQ2xIblF5dHNfb2IzS04wM2k0OG1Bd0xHZXc0RDBnQWowZVc2QWxvaUpQX3VNN3ZZel9MMUtCWGVF?oc=5",
+   "source": "Informat.ro",
+   "at": "2026-12-30T00:00+09:00",
+   "topic": "欧州・NATO"
+  },
   {
    "title": "トランプ大統領、ロシアとウクライナの年末年始の停戦は１２月３１日から",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jc2tGRGo4MmVaQWowSncyNDByaEFfSHNIM3FHTFA2dWVWT0dwaUpfaWRKeDhicmVNRmRqeWc3dTdjQ3RualM4UGJyRkVkR0x0MVE?oc=5",
@@ -503,6 +510,13 @@
    "source": "福井新聞社",
    "at": "2026-12-29T21:04+09:00",
    "topic": "北朝鮮"
+  },
+  {
+   "title": "トランプのイラン戦争、中間選挙、そしてAI：2026年が教えてくれたこと｜The Prof G Pod",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fTmxEZUlaMzhhb3o1b0o4ajBfYVJYYmdmT09JcnhGTjNNdU8tRnRzU3E1Yld4VUxPc1BIc0Z5aG92MDA4Z3M1eUZvUTFlckk3b25WQzgzNTlTUkxPM0E?oc=5",
+   "source": "BigGo ファイナンス",
+   "at": "2026-12-29T21:00+09:00",
+   "topic": "イラン・アメリカ"
   },
   {
    "title": "キューバ攻撃はトランプ流「軍事外交」 中国への牽制、日本に迫る防衛負担増",
@@ -554,6 +568,13 @@
    "topic": "イラン・アメリカ"
   },
   {
+   "title": "トランプ氏、イラン・ピックアックス山へ「攻撃を検討している」…キューバ攻撃会見で改めて警告",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZN0p1bjZENk1ibWNfZEZndWFLbEdyTlRSWXNQRUxKVjJaTnlXcE5rYktCOFZZNkxPbHpfNzZOdjZtV0NtYUJSS28wVmdXSF9ac1FpeF9hbjU5UmFqcFZqWUZB?oc=5",
+   "source": "読売新聞",
+   "at": "2026-12-29T17:39+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
    "title": "「キューバへの強要や圧力 停止を」中国外務省の報道官がアメリカのキューバ攻撃を非難",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGakNPUXBCaGtyX0JWY0tCUnZVeVQ5SUtvd2JkOWFKTVYtUGVzaTJqdEt4akpLYjR4djdscm5hcGJpcWxFWjNhV1NoREZUOUEtcno4d3dDS0JxblR1eFhCQ2t1MXlwQlFaQkpRTXFrX0VJdnfSAXNBVV95cUxQRmpDT1FwQmhrcl9CVmNLQlJ2VXlUOUlLb3diZDlhSk1WLVBlc2kyanRLeGpKS2I0eHY3bHJuYXBiaXFsRVozYVdTaERGVDlBLXJ6OHd3Q0tCcW5UdXhYQkNrdTF5cEJRWkJKUU1xa19FSXZ3?oc=5",
    "source": "ｄメニューニュース",
@@ -575,32 +596,11 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "ウクライナは領土を奪回し、2026年の前線でロシア軍の前進を鈍化させている",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcTNfb0g5N0ttUE4xekpiUWFJUWxHSGlTU085YkxYZDQ1Ul8wbzNxRl9BVk9seWt0cl80VzcxRHZkTWI2SUZXcTVlek0xQ1JmVVh2c1BobHNuVVFVdVNkYjdkTmJwdE9XMnkwYjBkRjBCZFU1SmRUUEJmTXBuU2puYlFveTQ1cEhsdkZKcGgtUDJFbjVUYmlZLUVPM2FPcWNkTGl5bWRtSExtS3BQcmdkeDF4S0I?oc=5",
-   "source": "Informat.ro",
-   "at": "2026-12-29T16:58+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "中国軍が軍事用ロボットを大量にテスト中！ 米専門家「米国はすでに遅れている」",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uRXBQNkxnRTA4OVZXb2pFajBxWEljWFZRVUNyMjlmVEdNVElVVVpjMUFOVERZTEc2N3AzOC1mZVVBQ0JTd1Z1THZQNlFmZEpIVE5fQldPUmVTNGtzdWc5SGd0c2tncS1xa3Nnc2trVzRMTmNydzBGbXdDQQ?oc=5",
-   "source": "VOCO News",
-   "at": "2026-12-29T16:30+09:00",
+   "title": "米中首脳が1年で4回会談、関税休戦も延長 米中関係の「安定」は中国に有利か | 李忠謙（リー・チョンチエン） | ニュース",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nNXZZNjROZVc2M1dpU1B5UU80U1hGZG1mbEptN1NjTjVIUFZOblladFNuRTZSbTRjQUVtNHBIVTBCZlBVMEtnT2tQemgzbFVy?oc=5",
+   "source": "風傳媒日本語版",
+   "at": "2026-12-29T16:59+09:00",
    "topic": "中国・台湾"
-  },
-  {
-   "title": "キューバはもはや北朝鮮の「兄弟国」にあらず！ 注目されるトランプ政権のキューバ空爆への北朝鮮の反応",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMENyeWc2bE00TjNrR3FWYWNRcXhUM1duMjJGa2gtcHZ1bWlFZ0ZqcE5aTGpuT3J2bUd1bmJpTU52Y3Q1Skx0c1Z1Q0hxLTdkVXVEaG5XaVFCb3UtVTZnZXI3alVzMEwyYzVQZFBTcDJCamZvRVVKZXlCT0xsdmtKZXFPOURXY1gz?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-29T16:00+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "ブカレスト駐在ロシア大使：「ルーマニアの大統領選挙は、候補者の誰一人として権力を握るエリート層に都合がよくなかったため、無効にされた。この状況にロシアの痕跡を探すのは無意味な試みだ」",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcFU1ajFUVnR6YVljWEhGY2NhdmFzX0puQzF1X2V5VEFUa0J4a3E5V3JjMGxmUUJRaUxlUTBnMHJseUdfdGEtcFl1M0kxWEpNMVFEX3U4TFZDNXBIbWZmTE41TjNESEtocHZIT3k2R0Zwc2ZIM3FUNDNDVWtpY19jUXc0clF0QVhEeE52X2ZhZ2xxQ1lzajBZZmhxZTlyWUc2NTBsM2FONkI2R1JiMVE?oc=5",
-   "source": "Informat.ro",
-   "at": "2026-12-29T15:14+09:00",
-   "topic": "欧州・NATO"
   }
  ],
  "status": {
@@ -623,7 +623,7 @@
     "中国・台湾：「攻撃」3件",
     "北朝鮮：「攻撃」「空爆」5件",
     "ロシア：「攻撃」「ミサイル」3件",
-    "欧州・NATO：「攻撃」「ミサイル」4件"
+    "欧州・NATO：「攻撃」「ミサイル」3件"
    ],
    "items": [
     {
