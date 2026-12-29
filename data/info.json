@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:00+09:00",
+ "updated": "2026-12-29T23:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -252,16 +252,16 @@
      "at": "2026-12-29T16:27+09:00"
     },
     {
-     "title": "ロシア軍「南部州都に２キロ」 ウクライナ軍は否定 | 全国のニュース",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vZTZoRUtSZE9lc2U4dFV6US0zTDJzMTZlZFpRYjRlM05fUnE1RVR3cW9PUFBQTEJZYllRUVc0MDNuSFJzbUxRYkZXS0c5cDlZc3lrTnNhZDBGcTRpN2haeFRqNjBmQ0Qxc0NHUA?oc=5",
-     "source": "福井新聞社",
-     "at": "2026-12-29T15:37+09:00"
-    },
-    {
      "title": "ゼレンスキー氏、ロシアの重要インフラ攻撃準備を警告 新年の一時停戦めぐり米欧に対応要請",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UZFRHeEVLT2pMZ0tqa1dVdEZVekd3RHFiZGdCQ0hvdHd2TmR3WnRRYnhaN3FRano3TnRzZXhZNnMyS2JETmUyLV9FUlNNWDlnYkN4emdEbzBXMnlSTTNVVzNlVQ?oc=5",
      "source": "NOVAIST",
      "at": "2026-12-29T15:28+09:00"
+    },
+    {
+     "title": "ロシアのプーチン大統領 巡航ミサイルと軍機の相次ぐフィンランド領空侵犯を認める",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sMUs4dHBnNFB5dUdWQWJxdUV5X3gtSGtDN3pEaldGeG9yU0ZTMmlyMVBvNE5wU3Q1Vk9DdnVjTTBsdTFnZmlhbmRoYlNKU1NaRG9heVZPVDVWY0h0eEMzVUJzU2NaMGtZdXFYaVlB?oc=5",
+     "source": "au Webポータル",
+     "at": "2026-12-29T13:06+09:00"
     }
    ]
   },
@@ -310,6 +310,12 @@
  ],
  "nankai": [
   {
+   "title": "南海トラフ想定し連携訓練",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92dlltNEtrVC14SnNabkpUa0xSYUpZYzB5U2xzREEzbWZCeXFhVGYtSkN5OXFzWFFTZXBOb1g1S0pDZzBqNWxBU3ZxeGFGV245ckhMNXNIZ28tME92Z1NrTWxyZVZwMXp1NC05SA?oc=5",
+   "source": "福井新聞社",
+   "at": "2026-12-29T16:57+09:00"
+  },
+  {
    "title": "写真・図版（1枚目）| 南海トラフ地震、愛知県の最大死者想定は2万7,000人。「防災を知識から行動へ」創業119年の専門商社が実践型防災教育を発信",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4TlBfWEJrX1RlR0lXSkttNFc5X0dSRVdqV0YtX1VzMkFWa243dWlnV2JGNkx4ODlteGJmb0ttb284WDJhdjlfei1yckZsLWVaZXhYc2tn?oc=5",
    "source": "AERA DIGITAL",
@@ -338,12 +344,6 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SdE0tQ0RFemdPWl9xci1EUWFmQTkxVUdjSWFMSG5rYjNkY0tuR1daNjZkRjdHNFhJRDFIMVpmd2pLczFCOFhZd0phOXM2eTQ4QjNSWFlqSFM3N3B2MDFj?oc=5",
    "source": "高知新聞",
    "at": "2026-12-26T17:00+09:00"
-  },
-  {
-   "title": "南海トラフ地震、大分の最大死者1万4518人 有識者会議が推計 (朝日新聞)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSWxzYXprb0tfcjl3MFUtN29uRDFDLUw2aUc1VjQ1MjZGZFRQTnlPNktCX2UxNU94Tmo3NzF0c0J4MWR3UlhfTlEtVXV4UHk1V0lLZ3hSanU5cm1MZkpKeUMyTnVlQUZpeEhPLTlpQkZKVldGZkhORHVNTkhuSk9FeVZPN1FxN3NBOWg4R2V3?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-26T12:44+09:00"
   }
  ],
  "outage": [],
@@ -382,8 +382,8 @@
   },
   {
    "title": "小学館に不正アクセス 約228万人分の個人情報漏えいか",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LdU9uUzdLRXRBQXBRNDdWOEdhZHc4UllKZXZTM2FmQ1ZqR1hDYmliNzNfX1FSXzFiR1Joa1l6RnFJQUFiR0l0M1dSUmF0RTZHcUhmVDR0OWZXY010Mmh3R2tTMXB4YzJWZTB2aVpUdnBIUdIBd0FVX3lxTE9CX2ZNNFFuVlBWdE9zVFlnQ2dsNkx6bWRWZFNFUE9BMlFmZmtob0VIUUlCM3hvOURsUDVxZU82ZnRtdlZCV2ZOTDRvUmRtaDRnNUpjMC01OVBXMUNQY2VQYzBKaGY1ZGdMa3BIWXRrVk9WVFFFVUNR?oc=5",
-   "source": "ｄメニューニュース",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9qNG9aXzFSejZZdUVIU1hKY3N5cmV6UTVrLURvR0NjRmozX3UwVXViOUFvMHEtZ3pHbEJEY2F1aGQ1Ty04R21KMXNFS3cxTkNaX3ByU0psVQ?oc=5",
+   "source": "TBS NEWS DIG",
    "at": "2026-12-29T22:53+09:00"
   },
   {
@@ -589,18 +589,18 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "ロシア軍「南部州都に２キロ」 ウクライナ軍は否定 | 全国のニュース",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vZTZoRUtSZE9lc2U4dFV6US0zTDJzMTZlZFpRYjRlM05fUnE1RVR3cW9PUFBQTEJZYllRUVc0MDNuSFJzbUxRYkZXS0c5cDlZc3lrTnNhZDBGcTRpN2haeFRqNjBmQ0Qxc0NHUA?oc=5",
-   "source": "福井新聞社",
-   "at": "2026-12-29T15:37+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "ゼレンスキー氏、ロシアの重要インフラ攻撃準備を警告 新年の一時停戦めぐり米欧に対応要請",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UZFRHeEVLT2pMZ0tqa1dVdEZVekd3RHFiZGdCQ0hvdHd2TmR3WnRRYnhaN3FRano3TnRzZXhZNnMyS2JETmUyLV9FUlNNWDlnYkN4emdEbzBXMnlSTTNVVzNlVQ?oc=5",
    "source": "NOVAIST",
    "at": "2026-12-29T15:28+09:00",
    "topic": "ロシア"
+  },
+  {
+   "title": "ブカレスト駐在ロシア大使：「ルーマニアの大統領選挙は、候補者の誰一人として権力を握るエリート層に都合がよくなかったため、無効にされた。この状況にロシアの痕跡を探すのは無意味な試みだ」",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcFU1ajFUVnR6YVljWEhGY2NhdmFzX0puQzF1X2V5VEFUa0J4a3E5V3JjMGxmUUJRaUxlUTBnMHJseUdfdGEtcFl1M0kxWEpNMVFEX3U4TFZDNXBIbWZmTE41TjNESEtocHZIT3k2R0Zwc2ZIM3FUNDNDVWtpY19jUXc0clF0QVhEeE52X2ZhZ2xxQ1lzajBZZmhxZTlyWUc2NTBsM2FONkI2R1JiMVE?oc=5",
+   "source": "Informat.ro",
+   "at": "2026-12-29T15:14+09:00",
+   "topic": "欧州・NATO"
   }
  ],
  "status": {
@@ -622,7 +622,7 @@
     "イラン・アメリカ：「攻撃」「空爆」3件",
     "中国・台湾：「攻撃」3件",
     "北朝鮮：「攻撃」「空爆」5件",
-    "ロシア：「攻撃」3件",
+    "ロシア：「攻撃」「ミサイル」4件",
     "欧州・NATO：「攻撃」「ミサイル」4件"
    ],
    "items": [
