@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-29T15:30+09:00",
- "errors": [],
+ "updated": "2026-12-29T15:45+09:00",
+ "errors": [
+  "osaka"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [
@@ -132,10 +134,10 @@
      "at": "2026-12-29T11:10+09:00"
     },
     {
-     "title": "米、イランの山へ攻撃検討表明 地下深くに核施設疑惑 (2026年12月29日掲載)",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01RDN5MUxWaGdUN0ZwWGs1MVNrZ3dQQm1hbzlwRDcyRFFyWXlySGxGLThnOHRNV0pIRTRkU05HZzB4SjRsUVM5RWZJcFg1eWxHUnprMzRUX0NpMm5GcWc?oc=5",
-     "source": "ライブドアニュース",
-     "at": "2026-12-29T05:29+09:00"
+     "title": "共和党支持者でさえ賛否両論 キューバ攻撃は「イランで傷ついた威信の回復」の自己目的化か #エキスパートトピ",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZUtFT3NFQXVvdHNUNG5lMkozdjNfRzlOSDFPY1RwaXVud0tPTE9aRERPRjJNRUY4a1NlTl9pQUxndElJUzY5QzZRMndfQlAydmpYWG10VWQ4U1lka1IyOVJwVDcyWGR3dDR3TmJRQWRZTzVQQ2ZUQkJtaDY4Y09MYUpXR01xUVBL?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-29T06:31+09:00"
     }
    ]
   },
@@ -143,6 +145,18 @@
    "key": "china",
    "label": "中国・台湾",
    "items": [
+    {
+     "title": "中国の王毅外相 アメリカのキューバ攻撃「国際法違反」と非難 日本の防衛力強化を念頭に「軍国主義復活を許さない」",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oblFwSUxybGdOVHRtYkNrSmRuSlRCbzNCaG4wVzU1NXQ3Z2hQX2NJajhPT3JDUkxIdTgydjdDQWptR2NKaFZDcl9zNVRyNmVTLTZ5aFFzdHNCaGpITlAyYTFFNkxPQ3BjbENZbVZCX2Q0eWtFUXlSMFh0ay03eGM?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-29T15:39+09:00"
+    },
+    {
+     "title": "米、中国ＣＸＭＴを軍関連企業リストから除外",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUWxOV19yUGp5S09hVFBBMjZlVmRIUFBlQ0JGelF1Tlo3Wl85ejZYSmlkU1pYT3FOR0JQem5ielNTOFllam92d1hhUjMtQnIwOWc5ZWJvSHBzU1pQcTlMSnIyMHdtSlRPRmxGd1h4NWpCbTdHa0RuLTllQmxudk9yNEZMNnpiVVh6WFE?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-29T14:26+09:00"
+    },
     {
      "title": "中国外相、米国のキューバ攻撃を非難　国際法違反と主張",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc01FNGY5VHhpYXExX0pkcVQtWXFfaXRuSFFMenpkLXYzcVNFaDEwX01UdDZDX2Q3NWV0aXA2ZXNPUkFmMnFqb3RIUkZPbXpiTHVYdDBLTXl3SGtVOXFHZk9wcU5RSDhFQWdzNHZLdThocm9nR0pSOF9KZDRqeU5MbEtZbDdoeThF0gGcAUFVX3lxTE16bEFGcDl2clBnMjlqckpTSmJrYjVlVlQyMlJpcDlNMVQ4S0JtZW40ZUMtcUJkX3BrU252ZFcyLU94TU1vY290d0dKT3hXSVcyTFR6eHJPbTlZRHhtd0NwSThSTGxuZVBZYlRmaHNqYmJ0Q3NXZlFPZ2NPQkllaUdqUFdyUXVwLUtXeHNkcTd5Q1RIM0tGd3V0MVZPRA?oc=5",
@@ -166,18 +180,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13aXg5UjdUTTVlS2ptSF9LX2pUQWZDT2pZd1N2U2NFc2x0Z05wVXRBQ2poOEhOYldVWDF3aVdLM1ZsRkMxMUdtaFFERHQxX3AxOFZoeXhjWlJuTnVoVEE?oc=5",
      "source": "Record China",
      "at": "2026-12-29T13:10+09:00"
-    },
-    {
-     "title": "米軍のキューバ攻撃、成功でも大きなリスク－中国が同じロジック用いる恐れ",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tWG9raWZkQ1VNUDN2VzNLV1ZMVEJKbnp2LURrV1dRbG54bVZRR0hRZ3FmLWhWZGQwYmpFbjIzYkFrRVFQOVRkZHZETkR2S2d4VjdWYm43R05YVmplVjNYUHpuOWZ1OGxDZXFtUmZpQzE5S1F6Y0NZ?oc=5",
-     "source": "Bloomberg.com",
-     "at": "2026-12-29T12:51+09:00"
-    },
-    {
-     "title": "米国の対キューバ軍事攻撃に抗議、 独ベルリンで市民集会＝中国メディア",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SdDI4NGo5N0lhOHJYa2xRaEpQLXpIZFdoRnUzSEJqRWJKVTYyQXp4ckF4dHhKcGFfWVRKOEN1VGwzeGw5dE9Ed3FmSXoxZzY5UFprLXRzb19YcmpIcEE?oc=5",
-     "source": "Record China",
-     "at": "2026-12-29T12:50+09:00"
     }
    ]
   },
@@ -216,10 +218,10 @@
      "at": "2026-12-29T06:44+09:00"
     },
     {
-     "title": "米国が標的としたキューバのドローン、北朝鮮の設計とは一致しない模様＝専門家",
-     "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPMUpOaGlOZmxiY01EVzZzYXdhSDJ4UXpqbUdEemZqWXVyMG91R0d4a3R2Z1RxYjhUR2pvdkxnRUp6Y3ktZzFvMGd6cHlVcXdiTzdBbFlla2otQVpmbExhNzRPXy1tN3ZfOWkzdW5sYlA4OXE2OWV6dVFVNUF3NXZfdFlkRkZIb2RxbGJlSGdtTXFHVGdxSXF6SUFsQjl6SmFMUHFOUk9Wd2t2dm9rcF9XNXRUb19xdWRhOGFDeGNLdzJkYklBczVrWnN5Ums0WGotQldFVm9Ka2xqVkZ1dVNxT254azM2ZFU5T0owa1JoQ3JfNElxN2FCYmFHVEZtS1hIdkdXVHdUR0diQkc2b0VNYUtNRlY4bXRJZVRnN0lhSHptY0x5WHdjVVFGNEVaNkdjMHFFNjhNYVd0OVdoWWZtRHpLQ1FITlhGYmNFVWttcXdkZFU?oc=5",
-     "source": "NK News",
-     "at": "2026-12-28T19:27+09:00"
+     "title": "【写真・画像】北朝鮮、党重要会議始まる 対米、核開発方針が焦点 | | 全国のニュース",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02OHBTWFFUbVFqZnN5SzdLNmlUOTNXMDZ1VktyZU9VYzZNR0RnRWEyUDdTTGJoUEVmb3lXRDlaLVdSQ191MDA1UTBRSlh4NTV3RDVTa3FhTXlxbDNMZ0NKNUlmenI?oc=5",
+     "source": "佐賀新聞",
+     "at": "2026-12-29T02:41+09:00"
     }
    ]
   },
@@ -228,16 +230,16 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "ゼレンスキー氏、ロシアの重要インフラ攻撃準備を警告 新年の一時停戦めぐり米欧に対応要請",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UZFRHeEVLT2pMZ0tqa1dVdEZVekd3RHFiZGdCQ0hvdHd2TmR3WnRRYnhaN3FRano3TnRzZXhZNnMyS2JETmUyLV9FUlNNWDlnYkN4emdEbzBXMnlSTTNVVzNlVQ?oc=5",
+     "source": "NOVAIST",
+     "at": "2026-12-29T15:28+09:00"
+    },
+    {
      "title": "ウクライナ軍、国産ミサイルだけでロシア領内への攻撃に初成功…ゼレンスキー氏「今年掲げた目標を達成」",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93WGNQRl83VE54bXA4amdPXzV3SFI4X3BzU0Z2MS1ZS1VnaVpqSzd4ZGhxVmVQRHg4MGNXNFZxQk5JaG5NODdFWk9Pdl9sTF9rRTNBem5Eei1lbi13TWJGSG5n?oc=5",
      "source": "読売新聞",
      "at": "2026-12-29T14:10+09:00"
-    },
-    {
-     "title": "最大規模の捕虜釈放合意 ウクライナ米ロシア高官協議",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WZS1MbVZUUkdORDBJcDlDWF85TmpkN0R6Zko1c3BBbmVLM2lVUlVJamYwOUZGeXp4b1VCUzdnWlFva1VsUEswTTNtdmJMVmJOdFpJdV8xUklSMFUyUzljTTVrbw?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-29T11:58+09:00"
     },
     {
      "title": "プーチン大統領、ロシアの巡航ミサイルがフィンランド領空に侵入したと認める",
@@ -349,19 +351,25 @@
  "outage": [],
  "japan": [
   {
-   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrNDZ6UUF4d3I5RG9jMWFQdEh4cWg5aHl0R0ZLVVlscERHLXRtdGFvUnZTN0pVY1FLak8xOHNnaGQxdGN3WDhoMmJReGZCSmZWV0pvWEJvcDQwSUVfd3lad09oVEhsd2tla3ItSU9SWnVjSGJ3?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-29T10:54+09:00"
-  },
-  {
    "title": "クリスマス停戦終了で攻撃再開 キーウに弾道ミサイル、１人死亡",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ld3NsdnZ0a3pqNXViNkhmdUkwZ0ZBWHc0NmN3NXd4ZmpJRmQ5VGhyOFdPVFFPeDFtUG05eGxkdHJpRm02a09md3QxVEdKSFpUTVE?oc=5",
    "source": "山陽新聞",
    "at": "2026-12-29T09:50+09:00"
+  },
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TS0lMN0VXN3AxbkxUMktGOGl0TnV4WFBWTlJWNXUzb2VjVWxfY2V2NFJHZ2RnV3ZwSmhHb2FEWXlxU3M4RjF5VkEwaEtZREVKVm1mN0xsRHRoTjU3eDZjbm5EZTU2ZHd6U0tZeFZXSHd0aTg?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-29T09:00+09:00"
   }
  ],
  "cyber": [
+  {
+   "title": "気象情報不具合のおわび",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95YmVodWN0SFl0VF9zWmNnc0prUkc2V2N5SGg2SHExaEt3NFQ2bnIxTG8wQnZJeTNWQlUycjIwQ1EzanlmXzVfcWJQbGg5c1p1RmFwNXpERzZGSkxtejhjSndwcUhMTlk?oc=5",
+   "source": "中日新聞Web",
+   "at": "2026-12-29T15:32+09:00"
+  },
   {
    "title": "英スタンチャート、ネット・モバイルバンキング復旧 システム障害後",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU0Jzc05VSW5jMjZhdlU0WE9Jblp4YmdlQzNkVDdiMmJHS21ERnF3eEVWZ2l2WDNiUE54T1B0bWxCaE9NbjdDS3ZaR3lHc1JBN0pOQWF6REU3OG92TVUtWUVJOHJKaVlNNTQyNXlvOWxKanJ5OVVXWWkyakZ0Tko4elJHVDlRQQ?oc=5",
@@ -381,15 +389,21 @@
    "at": "2026-12-29T10:24+09:00"
   },
   {
-   "title": "英スタンチャート、アジアやアフリカでシステム障害 一部は復旧",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQnlGVnhhYWM4R2tEZWc2SUJBMjVJalZMZDdUeGtoVmVNWG45emhVenNUcjF1UmtHMGw2aFRzUWhGdkJnN1ZTaDZyR2hhZ2xDRTlxN29qQ0Y5MnpPT3ZfNEhxNUItVDZXYlduVzBKQU0wQmhoTDRpNVhSdk1IVjVieE5tU1czUQ?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-29T10:19+09:00"
+   "title": "2026年の国内サイバー攻撃による漏えい情報件数、25年の17.7倍に＝MM総研",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5adXUwT2lpTVBiWDJWTjhqUXJmQk1DeFJ6N3FPUldwWU9Mc0hTYW1Pa1JXU0lhMEVndG05NG43QXpOQmdxSXh3OW52VnY2Skd5aTBubm52TGRSVWJfVklNZlpUUdIBaEFVX3lxTE83c0dfYU80ZXJSVUhYTUNFRXFiWThEckwweXlXWjFibWRZMTR1LXVRZ1I1SFpHdjdla1BlQWcxTHRXTkotamFicnZtaHhmWUR0ZU1CMFhkSkw4dVEzR3RWcnMtX05CNThs?oc=5",
+   "source": "財経新聞",
+   "at": "2026-12-29T15:38+09:00"
   },
   {
    "title": "アングル：ＡＩ型サイバー攻撃に苦悩する銀行業界、対策予算「青天井」",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5LS1Rblc1NXFqc0xVejF0NkJpUU1xNDhMZjl6RlFBdEJldHc1YXU5d0M5MzZObGp5RldBN0pORTZpbHBRUWhXaXVuWGNEYzdHQmYyLWhhSjhyUQ?oc=5",
    "source": "ニューズウィーク日本版",
+   "at": "2026-12-29T15:26+09:00"
+  },
+  {
+   "title": "筑波銀行、「つくばアプリ」委託先への不正アクセスで顧客情報の一部漏洩を確認 対象人数・項目は調査中｜情報漏洩ニュース",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUS1LWTF5Zmh1dHotVVh3NTFna0dGdFh4bnc1U2lNb0NzUFR3SWs2VjlMWkhYTUNmakFoRnJvTDJUZE5CN18za3h5STczTDZ0S010RU1OVnVCNWItR3g3eWF5anZOVC1kV1l4Snc2U055SU1tUm5yTjZOYkZmTzlweUJjSnFzXzVWa0dNVWFBNA?oc=5",
+   "source": "合同会社ロケットボーイズ",
    "at": "2026-12-29T15:26+09:00"
   },
   {
@@ -417,12 +431,6 @@
    "at": "2026-12-29T14:25+09:00"
   },
   {
-   "title": "Ansible Galaxyにサイバー攻撃、GitHubのOAuthトークンを狙うコードを発見 過去のログイン利用者にも連携解除を推奨",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQnFjRVJnNzgtU0NKUVpFdk1Uc0hTTFdaNkZzeDBWMHF6U29ONnBwU1JMWm1JYnVkdUg5QzlQSDFEdlZ2cXpjNHllekdHazNaYUZtU2w0bHlpSmtic0hNVkZsQVJJRU50clR6QmJjZFQtRVVWYTNfR2VINEdleENKTk5TVVVGRGF0SFVtMF9n?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-29T14:24+09:00"
-  },
-  {
    "title": "プレスリリース：情報漏洩が不安でも決済手段の1位はクレジットカード？ネット通販の支払い方法に関する調査報告（PR TIMES）",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2Z1ZGNFNqa0lDNHRsMVpONFhzTHlqdWJQUF9FWWtlblN1SWkxMHgxazctMklnVzdmRUZOaGJreUViQ1BrOFhmQlMxTUMtWHRHLTlVbVh1bHFzYnIycmRDYmhXcWp3VWha?oc=5",
    "source": "毎日新聞",
@@ -435,22 +443,16 @@
    "at": "2026-12-29T14:19+09:00"
   },
   {
+   "title": "やまないサイバー攻撃、募る不安 セキュリティー専門家に聞く心構え",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1MdXRmLUZldzJGTVFUTHNlVFdLQ01wWW51ZERqZ25EUlJ2bm5iY0s1aG5RWmtvUjhQV1gxQlJoTVNpY3VQT3NIbFZhZHVYdw?oc=5",
+   "source": "Halcyon.AI",
+   "at": "2026-12-29T14:13+09:00"
+  },
+  {
    "title": "高知市「まちのコイン」一時停止 運営事業者に不正アクセス",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RSEphSjNITjR5X0JWTENqQzNpSmN5T1hGX3RQYmlFUWpxZmZMMnFnSl9CanFmaVBwdGdtSW9KeDQtUGtsZ0NIcXZwbUYyWk54X1FXTXVJUzJ5VEtJY0d3?oc=5",
    "source": "高知新聞",
    "at": "2026-12-29T13:55+09:00"
-  },
-  {
-   "title": "北海道内１５町村が「ひとり情シス」 サイバー攻撃への備えに不安も 担当３人以下は７割",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92RnBwemxnc01xZzhtT2ZhLUV1MGJSZllfQ0pxT2R5UGFZV1lyeWc1bVZ1eVBvTTdqdXdDYjE5Zm0wa3RWN3JjRzVnM3F4MzhrX2ljNWRsQjhydw?oc=5",
-   "source": "北海道新聞デジタル",
-   "at": "2026-12-29T13:40+09:00"
-  },
-  {
-   "title": "科学技術情報通信省所管機関へのサイバー攻撃、前年比2倍超 未管理システム洗い出しへ",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd3RxWWk5Z055U0FLLUNHUWlnbnNKQ3ltSkRiSllCVDE5c3dVRUgxR2N3VHJTUnVMYUFIUXUzNGJGMW52YlpVcVFTTmU1aWktaHprcllESWMwcWM0ZVExSFpZY0lXaEx2MFItWVpZUHpCLW9LZXJDUjFURlY5bnFWNnNOQmhEM3F0MmVyZG5xZnVRemw4bWFfTUpQcTBwQXp2bUxPSGxlRnIyRFI4SE1fWHBqUlpXSDF5Qk84aEZUd3AxbFpXT3JVNDVKLUk?oc=5",
-   "source": "디지털투데이",
-   "at": "2026-12-29T13:26+09:00"
   }
  ],
  "tokyo": [],
@@ -464,6 +466,20 @@
  ],
  "world": [
   {
+   "title": "中国の王毅外相 アメリカのキューバ攻撃「国際法違反」と非難 日本の防衛力強化を念頭に「軍国主義復活を許さない」",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oblFwSUxybGdOVHRtYkNrSmRuSlRCbzNCaG4wVzU1NXQ3Z2hQX2NJajhPT3JDUkxIdTgydjdDQWptR2NKaFZDcl9zNVRyNmVTLTZ5aFFzdHNCaGpITlAyYTFFNkxPQ3BjbENZbVZCX2Q0eWtFUXlSMFh0ay03eGM?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-29T15:39+09:00",
+   "topic": "中国・台湾"
+  },
+  {
+   "title": "ゼレンスキー氏、ロシアの重要インフラ攻撃準備を警告 新年の一時停戦めぐり米欧に対応要請",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UZFRHeEVLT2pMZ0tqa1dVdEZVekd3RHFiZGdCQ0hvdHd2TmR3WnRRYnhaN3FRano3TnRzZXhZNnMyS2JETmUyLV9FUlNNWDlnYkN4emdEbzBXMnlSTTNVVzNlVQ?oc=5",
+   "source": "NOVAIST",
+   "at": "2026-12-29T15:28+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "ブカレスト駐在ロシア大使：「ルーマニアの大統領選挙は、候補者の誰一人として権力を握るエリート層に都合がよくなかったため、無効にされた。この状況にロシアの痕跡を探すのは無意味な試みだ」",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcFU1ajFUVnR6YVljWEhGY2NhdmFzX0puQzF1X2V5VEFUa0J4a3E5V3JjMGxmUUJRaUxlUTBnMHJseUdfdGEtcFl1M0kxWEpNMVFEX3U4TFZDNXBIbWZmTE41TjNESEtocHZIT3k2R0Zwc2ZIM3FUNDNDVWtpY19jUXc0clF0QVhEeE52X2ZhZ2xxQ1lzajBZZmhxZTlyWUc2NTBsM2FONkI2R1JiMVE?oc=5",
    "source": "Informat.ro",
@@ -476,6 +492,13 @@
    "source": "東洋経済オンライン",
    "at": "2026-12-29T15:00+09:00",
    "topic": "北朝鮮"
+  },
+  {
+   "title": "米、中国ＣＸＭＴを軍関連企業リストから除外",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUWxOV19yUGp5S09hVFBBMjZlVmRIUFBlQ0JGelF1Tlo3Wl85ejZYSmlkU1pYT3FOR0JQem5ielNTOFllam92d1hhUjMtQnIwOWc5ZWJvSHBzU1pQcTlMSnIyMHdtSlRPRmxGd1h4NWpCbTdHa0RuLTllQmxudk9yNEZMNnpiVVh6WFE?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-29T14:26+09:00",
+   "topic": "中国・台湾"
   },
   {
    "title": "ウクライナ軍、国産ミサイルだけでロシア領内への攻撃に初成功…ゼレンスキー氏「今年掲げた目標を達成」",
@@ -520,20 +543,6 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "米軍のキューバ攻撃、成功でも大きなリスク－中国が同じロジック用いる恐れ",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tWG9raWZkQ1VNUDN2VzNLV1ZMVEJKbnp2LURrV1dRbG54bVZRR0hRZ3FmLWhWZGQwYmpFbjIzYkFrRVFQOVRkZHZETkR2S2d4VjdWYm43R05YVmplVjNYUHpuOWZ1OGxDZXFtUmZpQzE5S1F6Y0NZ?oc=5",
-   "source": "Bloomberg.com",
-   "at": "2026-12-29T12:51+09:00",
-   "topic": "中国・台湾"
-  },
-  {
-   "title": "米国の対キューバ軍事攻撃に抗議、 独ベルリンで市民集会＝中国メディア",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SdDI4NGo5N0lhOHJYa2xRaEpQLXpIZFdoRnUzSEJqRWJKVTYyQXp4ckF4dHhKcGFfWVRKOEN1VGwzeGw5dE9Ed3FmSXoxZzY5UFprLXRzb19YcmpIcEE?oc=5",
-   "source": "Record China",
-   "at": "2026-12-29T12:50+09:00",
-   "topic": "中国・台湾"
-  },
-  {
    "title": "イランが米軍通信を無力化、商用通信アプリへの依存がF-15E誤射に繋がる",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNY1hxeUlaV0RmRHlkc2E1TXY5eHRHUXB4c050aDZrdWpDcFRGZVpYS0FTNFpBanlYTzZHMjk3bTF1U0pOWHZBNU1oNlI4VjA0MVJjNE5qdmpTOHJWeXRmZ1g4ZHB5OTc1bmtzQk5vUWxGdnJ6ZkZXNlcxMXBCZjAwb1F5X2pIamU1WXZwTVpndnQ2OWhGWFd1Rm84alNhTVZSZjRoamJQTks4S2lXbGowbFI3MWo5bndGOEdSV2NFM3M4eTRaRThXbkU1VXg4YVJhLVBwYmwxNzVESENJMVNCbXh1dnhzVmlJbElQRA?oc=5",
    "source": "航空万能論GF",
@@ -546,13 +555,6 @@
    "source": "Infoseek",
    "at": "2026-12-29T12:00+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "最大規模の捕虜釈放合意 ウクライナ米ロシア高官協議",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WZS1MbVZUUkdORDBJcDlDWF85TmpkN0R6Zko1c3BBbmVLM2lVUlVJamYwOUZGeXp4b1VCUzdnWlFva1VsUEswTTNtdmJMVmJOdFpJdV8xUklSMFUyUzljTTVrbw?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-29T11:58+09:00",
-   "topic": "ロシア"
   },
   {
    "title": "プーチン大統領、ロシアの巡航ミサイルがフィンランド領空に侵入したと認める",
@@ -621,9 +623,9 @@
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「攻撃」「報復」3件",
-    "中国・台湾：「攻撃」5件",
+    "中国・台湾：「攻撃」4件",
     "北朝鮮：「空爆」「ミサイル」2件",
-    "ロシア：「攻撃」「ミサイル」3件",
+    "ロシア：「攻撃」「ミサイル」4件",
     "欧州・NATO：「攻撃」「ミサイル」4件"
    ],
    "items": [
@@ -634,10 +636,10 @@
      "at": "2026-12-29T12:00+09:00"
     },
     {
-     "title": "中国外相、米国のキューバ攻撃を非難　国際法違反と主張",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc01FNGY5VHhpYXExX0pkcVQtWXFfaXRuSFFMenpkLXYzcVNFaDEwX01UdDZDX2Q3NWV0aXA2ZXNPUkFmMnFqb3RIUkZPbXpiTHVYdDBLTXl3SGtVOXFHZk9wcU5RSDhFQWdzNHZLdThocm9nR0pSOF9KZDRqeU5MbEtZbDdoeThF0gGcAUFVX3lxTE16bEFGcDl2clBnMjlqckpTSmJrYjVlVlQyMlJpcDlNMVQ4S0JtZW40ZUMtcUJkX3BrU252ZFcyLU94TU1vY290d0dKT3hXSVcyTFR6eHJPbTlZRHhtd0NwSThSTGxuZVBZYlRmaHNqYmJ0Q3NXZlFPZ2NPQkllaUdqUFdyUXVwLUtXeHNkcTd5Q1RIM0tGd3V0MVZPRA?oc=5",
-     "source": "Chosunbiz",
-     "at": "2026-12-29T13:40+09:00"
+     "title": "中国の王毅外相 アメリカのキューバ攻撃「国際法違反」と非難 日本の防衛力強化を念頭に「軍国主義復活を許さない」",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oblFwSUxybGdOVHRtYkNrSmRuSlRCbzNCaG4wVzU1NXQ3Z2hQX2NJajhPT3JDUkxIdTgydjdDQWptR2NKaFZDcl9zNVRyNmVTLTZ5aFFzdHNCaGpITlAyYTFFNkxPQ3BjbENZbVZCX2Q0eWtFUXlSMFh0ay03eGM?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-29T15:39+09:00"
     },
     {
      "title": "〈アメリカがキューバ空爆の衝撃〉けっして遠い地の出来事ではない…日本･韓国･北朝鮮それぞれの極めて複雑な関係",
