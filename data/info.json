@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-29T21:45+09:00",
- "errors": [],
+ "updated": "2026-12-29T22:00+09:00",
+ "errors": [
+  "outage"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [
@@ -169,8 +171,8 @@
     },
     {
      "title": "中国首相とミャンマー大統領会談、ロヒンギャ集団殺害認定したＩＣＪ念頭に李首相「国際関係の不公正・不平等が目立つ」",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHo2YXR0d0MwTXlXVW9aWDktQk5kOWoxYlhWV0o1MHdxZlVmTE5RVnFrMmdtQnJvOHZ6TFpLZ2VNODFPTHJWdXpiQWItLURvcHhYUE5QNVNHMHVLdmc4bWpoZi1mdGdzcUZWdFRhV2k0NHRXRk1XNFJEOEVVUmJuU045dFEzT0xq0gGOAUFVX3lxTE1xaXNXYWw2VDNVS0ZSS2VTZlQ4Y0ZhR05qbWFHY0tBaV9tNHJFZUE4bkdsY21aenQtN2poaGtRdF96R0lzaTdPUURHbF81Qzd2d2o0ZTNLb2VyZDBhNVFheDZPZUFzXzlsLWxjWThBV3k0aXduV3hkR19rZ2xOQkdvVWFndGJ6empOdC1OYWc?oc=5",
-     "source": "ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pMmZKTHdUY1VOVG9mYWNGV0lnQl9oa2hYd2FFaUZDVFNDSVNRRVNwT2Vmd2ZRTGVYaUVFUUx0QlZuaXEwdy1ENUJkMG92djZtRXRjamFMZTJlSlNyUDBMS0RCYWhhLXMxVlB0TDhNTXlzdw?oc=5",
+     "source": "Infoseek",
      "at": "2026-12-29T17:07+09:00"
     },
     {
@@ -186,16 +188,16 @@
    "label": "北朝鮮",
    "items": [
     {
-     "title": "北朝鮮ハッカー、暗号資産窃取はミサイル開発資金目的か 韓国教授に聞く 「経済制裁回避の手段に」",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10RnpVcF9hSTUwQ0tmVTVXUnM4aEZnSzBEOVlOOGdYMmJpNEdRc3VoaE1oUWZTdmIyMTJTeHRDazllbWVnNlFaMG9vNU9EVUliUldxR1BjMzhJRTIyaWtsMS1hOHV2Q3RXWTFlLU13?oc=5",
-     "source": "au Webポータル",
-     "at": "2026-12-29T20:04+09:00"
-    },
-    {
      "title": "北朝鮮のサイバー攻撃などに詳しい高麗大の金昇柱教授 - 北朝鮮ハッカー、暗号資産窃取はミサイル開発資金目的か 韓国教授に聞く 「経済制裁回避の手段に」 - 写真・画像(1/1)",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0YkpSX0pnMmwyczc5aXdpMXJpMHpVUlhYcFgwaW5oOFNIZnN3UUZia1ozUGpjNmVHT1lvX2wxMURXaVE0N3hyRGZ0bE53VkcwUkIyUzFlaw?oc=5",
      "source": "西日本新聞me",
      "at": "2026-12-29T18:43+09:00"
+    },
+    {
+     "title": "北朝鮮ハッカー、暗号資産窃取はミサイル開発資金目的か 韓国教授に聞く 「経済制裁回避の手段に」",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85U0E0eC1jdVUxaVE3cXZWN05keUZPRlJnMnRCbGdpVzJEd1lRcVJZSFZHMUwtSkZhVXJKYXpQYi1UNHBfZUJTc25SbUt2aUsxcDR0YzlB?oc=5",
+     "source": "西日本新聞me",
+     "at": "2026-12-29T18:30+09:00"
     },
     {
      "title": "キューバはもはや北朝鮮の「兄弟国」にあらず！ 注目されるトランプ政権のキューバ空爆への北朝鮮の反応",
@@ -228,16 +230,16 @@
    "label": "ロシア",
    "items": [
     {
+     "title": "ロシア軍、ウクライナ南部ザポリッジャへの攻撃継続　死者２名、負傷者９名",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSTl3Q29KU1F6XzF2ckJOOTZIc3V0bXkzNlF0NlhKeUV5NVR1X0ZqZTllRkRjNWlsZTdfTDBfUjc0VzlJX0lnUDJQMnpveTdjRkRSdllYVUJ3c1J4amxodXpaZ2sxSXUzVndRS1VLZ1JGaGw1Snl4VkZ0VUVxZFd3cHJLSS1aSDJLcmlsWE5raFdlZEVOUi0zOXdIX2xROUJ0VHFZejdOdGtaM1hKcTJoV28yNTNzZkk3Wlg4TGV0U2RHWGF4OEhz0gHMAUFVX3lxTE9DbVltTWVTR3J2WUktN2p2NUtsdlA0eDN6SkdTd19rYXQ4YTZCV0VTT3A1QlJPMnVlS2Vyc0RWaEVrclRHbG9USG9CN2YxZHdCS0hoUGJEMzRYMk5aeEx4YXJLckViQ3UtZXJaZUpTU3VmMUM0WENwc0xQVW1PZjNaVDdfUUZpYnhJamRFSXdHUi1OVDZRQWU5V3V0SkdyaG9NWURuVHhhZC1fVzB3YlhzNlQ4Rml5SDZiOHNBaWY4UmJuRnJwWWRHaEhoWQ?oc=5",
+     "source": "ウクルインフォルム通信",
+     "at": "2026-12-29T21:12+09:00"
+    },
+    {
      "title": "ウクライナ東部ハルキウ州でロシア軍の攻撃により４名が死亡",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZHlVbi1NekpwenZNVWxMZ3MzbHBqU2tLLXdFS1l3N2M4ZU9hMGhGNTNNNFljV3U5RTVrMVhKdFNNZ0tocHRVVkNaZGpVSkpwcy1ScnFBa0dTb3pxaUxoVS16a1NwTEIzcUN5bEJKOVd5VFdHeHZfcFNHYzFMTTNDYlNfM2k2N2MzOXdOSzhWZDhadW9SRHQ1SDBka2NfaGNQQ0dhZGEyVTIyUkNSUlBMVkdVWFZLclBSeVI00gHAAUFVX3lxTE82dkZOYVRvRTU0dFFTVjJaV2RtaFRZX3JMeEx0cUEzQktGLUdrNkJFVGVmNUdnamtBMmFtbnRqNFMtSmFhUy1DQ3kwZ3FOWDU5TUxOR1pjUnhqT1lBZ19QUUJOdVlISUJPeWtNY1RFMXpYQ2VJa0hlTVZnVHJLOV9vVkxraTI1TnZRQUFFblZvU080Z3BKRFJ5b2hQOEZrU2d0QTA4am91enVFbE1wMFJzQUY3djVkejRfemFLemt4TQ?oc=5",
      "source": "ウクルインフォルム通信",
      "at": "2026-12-29T18:45+09:00"
-    },
-    {
-     "title": "ロシア軍、ウクライナ南部ザポリッジャの企業や住宅を航空攻撃　死者１名、負傷者複数",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZGFSbTRiU2tvSW9kbDhWTTBydGV4d0xDbXlxZXNvcjZMLURnbnlJcHZ5cjZ2UTlmd3ZNYnVTX2p1RHBmYXFqVTM1S2ZtRnlIa3VDdy1xNmk0QkdsVVhEcV96aFRZakpYdlFOZlVaNkZoX0ZKZzg2QUtxV2NxeWhaVURZU1BBdVZXSnRUX2VSajdiU2ltT2JpM01SeE1ka3ZhbVBOWENlOGFYSjJnUmt0UmlrclFEdlJoUHBhczk1YjFCTzdEMUJoR1dVaDNCb01saG9Ea0VucS1xZUsxd3lWZDFLSjJYVTTSAewBQVVfeXFMT2xlTkJuSXBhUnhQZzZRZUd4bTQyTWpZQ0JCRllaNDA4a1ktbXhiUGQ0NUU5T0RJNF9DeGZhd0hzZ1JGdzFZYmNTXzlncTBPM1ZrN0poVmJkb1pidGZfQTNWVnJ5U0JscnNwNVBtRHlZc3Zzcjh0OEZrTjBFY3VsbU9kdXJQT3BPU2FIQ0ZjdlZRWGwzWEF1N2hja1RvQVdpMXJReTZoaEo1UHdjU19Wam5tN0owSWhqTFpEQ3c3LTdhd3drOERUMWYwTGdHRXgtbm4wbWkxVmR4LXlKX2FSRFNyTUJiZVdIckdUS2g?oc=5",
-     "source": "ウクルインフォルム通信",
-     "at": "2026-12-29T17:58+09:00"
     },
     {
      "title": "ウクライナは領土を奪回し、2026年の前線でロシア軍の前進を鈍化させている",
@@ -355,19 +357,25 @@
    "at": "2026-12-29T20:13+09:00"
   },
   {
-   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrNDZ6UUF4d3I5RG9jMWFQdEh4cWg5aHl0R0ZLVVlscERHLXRtdGFvUnZTN0pVY1FLak8xOHNnaGQxdGN3WDhoMmJReGZCSmZWV0pvWEJvcDQwSUVfd3lad09oVEhsd2tla3ItSU9SWnVjSGJ3?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-29T10:54+09:00"
-  },
-  {
    "title": "クリスマス停戦終了で攻撃再開 キーウに弾道ミサイル、１人死亡",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ld3NsdnZ0a3pqNXViNkhmdUkwZ0ZBWHc0NmN3NXd4ZmpJRmQ5VGhyOFdPVFFPeDFtUG05eGxkdHJpRm02a09md3QxVEdKSFpUTVE?oc=5",
    "source": "山陽新聞",
    "at": "2026-12-29T09:50+09:00"
+  },
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TS0lMN0VXN3AxbkxUMktGOGl0TnV4WFBWTlJWNXUzb2VjVWxfY2V2NFJHZ2RnV3ZwSmhHb2FEWXlxU3M4RjF5VkEwaEtZREVKVm1mN0xsRHRoTjU3eDZjbm5EZTU2ZHd6U0tZeFZXSHd0aTg?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-29T09:00+09:00"
   }
  ],
  "cyber": [
+  {
+   "title": "西日本１２８信金でシステム障害 決済、ＡＴＭ利用できず | 全国のニュース",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lcm1KamR1QTI1UFV0VkRVNFNobzhvX3NPX2VJU3RsZThwWVpZWXNPYmNkXzVrNW9CNUhtUUdNRHdVbTBoMjlYNS1ZSDBpRzdiOW5VMUhXaElKblhxRS0weW8yMzlKRloxYmtsag?oc=5",
+   "source": "福井新聞社",
+   "at": "2026-12-29T21:24+09:00"
+  },
   {
    "title": "気象情報不具合のおわび",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RbElPaWZwNmxPcDhiVFBLbGhfNlVWUlVqb2JNQ2FCWjlKbmFHNU1YSUJTT1czZG5YdHJ0NDJLeVRfWkY5aUhud1pQTi0wTExJQWJrUg?oc=5",
@@ -424,9 +432,15 @@
   },
   {
    "title": "韓国法務部に不正アクセス 外国人の個人情報39万件超流出",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FX3RwQmEtRU9kZnk2UTZaWWtoSm14OUtJNWhjdDdNQmJjZE9aYWZoNWZpME1aRXA3RUQwTzNjcHVoeG1iS1FneHltYnFYM1ZMYjFVT3dLODBqaWNlQW9INmx2TThaSFFCajZVTWxZMkg0TFNlQzlHR0R6RUNOUGs?oc=5",
-   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiaDZITjd1clgtcjdIWlE4ZkxlNVBTM3JqRGNCZEJ1Q3BFRlJvYU1zT3luOE1rREpBQzFVSXVmZlduOHRmMWFVOHJidDRfYTNEbzRQTWFDdGgzdw?oc=5",
+   "source": "聯合ニュース",
    "at": "2026-12-29T19:39+09:00"
+  },
+  {
+   "title": "みずほ銀行、１月１日午前２時から３日午前８時までネットバンキングなど一時休止…サイバー攻撃予防で（読売新聞オンライン）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SekxjNk4zVlVTWHBwZFlFWER1YjFYT0Zld1JDeXE5TUlXcV95Tmh3WHZfUlZmaUdOYmdubmVTNGZPdXBKZldHMWcwMnRQWEpXNklmd2dXUzhFc2VDOXBLdVZ0aExCY1hRZmY2NXoycFV5OUNsbVdHSGJLZHZ4UTQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-29T19:07+09:00"
   },
   {
    "title": "見学予約登録サイトにおける不正アクセスについて",
@@ -445,29 +459,10 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54a291TDB0S2QzcGY0bVhYcUxmWEMwYmRCWWlWUlM2V3ItVTVwSHl3X2xSYTVNMUptMmlkUHA0Z25KN1pJU3FHN2c2Q0lFSmx1blBXR2VEVlhoTXR4dmtJ?oc=5",
    "source": "千葉テレビ放送株式会社",
    "at": "2026-12-29T18:39+09:00"
-  },
-  {
-   "title": "東京電力パワーグリッド、電気の新増設のWeb受付を停止 不正アクセスの疑い",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SZVhKSWZFQnppT3FfWHRPaEw5emxULU05TDlwUlREX2M5UXhoMXF3cVY2QWdBT3RBVTBhSm43dTRFRFMzYTNZdGZnbWFZQktZUGc?oc=5",
-   "source": "CNET Japan",
-   "at": "2026-12-29T18:29+09:00"
-  },
-  {
-   "title": "ソフマップ 不正アクセスで顧客情報11万件余が漏えい",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wTVdSaXA5a3NtWi1PVTVfZGhLbmdlZHM2a0hXMC1xZjgyVURaRG1hT1VOYWE2UlRpbHhJWEpkak0tamNSMnFlMC1WU0plT09SbU52ei0wd0Fmd0h1ZDVr?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-29T18:23+09:00"
   }
  ],
  "tokyo": [],
- "osaka": [
-  {
-   "title": "横浜グリーンエクスポに向け　テロ想定した合同訓練　警察・消防など６機関が連携〈横浜市旭区・横浜市瀬谷区〉",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16Z2p3VVV0ZE9yeFptcnQzeGFFZDJkRnVMcGFMNnptT1doRGlGZ2hvaTlHY0RwY2h3dWpDRWh6UzlrcnpEcHRCRWZ3U2VReEhWa2lrUEo1VVZvMHNteEJoTlJ4RVJyLWNSZHJWdWJjSzFCN3M0UVJQR3BmUdIBgAFBVV95cUxQLXdrV081WFJRalRWbElySUYwUV91VnNGaW5lYkxta3JlWFA1ZktZMll1b2FDc2VaMXdVVVhFcmFpVzFhRFNZR2xWV2loWDJqazUtZXVYTFlINjA1YktRUno1MXZuNzBxM3lPTXBoQlc4akdRU0pPSzB5TDA0OEEwTg?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2026-12-28T22:00+09:00"
-  }
- ],
+ "osaka": [],
  "world": [
   {
    "title": "米空軍、イラン戦争で準備不足露呈―機密報告書が対中戦への懸念指摘",
@@ -477,11 +472,11 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "北朝鮮ハッカー、暗号資産窃取はミサイル開発資金目的か 韓国教授に聞く 「経済制裁回避の手段に」",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10RnpVcF9hSTUwQ0tmVTVXUnM4aEZnSzBEOVlOOGdYMmJpNEdRc3VoaE1oUWZTdmIyMTJTeHRDazllbWVnNlFaMG9vNU9EVUliUldxR1BjMzhJRTIyaWtsMS1hOHV2Q3RXWTFlLU13?oc=5",
-   "source": "au Webポータル",
-   "at": "2026-12-29T20:04+09:00",
-   "topic": "北朝鮮"
+   "title": "ロシア軍、ウクライナ南部ザポリッジャへの攻撃継続　死者２名、負傷者９名",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSTl3Q29KU1F6XzF2ckJOOTZIc3V0bXkzNlF0NlhKeUV5NVR1X0ZqZTllRkRjNWlsZTdfTDBfUjc0VzlJX0lnUDJQMnpveTdjRkRSdllYVUJ3c1J4amxodXpaZ2sxSXUzVndRS1VLZ1JGaGw1Snl4VkZ0VUVxZFd3cHJLSS1aSDJLcmlsWE5raFdlZEVOUi0zOXdIX2xROUJ0VHFZejdOdGtaM1hKcTJoV28yNTNzZkk3Wlg4TGV0U2RHWGF4OEhz0gHMAUFVX3lxTE9DbVltTWVTR3J2WUktN2p2NUtsdlA0eDN6SkdTd19rYXQ4YTZCV0VTT3A1QlJPMnVlS2Vyc0RWaEVrclRHbG9USG9CN2YxZHdCS0hoUGJEMzRYMk5aeEx4YXJLckViQ3UtZXJaZUpTU3VmMUM0WENwc0xQVW1PZjNaVDdfUUZpYnhJamRFSXdHUi1OVDZRQWU5V3V0SkdyaG9NWURuVHhhZC1fVzB3YlhzNlQ4Rml5SDZiOHNBaWY4UmJuRnJwWWRHaEhoWQ?oc=5",
+   "source": "ウクルインフォルム通信",
+   "at": "2026-12-29T21:12+09:00",
+   "topic": "ロシア"
   },
   {
    "title": "キューバ攻撃はトランプ流「軍事外交」 中国への牽制、日本に迫る防衛負担増",
@@ -505,6 +500,13 @@
    "topic": "北朝鮮"
   },
   {
+   "title": "北朝鮮ハッカー、暗号資産窃取はミサイル開発資金目的か 韓国教授に聞く 「経済制裁回避の手段に」",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85U0E0eC1jdVUxaVE3cXZWN05keUZPRlJnMnRCbGdpVzJEd1lRcVJZSFZHMUwtSkZhVXJKYXpQYi1UNHBfZUJTc25SbUt2aUsxcDR0YzlB?oc=5",
+   "source": "西日本新聞me",
+   "at": "2026-12-29T18:30+09:00",
+   "topic": "北朝鮮"
+  },
+  {
    "title": "対キューバ軍事攻撃に抗議、米ニューヨークで市民が集会＝中国メディア",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SZ2p5TG5UcGR2UHpjeE9lMFdoUTExNldOMWFVbndsdjJWZktRT1ZqSnM1bEFrQVZxTDF5UkF4cFNwZHlXU1BnQllWY3BWVU03YnRoalVaMlJNdjJpb3c?oc=5",
    "source": "Record China",
@@ -517,13 +519,6 @@
    "source": "Infoseek",
    "at": "2026-12-29T18:11+09:00",
    "topic": "中国・台湾"
-  },
-  {
-   "title": "ロシア軍、ウクライナ南部ザポリッジャの企業や住宅を航空攻撃　死者１名、負傷者複数",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZGFSbTRiU2tvSW9kbDhWTTBydGV4d0xDbXlxZXNvcjZMLURnbnlJcHZ5cjZ2UTlmd3ZNYnVTX2p1RHBmYXFqVTM1S2ZtRnlIa3VDdy1xNmk0QkdsVVhEcV96aFRZakpYdlFOZlVaNkZoX0ZKZzg2QUtxV2NxeWhaVURZU1BBdVZXSnRUX2VSajdiU2ltT2JpM01SeE1ka3ZhbVBOWENlOGFYSjJnUmt0UmlrclFEdlJoUHBhczk1YjFCTzdEMUJoR1dVaDNCb01saG9Ea0VucS1xZUsxd3lWZDFLSjJYVTTSAewBQVVfeXFMT2xlTkJuSXBhUnhQZzZRZUd4bTQyTWpZQ0JCRllaNDA4a1ktbXhiUGQ0NUU5T0RJNF9DeGZhd0hzZ1JGdzFZYmNTXzlncTBPM1ZrN0poVmJkb1pidGZfQTNWVnJ5U0JscnNwNVBtRHlZc3Zzcjh0OEZrTjBFY3VsbU9kdXJQT3BPU2FIQ0ZjdlZRWGwzWEF1N2hja1RvQVdpMXJReTZoaEo1UHdjU19Wam5tN0owSWhqTFpEQ3c3LTdhd3drOERUMWYwTGdHRXgtbm4wbWkxVmR4LXlKX2FSRFNyTUJiZVdIckdUS2g?oc=5",
-   "source": "ウクルインフォルム通信",
-   "at": "2026-12-29T17:58+09:00",
-   "topic": "ロシア"
   },
   {
    "title": "米軍 キューバ攻撃後もイラン攻撃 「ホルムズ海峡で革命防衛隊の海上ドローン破壊」",
@@ -555,8 +550,8 @@
   },
   {
    "title": "中国首相とミャンマー大統領会談、ロヒンギャ集団殺害認定したＩＣＪ念頭に李首相「国際関係の不公正・不平等が目立つ」",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHo2YXR0d0MwTXlXVW9aWDktQk5kOWoxYlhWV0o1MHdxZlVmTE5RVnFrMmdtQnJvOHZ6TFpLZ2VNODFPTHJWdXpiQWItLURvcHhYUE5QNVNHMHVLdmc4bWpoZi1mdGdzcUZWdFRhV2k0NHRXRk1XNFJEOEVVUmJuU045dFEzT0xq0gGOAUFVX3lxTE1xaXNXYWw2VDNVS0ZSS2VTZlQ4Y0ZhR05qbWFHY0tBaV9tNHJFZUE4bkdsY21aenQtN2poaGtRdF96R0lzaTdPUURHbF81Qzd2d2o0ZTNLb2VyZDBhNVFheDZPZUFzXzlsLWxjWThBV3k0aXduV3hkR19rZ2xOQkdvVWFndGJ6empOdC1OYWc?oc=5",
-   "source": "ｄメニューニュース",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pMmZKTHdUY1VOVG9mYWNGV0lnQl9oa2hYd2FFaUZDVFNDSVNRRVNwT2Vmd2ZRTGVYaUVFUUx0QlZuaXEwdy1ENUJkMG92djZtRXRjamFMZTJlSlNyUDBMS0RCYWhhLXMxVlB0TDhNTXlzdw?oc=5",
+   "source": "Infoseek",
    "at": "2026-12-29T17:07+09:00",
    "topic": "中国・台湾"
   },
@@ -612,9 +607,9 @@
  ],
  "status": {
   "osaka": {
-   "level": "green",
+   "level": "yellow",
    "reasons": [
-    "警報なし・大きな揺れや停電の報道なし"
+    "「西日本１２８信金でシステム障害 決済、ＡＴＭ利用できず | 全国のニュース」"
    ]
   },
   "japan": {
@@ -646,10 +641,10 @@
      "at": "2026-12-29T19:00+09:00"
     },
     {
-     "title": "北朝鮮ハッカー、暗号資産窃取はミサイル開発資金目的か 韓国教授に聞く 「経済制裁回避の手段に」",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10RnpVcF9hSTUwQ0tmVTVXUnM4aEZnSzBEOVlOOGdYMmJpNEdRc3VoaE1oUWZTdmIyMTJTeHRDazllbWVnNlFaMG9vNU9EVUliUldxR1BjMzhJRTIyaWtsMS1hOHV2Q3RXWTFlLU13?oc=5",
-     "source": "au Webポータル",
-     "at": "2026-12-29T20:04+09:00"
+     "title": "北朝鮮のサイバー攻撃などに詳しい高麗大の金昇柱教授 - 北朝鮮ハッカー、暗号資産窃取はミサイル開発資金目的か 韓国教授に聞く 「経済制裁回避の手段に」 - 写真・画像(1/1)",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0YkpSX0pnMmwyczc5aXdpMXJpMHpVUlhYcFgwaW5oOFNIZnN3UUZia1ozUGpjNmVHT1lvX2wxMURXaVE0N3hyRGZ0bE53VkcwUkIyUzFlaw?oc=5",
+     "source": "西日本新聞me",
+     "at": "2026-12-29T18:43+09:00"
     }
    ]
   }
