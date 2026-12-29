@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:15+09:00",
+ "updated": "2026-12-29T13:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -192,12 +192,6 @@
      "at": "2026-12-29T11:00+09:00"
     },
     {
-     "title": "【独自】北朝鮮のミサイル、精度向上 ウクライナ「誤差数メートルに」",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDBwWmp3blhPZkpZUzlLZFJJa1QwWGxPa0VBT2lnMGZLajcwSUloQ2FtVW1nZUZUYk1rNHo1SU5MUUxSNEF5VUJXMWhXT1k2RFFaZFhsUWxSTnpwZ3ktSksyS1JYR3ktNUxDLWFKeU90OFo2MEppdXNMUEluU0thWVJINnpFZ3hT?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-29T09:47+09:00"
-    },
-    {
      "title": "カナダ海軍が北朝鮮の「瀬取り」監視 2018年以降16回目",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mZDlxc3c5N29xVVFzMUZKU0dqZXdnd1ZPb242YUtwUXUxLXRJNjRNVmpwR2VFeXlKcS03LUhzYWt0bTNxNHBTT0pJckF2bE1yc3hHVA?oc=5",
      "source": "朝雲デジタル",
@@ -220,6 +214,12 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS2RscVR6ZHpHLTM5YWROQjRaWWdKMmFmX28wMkpEUWEyN1EzdkluZ2xpVkxYMVRSMlNWaUlMeVV3MmJ2dzlvZ0JvbkRxaUkwa09WOHdKdTJ2Ynpyd3M1bWdpUUYzSjdHSzlJWVRBQWdUdFRyYk1yS0J1amhYcU5mMTFyRXhqb1BzYzcwZzJB?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-28T17:57+09:00"
+    },
+    {
+     "title": "ロシアに派兵された北朝鮮軍副総参謀長に何があったのか？ 「上将」から「中将」降格の謎（辺真一） - エキスパート",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVE5CR0Z5SUk5TDRxRXhfektiQ2xxeVVtQ1BPSXR3dDR0Uk5PeFh5SE5FbFR1eDFaSW8wZzY4V3B6QUpBY3NLdUI0S3R0Mm5sb2FGYU1ROHBoeDU1d1NNUFlPQVFLZmVUZXlidWg3SWdxWWptekc5V3IxU3hWVlBfZU1kZklTazNt?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-28T16:00+09:00"
     }
    ]
   },
@@ -310,16 +310,16 @@
  ],
  "nankai": [
   {
+   "title": "写真・図版（1枚目）| 南海トラフ地震、愛知県の最大死者想定は2万7,000人。「防災を知識から行動へ」創業119年の専門商社が実践型防災教育を発信",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4TlBfWEJrX1RlR0lXSkttNFc5X0dSRVdqV0YtX1VzMkFWa243dWlnV2JGNkx4ODlteGJmb0ttb284WDJhdjlfei1yckZsLWVaZXhYc2tn?oc=5",
+   "source": "AERA DIGITAL",
+   "at": "2026-12-29T11:28+09:00"
+  },
+  {
    "title": "和歌山県独自の南海トラフ被害想定と行動指針を公表へ",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KZE5tZERUR0lYNU9XdzZRSklVV2VaaDJ4N2tCUWI1Uml4OG9WalhwR0ozMjJ5N3g4QUg1dlhQT3hLbTBIZS1laDNHc1ZIM2Z2ZzV4REFucFN1QXQyVHRB?oc=5",
    "source": "NHKニュース",
    "at": "2026-12-29T05:55+09:00"
-  },
-  {
-   "title": "愛知で約30年ぶりの震度5強 南海トラフ地震評価検討会｢特段の変化なし｣ 防災庁｢水やトイレなど日頃の備えを｣",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MT2lLWEFSY1Fxemp0RS1lYU4xREt6emJIV2lhZ1VJNzFwOE9WdzBGS3JpR2NZbUhxUDhLRkw2cXhtMFNMSWc4czhrVC1iSFl5OFhtOFJwNDJqamZhUnNZ?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-28T06:49+09:00"
   },
   {
    "title": "展望２０２７香川　リーダーに聞く（４）金田義行香川大地域強靱化研究センター長　南海トラフ地震　自発的に備えを進めて｜四国新聞WEB朝刊",
@@ -353,12 +353,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ld3NsdnZ0a3pqNXViNkhmdUkwZ0ZBWHc0NmN3NXd4ZmpJRmQ5VGhyOFdPVFFPeDFtUG05eGxkdHJpRm02a09md3QxVEdKSFpUTVE?oc=5",
    "source": "山陽新聞",
    "at": "2026-12-29T09:50+09:00"
-  },
-  {
-   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TS0lMN0VXN3AxbkxUMktGOGl0TnV4WFBWTlJWNXUzb2VjVWxfY2V2NFJHZ2RnV3ZwSmhHb2FEWXlxU3M4RjF5VkEwaEtZREVKVm1mN0xsRHRoTjU3eDZjbm5EZTU2ZHd6U0tZeFZXSHd0aTg?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-29T09:00+09:00"
   }
  ],
  "cyber": [
@@ -405,6 +399,12 @@
    "at": "2026-12-29T09:27+09:00"
   },
   {
+   "title": "ベネッセ会員サイトに不正アクセス 「進研ゼミ中学講座」など会員番号約2万3000件が漏洩か",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQSzRIYmxrQTZnSzRvNldma0pTLTcyb0gtQmhFaU1WOENJUnlxRnlRcVpiS3ZWLWJ3d28zZU44WHdyZE1uRjUyM242Z0FydC0y?oc=5",
+   "source": "KSBニュース",
+   "at": "2026-12-29T13:24+09:00"
+  },
+  {
    "title": "新興の天地人、水道利用者など個人情報漏洩か 委託先に不正アクセス",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MWHRESUN6bjgyQTNZTmVwREdWVFBNbGxQMVFUYlhyLUFjODRvZ083TFRWblhKOVhHMGVndWJ2ZHBwZTFGQU43RGFlTnYyeGhJbVM5N2d4MjdLQ3lQYTVjNl9EVVJ6NTdPWVdUZg?oc=5",
    "source": "日本経済新聞",
@@ -444,12 +444,6 @@
    "title": "自転車の青切符導入に相次ぐ不正アクセス 宮崎市250キロ爆弾など生活を脅かした宮崎の2026年を振り返る（MRT宮崎放送）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OczlFQ2dTcm9EaHdaUWZwS1FSQXhfaEVCSThtSnQ5ZVlnVEVBMEpBWl92Z0hsaEEwckM0cWtRUkVhQ09EQTNZcTJIcWFUWkszcHpvM2ZCUUwxbnZ6MDBfdmFKRzZXYXJaendDUlZWeHN3LV9MWE82WjU4dlZCNmM?oc=5",
    "source": "Yahoo!ニュース",
-   "at": "2026-12-29T12:00+09:00"
-  },
-  {
-   "title": "英ボーダフォンにサイバー攻撃、英国の顧客2万5,000人未満に影響 銀行口座番号などにアクセスの恐れ｜情報漏洩ニュース",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT2l0NkQzeFQ3ZnBlSWJoaHNqSWFSa0tnS0NrUzRiNjE4OVpyLTA1ZzZCcWNPYnh1cTctanpOdnNITjdSeHRLaHlNYjd5SUplSGtZRWlXSG9Mam9zMXVhTEFsRl9FOXFrZE9rcGhsVjZ0MlJ3U1ZrX3k2d01IUDVIOFBueGZ2WVhzc0R5WEhEZTZsOHBjZlR5bW9qcw?oc=5",
-   "source": "合同会社ロケットボーイズ",
    "at": "2026-12-29T12:00+09:00"
   }
  ],
@@ -583,13 +577,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "【独自】北朝鮮のミサイル、精度向上 ウクライナ「誤差数メートルに」",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDBwWmp3blhPZkpZUzlLZFJJa1QwWGxPa0VBT2lnMGZLajcwSUloQ2FtVW1nZUZUYk1rNHo1SU5MUUxSNEF5VUJXMWhXT1k2RFFaZFhsUWxSTnpwZ3ktSksyS1JYR3ktNUxDLWFKeU90OFo2MEppdXNMUEluU0thWVJINnpFZ3hT?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-29T09:47+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "(緯度経度 世界は今)ロシアと欧州緊張高まる 兵器工場で火災、爆発相次ぐ 2026.12.29付",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxdWk3dnRZSzc3NjhkbHdEamZlT1hIdVRZcFIxRTlsOVEzNnZ3dzRnOElVMW15dkxTZVZKMUJBS0RLZ21KR0sxZkVkZTRSWlBmaTdfVVFsTDNYZkpORFpCN3U5MkZtWTBQNmFRMlN3?oc=5",
    "source": "公明新聞電子版プラス",
@@ -602,6 +589,13 @@
    "source": "Bloomberg.com",
    "at": "2026-12-29T08:03+09:00",
    "topic": "欧州・NATO"
+  },
+  {
+   "title": "カナダ海軍が北朝鮮の「瀬取り」監視 2018年以降16回目",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mZDlxc3c5N29xVVFzMUZKU0dqZXdnd1ZPb242YUtwUXUxLXRJNjRNVmpwR2VFeXlKcS03LUhzYWt0bTNxNHBTT0pJckF2bE1yc3hHVA?oc=5",
+   "source": "朝雲デジタル",
+   "at": "2026-12-29T07:08+09:00",
+   "topic": "北朝鮮"
   }
  ],
  "status": {
@@ -612,9 +606,9 @@
    ]
   },
   "japan": {
-   "level": "yellow",
+   "level": "green",
    "reasons": [
-    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か）"
+    "大きな地震やミサイルの報道なし"
    ]
   },
   "world": {
@@ -622,7 +616,7 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」「報復」3件",
     "中国・台湾：「攻撃」「封鎖」2件",
-    "北朝鮮：「ミサイル」2件",
+    "北朝鮮：「ミサイル」1件",
     "ロシア：「攻撃」「ミサイル」3件",
     "欧州・NATO：「攻撃」「ミサイル」5件"
    ],
@@ -640,10 +634,10 @@
      "at": "2026-12-29T12:50+09:00"
     },
     {
-     "title": "【独自】北朝鮮のミサイル、精度向上 ウクライナ「誤差数メートルに」",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDBwWmp3blhPZkpZUzlLZFJJa1QwWGxPa0VBT2lnMGZLajcwSUloQ2FtVW1nZUZUYk1rNHo1SU5MUUxSNEF5VUJXMWhXT1k2RFFaZFhsUWxSTnpwZ3ktSksyS1JYR3ktNUxDLWFKeU90OFo2MEppdXNMUEluU0thWVJINnpFZ3hT?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-29T09:47+09:00"
+     "title": "北朝鮮の弾道ミサイル発射は3.5倍に 金正恩総書記の思惑は 2027年米朝首脳会談実現か 専門家が指摘する日本へのリスク",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS2RscVR6ZHpHLTM5YWROQjRaWWdKMmFmX28wMkpEUWEyN1EzdkluZ2xpVkxYMVRSMlNWaUlMeVV3MmJ2dzlvZ0JvbkRxaUkwa09WOHdKdTJ2Ynpyd3M1bWdpUUYzSjdHSzlJWVRBQWdUdFRyYk1yS0J1amhYcU5mMTFyRXhqb1BzYzcwZzJB?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-28T17:57+09:00"
     }
    ]
   }
