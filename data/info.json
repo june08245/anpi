@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:45+09:00",
+ "updated": "2026-12-29T18:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -15,6 +15,16 @@
   "reported": "2026-12-29T04:32:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-29T17:43:00+09:00",
+   "place": "静岡県中部",
+   "mag": "3.2",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-29T16:30:00+09:00",
    "place": "熊本県天草・芦北地方",
@@ -84,16 +94,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-28T00:03:00+09:00",
-   "place": "茨城県沖",
-   "mag": "3.8",
-   "maxi": "3",
-   "maxiRank": 3,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -101,6 +101,12 @@
    "key": "iran",
    "label": "イラン・アメリカ",
    "items": [
+    {
+     "title": "トランプ氏、イラン・ピックアックス山へ「攻撃を検討している」…キューバ攻撃会見で改めて警告",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZN0p1bjZENk1ibWNfZEZndWFLbEdyTlRSWXNQRUxKVjJaTnlXcE5rYktCOFZZNkxPbHpfNzZOdjZtV0NtYUJSS28wVmdXSF9ac1FpeF9hbjU5UmFqcFZqWUZB?oc=5",
+     "source": "読売新聞",
+     "at": "2026-12-29T17:39+09:00"
+    },
     {
      "title": "「キューバはイランではない」…米軍の空爆にも韓国株価指数5200回復、原油価格と金価格は下落（中央日報日本語版）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuaVZJaTNONXhiX0FlWFhNWExrQWNYcUxuN3JQQVRwS0NaSTFsTjlHSkhfOENsZjBNNW5SdVBHMXNRSnpvZmJ3T1l3dmhSU3ZRTEwtejZtS0o5YVFZNFRTNUpBMHBrZElkbDRpWnhuQlhNaEhsU2NjNmsxcy1IeVU?oc=5",
@@ -111,7 +117,7 @@
      "title": "米軍 キューバ攻撃後もイラン攻撃 「ホルムズ海峡で革命防衛隊の海上ドローン破壊」",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85TlIzN2FGWTIxdnhBVVU4VEdWeWZZY0dqQnVQQjJhT1BfZDZKT3B0LVZmbWNPdE1YcGFzV3B5RmV4S3RkZ2V2WDVDbEZKVnNlRFo2dFFVYk5fVUpFME5NQzZycW1GWTY5bERReEx0X29DeGFycmxsNVRR?oc=5",
      "source": "テレ朝NEWS",
-     "at": "2026-12-29T15:55+09:00"
+     "at": "2026-12-29T17:20+09:00"
     },
     {
      "title": "米軍、イラン戦争の準備不足…問題解決できなければ対中戦も困難",
@@ -130,12 +136,6 @@
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa2Y0WTRzbnNuS2Q2c0t0TjFGc0VfRlI0UFNhM2Nqd1MwRlVrZGVZOTdXUXVmQ1hkVlF0elg4akRWSEpaQUZILThGWDVyUnBpVkp1Znl3dUNoTmF6a2U3b0NzejNDanZRMTVZQzFlbFRJMnBDcm43Z2w1QjdZOHRWZmJmeG0wUXZxV0tfNE9iQdIBlAFBVV95cUxQMHNIVWQ4ZlhZbHFPNTQ4bV9BdC1haTIxVzNLbkdycXlRNURxSmJCZTdJU2t0Z0ZQLVhkNUxDNHE1UVB4S29ZTlFxX1k3akJRalIwLU1yejZuNWlEdWV4STdYRS0xZ3E4WXp4VXQtbkNWZlV5dXh3Qms0MzN3WEhMSDVTWEFqSllPazN1ZURTQ1p0RDJq?oc=5",
      "source": "Infoseek",
      "at": "2026-12-29T12:00+09:00"
-    },
-    {
-     "title": "米軍がイラン無人艇を破壊　革命防衛隊が沿岸地域から発進、機雷敷設の疑いと発表",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoZGZTZGNtd3E3WVFla2lnVUVhT002cWFrbVE3RHZINElWYlV0dWJiNUh1d3lmZHR3UVVqcFYtNjhnMjBBYldGYnRRWjlsRW5TNWl2eDYxUmhOb2VfeVN6ZHJOTjVnV1hHdmpLZFdBcFg1dHI40gGIAUFVX3lxTFBvNFdiNkZuVWFDemJkRk01RExTWjE1bUJ1eENuYWFpeHpTenRvanZHTXJwRkdtX01VakpiUDU3TTQzbFZiUXVhYW4tTWFOcHFrVFA4aUZocnFiOVFUOF9MVmpxeXItOTZKQXJzLUl3WG5fUEM3RUVrRjV3M0VhR3RMcE80X01Ba00?oc=5",
-     "source": "イザ！",
-     "at": "2026-12-29T11:21+09:00"
     }
    ]
   },
@@ -204,22 +204,22 @@
      "at": "2026-12-29T11:00+09:00"
     },
     {
+     "title": "【独自】北朝鮮のミサイル、精度向上 ウクライナ「誤差数メートルに」",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDBwWmp3blhPZkpZUzlLZFJJa1QwWGxPa0VBT2lnMGZLajcwSUloQ2FtVW1nZUZUYk1rNHo1SU5MUUxSNEF5VUJXMWhXT1k2RFFaZFhsUWxSTnpwZ3ktSksyS1JYR3ktNUxDLWFKeU90OFo2MEppdXNMUEluU0thWVJINnpFZ3hT?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-29T09:47+09:00"
+    },
+    {
+     "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TS0lMN0VXN3AxbkxUMktGOGl0TnV4WFBWTlJWNXUzb2VjVWxfY2V2NFJHZ2RnV3ZwSmhHb2FEWXlxU3M4RjF5VkEwaEtZREVKVm1mN0xsRHRoTjU3eDZjbm5EZTU2ZHd6U0tZeFZXSHd0aTg?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-29T09:00+09:00"
+    },
+    {
      "title": "カナダ海軍が北朝鮮の「瀬取り」監視 2018年以降16回目",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mZDlxc3c5N29xVVFzMUZKU0dqZXdnd1ZPb242YUtwUXUxLXRJNjRNVmpwR2VFeXlKcS03LUhzYWt0bTNxNHBTT0pJckF2bE1yc3hHVA?oc=5",
      "source": "朝雲デジタル",
      "at": "2026-12-29T07:08+09:00"
-    },
-    {
-     "title": "ウクライナ戦争に必死に学ぶ北朝鮮、日米韓との圧倒的な戦力差を埋める新たな戦い方",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52N0hYSjdadU5OWUJEZ0dYVGJUdTQwbEFELXZiWGhXTTkyOUt2WktyZ0Z0dFU0Z0lDVUZ0M1JkM2s3Wk5SeGY0cWZRa0U2bVlnNk9ERVltX3JnVHBWaFY2djlvbzVUS3Fy?oc=5",
-     "source": "JBpress",
-     "at": "2026-12-29T06:44+09:00"
-    },
-    {
-     "title": "米国が標的としたキューバのドローン、北朝鮮の設計とは一致しない模様＝専門家",
-     "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPMUpOaGlOZmxiY01EVzZzYXdhSDJ4UXpqbUdEemZqWXVyMG91R0d4a3R2Z1RxYjhUR2pvdkxnRUp6Y3ktZzFvMGd6cHlVcXdiTzdBbFlla2otQVpmbExhNzRPXy1tN3ZfOWkzdW5sYlA4OXE2OWV6dVFVNUF3NXZfdFlkRkZIb2RxbGJlSGdtTXFHVGdxSXF6SUFsQjl6SmFMUHFOUk9Wd2t2dm9rcF9XNXRUb19xdWRhOGFDeGNLdzJkYklBczVrWnN5Ums0WGotQldFVm9Ka2xqVkZ1dVNxT254azM2ZFU5T0owa1JoQ3JfNElxN2FCYmFHVEZtS1hIdkdXVHdUR0diQkc2b0VNYUtNRlY4bXRJZVRnN0lhSHptY0x5WHdjVVFGNEVaNkdjMHFFNjhNYVd0OVdoWWZtRHpLQ1FITlhGYmNFVWttcXdkZFU?oc=5",
-     "source": "NK News",
-     "at": "2026-12-28T19:27+09:00"
     }
    ]
   },
@@ -359,6 +359,12 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ld3NsdnZ0a3pqNXViNkhmdUkwZ0ZBWHc0NmN3NXd4ZmpJRmQ5VGhyOFdPVFFPeDFtUG05eGxkdHJpRm02a09md3QxVEdKSFpUTVE?oc=5",
    "source": "山陽新聞",
    "at": "2026-12-29T09:50+09:00"
+  },
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TS0lMN0VXN3AxbkxUMktGOGl0TnV4WFBWTlJWNXUzb2VjVWxfY2V2NFJHZ2RnV3ZwSmhHb2FEWXlxU3M4RjF5VkEwaEtZREVKVm1mN0xsRHRoTjU3eDZjbm5EZTU2ZHd6U0tZeFZXSHd0aTg?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-29T09:00+09:00"
   }
  ],
  "cyber": [
@@ -375,10 +381,22 @@
    "at": "2026-12-29T14:17+09:00"
   },
   {
+   "title": "損保2社でキャリア採用候補者の個人情報漏洩 在職企業・年収・学歴も流出 委託先が不正アクセス受ける",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QLVJ2Yi1CajdxcVZnVVFSb2NXdnhzNVY1TjdWM0tYQmJFb1ZfcUp6SktVWV9IR2s3TGtON19qQjJCNWJpTzdCbFdBX1hvQVBRZF8ySkpxOWVka0ZsQkhUbUhsaTNoS1VyRlZCUHlB?oc=5",
+   "source": "au Webポータル",
+   "at": "2026-12-29T17:45+09:00"
+  },
+  {
    "title": "シャープ通販で19万人分流出 不正アクセス (2026年12月29日掲載)",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpMjV6OE16a1gzXzU4TXlpbjVUU2VqMXNoTHlvcXoxelJCOGd2RFpfUVE0UFplMXpQY185emNFa0FIYV9HSkQwekdsdFRWVUdBVFJTZHJYU3RTampGVnc?oc=5",
    "source": "ライブドアニュース",
    "at": "2026-12-29T17:40+09:00"
+  },
+  {
+   "title": "Qurium、Kyiv IndependentへのハッキングをジェイルブレイクされたAIエージェントENIに関連付ける",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN3d4SW5HZWpZXzhwTjJXS2szWnJwNVNRcTE0NDRNMy0tNG1ZajYxUm5KS1NuUGw0T3lMTXFSVTBodkx2TURGR2hGRm8ycVJPUjhEWlVvazl2b0FvRFl0TUJiLXlmcjFLQlEtRGhsUXdpYVZFQ2JwMnB3UU1YUWkwZGo3Yw?oc=5",
+   "source": "OrcaRouter",
+   "at": "2026-12-29T17:37+09:00"
   },
   {
    "title": "韓国大統領府、年末年始のサイバー脅威に特別対応…セキュリティ特化AIを来年1月に前倒し投入",
@@ -399,16 +417,16 @@
    "at": "2026-12-29T17:08+09:00"
   },
   {
+   "title": "三井住友海上、不正アクセスでキャリア採用候補者情報が漏えい",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RMmRXVUNDVFJRUElaamlBT0lVNnpTRF9BM0NSUTRpc1AxT3BzX0tfM1lEYmpBRmVmT2RXcFpKZnhuSHBDanVsZjJMcnktRVNaQzVBd3FNM0RtcWJEZERKeVhaVEhpUTA?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-29T17:00+09:00"
+  },
+  {
    "title": "韓国の製薬大手3社が1カ月で相次ぎサイバー被害…GCグリーンクロス・Hanmi・Daewoong、後手のセキュリティ人員増強",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDbGRWeGdZM212T1MyNkdvS3M3d3RyQ1BVb2VlVGFfUDdpLU1HR29wdUFNbkluMFZ2d0NHUmNwaGJ1QmNqNW1ZVDJZaDgtQjVSdWUxQTNBZHNFbTN4azVYdVd4OW1FMHRvbVhlWUVKdmxYTENt?oc=5",
    "source": "BigGo ファイナンス",
    "at": "2026-12-29T16:53+09:00"
-  },
-  {
-   "title": "シャープ通販で１９万人分流出 不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBscGdFOUM1bmJfeVZlNlB2MHFIeVB5Y1ppVXZRWmd4ZnRXSnk4NjBuOVFxYjlDSVAwVFdHaUtTci10a003T0NZWmhXdVlKczVoT2pQcTJzeUFtUFpEaXc?oc=5",
-   "source": "沖縄タイムス社",
-   "at": "2026-12-29T16:29+09:00"
   },
   {
    "title": "「マイナポータル」不正アクセス、死角はどこにあったのか（1/2 ページ）",
@@ -439,18 +457,6 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yUE81Zy1WWGtWbER4YVl4c2h4ck5QSDJvckhIS0ktcVlqUEZzRExkaHJldEpuWnE3dkIxUEl0V3NlWUMzcHl5eTNaS3pCV2ViTWw5YUJqQklQcHFhcjFXRDMwRV9qdmRHTzRKZFZSU0NCWGpwaTdzYmxB0gGOAUFVX3lxTFBwMi1oSDFGV0w3NlR2VjhzQ2RfMzE4TmE1YVN4MEpkZWZodEFTQXQ1MGlXanpyNmhOR29JUVhtSG1GQUtMREFsRXZjai1lRGlxZVBDVEpVbk1NX0QzdjdycHVlZTUxODczaDNhNVV2blRneVJfcGtuOXl5dXA2Qk1jN3BkN2J6eEM4eWNpNVE?oc=5",
    "source": "Chosunbiz",
    "at": "2026-12-29T15:57+09:00"
-  },
-  {
-   "title": "イオンネットスーパー、不正アクセスで新規注文を停止 復旧の見通し立たず、確定済み注文は配送継続",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HVS1kTV9KQkpXOGJnM2JZQXdlXzdwaHVTdEtNeTYxRlN5Y01zekdJRjNzaVYwWU9ZME9DS0ZCX015WVZyaldaNzN6LW1XbjdVRnRLSGtESE9QNU1hU0ljMlZxTjdDYUxu?oc=5",
-   "source": "NOVAIST",
-   "at": "2026-12-29T15:54+09:00"
-  },
-  {
-   "title": "GMO「お名前.com」、新たなサイバー攻撃を検知し一部アカウントを無効化 メーリングリストも停止、再開時期未定",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVzBuYTVITTQwT2FjUFYtbENudGtvQ3psaUdjVHBDdWhxS0tqSWxRQlVpRkxzam9zOVVhWXJyLWtiOVpTdDFsZDlMUkZwNEN0Nk1VODEzZkxEQ1FEU3BFamxHN3BqZUFtUXJQS29LSzFQWTdhb3FOMGdaQl9MTTA5U1lCY1V3dTFtNjJpUGIyblQxX0tPdzJ1NzFuLUg5bXF0d1R3blMwS01tUUh6bnVNMTc4NlpKSGs0UDlULXFR?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-29T15:54+09:00"
   }
  ],
  "tokyo": [],
@@ -464,9 +470,23 @@
  ],
  "world": [
   {
+   "title": "トランプ氏、イラン・ピックアックス山へ「攻撃を検討している」…キューバ攻撃会見で改めて警告",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZN0p1bjZENk1ibWNfZEZndWFLbEdyTlRSWXNQRUxKVjJaTnlXcE5rYktCOFZZNkxPbHpfNzZOdjZtV0NtYUJSS28wVmdXSF9ac1FpeF9hbjU5UmFqcFZqWUZB?oc=5",
+   "source": "読売新聞",
+   "at": "2026-12-29T17:39+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
    "title": "「キューバはイランではない」…米軍の空爆にも韓国株価指数5200回復、原油価格と金価格は下落（中央日報日本語版）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuaVZJaTNONXhiX0FlWFhNWExrQWNYcUxuN3JQQVRwS0NaSTFsTjlHSkhfOENsZjBNNW5SdVBHMXNRSnpvZmJ3T1l3dmhSU3ZRTEwtejZtS0o5YVFZNFRTNUpBMHBrZElkbDRpWnhuQlhNaEhsU2NjNmsxcy1IeVU?oc=5",
    "source": "Yahoo!ニュース",
+   "at": "2026-12-29T17:20+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "米軍 キューバ攻撃後もイラン攻撃 「ホルムズ海峡で革命防衛隊の海上ドローン破壊」",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85TlIzN2FGWTIxdnhBVVU4VEdWeWZZY0dqQnVQQjJhT1BfZDZKT3B0LVZmbWNPdE1YcGFzV3B5RmV4S3RkZ2V2WDVDbEZKVnNlRFo2dFFVYk5fVUpFME5NQzZycW1GWTY5bERReEx0X29DeGFycmxsNVRR?oc=5",
+   "source": "テレ朝NEWS",
    "at": "2026-12-29T17:20+09:00",
    "topic": "イラン・アメリカ"
   },
@@ -518,13 +538,6 @@
    "source": "Yahoo!ニュース",
    "at": "2026-12-29T16:00+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "米軍 キューバ攻撃後もイラン攻撃 「ホルムズ海峡で革命防衛隊の海上ドローン破壊」",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85TlIzN2FGWTIxdnhBVVU4VEdWeWZZY0dqQnVQQjJhT1BfZDZKT3B0LVZmbWNPdE1YcGFzV3B5RmV4S3RkZ2V2WDVDbEZKVnNlRFo2dFFVYk5fVUpFME5NQzZycW1GWTY5bERReEx0X29DeGFycmxsNVRR?oc=5",
-   "source": "テレ朝NEWS",
-   "at": "2026-12-29T15:55+09:00",
-   "topic": "イラン・アメリカ"
   },
   {
    "title": "中国の王毅外相 アメリカのキューバ攻撃「国際法違反」と非難 日本の防衛力強化を念頭に「軍国主義復活を許さない」",
@@ -595,13 +608,6 @@
    "source": "BBC",
    "at": "2026-12-29T11:55+09:00",
    "topic": "ロシア"
-  },
-  {
-   "title": "ウラジーミル・プーチン大統領には停戦の考えはない",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsUGVFZ3hjeWJfMnlaSFZpYzdOb0dVUDNIVkk4cC1mam84QjNuZjgtQ2p0djJsYUJLeG9COWNBTkdpNkJuTk9nLTFoZ1BkblNJVDd5VkZ0MU9iRzA?oc=5",
-   "source": "アゴラ 言論プラットフォーム",
-   "at": "2026-12-29T11:50+09:00",
-   "topic": "ロシア"
   }
  ],
  "status": {
@@ -612,26 +618,26 @@
    ]
   },
   "japan": {
-   "level": "green",
+   "level": "yellow",
    "reasons": [
-    "大きな地震やミサイルの報道なし"
+    "弾道ミサイルの報道（北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か）"
    ]
   },
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「空爆」3件",
+    "イラン・アメリカ：「攻撃」「空爆」4件",
     "中国・台湾：「攻撃」3件",
-    "北朝鮮：「空爆」2件",
+    "北朝鮮：「空爆」「ミサイル」4件",
     "ロシア：「攻撃」「ミサイル」3件",
     "欧州・NATO：「攻撃」「ミサイル」4件"
    ],
    "items": [
     {
-     "title": "「キューバはイランではない」…米軍の空爆にも韓国株価指数5200回復、原油価格と金価格は下落（中央日報日本語版）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuaVZJaTNONXhiX0FlWFhNWExrQWNYcUxuN3JQQVRwS0NaSTFsTjlHSkhfOENsZjBNNW5SdVBHMXNRSnpvZmJ3T1l3dmhSU3ZRTEwtejZtS0o5YVFZNFRTNUpBMHBrZElkbDRpWnhuQlhNaEhsU2NjNmsxcy1IeVU?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-29T17:20+09:00"
+     "title": "トランプ氏、イラン・ピックアックス山へ「攻撃を検討している」…キューバ攻撃会見で改めて警告",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZN0p1bjZENk1ibWNfZEZndWFLbEdyTlRSWXNQRUxKVjJaTnlXcE5rYktCOFZZNkxPbHpfNzZOdjZtV0NtYUJSS28wVmdXSF9ac1FpeF9hbjU5UmFqcFZqWUZB?oc=5",
+     "source": "読売新聞",
+     "at": "2026-12-29T17:39+09:00"
     },
     {
      "title": "トランプがキューバを攻撃、友好国の中国は猛反発...習近平が約束した「断固とした支持」はどこまで本気なのか？",
