@@ -1,8 +1,6 @@
 {
- "updated": "2026-12-29T22:00+09:00",
- "errors": [
-  "outage"
- ],
+ "updated": "2026-12-29T22:15+09:00",
+ "errors": [],
  "warnings": {
   "area": "大阪市",
   "items": [
@@ -371,16 +369,22 @@
  ],
  "cyber": [
   {
-   "title": "西日本１２８信金でシステム障害 決済、ＡＴＭ利用できず | 全国のニュース",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lcm1KamR1QTI1UFV0VkRVNFNobzhvX3NPX2VJU3RsZThwWVpZWXNPYmNkXzVrNW9CNUhtUUdNRHdVbTBoMjlYNS1ZSDBpRzdiOW5VMUhXaElKblhxRS0weW8yMzlKRloxYmtsag?oc=5",
-   "source": "福井新聞社",
-   "at": "2026-12-29T21:24+09:00"
+   "title": "【イナイレクロス】バグ・不具合報告掲示板【イナズマイレブンクロス】",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fRG1NQS1LcVZPQzU5T0x4MjZjQk5seDZzVWZCd050OEp6aWh2RHBJUWtETi1CSk1teEpJanZNS0diYkhxZWI2M0pKckFWTVhQemhLTw?oc=5",
+   "source": "AppMedia",
+   "at": "2026-12-29T20:22+09:00"
   },
   {
    "title": "気象情報不具合のおわび",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RbElPaWZwNmxPcDhiVFBLbGhfNlVWUlVqb2JNQ2FCWjlKbmFHNU1YSUJTT1czZG5YdHJ0NDJLeVRfWkY5aUhud1pQTi0wTExJQWJrUg?oc=5",
    "source": "中日新聞Web",
    "at": "2026-12-29T15:32+09:00"
+  },
+  {
+   "title": "サイバーセキュリティ強化へ、世界の大手銀行がテクノロジー予算を再配分",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd1N0Z0RoUkxkc1BoMFFlLVFFRm5DZ2hwcEJuVmxiTkViVUFRd2psRGZlN1RRMjJLd0xDQmZiN1FKbllFQTJlekczdUpfTlNPMG1raUtPcEo4MlE2eVF4V3luWlp2UVYzN3Y4bHExZlBtUGFKZ25HNHdvSnhaYmkwX1VIU3plTHpiWWdsSlpTLTZhNndBajdOWmh5dHNYRDVQd3N0Yk5n?oc=5",
+   "source": "IDNFinancials",
+   "at": "2026-12-29T22:00+09:00"
   },
   {
    "title": "ソフマップ、顧客情報11万件漏洩 委託先に不正アクセス",
@@ -453,12 +457,6 @@
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0YkpSX0pnMmwyczc5aXdpMXJpMHpVUlhYcFgwaW5oOFNIZnN3UUZia1ozUGpjNmVHT1lvX2wxMURXaVE0N3hyRGZ0bE53VkcwUkIyUzFlaw?oc=5",
    "source": "西日本新聞me",
    "at": "2026-12-29T18:43+09:00"
-  },
-  {
-   "title": "2026年の国内サイバー攻撃による漏えい情報件数、25年の17.7倍に＝MM総研",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54a291TDB0S2QzcGY0bVhYcUxmWEMwYmRCWWlWUlM2V3ItVTVwSHl3X2xSYTVNMUptMmlkUHA0Z25KN1pJU3FHN2c2Q0lFSmx1blBXR2VEVlhoTXR4dmtJ?oc=5",
-   "source": "千葉テレビ放送株式会社",
-   "at": "2026-12-29T18:39+09:00"
   }
  ],
  "tokyo": [],
@@ -607,9 +605,9 @@
  ],
  "status": {
   "osaka": {
-   "level": "yellow",
+   "level": "green",
    "reasons": [
-    "「西日本１２８信金でシステム障害 決済、ＡＴＭ利用できず | 全国のニュース」"
+    "警報なし・大きな揺れや停電の報道なし"
    ]
   },
   "japan": {
