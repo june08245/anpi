@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:15+09:00",
+ "updated": "2026-12-30T11:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -15,6 +15,16 @@
   "reported": "2026-12-29T04:32:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-30T11:14:00+09:00",
+   "place": "青森県津軽北部",
+   "mag": "4.9",
+   "maxi": "4",
+   "maxiRank": 4,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-30T00:52:00+09:00",
    "place": "熊本県天草・芦北地方",
@@ -84,16 +94,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-28T13:45:00+09:00",
-   "place": "埼玉県北部",
-   "mag": "3.3",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -114,8 +114,8 @@
      "at": "2026-12-30T09:24+09:00"
     },
     {
-     "title": "イランはなぜ負けぬ…米軍に牙をむくエヌビディア半導体 飯山陽（写真・画像 1/2）",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTlJkRmQ5cTdSMHYzSWNpT0tkZXlnSk1zMDdaQzNzN3JkdGRKR2lybDN4UFVESnB0bDF6dWhxVUlBeUg3VEp0ZVlHaXFkVEt1cmRpNUxVZm9ncDJaY1RVZTQtR1BlZVptcnBOOGlKOGlSakU0RzJUVWN6aWJZZFNHWDZYaEY2dkZFNldlNlAzSFJsNDJvNmZRVHY4LVMzbENGTXZoSVU3cEJfd0M3dVlBTzg2UmI2OHYzREV3?oc=5",
+     "title": "イランはなぜ負けぬ…米軍に牙をむくエヌビディア半導体 飯山陽（写真・画像 2/2）",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX3ZmeXI5Mm1VTUM4UWwzN2gweEYtN0NKSWxERWpuR3NlU0k3OExzYlJBaGZFU3J3ZzEydlVLQWgyeHlxRGlQblBGWDFmUU9PeGRzSXdNZktaQWVlVTlOMHRmeHhqNGxiZFExZnNzdEh1TkRxTjlKWjNCQ1JyMUZtMXFFVUhJb3pJME1JNFBFNm1pdjlZalFWR1R5aGlpSTcxQnU3X2x6STg0RFkwTGdQamw4c1ZNQjlBazVF?oc=5",
      "source": "産経ニュース",
      "at": "2026-12-30T09:20+09:00"
     },
@@ -132,10 +132,10 @@
      "at": "2026-12-30T06:09+09:00"
     },
     {
-     "title": "イラン国家安保評議会書記；「米国によるキューバ攻撃は対イラン戦争で米国が自暴自棄に陥った証」/キューバ大使；「自国を防衛する用意が整う」",
-     "link": "https://news.google.com/rss/articles/CBMitAZBVV95cUxNMERGLXBoWTcyR215cW9RREpLeDAwX1M2WG9mX2pUOUd3WUNaWEIwbGpPazhQUWp4MWJiSWR4b0dqY3JZamFwc1YtcUY5bnFOSktCdUJfTmJZem1VRnpJNmdMNFdCcjhoTy1zT0dJRUJHeXpTMVB5RXpzV0M1cjdoWml1elpSUFVQVkxqQXBrZWh3T2VJOEw0UG5HNUE0aVRsZ0l4bjRGdHpmUFdFWTlGVTR6VWNTLVE2VGx5S1pJdUF0OHpPcXBDc0w0Ql9VM0RYcVdyTGdaVS1WWkhFTUJxcWFlU2tJb2JqN1RybjhuMVRuMUFoOXladVZ5bTNBQWVQRHNqdkdqcjhmaU5WYnE1RHYwWXBoZVM3SmFDRGtyUGt5YnZYSHpVdHhYYkppdS1uU2Z0RExQTHY4ODZub2ctdl9wVUxPTko2Z3ZfTmQ5NEJ0S3d0OUE5dXdhQnByT2Jyb0NNVU5ya25CWUt1OXhxYXVvbDhhQ0lvOTY5dlNXS3A3VGkwVXYtNEw1dTd3WTZvTHpfWVRIYzVPUzhoTWI0SjRrTHp3QW1ybFRubWxEMnZWdDlxekowc1ZfZ3Y1aVpFS25nbmpYdUR5dzJ6aGpxLTEyY3FpQ01EZ3paZ3BXZmx2SHE0QTBTLXJiNFVvWmRlanBsX0ZFTFQtbHRzczk1eXZyS1hjckpJYV9BMFgtOXhGWkItTkhkOE9Oal9keFEtS3lEeHhNdThIUWRrZHVWRkdaR3owZ0ROVDQ1MlVKaG92ZkVEUy0xaDhQYjgwRUV5d1ZpekZZeTU3SDhDOUc4UzZqM213WWFXY1dCb0dOMUp4OXE1dWtoZ0NheFlicnZ1MmJMeVYtTlNfa0UzVnNxb25LeUNvY19tX2Z5QXNVRjhEbEpNQldCMGVoLWdjaFQwNXJCNVREcTU1akpiekNIRzdsNlpUVWs2MnVOSWpHSzJTU09yam81MloxLThUeXZ6djQ4MWFoYVlUQmdsU0p5eDI2cjNubG5Kcjl4QUlWVVBoanJYZW5kclVCQ19nd2ZRV2RrckFOdUI0aElsb1gwLXdaYll4RzhyT3dtejU2LWRCQXA2?oc=5",
-     "source": "Parstoday English",
-     "at": "2026-12-30T05:36+09:00"
+     "title": "対イラン戦闘再開「可能性低い」 米大統領、中間選大敗が影響か",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTHZndnRFdEloRDdBZHhMbTA4bFhMZk5CY2cxbUpROWJtenBKWGVKTndsTmxoeHpXVk5xNnpFQThKenlmU21JbFNBbDZWdXlBYW83YWp3WThjMFdvUm9aeUYwTTJ5bmxRM1RPT1RISDBSUko4b1E4NkQ4c1NmdEZ4QkxvSlBDLTc1?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-30T05:45+09:00"
     }
    ]
   },
@@ -144,10 +144,10 @@
    "label": "中国・台湾",
    "items": [
     {
-     "title": "中国軍「日本挑発」に対応 東シナ海上空、異例名指し",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MRDBCZUhqX0NxSDc0cWlRX2dwY0VrRElNQjliUTR4d0V2NTF3ZnNxNlhBelYxdmY1RG5MM0JSM3ZpQVNJek8wTl91eVFUSWRUMjc2M29aV0xOdw?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-30T05:53+09:00"
+     "title": "中国が台湾統一に向け「能力向上」　米国防総省が軍事報告書　脅威増大も「対立望まず」",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNckFmdGN6VjFoS21pUUlxelliMkdnbHc5WDdpNnEwbmp2N2NtZFE5QWNWaWtJcE4wZWlUdVE2OThzeWxpazkwODcwWExnV0FuRjBhS3pjSjRjX3JjMUlaZHEyd3hpSW4xZUszVkxIRHpkVXNza3RWS3VEaG5PXzd6TzZ2TGMwMVo2cDQ3VG1HbER5RUhxMWJBMGo3Y0EwOE5lVGhv0gGoAUFVX3lxTE9tRU4tLVdaR2NiN1hGZk8za2Y5QkFvWHpYTWpJOURsLVpKNVdHdkZyR2JLelpuQ2l3U1ZFRk1jaXA1NV9tYkZLUVI3UVBOdkdYQ3A3ZVJlSnZPVU0wQ0tTUHJzdkdKQllQVEh1cWZMOUROeUExcDVUaVJzY21zaHc1MkNNNHpXN0dTREMybWktUGxOOW5qS2J5WFFIS19KR3dscWEyVnhLUg?oc=5",
+     "source": "ｄメニューニュース",
+     "at": "2026-12-30T11:19+09:00"
     },
     {
      "title": "「支持せず」イギリス、中国、ロシアが表明 アメリカによるキューバ攻撃を非難「正当化できない」",
@@ -186,6 +186,12 @@
    "label": "北朝鮮",
    "items": [
     {
+     "title": "北朝鮮金正恩氏 キューバ攻撃を非難「一線を越えた」 トランプ氏との関係は\"改善の余地\"の見方",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOU3hpeVMwNzVya1pZRTRxdmprME1RZUZEM1pVaHlsU2VJOWx6elVCOE9zRk1iSG93MXdLeHQwckRXSmNsNnJMZEVWQVJlQjBjUmI5VzJudw?oc=5",
+     "source": "TBS NEWS DIG",
+     "at": "2026-12-30T11:16+09:00"
+    },
+    {
      "title": "韓国議員の回顧録が映す「政治と外交」 北朝鮮核問題、続く危うさ",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqbWEtVWVtNS1zQktyd3Jadk1PS2pFVG8zT01LQWZfM200SUgzeFBMTGstZ1M1OEF4RTgwN3E3azVuQzBJYVpDOHo2M0Zhb0ZzbzhaRHU4aVNVR3c0a0lHVGxVcEZGV28?oc=5",
      "source": "朝日新聞",
@@ -198,9 +204,9 @@
      "at": "2026-12-30T11:00+09:00"
     },
     {
-     "title": "「最も重大な主権侵害」北朝鮮、米のキューバ攻撃に初言及　自国のICBM配備を正当化",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZkpSVGpEMnRkS21xUkZYcTBlNUQzamR1bHRRNVl5TVIxdnV2UWNCQzJPZ3JMMUNpU0NicFhKcWlNZnU2NkFlVWEtdWhsRnFuV3JOSFhmR2RoZWNUTW1ZVXBnLUpNSGhIc0QxcnN5bDVyRURZX3lxc2JoQVpoZzVFeDdEVEtuRkJvb1NsTE1zY0ROWEFlLWoyZlQ2R29LNW9tbDFtLTZKV2hSRGFmZTVLdFBxMTVIRWR5YmhXUVVjS2RMZE50N0FjQmFUNGhRNW9lTkd2dTRxdUdHM1FEaW1JRWdoNFc5bVFQRjZxbHVteENjSk15SFHSAaYBQVVfeXFMTVFpVXhRcU12aVJ2d05rQi1GM19lc1FnLUtGZDY4OVRTb0FPczVnUERhN1h3Z3M2R2Jjcjh6SWN0aUs0NlVqTWpJMUR1UnNRTW41ZElTUE5zXzR4dzJrQ3FLZGptTTVtX3JnMWdwckNjNVpQYlFfU3hEVF9SbzJ6VVBIQU84bG5FU056eVhVcmZUMjFkeG1DNDEwUmdCT0pNSTFGcmpmUQ?oc=5",
-     "source": "ｄメニューニュース",
+     "title": "「最も重大な主権侵害」北朝鮮、米のキューバ攻撃に初言及 自国のICBM配備を正当化",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcHFUUGJDNkRwYUJqXy1Ea2k0T2FoMHIwZy1ZeHJLR19Bb0FnX092djRKdE9MMW41dVVCYUliWFRIQzNTS2F3ZnFjRnNjYldPaWRjbzVuVHdSZUZzakRoY3g1cnJwM0stTmpVNHdSaEFzT19qOG1rQXJpMUZiNk05SXF0Z3hSOUZpUnRvTA?oc=5",
+     "source": "産経ニュース",
      "at": "2026-12-30T10:48+09:00"
     },
     {
@@ -214,12 +220,6 @@
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONmhuZXdIV08yRkdJdUVIM2dtUEE4V0ZQWkxsVHg4b1RwNlliVzV1NWhIS3hVM2l4eVNFU1h0SlNDUS1YX08wcGRRMHFjT1VUZ0tWREY1MVBjX2R1THJXUkk5Y2xIQmdPLVhOd0N6YXhhWVRGNjBubHdsY2xZNHdOUUotYW9uRjhjOFR3WA?oc=5",
      "source": "産経ニュース",
      "at": "2026-12-30T10:26+09:00"
-    },
-    {
-     "title": "日本は「最も重大な脅威」 米キューバ攻撃「一線越えた」―金正恩氏",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZTzhUUWkxdXZuVWxmbDhqcjlVNmk1eUd3SnF6amRnZ2tmNkNUS1NzZmNSQVJwNzc5eURrakRjUlpDTVkybG0xS2pMYW1WeWZNbDc5dDlxcnhZekE4SWJ4bm1MYw?oc=5",
-     "source": "時事ドットコム",
-     "at": "2026-12-30T10:18+09:00"
     }
    ]
   },
@@ -227,6 +227,18 @@
    "key": "russia",
    "label": "ロシア",
    "items": [
+    {
+     "title": "ウクライナ侵攻で物語を変えた反戦FPS『メトロ2039』、開発元が指定されロシアで事実上の発禁に（Game Spark）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kRlRMY1prOEswdTYtb1NKWHh6NV9FOGtUbGI2eElIamxyMTlrODR3ak53blJaWXZ6U29xd0d3a3hFUFVKX0c3aFlsWDdWUkk3am9OdlFHY1pnTGlVLUZ4TzZab0N3YlVhZkNGZWtsWTZVWG9kZ05ZOWJDWF85Qnc?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-30T11:20+09:00"
+    },
+    {
+     "title": "キューバを支持するロシア、ゼレンスキー氏が「愚か」と批判 ウクライナへの攻撃準備理由に（CNN.co.jp）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0NkdCYnhGa0dfWFRLZk5JekltdGZfaFpBa3RTTTc0ZXE3WGZSNmhXcDBYVnJ6THdIVHR5TTZoT3djZmR0ZTRwMndQQmwyVW5BUnF1enJ1NDNKbkRYcFlZcDBuUEV3OTcwZllONUJwZW43M1pWMy11dVEzaDF6SnM?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-30T11:18+09:00"
+    },
     {
      "title": "ウクライナ首都にロシア空爆、建物に被害 3人負傷＝当局者（ロイター）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jTWFiWnJnYnlsNkh1dU55bnZnckRUM1ZjX2VldkJHbEowcHVxT0EyMzNaOVlzVnVUZXZxZFl3ZXJJaXdGYTFiYXpxZC1LS3JGZC1zZmxpaHFqYUxZcWdqMlN3X2RBWmg4aGdra3N3MGpMOVFIRXNIQU1JMkRWZ2s?oc=5",
@@ -250,18 +262,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wLVN3VHdZQVV6MUpyaDY1N1BMcjRnbDJNQlI2Sm40UENGLVVGR3I2TWFjcy1iLVNUM29yUy11eWYtSF84d1FvSmgyWTNRNHhRWTEtZDhsT08wNGRPM1IyQ0laT2hGbWMyUE9NOXRNZkx4MkN4bnJvd1hQc2FrVU0?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-30T09:22+09:00"
-    },
-    {
-     "title": "年末停戦前にロシアが攻撃 10人死亡 エネルギー施設など被害",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tMFdabXVqQ2p6aVlSbGJFcTMwTzljOWRpNTF1SGozQ2VBeUtIcnk5UHhJU3h6WG1FOXRlLXFUM0JsZ0dza01jSlhpTnViT3M4Z2tYUi1qNXJxd0t5Y2gzbXJxbzQ0X2xGU1lON1gwczBYVG9PRjdxbXln?oc=5",
-     "source": "テレ朝NEWS",
-     "at": "2026-12-30T09:11+09:00"
-    },
-    {
-     "title": "ザポリージャでロシア軍の攻撃続く、少なくとも5人死亡",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWDBtdkZ6M2I4c2pySFZVRUwxcUUxSVZPeUtrYXpUV3Q5UmtNQW9PMkVVR29JWW5seGNmSk5uMlBscmRRdXRLNUVaME9CX0RHeHBUTHo2cVVQbms2aWdVSFpwS2N4X19yQUVQTnNyT3A5Yi1zN0RValA5UkFkdUttWnM4Q3haQQ?oc=5",
-     "source": "Reuters",
-     "at": "2026-12-30T09:08+09:00"
     }
    ]
   },
@@ -282,12 +282,6 @@
      "at": "2026-12-30T05:59+09:00"
     },
     {
-     "title": "フランス社会の不安定化が目的か サイバー攻撃「破壊工作」と非難",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByRVBvQVgzdUV0Um9reHZRbkdtdE5lNEdQVXNhNjMzV3hkRjFnTktwZjJHWUFfM2l0eXgxV1hXWVB2dzg2bUpCbmpRb2NNVnJLelRfSzZSLUdHb3JpRk5nZzRtZDV0YUtlS2ZfYkNXTQ?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-30T02:22+09:00"
-    },
-    {
      "title": "ドナルド・トゥスク氏は、捜査当局がポーランドに墜落したドローンのロシア起源を確認したと述べ、NATOに対するリスクについて警告している",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMFpncnQybGFFTko1NHZzU09ZcWhBSnB5QWtjRTJyVWdCTmNLUldpejZPZkluMEZ2VzB1ZFh6Uy1rMjZ0TUFBNk1sZy1WRVpQWG1BNDBMNjFTNUZQZm1kQ0JYZTlLcUoybENiazNGMmZtSE1UQlNGdFFwTWNaVTVlQ2xIblF5dHNfb2IzS04wM2k0OG1Bd0xHZXc0RDBnQWowZVc2QWxvaUpQX3VNN3ZZel9MMUtCWGVF?oc=5",
      "source": "Informat.ro",
@@ -304,6 +298,12 @@
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxdWk3dnRZSzc3NjhkbHdEamZlT1hIdVRZcFIxRTlsOVEzNnZ3dzRnOElVMW15dkxTZVZKMUJBS0RLZ21KR0sxZkVkZTRSWlBmaTdfVVFsTDNYZkpORFpCN3U5MkZtWTBQNmFRMlN3?oc=5",
      "source": "公明新聞電子版プラス",
      "at": "2026-12-29T08:51+09:00"
+    },
+    {
+     "title": "プーチン氏、ロシア巡航ミサイルのフィンランド領空侵犯認め謝罪－再発防止を表明",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2OVdaYmJaQ2Nocl8yN0FsWEQ5WXdYOF9IVkR6ek41bjFwNDlOWGFlUEhNM3hURWJmak5MMGpWS281Y0U1cU9mT0ZkRUpZSnpYSlptcERHbk1jaXN5X3ZQc0ctLXgxVUNXOF9CUGJ1VnNJUGlEMmVR?oc=5",
+     "source": "Bloomberg.com",
+     "at": "2026-12-29T08:03+09:00"
     }
    ]
   }
@@ -357,6 +357,12 @@
  ],
  "cyber": [
   {
+   "title": "【パワプロ2026】バグ・不具合報告掲示板",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tUFpNNzF3Mm93UVBGbXpyQ2k1Nlh6TWdGdXBDdi1aek12WjRja0ltWkFRR1NFcVdQcktOMGQ1V1Q2aWJqaDloY2pXN0RSUnVKYy1ZMXh5SUxvdw?oc=5",
+   "source": "AppMedia",
+   "at": "2026-12-30T08:16+09:00"
+  },
+  {
    "title": "ソフマップ、「PKSHA FAQ」への不正アクセスで顧客情報11万798件が漏洩 クレジットカード番号とみられる情報も14件",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb2pjZ2hoRUpZSnZjdllnYmNYVjZnbjBCTjZYMXU0YXc0aENXTGRPcExiaFFJSnR5LXpkZERveGh1bW9iRmR4MFNzbmxpdmJWa0oxQkxYblBFbGhUdXpTQm5IQmh5ekFjTmxrbEZ4RTBJemxpaG4xbVo0MTBURlF5dExTTkJObVZuRHpacjVySUhfLTE3cGswMw?oc=5",
    "source": "合同会社ロケットボーイズ",
@@ -367,6 +373,12 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX0Q3dWhibGVDcGVFRXlnZkVqV0UwbHMwaXdtZWdFbUdPOWxpbHpRZHJsMUxlN2NJYm0yMS1KTkd2dUJhRmllT095TVFQMWJrZHlEN3FGVWM5T0lGelJubThGWG9PTTNUcmFFNi1qZTB1b1pWekl0LXZMbG11cW9jS3dPaE5sZnc?oc=5",
    "source": "Yahoo!ファイナンス",
    "at": "2026-12-30T11:03+09:00"
+  },
+  {
+   "title": "韓国法務部がおわび、出入国関連サイトへの不正アクセスで外国人の個人情報約39．8万件流出―中国メディア",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMU1oZW9sa0VQN2JPWjYzakgxeDFEMUliNHI2YUZWYm1MN2x6amt1TVVjLXhoV3lpTTlyeENuOGtoeWVWU3d0WmZXS2tPVnZFSU1EYUZqc3F1OHJGMG1HNnYwaEZob01YaUZSVlh3YThyTlZZRlV2cDJDVjZSWjM5MGRYYzFhaEs4WXJlcXotNDVhank5M3NHMGNQQlY3bTNYVF9CS3BwcVJPNEhjUTFNbE9NLWxUTGxaYWpySW9ZU3dCSDZtbzREeWZ0eHVBMFZkU3ItdV84Vm1SR0lCdklPR9IBkAFBVV95cUxNNFJKQzhJTHJEZ2xEdkxyQ3pGWnJNVmNNdWFONjg2dGN2VUd2TkhMZ1RzaTBVMU03R0t0X3A2S2NCRGF4VnprMXVIbks0X29ERHN1em5BYy0za3NOVnQ1S3p6VzNpUk81ZXA1aUhXbXRGaS1oRmJvLXVvaC1CODhjUXFpeDVCOWdkd3FuUGpfa3A?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-30T11:00+09:00"
   },
   {
    "title": "Googleにサイバー攻撃、Gemini 4の2モデルからコード流出 AlphabetがSECに「重大なインシデント」として開示",
@@ -381,9 +393,9 @@
    "at": "2026-12-30T10:44+09:00"
   },
   {
-   "title": "グーグル、不正アクセスでGeminiのコードが流出 「Gemini 4 Carbon」など（Impress Watch）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kX2U4RjNpZ1FTeXFhS2NBc1ZNZVFzblF6SWZCWEo4N0hHOFVOR0M1cnBoNmx3T1A5aTBXQ2ZTSXcyM2VpWnZJajJDTzVlOU9WdTFzdHp1RTN2Z2tfeENtVTZ6SkFfZzltRXl0eV8tcUc0Nk9DSVVodUY5a25BWkE?oc=5",
-   "source": "Yahoo!ニュース",
+   "title": "グーグル、不正アクセスでGeminiのコードが流出 「Gemini 4 Carbon」など",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2NnNBWEF6RGt6WTh4YndSRmtfbXBfbmZCcmRscVJ3TUlBU2hpRHNET1ZpM203YVZ6YlRKM1hvRTdSQTBIYkg4X3RIcHlkM0xwMkczWVVReExvSmxXTHJlc0w4V2E?oc=5",
+   "source": "Impress Watch",
    "at": "2026-12-30T10:31+09:00"
   },
   {
@@ -411,14 +423,14 @@
    "at": "2026-12-30T10:08+09:00"
   },
   {
-   "title": "なえなの、2年間続く非通知電話と不正アクセスを告白 それでも番号を変えない理由も明かす（WEBザテレビジョン）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iTFRyLW44cmdzXzlMbVQ1aHBYQndPRmFpRTVaYXBkNXVpaXA1RW1ORUpxdTRGbDRTdVlLa1QzZFhSNk83cUF0UW9ZY0ZyQ1ZNTGxISzRaZ2g2VTdVRnM1OGd5MmZiQWpaRWc1WHlySVlzUUxDN1ZXX3lYbWFHTHc?oc=5",
+   "title": "なえなの、2年間続く非通知電話と不正アクセスを告白 それでも番号を変えない理由も明かす (WEBザテレビジョン)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZjQ3cDg2ZU9pUDlPYTJSTi1qM1RoY3R3cEV6UEgyMnNMdVdlZ2VlMDFMc0NpNXJVZ2ItMVllU09tYmI4ajF2R1RMYkhSaFpnYmRaVjBDblY3N2hwd0Q5dGNuVUlUTVlWVFE1R01xbG9MdnpyRHpsRmM4N0xXRlhBaFpEcWkxMDNyQkl0OUZ3?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-30T10:00+09:00"
   },
   {
-   "title": "トレファクはもみ合い、ＥＣサイトに不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vWUd5aTRnNjBDVmNxVUtHcHhQMWx2NHRhSTBUdnRvTkhuem5yczByMkVHOWJJMjB6SGxBR1RFMXdlOGZKZF9FVnEwQjRLcUMyTTl4aVljVDdnMkx4c0hj?oc=5",
+   "title": "トレファクはもみ合い、ＥＣサイトに不正アクセス (2026年12月30日掲載)",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBySUtpQjJYTTdjVjFzanZvZUFpTWFBdDVjM3dGUDFIcFVkMHFaY0VvNVFQYnM4V2VsbmFPT19HX214dTlSTmtQTVp4Ri05YWNSb040UjNpU1d0ck5nSXc?oc=5",
    "source": "ライブドアニュース",
    "at": "2026-12-30T09:51+09:00"
   },
@@ -433,23 +445,39 @@
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wRzQxVlQteEIwejhLRDc5Vll1VzNTNVB4YkVsMmcyb2V6RXNZN0ctY1V1SjJrZ3owNXNnVmZTUmw0WjAtTUhiWlVrZ2p1UnN3?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-30T08:51+09:00"
-  },
-  {
-   "title": "2027年の視点：サイバー攻撃や外的ショック、米国の金融安定を脅かすリスクは＝井上哲也氏",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSlNfdHBWdVhVbWl2RG9KNnJZLS0waHNCSlJyc3JjbWFKQXBPOHI5SnFaaUxVTzFrYU5TcFM5aExCWm1Wa3J4bnhFT3drTE0tTEdieXhXMjBWcElzNFk2VFJxRDJfTTdid3JXTUNwSmlMd0VWR0VYM3VFWmtzQXBCTE9mVE9ab1lYQkxmMmN3?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-30T08:49+09:00"
-  },
-  {
-   "title": "生成ＡＩ「ジェミニ」のプログラムコード盗まれる、サイバー攻撃で サービスは正常稼働",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jRjYwYV9GckNoWkV5T0JsdjBEX2dOa1JkSnRHT3FNcS1tMTRBSkVqeTBIOW9ndlhLZUV1bDhOZHQwVHI0cExOekt1VQ?oc=5",
-   "source": "47NEWS",
-   "at": "2026-12-30T08:45+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "ウクライナ侵攻で物語を変えた反戦FPS『メトロ2039』、開発元が指定されロシアで事実上の発禁に（Game Spark）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kRlRMY1prOEswdTYtb1NKWHh6NV9FOGtUbGI2eElIamxyMTlrODR3ak53blJaWXZ6U29xd0d3a3hFUFVKX0c3aFlsWDdWUkk3am9OdlFHY1pnTGlVLUZ4TzZab0N3YlVhZkNGZWtsWTZVWG9kZ05ZOWJDWF85Qnc?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-30T11:20+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "中国が台湾統一に向け「能力向上」　米国防総省が軍事報告書　脅威増大も「対立望まず」",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNckFmdGN6VjFoS21pUUlxelliMkdnbHc5WDdpNnEwbmp2N2NtZFE5QWNWaWtJcE4wZWlUdVE2OThzeWxpazkwODcwWExnV0FuRjBhS3pjSjRjX3JjMUlaZHEyd3hpSW4xZUszVkxIRHpkVXNza3RWS3VEaG5PXzd6TzZ2TGMwMVo2cDQ3VG1HbER5RUhxMWJBMGo3Y0EwOE5lVGhv0gGoAUFVX3lxTE9tRU4tLVdaR2NiN1hGZk8za2Y5QkFvWHpYTWpJOURsLVpKNVdHdkZyR2JLelpuQ2l3U1ZFRk1jaXA1NV9tYkZLUVI3UVBOdkdYQ3A3ZVJlSnZPVU0wQ0tTUHJzdkdKQllQVEh1cWZMOUROeUExcDVUaVJzY21zaHc1MkNNNHpXN0dTREMybWktUGxOOW5qS2J5WFFIS19KR3dscWEyVnhLUg?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-30T11:19+09:00",
+   "topic": "中国・台湾"
+  },
+  {
+   "title": "キューバを支持するロシア、ゼレンスキー氏が「愚か」と批判 ウクライナへの攻撃準備理由に（CNN.co.jp）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0NkdCYnhGa0dfWFRLZk5JekltdGZfaFpBa3RTTTc0ZXE3WGZSNmhXcDBYVnJ6THdIVHR5TTZoT3djZmR0ZTRwMndQQmwyVW5BUnF1enJ1NDNKbkRYcFlZcDBuUEV3OTcwZllONUJwZW43M1pWMy11dVEzaDF6SnM?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-30T11:18+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "北朝鮮金正恩氏 キューバ攻撃を非難「一線を越えた」 トランプ氏との関係は\"改善の余地\"の見方",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOU3hpeVMwNzVya1pZRTRxdmprME1RZUZEM1pVaHlsU2VJOWx6elVCOE9zRk1iSG93MXdLeHQwckRXSmNsNnJMZEVWQVJlQjBjUmI5VzJudw?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2026-12-30T11:16+09:00",
+   "topic": "北朝鮮"
+  },
   {
    "title": "韓国議員の回顧録が映す「政治と外交」 北朝鮮核問題、続く危うさ",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqbWEtVWVtNS1zQktyd3Jadk1PS2pFVG8zT01LQWZfM200SUgzeFBMTGstZ1M1OEF4RTgwN3E3azVuQzBJYVpDOHo2M0Zhb0ZzbzhaRHU4aVNVR3c0a0lHVGxVcEZGV28?oc=5",
@@ -465,9 +493,9 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "「最も重大な主権侵害」北朝鮮、米のキューバ攻撃に初言及　自国のICBM配備を正当化",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZkpSVGpEMnRkS21xUkZYcTBlNUQzamR1bHRRNVl5TVIxdnV2UWNCQzJPZ3JMMUNpU0NicFhKcWlNZnU2NkFlVWEtdWhsRnFuV3JOSFhmR2RoZWNUTW1ZVXBnLUpNSGhIc0QxcnN5bDVyRURZX3lxc2JoQVpoZzVFeDdEVEtuRkJvb1NsTE1zY0ROWEFlLWoyZlQ2R29LNW9tbDFtLTZKV2hSRGFmZTVLdFBxMTVIRWR5YmhXUVVjS2RMZE50N0FjQmFUNGhRNW9lTkd2dTRxdUdHM1FEaW1JRWdoNFc5bVFQRjZxbHVteENjSk15SFHSAaYBQVVfeXFMTVFpVXhRcU12aVJ2d05rQi1GM19lc1FnLUtGZDY4OVRTb0FPczVnUERhN1h3Z3M2R2Jjcjh6SWN0aUs0NlVqTWpJMUR1UnNRTW41ZElTUE5zXzR4dzJrQ3FLZGptTTVtX3JnMWdwckNjNVpQYlFfU3hEVF9SbzJ6VVBIQU84bG5FU056eVhVcmZUMjFkeG1DNDEwUmdCT0pNSTFGcmpmUQ?oc=5",
-   "source": "ｄメニューニュース",
+   "title": "「最も重大な主権侵害」北朝鮮、米のキューバ攻撃に初言及 自国のICBM配備を正当化",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcHFUUGJDNkRwYUJqXy1Ea2k0T2FoMHIwZy1ZeHJLR19Bb0FnX092djRKdE9MMW41dVVCYUliWFRIQzNTS2F3ZnFjRnNjYldPaWRjbzVuVHdSZUZzakRoY3g1cnJwM0stTmpVNHdSaEFzT19qOG1rQXJpMUZiNk05SXF0Z3hSOUZpUnRvTA?oc=5",
+   "source": "産経ニュース",
    "at": "2026-12-30T10:48+09:00",
    "topic": "北朝鮮"
   },
@@ -497,13 +525,6 @@
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONmhuZXdIV08yRkdJdUVIM2dtUEE4V0ZQWkxsVHg4b1RwNlliVzV1NWhIS3hVM2l4eVNFU1h0SlNDUS1YX08wcGRRMHFjT1VUZ0tWREY1MVBjX2R1THJXUkk5Y2xIQmdPLVhOd0N6YXhhWVRGNjBubHdsY2xZNHdOUUotYW9uRjhjOFR3WA?oc=5",
    "source": "産経ニュース",
    "at": "2026-12-30T10:26+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "日本は「最も重大な脅威」 米キューバ攻撃「一線越えた」―金正恩氏",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZTzhUUWkxdXZuVWxmbDhqcjlVNmk1eUd3SnF6amRnZ2tmNkNUS1NzZmNSQVJwNzc5eURrakRjUlpDTVkybG0xS2pMYW1WeWZNbDc5dDlxcnhZekE4SWJ4bm1MYw?oc=5",
-   "source": "時事ドットコム",
-   "at": "2026-12-30T10:18+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -542,25 +563,11 @@
    "topic": "ロシア"
   },
   {
-   "title": "イランはなぜ負けぬ…米軍に牙をむくエヌビディア半導体 飯山陽（写真・画像 1/2）",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTlJkRmQ5cTdSMHYzSWNpT0tkZXlnSk1zMDdaQzNzN3JkdGRKR2lybDN4UFVESnB0bDF6dWhxVUlBeUg3VEp0ZVlHaXFkVEt1cmRpNUxVZm9ncDJaY1RVZTQtR1BlZVptcnBOOGlKOGlSakU0RzJUVWN6aWJZZFNHWDZYaEY2dkZFNldlNlAzSFJsNDJvNmZRVHY4LVMzbENGTXZoSVU3cEJfd0M3dVlBTzg2UmI2OHYzREV3?oc=5",
+   "title": "イランはなぜ負けぬ…米軍に牙をむくエヌビディア半導体 飯山陽（写真・画像 2/2）",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX3ZmeXI5Mm1VTUM4UWwzN2gweEYtN0NKSWxERWpuR3NlU0k3OExzYlJBaGZFU3J3ZzEydlVLQWgyeHlxRGlQblBGWDFmUU9PeGRzSXdNZktaQWVlVTlOMHRmeHhqNGxiZFExZnNzdEh1TkRxTjlKWjNCQ1JyMUZtMXFFVUhJb3pJME1JNFBFNm1pdjlZalFWR1R5aGlpSTcxQnU3X2x6STg0RFkwTGdQamw4c1ZNQjlBazVF?oc=5",
    "source": "産経ニュース",
    "at": "2026-12-30T09:20+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "年末停戦前にロシアが攻撃 10人死亡 エネルギー施設など被害",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tMFdabXVqQ2p6aVlSbGJFcTMwTzljOWRpNTF1SGozQ2VBeUtIcnk5UHhJU3h6WG1FOXRlLXFUM0JsZ0dza01jSlhpTnViT3M4Z2tYUi1qNXJxd0t5Y2gzbXJxbzQ0X2xGU1lON1gwczBYVG9PRjdxbXln?oc=5",
-   "source": "テレ朝NEWS",
-   "at": "2026-12-30T09:11+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "ザポリージャでロシア軍の攻撃続く、少なくとも5人死亡",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWDBtdkZ6M2I4c2pySFZVRUwxcUUxSVZPeUtrYXpUV3Q5UmtNQW9PMkVVR29JWW5seGNmSk5uMlBscmRRdXRLNUVaME9CX0RHeHBUTHo2cVVQbms2aWdVSFpwS2N4X19yQUVQTnNyT3A5Yi1zN0RValA5UkFkdUttWnM4Q3haQQ?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-30T09:08+09:00",
-   "topic": "ロシア"
   },
   {
    "title": "トランプ大統領“イランが合意先延ばしするのは民主党のせい” 大規模な作戦再開を検討も…アクシオス",
@@ -582,13 +589,6 @@
    "source": "選挙ドットコム",
    "at": "2026-12-30T05:59+09:00",
    "topic": "欧州・NATO"
-  },
-  {
-   "title": "中国軍「日本挑発」に対応 東シナ海上空、異例名指し",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MRDBCZUhqX0NxSDc0cWlRX2dwY0VrRElNQjliUTR4d0V2NTF3ZnNxNlhBelYxdmY1RG5MM0JSM3ZpQVNJek8wTl91eVFUSWRUMjc2M29aV0xOdw?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-30T05:53+09:00",
-   "topic": "中国・台湾"
   }
  ],
  "status": {
@@ -607,11 +607,11 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」3件",
+    "イラン・アメリカ：「攻撃」2件",
     "中国・台湾：「攻撃」4件",
     "北朝鮮：「攻撃」2件",
     "ロシア：「攻撃」「空爆」5件",
-    "欧州・NATO：「攻撃」「侵攻」2件"
+    "欧州・NATO：「攻撃」「侵攻」1件"
    ],
    "items": [
     {
@@ -627,10 +627,10 @@
      "at": "2026-12-29T22:46+09:00"
     },
     {
-     "title": "「最も重大な主権侵害」北朝鮮、米のキューバ攻撃に初言及　自国のICBM配備を正当化",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZkpSVGpEMnRkS21xUkZYcTBlNUQzamR1bHRRNVl5TVIxdnV2UWNCQzJPZ3JMMUNpU0NicFhKcWlNZnU2NkFlVWEtdWhsRnFuV3JOSFhmR2RoZWNUTW1ZVXBnLUpNSGhIc0QxcnN5bDVyRURZX3lxc2JoQVpoZzVFeDdEVEtuRkJvb1NsTE1zY0ROWEFlLWoyZlQ2R29LNW9tbDFtLTZKV2hSRGFmZTVLdFBxMTVIRWR5YmhXUVVjS2RMZE50N0FjQmFUNGhRNW9lTkd2dTRxdUdHM1FEaW1JRWdoNFc5bVFQRjZxbHVteENjSk15SFHSAaYBQVVfeXFMTVFpVXhRcU12aVJ2d05rQi1GM19lc1FnLUtGZDY4OVRTb0FPczVnUERhN1h3Z3M2R2Jjcjh6SWN0aUs0NlVqTWpJMUR1UnNRTW41ZElTUE5zXzR4dzJrQ3FLZGptTTVtX3JnMWdwckNjNVpQYlFfU3hEVF9SbzJ6VVBIQU84bG5FU056eVhVcmZUMjFkeG1DNDEwUmdCT0pNSTFGcmpmUQ?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-30T10:48+09:00"
+     "title": "北朝鮮金正恩氏 キューバ攻撃を非難「一線を越えた」 トランプ氏との関係は\"改善の余地\"の見方",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOU3hpeVMwNzVya1pZRTRxdmprME1RZUZEM1pVaHlsU2VJOWx6elVCOE9zRk1iSG93MXdLeHQwckRXSmNsNnJMZEVWQVJlQjBjUmI5VzJudw?oc=5",
+     "source": "TBS NEWS DIG",
+     "at": "2026-12-30T11:16+09:00"
     }
    ]
   }
