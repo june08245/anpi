@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:15+09:00",
+ "updated": "2026-12-30T09:23+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -228,9 +228,9 @@
    "label": "ロシア",
    "items": [
     {
-     "title": "ザポリージャでロシア軍の攻撃続く、少なくとも5人死亡（ロイター）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xRDFoRzRBWi1wUExRb2lXNFB1UFZtZEZSVUNJUTdZQlE1TVJtRm44eDlMR0hsdEw1Z19Bd3FPaFJlSkczdUtJeVdoaElwTGM0R1JyZXVZTTVXNEFpQUl3MXU0eEllU3U4RHA1VGVybzdaWTZPZlp1SFNYMDNTYW8?oc=5",
-     "source": "Yahoo!ニュース",
+     "title": "ザポリージャでロシア軍の攻撃続く、少なくとも5人死亡",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYkVneUQ3SG1NWTRIWnlzMEd3ZWN2UXpiQXBua3NMOFZOR0lMZ1VReHBwWFBhdEd6UDJxd1BlQmhENC1SQkJCV1lIYVJjbFNNV1VPYVFlc1UxMlZUV09lSXk3Z1RkYklLbDI0Y1BpMF9pYlR3VC1VZHpsLXFyWWFJdGh3S3Azai1hSTNJeXhn?oc=5",
+     "source": "Reuters",
      "at": "2026-12-30T09:08+09:00"
     },
     {
@@ -310,6 +310,12 @@
  ],
  "nankai": [
   {
+   "title": "【2025年新想定】南海トラフ地震の死者数ワースト県と早期避難で減らせる人数を元消防士が徹底解説！",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41WWxrWVNUYnlXNDBYTzBaeUZaLXRma2g0S1VzY01OaExKYy11SmZRRHM5V1lwN0lHbGJOdm1WeE1HQThuQTlJMEdwOXlOWG9HR3NCSndOWlF3Tl9HQ0E?oc=5",
+   "source": "mbp-japan.com",
+   "at": "2026-12-30T09:15+09:00"
+  },
+  {
    "title": "巨大地震は明日かもしれない だからこそ、楽しみながら備えたい [南海トラフ地震]",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hemdmcDM5R002XzNhWjRIQmpXUFhxWWY5R2NtRk9TOG1QbTZVRDNZcWNVaHNGc0p2YTBpUDZFWGJCaWhFeWduSHNzRzRuSzFsTktlR2JPamVtREkyQzBCOXBELTdoWUE?oc=5",
    "source": "朝日新聞",
@@ -320,12 +326,6 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOamZRLWhDWVBLd0lFZHZja2JsZXREUWFtTFZncmktZmxHUzNfdW12VGNNaEtXLVBJeWRrZmF2T2J6Sjl5S0lQanduRzNneDk1Z054bl9QMjVMNEJYTzd3VUx4cGxfQ2lVcTBRS2V1WUdrelAwS1dQR2xVN0Y3WnhpTkxmcjBqOVNZ?oc=5",
    "source": "北海道新聞デジタル",
    "at": "2026-12-29T23:35+09:00"
-  },
-  {
-   "title": "南海トラフ想定し連携訓練",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92dlltNEtrVC14SnNabkpUa0xSYUpZYzB5U2xzREEzbWZCeXFhVGYtSkN5OXFzWFFTZXBOb1g1S0pDZzBqNWxBU3ZxeGFGV245ckhMNXNIZ28tME92Z1NrTWxyZVZwMXp1NC05SA?oc=5",
-   "source": "福井新聞社",
-   "at": "2026-12-29T16:57+09:00"
   },
   {
    "title": "写真・図版（1枚目）| 南海トラフ地震、愛知県の最大死者想定は2万7,000人。「防災を知識から行動へ」創業119年の専門商社が実践型防災教育を発信",
@@ -363,28 +363,16 @@
  ],
  "cyber": [
   {
-   "title": "西日本１２８信金でシステム障害 決済、ＡＴＭ利用できず",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfRlNIeGZpUW5JQjF6R0ZzNDJEUEIzNnN6RjZmcGxFWUNBR2dMRDdMZWtvMjJMWFB1ZFpJczZ1aGwwSGNISnBKdTJqUDhqMnVPRGVSNGpoZXFYWHRETE11R0pmU19iN0E?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-30T06:52+09:00"
-  },
-  {
-   "title": "ドコモ、全国で通信障害 高速サービス通話しづらく",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mQ2cwdmFNb0g5cjB1NlQ4dGsxaEVOUFgwQ0xydmFvWWZveTlfT3huMWVSNkxDQUY4S1NrMU1kZXNxaE5LRGI2cEh5NVNmb1BBZGFGdTdQSGYydXc?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-30T06:48+09:00"
-  },
-  {
    "title": "ＫＦＣ、納品に支障で臨時休業も ニチレイのシステム障害影響",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZbjFidC1xT3ZKNHljRl9FX1VEYXltNk01cDI5OTVULXZ5eDkyMERSd1c0MU93bXRwWWdrazdPUnpQVkdOelZCX3M5WkdBT3puWGliNThrMlRiYW5KQ0cweC03cnd2YTJZeUM4M3RoX1M4QXM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4ycV81eDczVGN6Y2I0RFFla0owSEV5N3dDZnBVRGd4NkZKcURCemxMWV9wQTdKWU94XzFVc2ZrRlV5dzRMM1RuVUJFSjRHdUNUblktbHdZREZOZw?oc=5",
    "source": "山陽新聞",
-   "at": "2026-12-30T06:06+09:00"
+   "at": "2026-12-30T06:45+09:00"
   },
   {
-   "title": "【ほの暮しの庭】アップデート・不具合情報まとめ",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yQlMzZVdsUk1zaFNIbGxySVRMVEpKMjk5VVRoaVdFR3VQS0J0ODZfVjhtOGt5dVp4Z3FMZ1ZkSHNzbzhNcldRbjZnMzh5b0V2MGc?oc=5",
-   "source": "AppMedia",
-   "at": "2026-12-30T03:05+09:00"
+   "title": "日本テレビ・水卜麻美アナ、マイクロソフトのシステム障害伝える",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKMDNKRktGeE0wbm5Tak5sRnBMMlgxdXlmeUk1dUZycWQ4aUFjNVlhZUVURXNaTDRGUU1KUjVVUEhUTmtoVWxIQ19ndDBNcUE1SFEwMDJ0akN0dk9iSVdwd0plWURVcHJubXctcm9BaGl2dWl3?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-30T04:26+09:00"
   },
   {
    "title": "マイナポータル関連システムで約30万人分の情報漏えいか…AI時代のサイバー攻撃にどう備える",
@@ -403,6 +391,12 @@
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jRjYwYV9GckNoWkV5T0JsdjBEX2dOa1JkSnRHT3FNcS1tMTRBSkVqeTBIOW9ndlhLZUV1bDhOZHQwVHI0cExOekt1VQ?oc=5",
    "source": "47NEWS",
    "at": "2026-12-30T08:45+09:00"
+  },
+  {
+   "title": "Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNajlkeWhOZHAtV0NmaDBMb3FibEVoWkdGaFhmUzhqZG9IMmhzWlZ5WGlSbW1pUzVwN2lQM1RmWVVsZUQxQXZsN25jRWs0cGdJUjJIUm54b3FtaDdQTVJhNkZTWThpYTBkR3RlTkxxc0xOUjhZZjlwSGszVGNsaFBUWU1GcUNTbFJlM3VZS0NVMTZQdjVwYzl0ZWxOSGNNb0nSAZsBQVVfeXFMUFpBX1ZTcVVMTU0wV09LSWFpUDJyUXVhYURDaVNoelV3aE9hS0xILUhyR3R2SmFQQTRWc09QUWtuNWRKdDFGRGxGb2c3Tk1xUHRRaGpxTXExd05XaVUxcXludm05VDZhbFloRlZCOWtDQlE0WlM4ckFwRHhpc3FnX0xtY1RuT0Nud3lSMXpBa2hMbmhUYmRzYVd5RUE?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-30T08:31+09:00"
   },
   {
    "title": "ＴＯＫＩＵＭ[664A]：当社アップロードサイトへの不正アクセスによる情報漏洩に関するお知らせ 2026年12月30日(適時開示) ：日経会社情報DIGITAL",
@@ -451,15 +445,21 @@
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBseHV3TzBiLVRnRDRUY01fWkx0UFFuRzNvaWpON3dOckhqYkRfcHVMU0t6SFFVdWlPc3dfdTk1dkpsWFVnQXpxVHpIR0Nmd2J5T2RhaGdsSU9HRWZVLTRwODNmZzVWSVZCTENXczR1LVVLZ1E?oc=5",
    "source": "innovaTopia",
    "at": "2026-12-30T07:43+09:00"
+  },
+  {
+   "title": "【本日の材料と銘柄】米グーグル、生成AI「ジェミニ」のプログラムコードがサイバー攻撃で流出(フィスコ)",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaWFKVEw0dW15TEJBV0p2dmxib0I5N2VRTkxaVkFYeUlnRW01bVNUakp1aE9zMVpxUjdJRlVGSFFrVDdIQjc0Z3dIa3FMcGlzSjRRV3Zub2g0cWVnRHo3TGJPc2J0SmxCNGVlYUdib0hTZy04RWEtM1YzTmhaUjIzeFc3MWZtUFE?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "at": "2026-12-30T07:40+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
   {
-   "title": "ザポリージャでロシア軍の攻撃続く、少なくとも5人死亡（ロイター）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xRDFoRzRBWi1wUExRb2lXNFB1UFZtZEZSVUNJUTdZQlE1TVJtRm44eDlMR0hsdEw1Z19Bd3FPaFJlSkczdUtJeVdoaElwTGM0R1JyZXVZTTVXNEFpQUl3MXU0eEllU3U4RHA1VGVybzdaWTZPZlp1SFNYMDNTYW8?oc=5",
-   "source": "Yahoo!ニュース",
+   "title": "ザポリージャでロシア軍の攻撃続く、少なくとも5人死亡",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYkVneUQ3SG1NWTRIWnlzMEd3ZWN2UXpiQXBua3NMOFZOR0lMZ1VReHBwWFBhdEd6UDJxd1BlQmhENC1SQkJCV1lIYVJjbFNNV1VPYVFlc1UxMlZUV09lSXk3Z1RkYklLbDI0Y1BpMF9pYlR3VC1VZHpsLXFyWWFJdGh3S3Azai1hSTNJeXhn?oc=5",
+   "source": "Reuters",
    "at": "2026-12-30T09:08+09:00",
    "topic": "ロシア"
   },
@@ -601,7 +601,7 @@
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "「西日本１２８信金でシステム障害 決済、ＡＴＭ利用できず」"
+    "「日本テレビ・水卜麻美アナ、マイクロソフトのシステム障害伝える」"
    ]
   },
   "japan": {
