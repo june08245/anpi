@@ -1,6 +1,9 @@
 {
- "updated": "2026-12-31T00:45+09:00",
- "errors": [],
+ "updated": "2026-12-31T01:01+09:00",
+ "errors": [
+  "nankai",
+  "outage"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -93,44 +96,7 @@
   {
    "key": "iran",
    "label": "イラン・アメリカ",
-   "items": [
-    {
-     "title": "キューバ攻撃反対58％、米世論　イラン攻撃より不人気　対イラン作戦長期化で厭戦気分広がる",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGZ1JLOGJGcEpRQzVsbmRaQnItX2JYZVZTNGJnS1BST2xTRlJSeElVVDYzcEk2YWZkaTNqbWppOENydXE0cnh1Z3YwdnhnQmVDVmkzMjU4Ni1RaVlrVnR5S21kT0pKVXpKVk1zRUxpc9IBd0FVX3lxTFBoYVVWbkhDakJrUDZOZHp2Uks5ek9HWEdILVZrcGw5REhoM3ZWSjRFM0J0cWpyRDNqaE84VXNBT05sVnY4dWt6RDIxek1jQlJQRkpPZ2pDMWZCZnB3MnNqcXZfQlIzTE5hRDVocktELXhETU1XdDln?oc=5",
-     "source": "日刊スポーツ",
-     "at": "2026-12-30T19:02+09:00"
-    },
-    {
-     "title": "「キューバ空爆、イラン攻撃とは性格異なる…交渉が行き詰まれば米軍再空爆の可能性」",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBad21Hb0J6dHZCbTAzRDRHV1RCRGw2Q0ltb0tqdWtMVWJOQzljel94S0pFUjhMZms5LXVsS2labUNueTdXTHRRemhTR1RXRDQ?oc=5",
-     "source": "매일경제",
-     "at": "2026-12-30T17:23+09:00"
-    },
-    {
-     "title": "対イラン大規模攻撃否定的 バンス氏、海峡の緊張巡り",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2OXRTMHc3OEh4UGxucW1PbTdsYnFncHVTSHNrNWlzTTFWd2hxV3NTUGJxWG5oeGNxSkV4eTJLVXZWUGRzMkthWFRreHVsR2N5cFc1VkItSFEzYWRNUFZOREJiR2wtaWJGdWxqWFB1V2pLMGg3VVE?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-30T11:37+09:00"
-    },
-    {
-     "title": "「自由なキューバを実現させる」トランプ大統領が改めて攻撃の正当性主張「決して謝罪はしない」 ドローンの出所はイランからの可能性示唆",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQlRab0dKYi1WSm9qV2VzOWhfLWVHWmF2ay05dTN2OWNPTXBoQVUyZ2hOVE1RZHR0ZkJwTWZER3hURDRSMmJKV2V4MXF6U3BfOUo3QUg1STZXcW13eE9DOFlVd3prdTA5WHhDYnNqX3c2MlNDZTV4WDJpYzFlUlNGQTNqaTVSMnY2TWFqSQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "at": "2026-12-30T11:12+09:00"
-    },
-    {
-     "title": "米世論調査、キューバ攻撃「反対」が58％　イラン攻撃より不評",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNFVCM3A0QW5fVEJOM3lQbGxsTTRCQXRGaVhtUjZiajREdTdEYjJjY2tHRm0wNlVGdXFkY1VMaUZkUlJVeUxVazZSUjlhb1dULXBibXlwRTMxMTlCZ1pXRUpfcldhYXVCZmlMNGtBWl90dXU3VHoyOEFYNVUzM1FLQzZWVDI2YlJUSWM5MElWM1FrQdIBlwFBVV95cUxNcWU1Rzh0TkR0b0JPV0t6bGY5VmVpLW1nVFFsNU16NlpRcWh6Zm43WHZXR19BaDVwUTBHLXBtOGJWTnZYRTg5cTVKVUNVdElHaVJxWlpCZTRjTUZBQ1o3bWxLcjg2MWpCc2tYU2xDb0dPaUhnRUl1U0FzSVdTT2FVQlNQY0xHam40dnRQdmxjclFVcS1nSzJF?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-30T10:46+09:00"
-    },
-    {
-     "title": "対イラン戦闘再開「可能性低い」 米大統領、中間選大敗が影響か",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aMmlmYXJEbEtOSGZMRVBQUWZVTnZMTi1XTW16NmhGRjBoYjIyVl8wWDQ5dWZKMEJ6N05wSTloclV5QUVsNU4weHBvU2lwaDdVVFpCcnBuNi01RkxSY0pmWEJ2RThaZGtRYVY4YmF4eVZ4QQ?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-30T10:42+09:00"
-    }
-   ]
+   "items": []
   },
   {
    "key": "china",
@@ -200,7 +166,7 @@
      "title": "金正恩氏、日本は「地域の最も重大な安全保障上の脅威」…キューバへの軍事行動「容認できない」",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYeEZKSlVWX0xvYXQyMW9RMWsweG5VYlpIWTJ3dHlidDlsSDJfVGxTelVLNFM1TFMzU3dhMUYyNnZCZmktQ3ZHS2V2cmxGUlBtZXFzWC1hWnk3TWo2OFljVEt3?oc=5",
      "source": "読売新聞",
-     "at": "2026-12-30T20:31+09:00"
+     "at": "2026-12-30T19:28+09:00"
     },
     {
      "title": "二つの重要会議から読み解く、金正恩氏の苦境と米朝首脳会談への道",
@@ -246,8 +212,8 @@
     },
     {
      "title": "プーチン氏とウクライナ情勢協議と米大統領",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIbGtZM0ZUQTludmtDeVBNMEd1OTQwWUhDaTlQUUczSzBVWTVvSEJuWTE5X0FuMHU2bzVGWGYwMkJSNXplZVpVVldYV01oQTJ6UFhqdklrUDZBS0M4WUE?oc=5",
-     "source": "沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53SFdoQTRBSU5tejg2TlVGVEZHaDIyNl9RdG1uSUVkYm1lVkIwU0NxOWVmTHZWMzRuOC1XMHBxaU1GUlczaE8tbW1SVWdTLXNZUE5UcnRubGdHSjg?oc=5",
+     "source": "山陰中央新報デジタル",
      "at": "2026-12-30T23:09+09:00"
     },
     {
@@ -263,30 +229,6 @@
    "label": "欧州・NATO",
    "items": [
     {
-     "title": "NATO、ロシアの宇宙核配備に備え―ルッテ事務総長「一歩先を行く」",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HY0JkTHQzUEtWMzZEVTU4cnNPaTdTSmFvUFh3M0h2ajlVT0tkdElFdWpKUmpPYWlnQTNyV2hQR0pjWEhfMjN1WGt5Q0RzTzNtckNMRGtBSHcwdmFBeWlIVUYzb9IBaEFVX3lxTE1MY0hkUDJWSGpydDBlTEgtdDNYT3NCa2RhLXhfZzkySUhHSm1aT0FVT2p2Z3EtVl9ndnJUYzB6alpzUFUxVHdaTFg4QlNCRUVxZFh0S0JyaEpTcHFqVHBqRC0zNGdfUjdi?oc=5",
-     "source": "財経新聞",
-     "at": "2026-12-31T00:17+09:00"
-    },
-    {
-     "title": "[写真]NATO、ロシアの宇宙核配備に備え―ルッテ事務総長「一歩先を行く」",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQUlBOWG8yOGFSOGFGZU41WFhQNXFKT1dmNUpnSU1HZ1NicmNPdEV4cU5DUFU3Q3ZjVmZ1NDNpa2xiMlBmWks2Q2RQeFloSDJSajFCTA?oc=5",
-     "source": "財経新聞",
-     "at": "2026-12-31T00:17+09:00"
-    },
-    {
-     "title": "ロシアは、ヨーロッパの軍事費が1兆ユーロを超える可能性があると警告",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYVhEbUp1SjBKX1lRQVE4VVgycEpIZlRqTGhObGdQVWUyLUpEWlZoRGdIazJQTWxwX2FFSU1mc1dNMFp4VkQzem5nZXFKNWNKWVUwM0lDUUtlV3pTMzZOcDlmVnFuMGljQ1JwZ3paSTFIeU14cVY2bnI0Y0loR3J6ZFVPU2pkdEVmVThEenVHcUpLdm1ZT3hWdGZIcTNsUFVHck5faXd0djVxZ2tWYmc?oc=5",
-     "source": "Laodong.vn",
-     "at": "2026-12-30T20:57+09:00"
-    },
-    {
-     "title": "マーク・ルッテ氏、NATOはロシアが宇宙空間で核兵器を発射する可能性に備えていると述べる",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVlpkcHJMRGFKYXM0ZUpxNU1vTFJvQ0pYcTBEVnFCSVFtZHI1UUlaaWZ4QWNzeWZxTm5Uck9BVzR4c2JMOXNYVjh4RGdIb05HN1FyWTdmUS0yQkM4U29ZTTNRRi1CVExRY19ibmlkUjVxcDZ1ZTRpcEs2M0FtSDNuaC00MUtxV3dsejNxOFZsRlZhWVI0cW5WNmFfc0NDRmdjMjBtQmFyc1ota2VrZ0NhR2ExM2Jvb3hNVDFv?oc=5",
-     "source": "Informat.ro",
-     "at": "2026-12-30T16:31+09:00"
-    },
-    {
      "title": "トランプ大統領、習主席の台湾侵攻・プーチン大統領の欧州攻撃に反論困難（朝鮮日報日本語版）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xeUJQTERtRjZyZUJ1Q3FmWHVpaVg5dkhQbGN1V1g4X0xaZXAwVkd3eGFHMVpiV0tKQkZCQjBTMGdpNkdrbUtsWHlDTlhvUUhfVjIwZW43c25Tc2dudW43TDFQSXFKTmU5cW1rdGpXT0lCVW14cVBXYV9HNnN1VWs?oc=5",
      "source": "Yahoo!ニュース",
@@ -297,6 +239,30 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83RGt1Z1FGWG1obUdPU280WUdlUVNCTldMRDd0dmNHbHFSNWwwWlkzZ0haQy1INm5yZlI1SVF3VVNaTWNtSVd0VWNNaUJPMmxKUGJXQk1MeXl6T201MHFz?oc=5",
      "source": "選挙ドットコム",
      "at": "2026-12-30T05:59+09:00"
+    },
+    {
+     "title": "フランス社会の不安定化が目的か サイバー攻撃「破壊工作」と非難",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByRVBvQVgzdUV0Um9reHZRbkdtdE5lNEdQVXNhNjMzV3hkRjFnTktwZjJHWUFfM2l0eXgxV1hXWVB2dzg2bUpCbmpRb2NNVnJLelRfSzZSLUdHb3JpRk5nZzRtZDV0YUtlS2ZfYkNXTQ?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-30T02:22+09:00"
+    },
+    {
+     "title": "ブカレスト駐在ロシア大使：「ルーマニアの大統領選挙は、候補者の誰一人として権力を握るエリート層に都合がよくなかったため、無効にされた。この状況にロシアの痕跡を探すのは無意味な試みだ」",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcFU1ajFUVnR6YVljWEhGY2NhdmFzX0puQzF1X2V5VEFUa0J4a3E5V3JjMGxmUUJRaUxlUTBnMHJseUdfdGEtcFl1M0kxWEpNMVFEX3U4TFZDNXBIbWZmTE41TjNESEtocHZIT3k2R0Zwc2ZIM3FUNDNDVWtpY19jUXc0clF0QVhEeE52X2ZhZ2xxQ1lzajBZZmhxZTlyWUc2NTBsM2FONkI2R1JiMVE?oc=5",
+     "source": "Informat.ro",
+     "at": "2026-12-29T15:14+09:00"
+    },
+    {
+     "title": "(緯度経度 世界は今)ロシアと欧州緊張高まる 兵器工場で火災、爆発相次ぐ 2026.12.29付",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxdWk3dnRZSzc3NjhkbHdEamZlT1hIdVRZcFIxRTlsOVEzNnZ3dzRnOElVMW15dkxTZVZKMUJBS0RLZ21KR0sxZkVkZTRSWlBmaTdfVVFsTDNYZkpORFpCN3U5MkZtWTBQNmFRMlN3?oc=5",
+     "source": "公明新聞電子版プラス",
+     "at": "2026-12-29T08:51+09:00"
+    },
+    {
+     "title": "プーチン氏、ロシア巡航ミサイルのフィンランド領空侵犯認め謝罪－再発防止を表明",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2OVdaYmJaQ2Nocl8yN0FsWEQ5WXdYOF9IVkR6ek41bjFwNDlOWGFlUEhNM3hURWJmak5MMGpWS281Y0U1cU9mT0ZkRUpZSnpYSlptcERHbk1jaXN5X3ZQc0ctLXgxVUNXOF9CUGJ1VnNJUGlEMmVR?oc=5",
+     "source": "Bloomberg.com",
+     "at": "2026-12-29T08:03+09:00"
     }
    ]
   }
@@ -462,20 +428,6 @@
  "osaka": [],
  "world": [
   {
-   "title": "NATO、ロシアの宇宙核配備に備え―ルッテ事務総長「一歩先を行く」",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HY0JkTHQzUEtWMzZEVTU4cnNPaTdTSmFvUFh3M0h2ajlVT0tkdElFdWpKUmpPYWlnQTNyV2hQR0pjWEhfMjN1WGt5Q0RzTzNtckNMRGtBSHcwdmFBeWlIVUYzb9IBaEFVX3lxTE1MY0hkUDJWSGpydDBlTEgtdDNYT3NCa2RhLXhfZzkySUhHSm1aT0FVT2p2Z3EtVl9ndnJUYzB6alpzUFUxVHdaTFg4QlNCRUVxZFh0S0JyaEpTcHFqVHBqRC0zNGdfUjdi?oc=5",
-   "source": "財経新聞",
-   "at": "2026-12-31T00:17+09:00",
-   "topic": "欧州・NATO"
-  },
-  {
-   "title": "[写真]NATO、ロシアの宇宙核配備に備え―ルッテ事務総長「一歩先を行く」",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQUlBOWG8yOGFSOGFGZU41WFhQNXFKT1dmNUpnSU1HZ1NicmNPdEV4cU5DUFU3Q3ZjVmZ1NDNpa2xiMlBmWks2Q2RQeFloSDJSajFCTA?oc=5",
-   "source": "財経新聞",
-   "at": "2026-12-31T00:17+09:00",
-   "topic": "欧州・NATO"
-  },
-  {
    "title": "ロシアが停戦前に攻撃激化、キーウに弾道ミサイル 捕虜350人ずつ交換",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44WEZHdDRDcENBaW5ramd5QW5PaDRWRFc0MU0yMUVHV2dsWFdKSmNQZldJbUFrcF9LRjJmWEZ1dlRGX1dQNmpzdnNMRzlMam9aSWR5aWMxVGtFWllFZUpST19xRVVrV1EzakNGOQ?oc=5",
    "source": "日本経済新聞",
@@ -512,8 +464,8 @@
   },
   {
    "title": "プーチン氏とウクライナ情勢協議と米大統領",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIbGtZM0ZUQTludmtDeVBNMEd1OTQwWUhDaTlQUUczSzBVWTVvSEJuWTE5X0FuMHU2bzVGWGYwMkJSNXplZVpVVldYV01oQTJ6UFhqdklrUDZBS0M4WUE?oc=5",
-   "source": "沖縄タイムス社",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53SFdoQTRBSU5tejg2TlVGVEZHaDIyNl9RdG1uSUVkYm1lVkIwU0NxOWVmTHZWMzRuOC1XMHBxaU1GUlczaE8tbW1SVWdTLXNZUE5UcnRubGdHSjg?oc=5",
+   "source": "山陰中央新報デジタル",
    "at": "2026-12-30T23:09+09:00",
    "topic": "ロシア"
   },
@@ -539,24 +491,10 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "ロシアは、ヨーロッパの軍事費が1兆ユーロを超える可能性があると警告",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYVhEbUp1SjBKX1lRQVE4VVgycEpIZlRqTGhObGdQVWUyLUpEWlZoRGdIazJQTWxwX2FFSU1mc1dNMFp4VkQzem5nZXFKNWNKWVUwM0lDUUtlV3pTMzZOcDlmVnFuMGljQ1JwZ3paSTFIeU14cVY2bnI0Y0loR3J6ZFVPU2pkdEVmVThEenVHcUpLdm1ZT3hWdGZIcTNsUFVHck5faXd0djVxZ2tWYmc?oc=5",
-   "source": "Laodong.vn",
-   "at": "2026-12-30T20:57+09:00",
-   "topic": "欧州・NATO"
-  },
-  {
    "title": "北朝鮮指導者、キューバ巡り米国を非難 核戦力増強は自国を守るためと主張",
    "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxNRDZwMVJ5c3NJMjRva1hUTUU2VUlMNnB6QVdSWjlkcWhtSUpZUlp2Z0dfdEY5X3FtaWUzR3FxUVlKUnpMd0E2elo0ZldjUlNWNXVfYVc5SkV6cUc3dnNQRUFuZDhHbkNaQ1cyZGs1bnRqWDNNNFpaRzVyNG9jSGRWWHZvV2ZFWkxtX3dRV0xfZjF3RGNyLTJHcDVrLUpZaWh6ME8xTHF6V1dyQWMxQlJaR1RJMjZac20wRWNoZFRNOG9rVUxDWTkzSFJWSEVnUHB5Q1A2NVdRSExhY2I3WTE0dkdNbEN6d1FobXZpQWE3S0xRTk5oZG9NWTJfVkpUV3BqV1RFLTdxckZ5U0puYnBiazF4V0NxUGJyUWNmYUNUZDJYRFBFQjh3R3ZhaExDcUNLNjEzRHVxSGZKVHNCa29DU0RHQnVCdy1KWFl0LUw1dmlxZk5mekV3aWlqcTdaQWMtTXhVX3Y0ZmM2T1F2RmtSUnRCcWo2bUh1Wjd0OFAzamlOM2VRWnMwS1FSRGRhZkJTUlh3ZldDbGVHTWg4UTFGYjhKd19fZ0V4UWJiSHBqclh3NnZfSWdrVFA2QmowSXBaNnh0NXJzY20ySDVINmtSRzF5TDlUMHBTX3ZKbA?oc=5",
    "source": "アラブニュース",
    "at": "2026-12-30T20:51+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "金正恩氏、日本は「地域の最も重大な安全保障上の脅威」…キューバへの軍事行動「容認できない」",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYeEZKSlVWX0xvYXQyMW9RMWsweG5VYlpIWTJ3dHlidDlsSDJfVGxTelVLNFM1TFMzU3dhMUYyNnZCZmktQ3ZHS2V2cmxGUlBtZXFzWC1hWnk3TWo2OFljVEt3?oc=5",
-   "source": "読売新聞",
-   "at": "2026-12-30T20:31+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -567,18 +505,18 @@
    "topic": "中国・台湾"
   },
   {
+   "title": "金正恩氏、日本は「地域の最も重大な安全保障上の脅威」…キューバへの軍事行動「容認できない」",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYeEZKSlVWX0xvYXQyMW9RMWsweG5VYlpIWTJ3dHlidDlsSDJfVGxTelVLNFM1TFMzU3dhMUYyNnZCZmktQ3ZHS2V2cmxGUlBtZXFzWC1hWnk3TWo2OFljVEt3?oc=5",
+   "source": "読売新聞",
+   "at": "2026-12-30T19:28+09:00",
+   "topic": "北朝鮮"
+  },
+  {
    "title": "中国軍事演習に揚陸機能のある新たな船舶、台湾上陸能力向上の可能性…米国防総省が警戒",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xc1Q4N295cURIYjZ3eGFhSjdKd0toTTV0M1FlaHNqVmlOY2Rfd0ptREQ2aE5zcFYzWnJlOTdsaHFvR1dlZk8wWDNkYnl5YWZ4UGtWVTFyUTFCYkduUTZXWm1R?oc=5",
    "source": "読売新聞",
    "at": "2026-12-30T19:03+09:00",
    "topic": "中国・台湾"
-  },
-  {
-   "title": "キューバ攻撃反対58％、米世論　イラン攻撃より不人気　対イラン作戦長期化で厭戦気分広がる",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGZ1JLOGJGcEpRQzVsbmRaQnItX2JYZVZTNGJnS1BST2xTRlJSeElVVDYzcEk2YWZkaTNqbWppOENydXE0cnh1Z3YwdnhnQmVDVmkzMjU4Ni1RaVlrVnR5S21kT0pKVXpKVk1zRUxpc9IBd0FVX3lxTFBoYVVWbkhDakJrUDZOZHp2Uks5ek9HWEdILVZrcGw5REhoM3ZWSjRFM0J0cWpyRDNqaE84VXNBT05sVnY4dWt6RDIxek1jQlJQRkpPZ2pDMWZCZnB3MnNqcXZfQlIzTE5hRDVocktELXhETU1XdDln?oc=5",
-   "source": "日刊スポーツ",
-   "at": "2026-12-30T19:02+09:00",
-   "topic": "イラン・アメリカ"
   },
   {
    "title": "中国、国連安保理で米国のキューバに対する軍事攻撃を強く非難",
@@ -588,18 +526,46 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "「キューバ空爆、イラン攻撃とは性格異なる…交渉が行き詰まれば米軍再空爆の可能性」",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBad21Hb0J6dHZCbTAzRDRHV1RCRGw2Q0ltb0tqdWtMVWJOQzljel94S0pFUjhMZms5LXVsS2labUNueTdXTHRRemhTR1RXRDQ?oc=5",
-   "source": "매일경제",
-   "at": "2026-12-30T17:23+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
    "title": "二つの重要会議から読み解く、金正恩氏の苦境と米朝首脳会談への道",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MZHVSN2lrM09fOENfcWZvbmw1aTc0LV8wdHNQZ0kzb29mR0NhMXRJQzNNb0J3V2FmcXJFS29KWWxFai1UV29VR09jSmJsbU1sajVsNFBCeEdCbVRkajlLS1pIYVlMVVk?oc=5",
    "source": "朝日新聞",
    "at": "2026-12-30T17:00+09:00",
    "topic": "北朝鮮"
+  },
+  {
+   "title": "日本でも表面化する中国の浸透工作 衆院選、スパイ、重要土地の現状",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oLXZCV0VoODhjZllLNkZRQjNQbTFKc283UTVhUmRGSVgwOW9pYmk2UUV4UFBOeEY3NWM0T0d0YnFDc0h1bTJUXzZUSkVnVXhXM0ZIS0FxTDE?oc=5",
+   "source": "大紀元 エポックタイムズ",
+   "at": "2026-12-30T16:41+09:00",
+   "topic": "中国・台湾"
+  },
+  {
+   "title": "【分析】キューバ攻撃は中国へのメッセージでもあるのか、台湾問題で微妙な発言繰り返すトランプ氏",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51U3BrenUxamRab1lDLXpsVUFqV3Fpd2ItbDloME9UTmhjRnNQaDVVQkNWalV4aEljenFfd2xzQXRBWFJlak9OOVQwQlA1dy1YZWhJ?oc=5",
+   "source": "CNN.co.jp",
+   "at": "2026-12-30T16:10+09:00",
+   "topic": "中国・台湾"
+  },
+  {
+   "title": "金正恩総書記「日本は平和をむしばむ存在」 防衛力強化政策に「最も重大な安全保障上の脅威だ」と批判 核兵器を手放さない姿勢を強調（FNNプライムオンライン（フジテレビ系））",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NeGZuVjBtYUlWbVpMTk9VbnN4ZnRjdlRXaERPNWt3Z3ZOMGhEM3dlRDM2X3h5U1p5amFNd1FkNFA4Wm45bGRZV1BBblRTOHJiUzItcWxsRGNHcEE3Y1NLb19tYnJMLUZENlZMQm1iNjdnc29IN1VjT0JMRDFROWM?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-30T16:06+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "トランプ大統領、習主席の台湾侵攻・プーチン大統領の欧州攻撃に反論困難（朝鮮日報日本語版）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xeUJQTERtRjZyZUJ1Q3FmWHVpaVg5dkhQbGN1V1g4X0xaZXAwVkd3eGFHMVpiV0tKQkZCQjBTMGdpNkdrbUtsWHlDTlhvUUhfVjIwZW43c25Tc2dudW43TDFQSXFKTmU5cW1rdGpXT0lCVW14cVBXYV9HNnN1VWs?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-30T10:56+09:00",
+   "topic": "欧州・NATO"
+  },
+  {
+   "title": "ロシアと欧州緊張高まる",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83RGt1Z1FGWG1obUdPU280WUdlUVNCTldMRDd0dmNHbHFSNWwwWlkzZ0haQy1INm5yZlI1SVF3VVNaTWNtSVd0VWNNaUJPMmxKUGJXQk1MeXl6T201MHFz?oc=5",
+   "source": "選挙ドットコム",
+   "at": "2026-12-30T05:59+09:00",
+   "topic": "欧州・NATO"
   }
  ],
  "status": {
@@ -618,19 +584,12 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「空爆」5件",
     "中国・台湾：「攻撃」2件",
     "北朝鮮：「攻撃」2件",
     "ロシア：「攻撃」「空爆」4件",
-    "欧州・NATO：「攻撃」「侵攻」1件"
+    "欧州・NATO：「攻撃」「侵攻」2件"
    ],
    "items": [
-    {
-     "title": "キューバ攻撃反対58％、米世論　イラン攻撃より不人気　対イラン作戦長期化で厭戦気分広がる",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGZ1JLOGJGcEpRQzVsbmRaQnItX2JYZVZTNGJnS1BST2xTRlJSeElVVDYzcEk2YWZkaTNqbWppOENydXE0cnh1Z3YwdnhnQmVDVmkzMjU4Ni1RaVlrVnR5S21kT0pKVXpKVk1zRUxpc9IBd0FVX3lxTFBoYVVWbkhDakJrUDZOZHp2Uks5ek9HWEdILVZrcGw5REhoM3ZWSjRFM0J0cWpyRDNqaE84VXNBT05sVnY4dWt6RDIxek1jQlJQRkpPZ2pDMWZCZnB3MnNqcXZfQlIzTE5hRDVocktELXhETU1XdDln?oc=5",
-     "source": "日刊スポーツ",
-     "at": "2026-12-30T19:02+09:00"
-    },
     {
      "title": "中国、国連安保理で米国のキューバに対する軍事攻撃を強く非難",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42YXNzSGRtbXFRamJPVGNfODlNbkRaRTFxQmxKbXdxMWgzbDlCc2VOczRzT0F5dDJRWDFFNVpqRVlwZTh0QnhlYzUtVmRyVFVyd25WOE9HSU9wUTNjcUE?oc=5",
@@ -642,6 +601,12 @@
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55WGVtTC1wOFJNaHBjY1gzemJXU0EzZklCTzhTZy1EREROcEMxVXBTVFZvUldIdjVvdmd0MldsUEoxUzVkYVRBeDBQMWlJaTZaaDRNWVFjUQ?oc=5",
      "source": "TBS NEWS DIG",
      "at": "2026-12-30T23:42+09:00"
+    },
+    {
+     "title": "ロシアが停戦前に攻撃激化、キーウに弾道ミサイル 捕虜350人ずつ交換",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44WEZHdDRDcENBaW5ramd5QW5PaDRWRFc0MU0yMUVHV2dsWFdKSmNQZldJbUFrcF9LRjJmWEZ1dlRGX1dQNmpzdnNMRzlMam9aSWR5aWMxVGtFWllFZUpST19xRVVrV1EzakNGOQ?oc=5",
+     "source": "日本経済新聞",
+     "at": "2026-12-31T00:00+09:00"
     }
    ]
   }
