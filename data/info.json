@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-30T13:15+09:00",
- "errors": [],
+ "updated": "2026-12-30T13:30+09:00",
+ "errors": [
+  "nankai"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [
@@ -216,9 +218,9 @@
      "at": "2026-12-30T11:14+09:00"
     },
     {
-     "title": "冬ごもり特選集：制裁よりきつかったのは？ 脱北者の証言から分かった北朝鮮の今",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83RXNtbXBfWDNtVjJtN1ZtbXBMVE1JcWZYc21DdENqN0hIVjhQYl80S2VmY0hzaGd2bjJITnJ0c0NlTm9UVlNqNkM2Rk83QzlIVGs3WWpOUHN6T1dPQ1BVdHpnd1NJOGhE?oc=5",
-     "source": "毎日新聞",
+     "title": "韓国議員の回顧録が映す「政治と外交」 北朝鮮核問題、続く危うさ",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqbWEtVWVtNS1zQktyd3Jadk1PS2pFVG8zT01LQWZfM200SUgzeFBMTGstZ1M1OEF4RTgwN3E3azVuQzBJYVpDOHo2M0Zhb0ZzbzhaRHU4aVNVR3c0a0lHVGxVcEZGV28?oc=5",
+     "source": "朝日新聞",
      "at": "2026-12-30T11:00+09:00"
     }
    ]
@@ -270,22 +272,10 @@
    "label": "欧州・NATO",
    "items": [
     {
-     "title": "トランプ大統領、習主席の台湾侵攻・プーチン大統領の欧州攻撃に反論困難",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR2x6c084YTBsWWVQT3ltSGpQY2kzQTROQmVUbWF2Z0twVV9Nek42d0Vhem5sWFFGZEdhQi1PeFRRajZ2Q2lsNVA4bzBLMUE2ZmNnVV9MOWJFZ1NVSGFLSGFHQWpRQjUwSWptdWtSMWpDMU9YSDJndDVnbVJDSFlJdkZhb9IBfEFVX3lxTE4zRGhtS2xpajkxQ3BjdkJsdUZQSUw4bjAtMEs5blFIS3p6ek1iUmlCZEtzQVVtd3JKY2tFLVJ0b1YtU1F2ekVheTZ1cG84TDJCV1Q2TWxQcEM4cVhkNFIxVWtscFJoMWV1N0dlN1ZRbEc4RElGUDh1ZjV1Z1k?oc=5",
-     "source": "朝鮮日報",
-     "at": "2026-12-30T10:56+09:00"
-    },
-    {
      "title": "ロシアと欧州緊張高まる",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83RGt1Z1FGWG1obUdPU280WUdlUVNCTldMRDd0dmNHbHFSNWwwWlkzZ0haQy1INm5yZlI1SVF3VVNaTWNtSVd0VWNNaUJPMmxKUGJXQk1MeXl6T201MHFz?oc=5",
      "source": "選挙ドットコム",
      "at": "2026-12-30T05:59+09:00"
-    },
-    {
-     "title": "フランス社会の不安定化が目的か サイバー攻撃「破壊工作」と非難",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByRVBvQVgzdUV0Um9reHZRbkdtdE5lNEdQVXNhNjMzV3hkRjFnTktwZjJHWUFfM2l0eXgxV1hXWVB2dzg2bUpCbmpRb2NNVnJLelRfSzZSLUdHb3JpRk5nZzRtZDV0YUtlS2ZfYkNXTQ?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-30T02:22+09:00"
     },
     {
      "title": "ドナルド・トゥスク氏は、捜査当局がポーランドに墜落したドローンのロシア起源を確認したと述べ、NATOに対するリスクについて警告している",
@@ -304,6 +294,18 @@
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxdWk3dnRZSzc3NjhkbHdEamZlT1hIdVRZcFIxRTlsOVEzNnZ3dzRnOElVMW15dkxTZVZKMUJBS0RLZ21KR0sxZkVkZTRSWlBmaTdfVVFsTDNYZkpORFpCN3U5MkZtWTBQNmFRMlN3?oc=5",
      "source": "公明新聞電子版プラス",
      "at": "2026-12-29T08:51+09:00"
+    },
+    {
+     "title": "プーチン氏、ロシア巡航ミサイルのフィンランド領空侵犯認め謝罪－再発防止を表明",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2OVdaYmJaQ2Nocl8yN0FsWEQ5WXdYOF9IVkR6ek41bjFwNDlOWGFlUEhNM3hURWJmak5MMGpWS281Y0U1cU9mT0ZkRUpZSnpYSlptcERHbk1jaXN5X3ZQc0ctLXgxVUNXOF9CUGJ1VnNJUGlEMmVR?oc=5",
+     "source": "Bloomberg.com",
+     "at": "2026-12-29T08:03+09:00"
+    },
+    {
+     "title": "欧州で相次ぐハイブリッド攻撃 暮らしに影響、イランやロシア関与か",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QajNVaW1uamVhVV9EcWJkeHVrbFZPZkhtWnQ2c1NVc2NPVWxsNVo4TEw1QTdIREdqaUxzMnQ4WXJndTFWRm1GWHZvTUVyWTRnM0pjRTFDNW1sSUptQ0xLbkVoQ1J4YXM?oc=5",
+     "source": "朝日新聞",
+     "at": "2026-12-29T07:00+09:00"
     }
    ]
   }
@@ -375,22 +377,22 @@
    "at": "2026-12-30T11:19+09:00"
   },
   {
+   "title": "ＫＦＣ、納品に支障で臨時休業も ニチレイのシステム障害影響",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XYXpQQkN1QXJKTE1VaHpieHBFWTlHNFEtZ0paTkVPR3l4WEVaZGVkSFFLbnZSamlaVlNpa1dFRC1lUGtkTDdsdHNpU01kbDR5eHdVY3FKSmdNZw?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-30T05:40+09:00"
+  },
+  {
+   "title": "トキウム、請求書アップロードサイトに不正アクセス 企業名など漏洩",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDRTZWNDJXNlgxRjZQNUxDNG0yaDRWaGszUVJEOURLcjF3NENjNzc2Q21xb2JPVUVCSjUyWEc4bDl5YjcyWkF3ZTV0aXFLRTV1U3p4S0FuNnMwdGJyaE1hbWJfTWxVY0taMXV0Qw?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-30T13:19+09:00"
+  },
+  {
    "title": "小学館のシステムに不正アクセス、２２８万人分の個人情報が漏えいした可能性",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLelVXLUZ0TXp4TXRRbUZFWkxYZXZVaEUxSlhMcTg2eE55clhfTVZodURXcnk1aFVMUW5tVU9UVGVObjlXU1l5eVc2S3c0Q0s4Q1E4ejZvTFZneGFfMUtwanJhOHV5UQ?oc=5",
    "source": "読売新聞",
    "at": "2026-12-30T12:58+09:00"
-  },
-  {
-   "title": "米グーグル、AI「ジェミニ」のコード流出＝サイバー攻撃で(時事通信)",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVndKUXN3QU9MbXI5SHFzOFRXTWlKRy1EVjVsc2xnQ2tBWDdUMVVxaUJsb0RKS2xiR1Zad1JMZHp4eHpCWC1lcGxFbzZnVlpzRUlZbWRJWUR2RTdmTnZkMVdFcm1idVJoUzVqbWtRTGJpWkRSOHV5WEhETDFKT3poS1loZ2g0WEE?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "at": "2026-12-30T12:13+09:00"
-  },
-  {
-   "title": "シンガポールをサイバー攻撃の波が襲う マレーシア銀行（Maybank）、シンガポールプールズ、NHGヘルスなどが最新の被害に",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9abXBmaUcxd2dzOVNNVlo1Z0NqQmhpcVF3a1VNUkdhUGhPVExqaHFOSzFvM2hXOHJaaWdTVGw4M2tGUVZRYUxWbzRQelYyUWFLOVpnYXprZ2hkVVhTTEhnMHdvem9KOHgyZFlqbTJqZ3ZyT1VJ?oc=5",
-   "source": "BigGo ファイナンス",
-   "at": "2026-12-30T12:05+09:00"
   },
   {
    "title": "金融庁が年末年始のサイバーセキュリティ対策徹底を金融機関に要請 長期休暇中のリスク管理強化へ",
@@ -399,34 +401,10 @@
    "at": "2026-12-30T11:57+09:00"
   },
   {
-   "title": "グーグルコード流出でサイバー防衛需要が再燃【今日の市場はどう動いた？】",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44enlvSnlLS1lLV2hSejFYeDJOMUIzbUxra0kzTUxDUjJ3MDZXS1ZzN1ZrcFI4ek9VTTd5R0xPUU0wMTBkMzBXMEh5bHRsdFpVT3NGN1plcjg5M19GcllGMG56ank?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "at": "2026-12-30T11:56+09:00"
-  },
-  {
    "title": "アニコム損保に不正アクセス、動物病院のアカウント悪用で顧客情報が漏洩 他院のレセプトも閲覧｜情報漏洩ニュース",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNHJ6U21zYUVMVUVtX29La3dITkhKVjJQX0VJcGZzdXhaSjRQRWEwaEU1SVA4TGlTUkRhXzUxNnl3T0RwVDJFMFRZZDRJdkptN3lUYjN1WS1xUHNZeUQ4SUNWVDk1Qk9HemE0ako2VHpiQXRtMThmMGxaTFlaYjRSN0VMenBqeUloNXUzXzRlRFI2Tl9aWVZNRnl3?oc=5",
    "source": "合同会社ロケットボーイズ",
    "at": "2026-12-30T11:45+09:00"
-  },
-  {
-   "title": "みずほ銀､予防的にネットバンク停止-金融界に広がるサイバー攻撃警戒",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWZ1RU9GQTlvXzNuOTZOSTFiX1VfM2dpWndXd0NXTW9zazExaG9wU0hrSXE5Qkk4VW5PV2d4empyZEhkRWhfRXVuS01qR3BwM0gxVXpqNk1CU0tJYWF3RkE3TG14SFB5ckhZcVlEdENxTUlSYkFWam9ndE5ia2EtWUhLSldtNHJxY0Rz?oc=5",
-   "source": "Bloomberg.com",
-   "at": "2026-12-30T11:44+09:00"
-  },
-  {
-   "title": "TOKIUMにサイバー攻撃、請求書送付企業の登録情報が推計約47万件漏洩 個人事業主の氏名も対象｜情報漏洩ニュース",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOalFNSHFUZnFJbEhzN3RhYmE1Vi12SFRQc1hRN1R3YlRIcERxREJNM09IOTRMcmR6VzhvN0EzNWtYSlgzbDlhaTlscUQ5SXp2RVo4amdTU3A3bWVTdVVuZS1CQ2NSb2NteWFxdEtHYnRFWUlCbnZYejl6akFGZ2tiYUQtS0I1ZFhRUU03QVZUa282dzNtdHU4Z1JCNUJtX0FncFUtRjRn?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-30T11:42+09:00"
-  },
-  {
-   "title": "NEC株が26年ぶり高値、サイバー攻撃懸念で買い 富士通も上昇",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lRVB1ZUIxaVd2dzExNGFMX0tCZkNhVV9kR3dSb1ZBMXYtQ1Rmd1JCNDNkcEFKMXlHYklxVlE5aGVjUVY2WlB3OGZhWFB0dnFtNHRYS1JwNEhqRm5wajZrVTFyREZrOFFYVUQ3Yg?oc=5",
-   "source": "日本経済新聞",
-   "at": "2026-12-30T11:32+09:00"
   },
   {
    "title": "ソフマップ、「PKSHA FAQ」への不正アクセスで顧客情報11万798件が漏洩 クレジットカード番号とみられる情報も14件",
@@ -445,6 +423,30 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHTTlJTC1PTHdHUlhNRktodnpsRklINnN3T0tZNmNjMEZ0bjlKRmxrZzU3RjVXRFlhT3JDaDVGSlR6NTk0VnIxdWFnQTJtNS16SkxRNU1zQ2pBLW42Z1ZB?oc=5",
    "source": "ライブドアニュース",
    "at": "2026-12-30T11:00+09:00"
+  },
+  {
+   "title": "ＴＯＫＩＵＭが朝安後切り返す、請求書アップロードサイトに不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44Q0F5T2RWckd1LTZjdXRrMmJuQ0dvX3Z0NURIdWxJelFtTEpPN1B5NDhsRHlSaGhrMUVzS081YTVWVGN0SUJreE9weTBDcUw1eF9CcjB5VHZqaFIzakpocUFR?oc=5",
+   "source": "株探",
+   "at": "2026-12-30T10:44+09:00"
+  },
+  {
+   "title": "グーグル、不正アクセスでGeminiのコードが流出 「Gemini 4 Carbon」など",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2NnNBWEF6RGt6WTh4YndSRmtfbXBfbmZCcmRscVJ3TUlBU2hpRHNET1ZpM203YVZ6YlRKM1hvRTdSQTBIYkg4X3RIcHlkM0xwMkczWVVReExvSmxXTHJlc0w4V2E?oc=5",
+   "source": "Impress Watch",
+   "at": "2026-12-30T10:31+09:00"
+  },
+  {
+   "title": "ＴＯＫＩＵＭが軟調、アップロードサイトに不正アクセス(ウエルスアドバイザー)",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcXFrOG9HejJIMTZCcmg0QzRRUWdCV3pvZVB5N0pDd0Rtajk2blJ4a2JLUVZfX1dGcXVzSnZKY0Zxd2RFVGhaSGlXcE9zYncwR2hwTm5YSTVwb0J4QXRQYUtzRlBhVUhZeldvTWFOVUROd28tSUp1YWtlSGh6MWIzYy13ZjNLV3M?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "at": "2026-12-30T10:11+09:00"
+  },
+  {
+   "title": "なえなの、2年間続く非通知電話と不正アクセスを告白！番号を変えない理由とは… 井戸田潤「イジっちゃダメですよ」“呪いのハーレー”に続き新たな呪いが発動！？ Love Me Doが2027年を大予言",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14bzVCSi1ORkxWUDcwMkdfU2FCSlgyUVNpT20zVVpzYmxvSlpLbTljS2VneVVoNW54SVZ0Q2RnUFJkSV9HdnpkVndoRWtBdTBvYlM0N3VaZTNRYjVOZVZ0ekZXWkZfdTBuNEVV?oc=5",
+   "source": "PR TIMES",
+   "at": "2026-12-30T10:00+09:00"
   }
  ],
  "tokyo": [],
@@ -528,18 +530,11 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "冬ごもり特選集：制裁よりきつかったのは？ 脱北者の証言から分かった北朝鮮の今",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83RXNtbXBfWDNtVjJtN1ZtbXBMVE1JcWZYc21DdENqN0hIVjhQYl80S2VmY0hzaGd2bjJITnJ0c0NlTm9UVlNqNkM2Rk83QzlIVGs3WWpOUHN6T1dPQ1BVdHpnd1NJOGhE?oc=5",
-   "source": "毎日新聞",
+   "title": "韓国議員の回顧録が映す「政治と外交」 北朝鮮核問題、続く危うさ",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqbWEtVWVtNS1zQktyd3Jadk1PS2pFVG8zT01LQWZfM200SUgzeFBMTGstZ1M1OEF4RTgwN3E3azVuQzBJYVpDOHo2M0Zhb0ZzbzhaRHU4aVNVR3c0a0lHVGxVcEZGV28?oc=5",
+   "source": "朝日新聞",
    "at": "2026-12-30T11:00+09:00",
    "topic": "北朝鮮"
-  },
-  {
-   "title": "トランプ大統領、習主席の台湾侵攻・プーチン大統領の欧州攻撃に反論困難",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR2x6c084YTBsWWVQT3ltSGpQY2kzQTROQmVUbWF2Z0twVV9Nek42d0Vhem5sWFFGZEdhQi1PeFRRajZ2Q2lsNVA4bzBLMUE2ZmNnVV9MOWJFZ1NVSGFLSGFHQWpRQjUwSWptdWtSMWpDMU9YSDJndDVnbVJDSFlJdkZhb9IBfEFVX3lxTE4zRGhtS2xpajkxQ3BjdkJsdUZQSUw4bjAtMEs5blFIS3p6ek1iUmlCZEtzQVVtd3JKY2tFLVJ0b1YtU1F2ekVheTZ1cG84TDJCV1Q2TWxQcEM4cVhkNFIxVWtscFJoMWV1N0dlN1ZRbEc4RElGUDh1ZjV1Z1k?oc=5",
-   "source": "朝鮮日報",
-   "at": "2026-12-30T10:56+09:00",
-   "topic": "欧州・NATO"
   },
   {
    "title": "米世論調査、キューバ攻撃「反対」が58％　イラン攻撃より不評",
@@ -589,6 +584,13 @@
    "source": "VOI.ID",
    "at": "2026-12-30T09:26+09:00",
    "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "イラン、韓国軍のホルムズ海峡方面への作戦区域拡大に警告…「結果に責任を負うことになる」",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xLUxMeEFrRDdsT3JsYlk5M2Z1eW5JYlFiS1Z5WXQzNHVzU3dUay1WdUZRZEZLMWF3dkhsZkFGc3N3MEFPU0hGZXdHRGlhMksteEtOQUxJdDg3bGNIUnVrX3BtR2bSAWpBVV95cUxQTmw3Y3I0ZV9mbWc3VUZGRnh4emhVMTR3UzZybXZWRENJXy1DTEFsa291REVZeW52a3Rqa21WSmkwR0VYWVdqeGVkbmwzc1pUNXoyY3F3Rm9uZjBwOE80STdNYXhwLUdIdkpR?oc=5",
+   "source": "Infoseek",
+   "at": "2026-12-30T09:24+09:00",
+   "topic": "イラン・アメリカ"
   }
  ],
  "status": {
@@ -610,8 +612,7 @@
     "イラン・アメリカ：「攻撃」3件",
     "中国・台湾：「攻撃」「侵攻」3件",
     "北朝鮮：「攻撃」「ミサイル」4件",
-    "ロシア：「攻撃」「空爆」4件",
-    "欧州・NATO：「攻撃」「侵攻」2件"
+    "ロシア：「攻撃」「空爆」4件"
    ],
    "items": [
     {
