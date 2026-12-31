@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:15+09:00",
+ "updated": "2026-12-31T15:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -179,16 +179,16 @@
    "label": "北朝鮮",
    "items": [
     {
-     "title": "北朝鮮、核方針見直す考え",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83MF9odXRXbERTTXFKYzZHbUtCVXBMTl95TW1IbTFWU3FpSFlKSFB0X3BOeFprTVNZYXVXbFBHM3BzU3JWN2hhWm5vbWJjQncxOHJYd3htOEgyc3RaTHZreDZfZndjMEVLVlFGTg?oc=5",
-     "source": "福井新聞社",
-     "at": "2026-12-31T13:26+09:00"
-    },
-    {
      "title": "核兵器研究所を視察する北朝鮮の金正恩朝鮮労働党総書記（左から2人目）＝11月（朝鮮中央通信＝共同）",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNEs0OHhidHRZTEY2MGk0ME1kQ1pIZ3NUQ1pTd0MybE5Xd1JHYm5DTWEtVmZBclNwdG9wb2xZWmxOVXd4a1V1MWVKNkNlemdfTUxZdXNWeHJIQmpZUWdPeEpCNkpoTEloZ05DRjlTSlFHZHI3LURWX3UtbG52M1hvSUJKVkxWN05yTnZBRmZ3?oc=5",
      "source": "スポニチ Sponichi Annex",
      "at": "2026-12-31T12:47+09:00"
+    },
+    {
+     "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54a08tTjRzTlFEYUhMVnFZWldta0FFcnpJY2h4eUdhbVZlX0NUeXNDXzJjTlZhMWtQZEV0S0RwY00wcDc3N0pxZU1pVy1aaktOTUktMzdJSjc2cWNjVnJ0OW5vSVlYeHZENm5NdlQxOA?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-31T12:33+09:00"
     },
     {
      "title": "北朝鮮・金正恩総書記、ウクライナ侵攻で「ロシアを全面支援」…ロシアも「全方位で関係発展」と応じる",
@@ -364,12 +364,6 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44WEZHdDRDcENBaW5ramd5QW5PaDRWRFc0MU0yMUVHV2dsWFdKSmNQZldJbUFrcF9LRjJmWEZ1dlRGX1dQNmpzdnNMRzlMam9aSWR5aWMxVGtFWllFZUpST19xRVVrV1EzakNGOQ?oc=5",
    "source": "日本経済新聞",
    "at": "2026-12-30T16:45+09:00"
-  },
-  {
-   "title": "ロシア軍、キーウを弾道ミサイルで攻撃",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mdnhKdW1USXZuSTJFTDBBWUtyVjVBNjkwbWFOTlpiNmRlal91bmlvN1dxNktKLXZYX2FQbElOZlE0REpfb29wQTZMcWhDRi1DNExwb3R2cjgxV3dsdkE?oc=5",
-   "source": "沖縄タイムス社",
-   "at": "2026-12-30T15:25+09:00"
   }
  ],
  "cyber": [
@@ -402,12 +396,6 @@
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA3QzN1cTZkMEgtOGpwaFVWOEExTnR2RTlrNHlXZTUzLVpBMlRBandKc3lLQk43X05FMXY4?oc=5",
    "source": "Howl.Link",
    "at": "2026-12-31T07:32+09:00"
-  },
-  {
-   "title": "LGエナジー、世界15拠点のうち10拠点で生産再開－サイバー攻撃で一時全面停止",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fZmtOQ1RJZGw0OFVHSjQ5aXprOEVtU1JNQ1ZMVExla1dLZlFFZkFvcUtYTVY4aEp0eVI0dzZBNERWeUtzWDJuM3d4eU1ReG9NTXZlSFREOGYwOEFlU3FOcW1ybHZKVjFwNDVlUlg5VDlZaG5YelpCTTVLQ1M?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-31T14:01+09:00"
   },
   {
    "title": "サッカー＝スペイン連盟、ライセンス管理用サイトがサイバー攻撃受ける",
@@ -462,6 +450,12 @@
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hU3o4Z21zdDNtaDg3Wm5RTngzRm5TRUctcTZCbTJ1UGdSWWJONExwWkxJWnpzZy1IbXA0eVdfSld2Wi11S002RFlhbGR2M2lLcGtrbjg4QzBkZ0dUak1JMkZOLVdjbzVMWGJwcEJ0TFNrOGF4?oc=5",
    "source": "BigGo ファイナンス",
    "at": "2026-12-31T11:26+09:00"
+  },
+  {
+   "title": "当社サービスへの不正アクセスに関するお詫びとご報告 (2026年12月31日掲載)",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3UGtodXdQRFdGU19HZTdHVjgxd0NqWTQyRDlEdEhjb3lBTFZBRXFmUy1BUXRWLWVvd0VJZU96b2lhV2VFT211Xy1EV0dQZE8yQ1laYXBCVzlFQkhRNWVGQTZn?oc=5",
+   "source": "ライブドアニュース",
+   "at": "2026-12-31T11:23+09:00"
   }
  ],
  "tokyo": [],
@@ -517,13 +511,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "北朝鮮、核方針見直す考え",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83MF9odXRXbERTTXFKYzZHbUtCVXBMTl95TW1IbTFWU3FpSFlKSFB0X3BOeFprTVNZYXVXbFBHM3BzU3JWN2hhWm5vbWJjQncxOHJYd3htOEgyc3RaTHZreDZfZndjMEVLVlFGTg?oc=5",
-   "source": "福井新聞社",
-   "at": "2026-12-31T13:26+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "ロシア、停戦直前にウクライナへ大規模攻撃―約42万世帯が停電",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ncmVRanBDb1RMVWVVVmg2MERRcFdRek9rS04tYnBDX1FubVlZMmZBOG55TGotZ2xZOHFRMGszS3QxNlVHR3g2Tk13dTdfejl6cUttTFFPZ3VKTW00ZEdFSUNSc9IBaEFVX3lxTE5MRF9VU3RQMElsV243MENSUkVwZEV0X2VRekNWQTFIdm85QW9fclhrMk5NQXlFS1BCWFcxNEo2X19oeHp1eTY0MDF3Umd1WUYxcmdMcmw0OTdKVHBNYnNkamMteXRoSzR4?oc=5",
    "source": "財経新聞",
@@ -542,6 +529,13 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNEs0OHhidHRZTEY2MGk0ME1kQ1pIZ3NUQ1pTd0MybE5Xd1JHYm5DTWEtVmZBclNwdG9wb2xZWmxOVXd4a1V1MWVKNkNlemdfTUxZdXNWeHJIQmpZUWdPeEpCNkpoTEloZ05DRjlTSlFHZHI3LURWX3UtbG52M1hvSUJKVkxWN05yTnZBRmZ3?oc=5",
    "source": "スポニチ Sponichi Annex",
    "at": "2026-12-31T12:47+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54a08tTjRzTlFEYUhMVnFZWldta0FFcnpJY2h4eUdhbVZlX0NUeXNDXzJjTlZhMWtQZEV0S0RwY00wcDc3N0pxZU1pVy1aaktOTUktMzdJSjc2cWNjVnJ0OW5vSVlYeHZENm5NdlQxOA?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-31T12:33+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -626,7 +620,7 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」5件",
     "中国・台湾：「攻撃」「空爆」4件",
-    "北朝鮮：「攻撃」「侵攻」2件",
+    "北朝鮮：「攻撃」「ミサイル」3件",
     "ロシア：「攻撃」3件",
     "欧州・NATO：「ミサイル」「破壊工作」3件"
    ],
@@ -644,10 +638,10 @@
      "at": "2026-12-31T10:22+09:00"
     },
     {
-     "title": "北朝鮮・金正恩総書記、ウクライナ侵攻で「ロシアを全面支援」…ロシアも「全方位で関係発展」と応じる",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mT2dFMGNDWFNuUkg2bDhseVBpNFVwTl85RHVxZjJ0NUJDaUlYamhZbllTVmNrMS1ybkZtZWxua1hScFY5TWtHN2Zia2o5Z0FucGJZOdIBVEFVX3lxTE5mT2dFMGNDWFNuUkg2bDhseVBpNFVwTl85RHVxZjJ0NUJDaUlYamhZbllTVmNrMS1ybkZtZWxua1hScFY5TWtHN2Zia2o5Z0FucGJZOQ?oc=5",
-     "source": "AFPBB News",
-     "at": "2026-12-31T10:06+09:00"
+     "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54a08tTjRzTlFEYUhMVnFZWldta0FFcnpJY2h4eUdhbVZlX0NUeXNDXzJjTlZhMWtQZEV0S0RwY00wcDc3N0pxZU1pVy1aaktOTUktMzdJSjc2cWNjVnJ0OW5vSVlYeHZENm5NdlQxOA?oc=5",
+     "source": "山陽新聞",
+     "at": "2026-12-31T12:33+09:00"
     }
    ]
   }
