@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:30+09:00",
+ "updated": "2027-01-01T01:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -108,6 +108,12 @@
    "label": "イラン・アメリカ",
    "items": [
     {
+     "title": "トランプ大統領がイランへの大規模攻撃を“今後数日以内に再開するか検討” 米メディア報じる",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zektuUk5jdXVYeFByNXRqeDRiY3BfNFktby00WDBtd19mOW1Rd2d2VkxFaVdvU3Z0V1Z1WXpuazY0QzJLOU1tbjNNWQ?oc=5",
+     "source": "TVer",
+     "at": "2026-12-31T23:15+09:00"
+    },
+    {
      "title": "トランプ氏が再攻撃を検討か、イラン外相「軍は戦闘準備完了」",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XNC1UUG1GdzhRMS1IV3ZYSnZIclN2M0dncUlyT2gxLWZSMkxaTzhHdmdHY0h6TjFHTkNWOXFqbWJBcWJIemd3WXdib2RFbVR2cmRmdFVHRXdTQ05YV0NaVVZZZ0xIYU91SGlBUWRhYzdodHhyTHU0ZzB5TQ?oc=5",
      "source": "VOCO News",
@@ -136,12 +142,6 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2o4ajdpZkVUYXFaR1VsX3ZLckg3ckZfUUJUQ1NhTW9NVHdkWGNLNWZfRng0cUltQVFwMFZWUEdpNkdUcDBkU1Ryck5tRk5hcEQ4Sm5IZU9Cc1JFakZpdHpqaGtNRkVLbDI4ekhhdDBLZ2ZuZXMzZFE3d2N4UjFHUjdmSDQ4ODA?oc=5",
      "source": "Reuters",
      "at": "2026-12-31T20:31+09:00"
-    },
-    {
-     "title": "“トランプ大統領がイランへの大規模攻撃再開検討”米メディア",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UVHMtNjMtWWFUOHhoSGcxWjQ4cXJpVFBsa2Y0YmNjVWUwY01UNkpvR25DVF9QNXg4aHlOX2hLb1RxWlRfTzdPUDhlWWY4RVBFZ1hVejNmekpqUmRxVkdZ?oc=5",
-     "source": "NHKニュース",
-     "at": "2026-12-31T19:01+09:00"
     }
    ]
   },
@@ -252,10 +252,10 @@
      "at": "2026-12-31T22:50+09:00"
     },
     {
-     "title": "ロシア西部に攻撃、23人死亡 ウクライナ軍、一時停戦前と知事",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNQmc2Rk9heHhsY2d2Z2Yyb25kNnNGZjFYZGFpVDFFSlg2UFJrTEVxTWNJR3RaT0Rkem1BU1JZeGs5b3ZUV2dzUzBldw?oc=5",
-     "source": "47NEWS",
-     "at": "2026-12-31T22:35+09:00"
+     "title": "ロシア西部に攻撃、２３人死亡 ウクライナ軍、一時停戦前と知事 | | 全国のニュース",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NekY2Mm1pS1NrcVZGbjM1NmZuODl4R0xrTERnR28zVk5tRTM5bk5qczN4STROYVNBZ0ZZQmFCc0hIWThiNlV3WjBrT3loOE90bzA4OTdB?oc=5",
+     "source": "佐賀新聞",
+     "at": "2026-12-31T22:36+09:00"
     },
     {
      "title": "ロシア・プーチン大統領「共に勝利すると確信」 ウクライナ侵攻参加の兵士に新年のメッセージ",
@@ -356,7 +356,7 @@
  "japan": [
   {
    "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wR1VGRkVXYi1zMXhfc296M0dUTXVmWUYwYnZSQXZvUXMyejJfSndHcElPQzJfaG1DX1pweWRQMXZqS29fZERfZU03clFiOUlJQUZWczQzbXZJdFRVVTN2NmZSWHFWOXZZanpLTnBDdw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDUEJOeV85R3FDME9KOGFydVJkengycHBkV1dHOW0zdzh5OTVBbVRrWmZQQk16b0ZYS3hHNzR4d0tOa09QOWVLUnY4WnBIZUo0dWVnSjk4MWdUNjlPUVMzSWJrYUJaX0JIalJpSElqdw?oc=5",
    "source": "山陽新聞",
    "at": "2026-12-31T14:15+09:00"
   },
@@ -387,6 +387,12 @@
    "at": "2026-12-31T18:05+09:00"
   },
   {
+   "title": "ドコモ高速通信でまた障害 復旧に８時間、先週に続き",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MMDZLYnFTRk9nNExJYlBJdHpBZnptdXRibTUxU0xNSXZjQjJkUkpPazk0TG9GYTVOX3hFR2dYNUZ6RHFsYy1wN3lqVVUwSUw5UTRvbnVsU3FEdE84eGREOUFTMA?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-31T15:35+09:00"
+  },
+  {
    "title": "【ドコモ回線】利用者の25.8%が1年以内の乗り換えを検討！通信障害を経験した人では58.0%に",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RSWVVdWVvdHp3cHo0Ql85OWdHeUozQWNCM0VqMGNNdjd2RmRFNEhiRTdPT256UjhUN1luYlV2U2t0ZXVqZzQ1OUNRdzc?oc=5",
    "source": "DXマガジン",
@@ -414,12 +420,6 @@
    "title": "当社サービスへの不正アクセスに関するお詫びとご報告",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01RUw2QzA0eUU3THRxYXM2d2t5TW04ak4zZ2dpalVrUTk2QnBGLXVUZTFLZDZROTlNaTU5MVN6WTVVTjE4TjdsbGZTUzhWVTJp?oc=5",
    "source": "AERA DIGITAL",
-   "at": "2027-01-01T00:15+09:00"
-  },
-  {
-   "title": "総務省、相次ぐ不正アクセスによる情報漏えいに注意喚起「サイバーセキュリティ対策の一層の強化に取り組んでいただくよう」",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pbURMTlVjVEVxTmdDM1FsMUVGelVsLW9aUjdsbmtlejdLMDdoVVg5bHNxNTVfVmpEUlJKblBNb1FMeTJNYTR4T3Iwel9oblpPXzdFNENncmkxMG5wQ2JqMFhvYw?oc=5",
-   "source": "山陽新聞",
    "at": "2027-01-01T00:15+09:00"
   },
   {
@@ -504,6 +504,13 @@
    "topic": "北朝鮮"
   },
   {
+   "title": "トランプ大統領がイランへの大規模攻撃を“今後数日以内に再開するか検討” 米メディア報じる",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zektuUk5jdXVYeFByNXRqeDRiY3BfNFktby00WDBtd19mOW1Rd2d2VkxFaVdvU3Z0V1Z1WXpuazY0QzJLOU1tbjNNWQ?oc=5",
+   "source": "TVer",
+   "at": "2026-12-31T23:15+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
    "title": "金正恩氏、日本に対抗し武力追加配備を表明 核態勢更新と対米条件も提示",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KWlJ6dU02NXd3MGRJU3RTdzdEMEhvbGs5bnk1UWJWb2ZpaVdodGJ3d2pLZlozbGV3alhQR0VfN1g1UW1oOXA4UnFhY1lVRWlydlc0?oc=5",
    "source": "東京報道新聞",
@@ -518,10 +525,10 @@
    "topic": "ロシア"
   },
   {
-   "title": "ロシア西部に攻撃、23人死亡 ウクライナ軍、一時停戦前と知事",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNQmc2Rk9heHhsY2d2Z2Yyb25kNnNGZjFYZGFpVDFFSlg2UFJrTEVxTWNJR3RaT0Rkem1BU1JZeGs5b3ZUV2dzUzBldw?oc=5",
-   "source": "47NEWS",
-   "at": "2026-12-31T22:35+09:00",
+   "title": "ロシア西部に攻撃、２３人死亡 ウクライナ軍、一時停戦前と知事 | | 全国のニュース",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NekY2Mm1pS1NrcVZGbjM1NmZuODl4R0xrTERnR28zVk5tRTM5bk5qczN4STROYVNBZ0ZZQmFCc0hIWThiNlV3WjBrT3loOE90bzA4OTdB?oc=5",
+   "source": "佐賀新聞",
+   "at": "2026-12-31T22:36+09:00",
    "topic": "ロシア"
   },
   {
@@ -581,13 +588,6 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "“トランプ大統領がイランへの大規模攻撃再開検討”米メディア",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UVHMtNjMtWWFUOHhoSGcxWjQ4cXJpVFBsa2Y0YmNjVWUwY01UNkpvR25DVF9QNXg4aHlOX2hLb1RxWlRfTzdPUDhlWWY4RVBFZ1hVejNmekpqUmRxVkdZ?oc=5",
-   "source": "NHKニュース",
-   "at": "2026-12-31T19:01+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
    "title": "【中国が「軍事戦略を変更」、日本が出張れない海域で動きが活発化】中国の標的は、フィリピン",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5USGlrc2J0M1JVcWhYckxlUFo4NkhqcnFXNi1helVYN1FMRndYMnZ4STFQdENoTUdONlBN?oc=5",
    "source": "Howl.Link",
@@ -613,7 +613,7 @@
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "「【ドコモ回線】利用者の25.8%が1年以内の乗り換えを検討！通信障害を経験した人」"
+    "「ドコモ高速通信でまた障害 復旧に８時間、先週に続き」"
    ]
   },
   "japan": {
@@ -633,10 +633,10 @@
    ],
    "items": [
     {
-     "title": "トランプ氏が再攻撃を検討か、イラン外相「軍は戦闘準備完了」",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XNC1UUG1GdzhRMS1IV3ZYSnZIclN2M0dncUlyT2gxLWZSMkxaTzhHdmdHY0h6TjFHTkNWOXFqbWJBcWJIemd3WXdib2RFbVR2cmRmdFVHRXdTQ05YV0NaVVZZZ0xIYU91SGlBUWRhYzdodHhyTHU0ZzB5TQ?oc=5",
-     "source": "VOCO News",
-     "at": "2026-12-31T22:25+09:00"
+     "title": "トランプ大統領がイランへの大規模攻撃を“今後数日以内に再開するか検討” 米メディア報じる",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zektuUk5jdXVYeFByNXRqeDRiY3BfNFktby00WDBtd19mOW1Rd2d2VkxFaVdvU3Z0V1Z1WXpuazY0QzJLOU1tbjNNWQ?oc=5",
+     "source": "TVer",
+     "at": "2026-12-31T23:15+09:00"
     },
     {
      "title": "「中国、朝鮮半島西の黄海に2カ所目の原潜基地を建設中…米本土への攻撃可能範囲が拡大」",
