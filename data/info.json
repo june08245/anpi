@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:45+09:00",
+ "updated": "2026-12-31T18:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -197,12 +197,6 @@
      "at": "2026-12-31T15:01+09:00"
     },
     {
-     "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wR1VGRkVXYi1zMXhfc296M0dUTXVmWUYwYnZSQXZvUXMyejJfSndHcElPQzJfaG1DX1pweWRQMXZqS29fZERfZU03clFiOUlJQUZWczQzbXZJdFRVVTN2NmZSWHFWOXZZanpLTnBDdw?oc=5",
-     "source": "山陽新聞",
-     "at": "2026-12-31T14:15+09:00"
-    },
-    {
      "title": "北朝鮮、核方針見直す考え",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83MF9odXRXbERTTXFKYzZHbUtCVXBMTl95TW1IbTFWU3FpSFlKSFB0X3BOeFprTVNZYXVXbFBHM3BzU3JWN2hhWm5vbWJjQncxOHJYd3htOEgyc3RaTHZreDZfZndjMEVLVlFGTg?oc=5",
      "source": "福井新聞社",
@@ -213,6 +207,12 @@
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mT2dFMGNDWFNuUkg2bDhseVBpNFVwTl85RHVxZjJ0NUJDaUlYamhZbllTVmNrMS1ybkZtZWxua1hScFY5TWtHN2Zia2o5Z0FucGJZOdIBVEFVX3lxTE5mT2dFMGNDWFNuUkg2bDhseVBpNFVwTl85RHVxZjJ0NUJDaUlYamhZbllTVmNrMS1ybkZtZWxua1hScFY5TWtHN2Zia2o5Z0FucGJZOQ?oc=5",
      "source": "AFPBB News",
      "at": "2026-12-31T10:06+09:00"
+    },
+    {
+     "title": "北朝鮮・金正恩総書記が「地下配備型ICBM」に言及…米本土をにらみ戦略核の運用体制再編か（KOREA WAVE）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DTjFGUURqMWpwcFJTeFNhQXNRc2JGa0MwQ0xsYWZnLWVHQ2Y2NFhZdGRZZFUwWFJWWEZMSmhmMVQ5a0FqRHhna19uZ1NvVnh5U09rVXhyeHFudWQzQlhadUtXWjg4WF9xZlliaTVlSnpfQjl5V0N4Q3BqQzJMMzg?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-31T09:51+09:00"
     }
    ]
   },
@@ -343,9 +343,9 @@
  "japan": [
   {
    "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wR1VGRkVXYi1zMXhfc296M0dUTXVmWUYwYnZSQXZvUXMyejJfSndHcElPQzJfaG1DX1pweWRQMXZqS29fZERfZU03clFiOUlJQUZWczQzbXZJdFRVVTN2NmZSWHFWOXZZanpLTnBDdw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xSmo2bXVONEx3R2hGWXVhZ1J0UTVTYmxrZUZIQktoUUx0ZUIxMTg0STJXZG02SDNMNlhRcWFIRTVBMjgxUmZveDJvVDdXd3lsUmVCbS1YalBSUlE?oc=5",
    "source": "山陽新聞",
-   "at": "2026-12-31T14:15+09:00"
+   "at": "2026-12-31T12:33+09:00"
   },
   {
    "title": "ロシア・ウクライナ 年末年始にあわせ48時間の一時停戦始まる 開始直前にはキーウなどへ弾道ミサイル攻撃で大規模停電 捕虜350人ずつ交換",
@@ -368,22 +368,28 @@
  ],
  "cyber": [
   {
+   "title": "網走バスHP、閲覧障害 外部サーバーに不正アクセス 運行情報はXで公表",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DdDRacjloOURyUnhidlNJblZQWi1KakUtenhsXzFoMV84V0RVN1RPbUdKRG9BTTFMQzN0eGlNUmY4V1JXS0E2SER2c2kydkxlSEcxMy1IRkhJZw?oc=5",
+   "source": "北海道新聞デジタル",
+   "at": "2026-12-31T16:35+09:00"
+  },
+  {
    "title": "【ドコモ回線】利用者の25.8%が1年以内の乗り換えを検討！通信障害を経験した人では58.0%に",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RSWVVdWVvdHp3cHo0Ql85OWdHeUozQWNCM0VqMGNNdjd2RmRFNEhiRTdPT256UjhUN1luYlV2U2t0ZXVqZzQ1OUNRdzc?oc=5",
    "source": "DXマガジン",
    "at": "2026-12-31T14:36+09:00"
   },
   {
-   "title": "NTTドコモ、全国で通信障害 復旧の見込みは「改めてお知らせ」",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93eG1CajdCM2x0RHdFSVRQcTlVMWxKU3ZZNXktUkxIU292bVlvQjJwd1M4X1hjdGxId0ZUazcxNXVQU0tlWjV5YlY5M1RnY1pOTkQ0aG9UZTdqMzNReWh6YWZoOVFWSFphNzFoUFhrVQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-31T13:40+09:00"
-  },
-  {
    "title": "メッセージが13倍に急増との予測に「パンクする前に食い止めよう」…通信各社、通信障害との闘い",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xMVlBZ3pMWHRyQkNBdHk1OVVQLUljWGs4MDNZQjY4OEFPVktSb3RaRmZ3UENiWVFBQnhaUS1FSExHNXdZQjNVNTFKQQ?oc=5",
    "source": "매일경제",
    "at": "2026-12-31T13:34+09:00"
+  },
+  {
+   "title": "豪最大手スーパーがサイバー攻撃で大打撃 クリスマス商戦で10億豪ドル損失",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WSTBoV3NjRnBsUWx0VVpnNlJkUmlwYks0di05MVJfNDgzcXc5V3RjbzNMWWZ4MUtNVXhqM29MNjVKMW90N3k3M0Q3RTh4S3g1TFgyc0hKQTd5Nk1HSThSRTA5MGFlOGtFN0FrRjlPbmo0Q0xK?oc=5",
+   "source": "BigGo ファイナンス",
+   "at": "2026-12-31T17:36+09:00"
   },
   {
    "title": "【2026年まとめ】ファッション業界を襲ったサイバー攻撃 主な被害を一覧で振り返る（WWDJAPAN.com）",
@@ -393,8 +399,8 @@
   },
   {
    "title": "網走バスHP、不正アクセスで閲覧できず 運行情報はXで公表",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DdDRacjloOURyUnhidlNJblZQWi1KakUtenhsXzFoMV84V0RVN1RPbUdKRG9BTTFMQzN0eGlNUmY4V1JXS0E2SER2c2kydkxlSEcxMy1IRkhJZw?oc=5",
-   "source": "北海道新聞デジタル",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40NVFHVF9SMmpSMllsN205TEZUWWlTWmttRlRGRWlYcjZuVVFnbG9kM24yODdFTUtsU0FDeE1aTF92UlJyWWY2RVVXVQ?oc=5",
+   "source": "47NEWS",
    "at": "2026-12-31T16:35+09:00"
   },
   {
@@ -416,10 +422,10 @@
    "at": "2026-12-31T16:00+09:00"
   },
   {
-   "title": "文部科学省に不正アクセス １６万件漏えいの可能性",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSTV6YjVtMzFBdzJzUndKc29iVVpOdUN4QmZCWHY2VW9NZUVtTUt4X190N0JJckRsYks2azdpRVJ1ZGs2TU9nWTlUdW1jemE0a0xUVjNKYzlOZGxaOHl0bXAxYWhQLTY1UzhwWWxTYkczOE1QY29Idzk1TW1NM2ZxUTFydWdoNkRnX2c?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-31T14:02+09:00"
+   "title": "スペインで車両登録が一部再開 交通当局へのサイバー攻撃容疑者は勾留に",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORjM3LTdJZk5WUzM0RWlLbzVZRHh1WFRTSG9Gb1RLV050bHpkSDJWczduaUZ6dHM4cll4MVR2akNhbXVwdXAtOVdqd2FkblVNTkQtQkRXMUpMR0UyRHNaeTJQYWxZQ1hrTXZHVFFiWV9QbTBXbTU1M0F4UmZFQnBuWmlrdG5zMktCUExQTk56X01GTUlMYTZHRA?oc=5",
+   "source": "www.razonysaber.com",
+   "at": "2026-12-31T14:27+09:00"
   },
   {
    "title": "LGエナジー、世界15拠点のうち10拠点で生産再開－サイバー攻撃で一時全面停止",
@@ -450,12 +456,6 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtd05sU1dWQ1lhTXh6cTJRd0dRbjRrV19HeEVNbFkydkY0Q0dyZGlEYUdHUC1fdWEwX2JCMlZWaS14Zk5zZjBhbDFTT0RPcEtrVjRvSUpQeTBEMGdkLWlMLVViMlVDbGdqRGpVMlg4ekRNLUhBZmhCV29ZaHBHTG8?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-31T12:30+09:00"
-  },
-  {
-   "title": "プエンテの複数サービスに不正アクセス、263人の情報が漏洩またはその恐れ 同社ドメインから攻撃者のメールも送信",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc25SU1FuRWJxNkgxSjlYZ2FJYjVVZ1ZIdHYtekFYdm1maXF3MzRlZGp6QWk0Q2NXS2pSYnJ0UUpJREhkdlhvWGl4cUZrbmJ5ZWptUlhpZmwyUGY4WXA5WjBQTThXTldma0hQN25MZmJ5MmxuV2V5RkF0RWpza0NHUHZjR21ic3BRSTM2TVctcUc4dDZZX2NsaTRmb2JaMlJZRW4w?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "at": "2026-12-31T12:11+09:00"
   }
  ],
  "tokyo": [],
@@ -539,13 +539,6 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wR1VGRkVXYi1zMXhfc296M0dUTXVmWUYwYnZSQXZvUXMyejJfSndHcElPQzJfaG1DX1pweWRQMXZqS29fZERfZU03clFiOUlJQUZWczQzbXZJdFRVVTN2NmZSWHFWOXZZanpLTnBDdw?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-31T14:15+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "ポーランドの領空を侵犯したロシア製ドローンは弾頭を搭載していた──NATO加盟国に迫る戦争の脅威",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1paWp0bllMSW9BbFlsTDlDYWozTW53SlloREszTVg5RjBZeVZfMEZkb29xUDdlakZHUTlvSU9FbVZicFJybGlYbVVMb2ZrMXRfOFJXS3ZiMXQ2eGc5b0JhS2hvcjR6VXlHeXR0dFhlT0xDRVFnLVhFTWsyLWp5Q0k?oc=5",
    "source": "Yahoo!ニュース",
@@ -600,6 +593,13 @@
    "source": "Laodong.vn",
    "at": "2026-12-31T11:48+09:00",
    "topic": "欧州・NATO"
+  },
+  {
+   "title": "イラン攻撃再開を検討するトランプ氏、主要閣僚を招集 キューバ攻撃から間を置かず",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KbmJENnFmN1RKVlRXRnpDcW11cHhfc2M2dUdkeldRZ2ZoMTgyR2VQY1h6QzZxMmVUUE1kU2tCT25HOHVnUlhoZ3lFU3RzN3Yx?oc=5",
+   "source": "CNN.co.jp",
+   "at": "2026-12-31T11:40+09:00",
+   "topic": "イラン・アメリカ"
   }
  ],
  "status": {
@@ -620,7 +620,7 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」5件",
     "中国・台湾：「空爆」「侵攻」3件",
-    "北朝鮮：「攻撃」「ミサイル」3件",
+    "北朝鮮：「攻撃」「侵攻」2件",
     "ロシア：「攻撃」2件",
     "欧州・NATO：「攻撃」「ミサイル」4件"
    ],
