@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:49+09:00",
+ "updated": "2027-01-01T03:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -21,6 +21,16 @@
   "reported": "2026-12-31T21:20:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2027-01-01T02:57:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "mag": "2.5",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-31T22:10:00+09:00",
    "place": "熊本県天草・芦北地方",
@@ -87,16 +97,6 @@
    "mag": "2.9",
    "maxi": "1",
    "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-30T11:14:00+09:00",
-   "place": "青森県津軽北部",
-   "mag": "4.9",
-   "maxi": "4",
-   "maxiRank": 4,
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
@@ -399,6 +399,12 @@
    "at": "2026-12-31T14:36+09:00"
   },
   {
+   "title": "米新規失業保険申請、6000件増の18.8万件 サイバー攻撃で実態把握困難",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNGdZTTgyRGdlR2lOanhjR3l6T2RyM1Zsbmw5czBHbkZQbERoOUgxNmNxWjR3dm1SQWdkdUR3RUhpVmdGMkNsQUFESTdBTU5YcmFkME9nU29Ga3ZtbVViWWlfTDIyWC1uckJVSHU3c2gtWmxrWWpJYnFoRmt0LWR1Z1E0S2pmQQ?oc=5",
+   "source": "Reuters",
+   "at": "2027-01-01T02:05+09:00"
+  },
+  {
    "title": "Anthropicへのハッキング攻撃を撃退、Amodei氏がセキュリティ強化を約束",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSTMxdWszWVE0ck5PTWhBbTdzbjJobGNpOU8yNmY0T21jU3h2bW9LYm9IZ01CMmtON1ZRNWRicTU5WlhKMzlhMGV1NVF0Z1hoNks2MmxrLWJxRFNpaTJwUGI4VEQzYVluSlZWLTV0aWdIUXF1REhuenVXLVFLd25LcnpzSEdpdjlJQkZRRENpenprajhFVFI4dg?oc=5",
    "source": "Pasquale Pillitteri",
@@ -433,12 +439,6 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fMmRCYWJERkczVE5QWUJYcGxNQ0xHNm9ObVhPd2RSeGhvU3VrQy12ZWVvbkZwR1VFRWFqejRZOGZOVFBveURLb0ZWa0c1QkkzTHVmYzdBOGF6bTcyeWtsUFU2b2U2LUdq?oc=5",
    "source": "毎日新聞",
    "at": "2027-01-01T00:00+09:00"
-  },
-  {
-   "title": "米新規失業保険申請、6000件増の18.8万件 サイバー攻撃で実態把握困難",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNGdZTTgyRGdlR2lOanhjR3l6T2RyM1Zsbmw5czBHbkZQbERoOUgxNmNxWjR3dm1SQWdkdUR3RUhpVmdGMkNsQUFESTdBTU5YcmFkME9nU29Ga3ZtbVViWWlfTDIyWC1uckJVSHU3c2gtWmxrWWpJYnFoRmt0LWR1Z1E0S2pmQQ?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-31T23:47+09:00"
   },
   {
    "title": "アンソロピック、今週のサイバー攻撃による侵害を回避＝米国株個別",
