@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:45+09:00",
+ "updated": "2027-01-01T08:00+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -21,6 +21,16 @@
   "reported": "2026-12-31T21:20:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2027-01-01T07:52:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "mag": "3.3",
+   "maxi": "2",
+   "maxiRank": 2,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2027-01-01T07:19:00+09:00",
    "place": "熊本県天草・芦北地方",
@@ -90,16 +100,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-30T15:21:00+09:00",
-   "place": "静岡県西部",
-   "mag": "2.4",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -120,16 +120,16 @@
      "at": "2027-01-01T07:12+09:00"
     },
     {
-     "title": "“極秘会談”イラン攻撃の引き金に？トランプ大統領・ネタニヤフ首相の会談で浮上「4つの計画」に誤算か イスラエル元首相と読み解く舞台裏【#報道の日 2026】",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Oam8yRkpJaXlZSGFfN3IwSUQ2a2ZfcThjSFZFeHFHQzRvRFo2bzFVWlFPZjVoWXMwTm14a1NfaHVzRV9fQzFpNHRDckxtbDNIUjMzYkZnR1l2RW05WkNvT3lBZHl3cGhsakZoLWc5TDNwYlcxZVlv0gFzQVVfeXFMTVBhUjE3MnRFQVFMc213T2tPWlFxZXNQSjZNSmgxZWZSaE9Nb0RQTURyVzFyckRENmJrX1ZCblY5YTRFU0xxSGtlMXYxT3ZubnlTaEdoaEowWFZyNGtiMUFXNWw4T3ZnQkNlX0NTU1dBU0J3NA?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2027-01-01T06:55+09:00"
-    },
-    {
      "title": "カタール首長、トランプ氏とイラン情勢協議か（時事通信）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rOXcwTGlFQU1UY04yRHozdlU3LUY2eXdEdGlPT0ZrVXpHdGpmTmlOdkt3Qld4ZUd0bFNSMnB2MlVaYTJta0VFUk9LcXJRV19KN0FRNkJMT0RaMnNRNWdYYzBPTTZxNW5BcTJ5RThJeEFQVVhSRDJRYzJIcjNHZlU?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2027-01-01T06:45+09:00"
+    },
+    {
+     "title": "“極秘会談”イラン攻撃の引き金に？トランプ大統領・ネタニヤフ首相の会談で浮上「4つの計画」に誤算か イスラエル元首相と読み解く舞台裏【#報道の日 2026】",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QWExYdFI5WnBKT0paV0E5YXlVV2FzX0lUYWd4QmdhdEtXQ3UxX3BNZllmODRSM0RFdm1MMVRxbi01Z3ZUenM5djl1TkNQdXktcjNOVTA3b0ZBdTRMQ1lwUDQyRjZlZnM2bExudVpsX0tNMmc?oc=5",
+     "source": "Excite エキサイト",
+     "at": "2027-01-01T06:42+09:00"
     },
     {
      "title": "イラン攻撃前 地下室の極秘会談 (2027年1月1日掲載)",
@@ -265,9 +265,9 @@
     },
     {
      "title": "ミアシャイマー教授の「年末までにロシア軍はドンバス全域を占領するだろう」という予測が外れる(JSF)へのコメント",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdjRWZnItcUJqLTR5dGxSWGVWOFE3Y2JES2IyUDQ5eFVFOEQwZHJUTTBOTFNfNXdCd254dW4tbWtORGZXSlF3a3dYcXNCUTVXNUdkOS1KNzdPQVpYeTdmZkU5cU1sNmNHbkEzdzREbVFadHBLOWZmaUNXdUF1VWp6bGU4SmY0M1RBOWJWMUZn?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT3lYS2ZqUjVxYlg3bUdiUGpwOU14eVVlNDRwWlRFclNISWhaV1lzMHBRcmNZOEFvamwyN1NLZ2h2SW1EeGttbkNFNWpVLWxPeHhZOHpnN0RCcmFIbDBiWHE2RjVXWGZWYS0yeWFRNFU4eWtPcnBxbzcyZlo0aWl1MVRKeTlVQlpaVGE3NmlB?oc=5",
      "source": "Yahoo!ニュース",
-     "at": "2027-01-01T00:49+09:00"
+     "at": "2027-01-01T00:52+09:00"
     }
    ]
   },
@@ -362,10 +362,16 @@
  ],
  "japan": [
   {
-   "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1neHhUVGotY2wwd01TanJpVWU4cnFia1pQVjQ0MjdDLTVES2lpSVhKdDEwbi13cktWZFVZemo5MnBiWWdKdHVjbko0Q3owZXJpYWM4SHY2MGtWT1cwaEdpRmdDVQ?oc=5",
+   "title": "クリスマス停戦終了で攻撃再開 キーウに弾道ミサイル、１人死亡",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ld3NsdnZ0a3pqNXViNkhmdUkwZ0ZBWHc0NmN3NXd4ZmpJRmQ5VGhyOFdPVFFPeDFtUG05eGxkdHJpRm02a09md3QxVEdKSFpUTVE?oc=5",
    "source": "山陽新聞",
-   "at": "2027-01-01T01:07+09:00"
+   "at": "2027-01-01T06:11+09:00"
+  },
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wR1VGRkVXYi1zMXhfc296M0dUTXVmWUYwYnZSQXZvUXMyejJfSndHcElPQzJfaG1DX1pweWRQMXZqS29fZERfZU03clFiOUlJQUZWczQzbXZJdFRVVTN2NmZSWHFWOXZZanpLTnBDdw?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-31T14:15+09:00"
   },
   {
    "title": "ロシア・ウクライナ 年末年始にあわせ48時間の一時停戦始まる 開始直前にはキーウなどへ弾道ミサイル攻撃で大規模停電 捕虜350人ずつ交換",
@@ -377,21 +383,15 @@
  "cyber": [
   {
    "title": "【2000（平成12）年1月1日】2000年問題、システム障害を懸念",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjTncyRzhidFJjdlBiUkZId3VicWNfM1Y5WW1SaTBEelR5cjZIbUFhMjc3N19BMWVSeWlUWWRiUzcyVF8wTXplcEFwWUFrYzBxeXNSVnVVMUt6UQ?oc=5",
-   "source": "media.rakuten-sec.ne",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QSk9iMS1JRmhnX3NJREEzWnRtcTVGS2liV1J4RXhJeE9ya2VVNW1hQnBkdnUyRVBZWXdYRk0tQVdndDdnU3lZVF84Y0I3dlVzaXhwVzdWcTdBSkd5dW9HaA?oc=5",
+   "source": "Infoseek",
    "at": "2027-01-01T07:30+09:00"
   },
   {
    "title": "西日本１２８信金でシステム障害 決済、ＡＴＭ利用できず",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfRlNIeGZpUW5JQjF6R0ZzNDJEUEIzNnN6RjZmcGxFWUNBR2dMRDdMZWtvMjJMWFB1ZFpJczZ1aGwwSGNISnBKdTJqUDhqMnVPRGVSNGpoZXFYWHRETE11R0pmU19iN0E?oc=5",
    "source": "山陽新聞",
-   "at": "2027-01-01T06:36+09:00"
-  },
-  {
-   "title": "ＫＦＣ、納品に支障で臨時休業も ニチレイのシステム障害影響",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pTGZwcVJvblFFWlBRbGFYWmpMblRBNkh2TWdkc0JfN3RfWXVyZ0lnaDhuT2l3YllJeEVfblAzcWxYVTExS2x4UU9sNmd2VXp0VloyWXk5VEpDUQ?oc=5",
-   "source": "山陽新聞",
-   "at": "2027-01-01T05:18+09:00"
+   "at": "2027-01-01T05:38+09:00"
   },
   {
    "title": "【イナイレクロス】バグ・不具合報告掲示板【イナズマイレブンクロス】",
@@ -412,10 +412,16 @@
    "at": "2026-12-31T21:05+09:00"
   },
   {
-   "title": "網走バスHP、閲覧障害 外部サーバーに不正アクセス 運行情報はXで公表",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQTBNcVQ5NTJvWHJhNEpUTzBMYTM4amptMGYxS3Y3TXJ2aVlLM2h0N3dqbFFZQ0NNcFR3eG9NN0stclJBYUNCRGg0aUhSaXI5WFlNdFlQaWpZSHZWNU5uY0tfN2hiZFlnRXlxX21Nd2IzTlh5ZUJDMmYyY25VXzFtMmcwTE1XNXlM?oc=5",
-   "source": "北海道新聞デジタル",
-   "at": "2026-12-31T18:05+09:00"
+   "title": "ZeroTier・Zoho・37signalsに不正アクセス ネットワークの作り直しと偽の請求に注意",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GTTQzdDFNZGNzUmJEQzlkQXJ4U19fYkdMMC1xSHE1QVMzY0RyVE9YX2FBVjM0QU1rN2FkcDhMeFltNmkwWmVRelBQRkwxTUZnWlBMc1cyQmhPSDV2WDVGUEVORlpWM3hlb1M1M0ZuTGk2WWc?oc=5",
+   "source": "innovaTopia",
+   "at": "2027-01-01T07:44+09:00"
+  },
+  {
+   "title": "決済の先駆者から新たな可能性まで：2026年に最も読まれた記事",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNi1UcHd5cEVOLUFhOWlCd09VY01oQWlEWEdaaTB3ZVJCVHFjWjVwdGZUSW94aGtzN28wVXhySzVpQ2RYd1p0STdfM1ZseTJwbFZ3QVdtUjZyb0JFYjdaOTJWNWZYUmVKY1M1UGsyeFh6b21CRWpYNUFpYnFaekIzTElkbWliU3ltcUVKUGJ6M0JzMDFZVGg2bEFaRHU4ZE00YVE?oc=5",
+   "source": "Mastercard",
+   "at": "2027-01-01T06:48+09:00"
   },
   {
    "title": "Google、テスト環境への不正アクセスにより「Gemini 4 Hydrogen/Carbon」のソースが窃取される",
@@ -436,6 +442,12 @@
    "at": "2027-01-01T06:00+09:00"
   },
   {
+   "title": "ＳＢＩ子会社が情報漏えい 不正アクセス、地銀影響",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EZmtvTkxKRzY3NS1uM195Qk5YRVRDNjJPRGN1a3Q3SW91M2ZLVldJUHhQVXZPTjZnckNrdUlsR2Q3dnZOQ2h2YTB4TkVpU1llMlE?oc=5",
+   "source": "山陽新聞",
+   "at": "2027-01-01T05:37+09:00"
+  },
+  {
    "title": "小学館に不正アクセス ２２８万人分の個人情報漏えいか",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FX2QwUzM3R0RZZlVWODFYTGd1TFRqZ3N6WV9qaV9JcGl2clFJdDZRSU54VjZmWkQ3Sm55b1VuZ0tZWV9BOERHWHM3cUFyYVpYRXc?oc=5",
    "source": "山陽新聞",
@@ -448,22 +460,16 @@
    "at": "2027-01-01T05:26+09:00"
   },
   {
+   "title": "岩井コスモ委託先、安全強化策発表＝トレードワークス、不正アクセス受け",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yZExmaFNxZW1Fd2R6UEVjYm1iN3hObFRYWkZwa256aVNIXzRrTnZ0WUhqR2U2WjlxeVJvVkUxc29Eb0JaS2xwUExGNG9aamtETnh2VE16cXZsMEtzSEE?oc=5",
+   "source": "リスク対策.com",
+   "at": "2027-01-01T03:59+09:00"
+  },
+  {
    "title": "データドッグが下落 システムへの不正アクセスが報じられる＝米国株個別(株探ニュース)",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObDJEdi12VUxtckhuVVJpS0ttdWdObm9aNnBHVTZ0ejl6d2ZHS0FfRmRWNDBfUG5BOUQtQVkyQ01DLTR1RmIxMDc2aTFpOExjOFdxRnUwTmZ2OUZUMTRUeXJseEx6VHFISzdOb1J3QlJ2ZmU1QkpsdlRoZDZyQVVWdDhNOUpsU1k?oc=5",
    "source": "Yahoo!ファイナンス",
    "at": "2027-01-01T03:18+09:00"
-  },
-  {
-   "title": "画像 | AIは｢システムの裏口｣を狙う…日銀とOpenAIが語る《サイバー攻撃対策基本編》攻撃検証用のAIは\"課題の95%\"を完遂",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XWnlTeXFDTjdhTlBVaDFNbERNRk5HYkVuei0xd3M2aXZDbV9UU2ROeGU5STRJYlc3dVZoemJfSnlDenVxRUlIMGlOaUFPajUyZGJCd0tSWTY2RVh2WnhZ?oc=5",
-   "source": "東洋経済オンライン",
-   "at": "2027-01-01T02:40+09:00"
-  },
-  {
-   "title": "Anthropicのサイバー攻撃は阻止されたのか 経緯を解説",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RMnBCcEhzSXByandSa1FQM29OWDhXaE9DV0QwUG5ZZS00QzVmYWVNcFR0aUZBcWo0X1YxaG9sXzFjTVZ5R25zM3ZBYkdzY3p2RlI5eEJQdDlfc1ZuRFVNT1VIOHhpU254S2xhUG5Xc0JsVzRQaGRtYTF3?oc=5",
-   "source": "Meteora Web",
-   "at": "2027-01-01T02:16+09:00"
   }
  ],
  "tokyo": [],
@@ -491,17 +497,17 @@
    "topic": "ロシア"
   },
   {
-   "title": "“極秘会談”イラン攻撃の引き金に？トランプ大統領・ネタニヤフ首相の会談で浮上「4つの計画」に誤算か イスラエル元首相と読み解く舞台裏【#報道の日 2026】",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Oam8yRkpJaXlZSGFfN3IwSUQ2a2ZfcThjSFZFeHFHQzRvRFo2bzFVWlFPZjVoWXMwTm14a1NfaHVzRV9fQzFpNHRDckxtbDNIUjMzYkZnR1l2RW05WkNvT3lBZHl3cGhsakZoLWc5TDNwYlcxZVlv0gFzQVVfeXFMTVBhUjE3MnRFQVFMc213T2tPWlFxZXNQSjZNSmgxZWZSaE9Nb0RQTURyVzFyckRENmJrX1ZCblY5YTRFU0xxSGtlMXYxT3ZubnlTaEdoaEowWFZyNGtiMUFXNWw4T3ZnQkNlX0NTU1dBU0J3NA?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2027-01-01T06:55+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
    "title": "カタール首長、トランプ氏とイラン情勢協議か（時事通信）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rOXcwTGlFQU1UY04yRHozdlU3LUY2eXdEdGlPT0ZrVXpHdGpmTmlOdkt3Qld4ZUd0bFNSMnB2MlVaYTJta0VFUk9LcXJRV19KN0FRNkJMT0RaMnNRNWdYYzBPTTZxNW5BcTJ5RThJeEFQVVhSRDJRYzJIcjNHZlU?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2027-01-01T06:45+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "“極秘会談”イラン攻撃の引き金に？トランプ大統領・ネタニヤフ首相の会談で浮上「4つの計画」に誤算か イスラエル元首相と読み解く舞台裏【#報道の日 2026】",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QWExYdFI5WnBKT0paV0E5YXlVV2FzX0lUYWd4QmdhdEtXQ3UxX3BNZllmODRSM0RFdm1MMVRxbi01Z3ZUenM5djl1TkNQdXktcjNOVTA3b0ZBdTRMQ1lwUDQyRjZlZnM2bExudVpsX0tNMmc?oc=5",
+   "source": "Excite エキサイト",
+   "at": "2027-01-01T06:42+09:00",
    "topic": "イラン・アメリカ"
   },
   {
@@ -555,9 +561,9 @@
   },
   {
    "title": "ミアシャイマー教授の「年末までにロシア軍はドンバス全域を占領するだろう」という予測が外れる(JSF)へのコメント",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdjRWZnItcUJqLTR5dGxSWGVWOFE3Y2JES2IyUDQ5eFVFOEQwZHJUTTBOTFNfNXdCd254dW4tbWtORGZXSlF3a3dYcXNCUTVXNUdkOS1KNzdPQVpYeTdmZkU5cU1sNmNHbkEzdzREbVFadHBLOWZmaUNXdUF1VWp6bGU4SmY0M1RBOWJWMUZn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT3lYS2ZqUjVxYlg3bUdiUGpwOU14eVVlNDRwWlRFclNISWhaV1lzMHBRcmNZOEFvamwyN1NLZ2h2SW1EeGttbkNFNWpVLWxPeHhZOHpnN0RCcmFIbDBiWHE2RjVXWGZWYS0yeWFRNFU4eWtPcnBxbzcyZlo0aWl1MVRKeTlVQlpaVGE3NmlB?oc=5",
    "source": "Yahoo!ニュース",
-   "at": "2027-01-01T00:49+09:00",
+   "at": "2027-01-01T00:52+09:00",
    "topic": "ロシア"
   },
   {
