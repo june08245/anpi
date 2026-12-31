@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:00+09:00",
+ "updated": "2027-01-01T01:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -387,6 +387,12 @@
    "at": "2026-12-31T18:05+09:00"
   },
   {
+   "title": "ドコモ高速通信でまた障害 復旧に８時間、先週に続き",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MMDZLYnFTRk9nNExJYlBJdHpBZnptdXRibTUxU0xNSXZjQjJkUkpPazk0TG9GYTVOX3hFR2dYNUZ6RHFsYy1wN3lqVVUwSUw5UTRvbnVsU3FEdE84eGREOUFTMA?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-31T15:35+09:00"
+  },
+  {
    "title": "【ドコモ回線】利用者の25.8%が1年以内の乗り換えを検討！通信障害を経験した人では58.0%に",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RSWVVdWVvdHp3cHo0Ql85OWdHeUozQWNCM0VqMGNNdjd2RmRFNEhiRTdPT256UjhUN1luYlV2U2t0ZXVqZzQ1OUNRdzc?oc=5",
    "source": "DXマガジン",
@@ -457,12 +463,6 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GRy1pcDFaQ0xSdGk1OHhpMHdud29vQXktZUtmZkRQNUo2RUFSbGRsMjdMSEZoNldOdEJNT3ctX2VhdDF2Z2dyX085eWZKb2lKNTVzUWhBWnpHbGo2Zjg4?oc=5",
    "source": "千葉テレビ放送株式会社",
    "at": "2026-12-31T19:41+09:00"
-  },
-  {
-   "title": "Blackboardが不正アクセスを認める、6カ国7顧客に被害",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNejJLaWRNODUtUjRfSEc1NGJEd1Nyak53allWdi01YnRxdEdnclJDc1VfX1hMd1g0eUJxdktTaFNOMVExQWpDd0lyRXB4bkFicUxoZXhnMjU1aGJPcmdHcEVJcG1USDBrT0hjVVpBeDYtYmt3WF9WNy1BYmh2T3dWNGxWOERPeFJ1bTlsQWdBSWcxTHVmUmpFVQ?oc=5",
-   "source": "Pasquale Pillitteri",
-   "at": "2026-12-31T19:20+09:00"
   }
  ],
  "tokyo": [],
@@ -613,7 +613,7 @@
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "「【ドコモ回線】利用者の25.8%が1年以内の乗り換えを検討！通信障害を経験した人」"
+    "「ドコモ高速通信でまた障害 復旧に８時間、先週に続き」"
    ]
   },
   "japan": {
