@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:00+09:00",
+ "updated": "2027-01-01T03:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -21,6 +21,16 @@
   "reported": "2026-12-31T21:20:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2027-01-01T03:10:00+09:00",
+   "place": "熊本県熊本地方",
+   "mag": "2.5",
+   "maxi": "2",
+   "maxiRank": 2,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2027-01-01T02:57:00+09:00",
    "place": "熊本県天草・芦北地方",
@@ -85,16 +95,6 @@
    "at": "2026-12-30T14:44:00+09:00",
    "place": "茨城県北部",
    "mag": "3.4",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-30T12:55:00+09:00",
-   "place": "青森県津軽南部",
-   "mag": "2.9",
    "maxi": "1",
    "maxiRank": 1,
    "osaka": "",
@@ -328,9 +328,9 @@
    "at": "2026-12-31T21:01+09:00"
   },
   {
-   "title": "【写真】指定８３市町村で高齢者が半数 南海トラフ想定、３０年の推計",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fa1E0SGpwU3VQRFpkbkw0U2tBREM4N2NKeWZjbGJ3a2Rsc2VKZURiR2ZWSE5lb3ZHX0dIVGhNcmlTb1JXcURBOXlia0QyLTVFUDBCc0pNRlhWQzMwWkJlcFAySGNBWHdX?oc=5",
-   "source": "南日本新聞",
+   "title": "指定８３市町村で高齢者が半数 南海トラフ想定、３０年の推計",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zZzh3UlpaeElnNE5hdmZEXzM4a3NWWS1aRUVXTExwTlRXZHQwem5JSGFGZlhGaFFidjRGX0VzbjJJSTEtMTA2MHYtclNwYTNJTUxXRGpWVU9fN19EZ2d6ZkRsbGVpdw?oc=5",
+   "source": "中日新聞Web",
    "at": "2026-12-31T21:00+09:00"
   },
   {
@@ -340,16 +340,16 @@
    "at": "2026-12-31T11:42+09:00"
   },
   {
-   "title": "南海トラフ想定し６府県警が訓練 津波で多数の漂流者救出",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94WThRcUY5Mm5Bd0xhdjAtaDZzeVdfNEdGQ0RfUm1uMkE0SmFNRVMxVEtpZEp4S09rVXR5Rkx5cnVtdFNSM0lmUndLUXJfejREa0pVVXZyWVk5cm5aU2dBalM2bFNXR1U?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-31T07:26+09:00"
-  },
-  {
    "title": "南海トラフ、特段変化なし 気象庁の評価検討会",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMm9Kejl6NV83YldwTVlHWnM1eld4czNYWjdsQy1ScVhKbldrTGRCbEVJRmdLVk9DV2hoUDluVmNvMUhHZHJrZEhPNkVmeElyMS1TMHlUSFlhc0k?oc=5",
    "source": "山陽新聞",
    "at": "2026-12-30T09:53+09:00"
+  },
+  {
+   "title": "【2025年新想定】南海トラフ地震の死者数ワースト県と早期避難で減らせる人数を元消防士が徹底解説！",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41WWxrWVNUYnlXNDBYTzBaeUZaLXRma2g0S1VzY01OaExKYy11SmZRRHM5V1lwN0lHbGJOdm1WeE1HQThuQTlJMEdwOXlOWG9HR3NCSndOWlF3Tl9HQ0E?oc=5",
+   "source": "JIJICO",
+   "at": "2026-12-30T09:14+09:00"
   }
  ],
  "outage": [],
@@ -388,15 +388,33 @@
   },
   {
    "title": "網走バスHP、閲覧障害 外部サーバーに不正アクセス 運行情報はXで公表",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQTBNcVQ5NTJvWHJhNEpUTzBMYTM4amptMGYxS3Y3TXJ2aVlLM2h0N3dqbFFZQ0NNcFR3eG9NN0stclJBYUNCRGg0aUhSaXI5WFlNdFlQaWpZSHZWNU5uY0tfN2hiZFlnRXlxX21Nd2IzTlh5ZUJDMmYyY25VXzFtMmcwTE1XNXlM?oc=5",
-   "source": "北海道新聞デジタル",
-   "at": "2026-12-31T18:05+09:00"
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40NVFHVF9SMmpSMllsN205TEZUWWlTWmttRlRGRWlYcjZuVVFnbG9kM24yODdFTUtsU0FDeE1aTF92UlJyWWY2RVVXVQ?oc=5",
+   "source": "47NEWS",
+   "at": "2026-12-31T17:45+09:00"
+  },
+  {
+   "title": "ドコモ高速通信でまた障害 復旧に８時間、先週に続き",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MMDZLYnFTRk9nNExJYlBJdHpBZnptdXRibTUxU0xNSXZjQjJkUkpPazk0TG9GYTVOX3hFR2dYNUZ6RHFsYy1wN3lqVVUwSUw5UTRvbnVsU3FEdE84eGREOUFTMA?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-31T15:35+09:00"
+  },
+  {
+   "title": "ＫＦＣ、納品に支障で臨時休業も ニチレイのシステム障害影響",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41djlQdmpLdERIbmRGXzZ2b1BVcG5aRkstSHU1RmdfaTVSbXpnRUU2NWRQSnZHdGVBNHQ3UVlhbHB6bjFlSm1URzRUQzRzLXZpMVJaajBsRGgxeVh2ZnFHdzVUTQ?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-31T15:21+09:00"
   },
   {
    "title": "【ドコモ回線】利用者の25.8%が1年以内の乗り換えを検討！通信障害を経験した人では58.0%に",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RSWVVdWVvdHp3cHo0Ql85OWdHeUozQWNCM0VqMGNNdjd2RmRFNEhiRTdPT256UjhUN1luYlV2U2t0ZXVqZzQ1OUNRdzc?oc=5",
    "source": "DXマガジン",
    "at": "2026-12-31T14:36+09:00"
+  },
+  {
+   "title": "メッセージが13倍に急増との予測に「パンクする前に食い止めよう」…通信各社、通信障害との闘い",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xMVlBZ3pMWHRyQkNBdHk1OVVQLUljWGs4MDNZQjY4OEFPVktSb3RaRmZ3UENiWVFBQnhaUS1FSExHNXdZQjNVNTFKQQ?oc=5",
+   "source": "매일경제",
+   "at": "2026-12-31T13:34+09:00"
   },
   {
    "title": "米新規失業保険申請、6000件増の18.8万件 サイバー攻撃で実態把握困難",
@@ -415,18 +433,6 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcjdzMzVrXzJaZFFsSjZ0OUlHNVhxaUZxbnZrZWFxLVlITm44S2NEbTRyNG10a2pBWFFRTDJFbk5BOE9RZUZ3MGQ0bkpROEN2ZkJqSXhwTWtldXlQZkhRRE9GNWJUcF9SNUhHcjc4aW9nVkhSVkV0eWJrUy1HNVFMWXBXMmYxbGs?oc=5",
    "source": "TBS NEWS DIG",
    "at": "2027-01-01T00:34+09:00"
-  },
-  {
-   "title": "当社サービスへの不正アクセスに関するお詫びとご報告",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01RUw2QzA0eUU3THRxYXM2d2t5TW04ak4zZ2dpalVrUTk2QnBGLXVUZTFLZDZROTlNaTU5MVN6WTVVTjE4TjdsbGZTUzhWVTJp?oc=5",
-   "source": "AERA DIGITAL",
-   "at": "2027-01-01T00:15+09:00"
-  },
-  {
-   "title": "総務省、相次ぐ不正アクセスによる情報漏えいに注意喚起「サイバーセキュリティ対策の一層の強化に取り組んでいただくよう」",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pbURMTlVjVEVxTmdDM1FsMUVGelVsLW9aUjdsbmtlejdLMDdoVVg5bHNxNTVfVmpEUlJKblBNb1FMeTJNYTR4T3Iwel9oblpPXzdFNENncmkxMG5wQ2JqMFhvYw?oc=5",
-   "source": "山陽新聞",
-   "at": "2027-01-01T00:15+09:00"
   },
   {
    "title": "経済プラス：サイバー対策は中小企業取引で死活問題に？損保各社が対策支援",
@@ -457,12 +463,6 @@
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDNllnYVptUWQ2ZHdrandGTk9HX1BKejhBOGthVTAtZk8xN05iaUZGNnBwbmlDU3BWMHFSVWdMLWI5SkhJTm41UDBGNlcxVUV3dUl3bA?oc=5",
    "source": "ktv.jp",
    "at": "2026-12-31T20:56+09:00"
-  },
-  {
-   "title": "サイバーセキュリティ株、2026年倍増後も上昇維持なるか",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vOXAzb09SUEdUNWlPdllQV281Mm1mR0lfXzcyR09BMzZaOGVVRDZqZTBPSzYyc2pSYUpnOVNlLXd1Vkdqd1oyMFNNeFRLU0tkUFMwZHVyMTI1cFpPcXNJdFc5ekVmTHB4dnExZ2Rab202SjdxbzNudg?oc=5",
-   "source": "BeInCrypto",
-   "at": "2026-12-31T19:42+09:00"
   }
  ],
  "tokyo": [],
@@ -613,7 +613,7 @@
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "「【ドコモ回線】利用者の25.8%が1年以内の乗り換えを検討！通信障害を経験した人」"
+    "「ドコモ高速通信でまた障害 復旧に８時間、先週に続き」"
    ]
   },
   "japan": {
