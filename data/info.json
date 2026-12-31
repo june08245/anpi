@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:00+09:00",
+ "updated": "2026-12-31T09:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -8,6 +8,16 @@
   "reported": "2026-12-30T20:37:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2026-12-31T08:59:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "mag": "2.2",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2026-12-30T16:32:00+09:00",
    "place": "宮城県北部",
@@ -77,16 +87,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-30T00:00:00+09:00",
-   "place": "北海道東方沖",
-   "mag": "4.1",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -137,6 +137,12 @@
    "label": "中国・台湾",
    "items": [
     {
+     "title": "米国「中国、キューバでの米軍活動情報収集がほぼ確実」…空爆の背景に別の理由か",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNV0NBUmh3amd3ejRPYlVsdmh3X3loZlpxeEgzREMydkZQNFBpelh0c2otZTVTcE40NVFaajM0UTFKZTZfNE9yeE1EYkhsUF9MTDFLaXItUWh4UjZMY3ZRRWxYQWNXYVdIWF90UUtRNm5MbVFSanpUdE5oTTdsczFrWi14MzRHRDFLT1NYazdlQ1NXTHd2anladXZyaE55YWdxdHdXSkNpOXFYZnhMaWVISVpZNWotbTNXaTU4Z2g0dEkwOTRlUE9jMmx4RjYtZ1FhWi02RUJseUZScWg40gGMAUFVX3lxTE5EZFUwX005QnQ4QTd0WkllOV9WWmptVDlCYUdhRmVHVFd6S0IxbDdYTW5UUkgxV1NybWZpazFEc2oxYzZINUtYZGxTUW02VWdBeTZHYWR3b3R6dldaVVdWYjkySmpjSHdMTG92NTEwbFl0eHY3VzM0b2djSENWWF8wbFFMdmQ2dS1OQW4t?oc=5",
+     "source": "ｄメニューニュース",
+     "at": "2026-12-31T08:57+09:00"
+    },
+    {
      "title": "米国防総省の報告書、「2027年台湾侵攻」記述を削除…中国軍の統合作戦能力向上を指摘",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVDJyQU9UOG5PUHJBS0pQcmI1R1Z1dmdCSXVLRHJsck9iYkEwenFEWExtUXlQUnpxVGU2T2FXS0wwUGF4QktLMXdsVnB5aXliaGtEcjZsWXRNVGlRRUMxWnd5MGtqWDZVMk04LVFVLWZuWkhZYVV5Q0ptN0UxZzZUWXRpTjdEMW_SAYwBQVVfeXFMTURPQVlqSnZmd3l6TjZ1SmU5ZXNVSkE0LUdxa19aRUE1OHFxbnhHazBkcXpvQTRlVXlpVVB3M0laSkYxM2hiRjgxbWlOTFR3azhNN3d6XzNMa05aZUJKQkpOSVVReVh3UmRlRUpGUS1jQ3JFMjhwWVBTV2NfQk12SVpiTVRuYnVfaDR1T1U?oc=5",
      "source": "ｄメニューニュース",
@@ -165,12 +171,6 @@
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xc1Q4N295cURIYjZ3eGFhSjdKd0toTTV0M1FlaHNqVmlOY2Rfd0ptREQ2aE5zcFYzWnJlOTdsaHFvR1dlZk8wWDNkYnl5YWZ4UGtWVTFyUTFCYkduUTZXWm1R?oc=5",
      "source": "読売新聞",
      "at": "2026-12-30T19:03+09:00"
-    },
-    {
-     "title": "中国、国連安保理で米国のキューバに対する軍事攻撃を強く非難",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42YXNzSGRtbXFRamJPVGNfODlNbkRaRTFxQmxKbXdxMWgzbDlCc2VOczRzT0F5dDJRWDFFNVpqRVlwZTh0QnhlYzUtVmRyVFVyd25WOE9HSU9wUTNjcUE?oc=5",
-     "source": "Record China",
-     "at": "2026-12-30T17:50+09:00"
     }
    ]
   },
@@ -178,6 +178,12 @@
    "key": "nk",
    "label": "北朝鮮",
    "items": [
+    {
+     "title": "キューバ空爆の翌日、金正恩氏が米国に「核保有国間の対話」のシグナル",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IclktRjlGejBGR0VWVmE5RnIzeGIwRXVjRHlsVzczTTA3Wmd1QzZ0aW0tZkp6MGZIeVBkSkFaeXdHRWY1VXRZNDhlWXlmdFZNNTdyRWhWZWJieDJCNDkwWS1mcWFrZw?oc=5",
+     "source": "동아일보",
+     "at": "2026-12-31T09:02+09:00"
+    },
     {
      "title": "北朝鮮のAI産業育成と電力不足―大規模モデル開発に必要な電力とサイバー攻撃における既存AIの利用 #エキスパートトピ",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMG1yS0Z4aEp2T2tGZkM1VldVRG1qZ0hzd05mbmlXaElScElWQ0VCVktKQVZRSXNKR2xyNzVCdkxOU0RqUjV3WERENi02Z1VmU2pmczlkRlRYV196eVVZNTI2Y0lDb0gxYUoxRHZ2TEhpZEs0eEU3MTczbFFZUGE4QV9ZYnhLYWYy?oc=5",
@@ -197,12 +203,6 @@
      "at": "2026-12-31T05:38+09:00"
     },
     {
-     "title": "金正恩氏、日本は重大脅威 対抗措置で戦力追加配備 米のキューバ攻撃を批判",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX0lra1JUdHBYVjdkTFYwYXFsYVpCcVVMZUNrdjBDZUdQcVFZdmdWeE90emtnbmEza3VyT21IbHE2cEJkdDlxb3FMRDhyZ1lzOU9QWkVZX2xCSjZaRk1JS1ZKcTNjQjZ6RVU2T240Q2Fya1JxanBteUxIeHN2S3M1SEl5NDRtNVZYcko5a0l3?oc=5",
-     "source": "スポニチ Sponichi Annex",
-     "at": "2026-12-31T05:30+09:00"
-    },
-    {
      "title": "金正恩氏、キューバ攻撃に「越えてはならない一線越えた」アメリカを批判…日本の軍拡路線は「愚かな行為」",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GSXN5b3ZHR2tyWmhPZ010NnlKcFpLTU03MVZ2dUR1UlJCblAzWElIV3JXTDNaYzBDNDFsa05JYm94YVVXdzF6OFdHRXlrcEt2VWxF?oc=5",
      "source": "東京新聞",
@@ -220,6 +220,18 @@
    "key": "russia",
    "label": "ロシア",
    "items": [
+    {
+     "title": "ロシアとウクライナが新年停戦入り、捕虜交換新たに1400人",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yQXJfd2t5LVBjR2NSQlIzWWQycXRZOHNDa2ZDX1R1TTJOMFhjOHZyeGtqVEZjU0J1ZDdOOUJuYXFTNnNJbFBzbFllVWxkSEE2X25aUm1iZUhscUJIQzFJVFZwS3hVS0lQY1NfZg?oc=5",
+     "source": "日本経済新聞",
+     "at": "2026-12-31T09:07+09:00"
+    },
+    {
+     "title": "ロシア・ウクライナ、新年の停戦発効 直前まで攻撃応酬",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZjExLV9CVF9HQXVnak45TUZqdzYyM3B6cmlndTk3X21IWmp3RUsxTzlNRUo2dGFVLXdLVmJsNzh3TjhMdkJEekNXNkU2ZHBacV9uOGJId09LUDl6VXcxUzFVbjdDMkR2V2JOTTdQRkxZNVRpZl9xY2dNMWFJQ2REQndhTXhWdw?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-31T09:05+09:00"
+    },
     {
      "title": "ロシアとウクライナ、1月にアブダビで和平協議も－年内に双方で計3400人超の捕虜解放へ",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLS1fWHZEVUtlZnhGcjlvdnRSV1g1SG9JN3RlSGZZZkUzVUd3Mk9kNlRyb2g0Y09RdVRzYmg5OV84cndRc1I0TkRNSTRnclV6cW1CbG9Vak9SbHVvVHVySk03dUhMU3poSTRxb2s5RkE4WVV6UDJEUVZ2V19Xa3NxN0JhSWIxV2ZaR0N5dFN3?oc=5",
@@ -243,18 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YX1pneTgxNE5xUWVRUXdSbEU3Z2pkTWQzSEYzcmtaZllMLW5tMzdJeTM5b2ZRbUVRV0k4Mm9qa0JJbHh6RTdVb29FV1pJbzBHOV9ZbjFjNWJNRE53U0xqX0p5UGpkZEZmR1dEY2Z1X0Y1NFNrWlcybEh1Sm10eUE?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-31T08:12+09:00"
-    },
-    {
-     "title": "米ロ首脳が電話会談 トランプ氏「プーチン氏は戦争を終わらせたがっている」 ウクライナ和平協議、早ければ1月にもUAEで実施へ調整",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nMk5PNnVHVTlHM1M2eUdxQTB6cFRQekZFUDZVQ3BUYVBiTkFRb3Q3N040eW1tbTByNVB3ZHBFeXRpWm9mTXBKNkFIblJzMjc3d09lVW9ZcGVJc2MwU2x3Mzl2V1YyVEJNYmZfZ1dXVEhxdVY3?oc=5",
-     "source": "TBS NEWS DIG",
-     "at": "2026-12-31T08:09+09:00"
-    },
-    {
-     "title": "年末年始の停戦発効、ロシア軍は順守と国防省発表（ロイター）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sbmlOV1lYU3pQMzNjRzBrQk5tTlgxS3hsVWtsc2hieDYzOXNVcVl3bWFEOVM1RU9MeE5CMVBTMTNCVk93NDV6M2VNcGYxZFZmOS1ESnpMdzgtR1J5T05ORkdVUHBXMTRfOEI0MEdEMjZpemlyYlI5UVZSdnlXZzg?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-31T08:00+09:00"
     }
    ]
   },
@@ -348,6 +348,12 @@
    "at": "2026-12-31T08:26+09:00"
   },
   {
+   "title": "ロシア軍がキーウなどへ弾道ミサイル攻撃、停戦前に大規模停電",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Sd0hhU0U1eXA1TkROR1gxNThabWlVVlhkclhiaVFLUDF4enhLWlpDWDJEcncxVHlwenVSWDdOc3BJNGNjYnlHZnZGaXcyZy0wUUpOTkpHTGJkaDRhdTQ2eXpoTkU?oc=5",
+   "source": "Dosya Haber",
+   "at": "2026-12-31T03:52+09:00"
+  },
+  {
    "title": "ロシア軍がウクライナ･キーウなどを弾道ミサイルで攻撃　年末年始の一時停戦前に攻勢強める　31日から1月2日にかけての48時間",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfU2ZFLWZQQ08yUVF6RnBUeWZObnZqMFkyU1B2bkNTa1RaX08wYXZNQnpoOXZoTlJRa3g3ZzVHaWdHcnJJNm1zdGpuYnRRSnVSU095WGc3SVB3bE1jcHdhTmZNVlIzSjYwajdYU0R2WmtZVmvSAXNBVV95cUxQX1NmRS1mUENPMlFRekZwVHlmTm52ajBZMlNQdm5DU2tUWl9PMGF2TUJ6aDl2aE5SUWt4N2c1R2lnR3JySTZtc3RqbmJ0UUp1UlNPeVhnN0lQd2xNY3B3YU5mTVZSM0o2MGo3WFNEdlprWVZr?oc=5",
    "source": "ｄメニューニュース",
@@ -367,12 +373,6 @@
   }
  ],
  "cyber": [
-  {
-   "title": "西日本１２８信金でシステム障害 決済、ＡＴＭ利用できず",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfRlNIeGZpUW5JQjF6R0ZzNDJEUEIzNnN6RjZmcGxFWUNBR2dMRDdMZWtvMjJMWFB1ZFpJczZ1aGwwSGNISnBKdTJqUDhqMnVPRGVSNGpoZXFYWHRETE11R0pmU19iN0E?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-31T08:14+09:00"
-  },
   {
    "title": "入社初日、先輩「高卒はいらない」→異動となり、システム障害を解決。数週間後、先輩が青ざめた理由",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PX3c4aWVQN0J2RXR0NGlweFM4YzNzdVdEMDZ4MXFkSnBFb0k2UTNWaWxma1NhN3h5WHdnR2dRMTJyVHJuaUdIN21vX0JrSVE?oc=5",
@@ -456,11 +456,45 @@
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81Ml91MjVQWjQ1VzBaWWFyMWZGNkNHTGZtNXd5Umx4NkhWNEljV3k3a1MtbzFVNHJSclNCTEktcXJiSHU1NnljMDcySUowUQ?oc=5",
    "source": "繊研新聞",
    "at": "2026-12-31T06:28+09:00"
+  },
+  {
+   "title": "8億件超の情報漏えい、その先に何が起こるのか ―2027年、サイバー犯罪は第三のフェーズへ―（森井昌克） - エキスパート",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN2RYUkYxYmZQMnFfd2ZkY0J3S1ZlVGp1ckhzdUlfZjhZRU1ObWFFb3psclZyRTY0aG9GUUJsdWV3M3NiOVc0ZC1JQzVwV01iMm43NDdaMVBMRnlkaTJOMzVldVRfMTJFWmFCbU9BSFlSOUFZaDNfZU9IR3lqb05FSWhfQ0dOVWRn?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-31T06:08+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "ロシアとウクライナが新年停戦入り、捕虜交換新たに1400人",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yQXJfd2t5LVBjR2NSQlIzWWQycXRZOHNDa2ZDX1R1TTJOMFhjOHZyeGtqVEZjU0J1ZDdOOUJuYXFTNnNJbFBzbFllVWxkSEE2X25aUm1iZUhscUJIQzFJVFZwS3hVS0lQY1NfZg?oc=5",
+   "source": "日本経済新聞",
+   "at": "2026-12-31T09:07+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "ロシア・ウクライナ、新年の停戦発効 直前まで攻撃応酬",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZjExLV9CVF9HQXVnak45TUZqdzYyM3B6cmlndTk3X21IWmp3RUsxTzlNRUo2dGFVLXdLVmJsNzh3TjhMdkJEekNXNkU2ZHBacV9uOGJId09LUDl6VXcxUzFVbjdDMkR2V2JOTTdQRkxZNVRpZl9xY2dNMWFJQ2REQndhTXhWdw?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-31T09:05+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "キューバ空爆の翌日、金正恩氏が米国に「核保有国間の対話」のシグナル",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IclktRjlGejBGR0VWVmE5RnIzeGIwRXVjRHlsVzczTTA3Wmd1QzZ0aW0tZkp6MGZIeVBkSkFaeXdHRWY1VXRZNDhlWXlmdFZNNTdyRWhWZWJieDJCNDkwWS1mcWFrZw?oc=5",
+   "source": "동아일보",
+   "at": "2026-12-31T09:02+09:00",
+   "topic": "北朝鮮"
+  },
+  {
+   "title": "米国「中国、キューバでの米軍活動情報収集がほぼ確実」…空爆の背景に別の理由か",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNV0NBUmh3amd3ejRPYlVsdmh3X3loZlpxeEgzREMydkZQNFBpelh0c2otZTVTcE40NVFaajM0UTFKZTZfNE9yeE1EYkhsUF9MTDFLaXItUWh4UjZMY3ZRRWxYQWNXYVdIWF90UUtRNm5MbVFSanpUdE5oTTdsczFrWi14MzRHRDFLT1NYazdlQ1NXTHd2anladXZyaE55YWdxdHdXSkNpOXFYZnhMaWVISVpZNWotbTNXaTU4Z2g0dEkwOTRlUE9jMmx4RjYtZ1FhWi02RUJseUZScWg40gGMAUFVX3lxTE5EZFUwX005QnQ4QTd0WkllOV9WWmptVDlCYUdhRmVHVFd6S0IxbDdYTW5UUkgxV1NybWZpazFEc2oxYzZINUtYZGxTUW02VWdBeTZHYWR3b3R6dldaVVdWYjkySmpjSHdMTG92NTEwbFl0eHY3VzM0b2djSENWWF8wbFFMdmQ2dS1OQW4t?oc=5",
+   "source": "ｄメニューニュース",
+   "at": "2026-12-31T08:57+09:00",
+   "topic": "中国・台湾"
+  },
   {
    "title": "ロシアとウクライナ、1月にアブダビで和平協議も－年内に双方で計3400人超の捕虜解放へ",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLS1fWHZEVUtlZnhGcjlvdnRSV1g1SG9JN3RlSGZZZkUzVUd3Mk9kNlRyb2g0Y09RdVRzYmg5OV84cndRc1I0TkRNSTRnclV6cW1CbG9Vak9SbHVvVHVySk03dUhMU3poSTRxb2s5RkE4WVV6UDJEUVZ2V19Xa3NxN0JhSWIxV2ZaR0N5dFN3?oc=5",
@@ -497,20 +531,6 @@
    "topic": "中国・台湾"
   },
   {
-   "title": "米ロ首脳が電話会談 トランプ氏「プーチン氏は戦争を終わらせたがっている」 ウクライナ和平協議、早ければ1月にもUAEで実施へ調整",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nMk5PNnVHVTlHM1M2eUdxQTB6cFRQekZFUDZVQ3BUYVBiTkFRb3Q3N040eW1tbTByNVB3ZHBFeXRpWm9mTXBKNkFIblJzMjc3d09lVW9ZcGVJc2MwU2x3Mzl2V1YyVEJNYmZfZ1dXVEhxdVY3?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-31T08:09+09:00",
-   "topic": "ロシア"
-  },
-  {
-   "title": "年末年始の停戦発効、ロシア軍は順守と国防省発表（ロイター）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sbmlOV1lYU3pQMzNjRzBrQk5tTlgxS3hsVWtsc2hieDYzOXNVcVl3bWFEOVM1RU9MeE5CMVBTMTNCVk93NDV6M2VNcGYxZFZmOS1ESnpMdzgtR1J5T05ORkdVUHBXMTRfOEI0MEdEMjZpemlyYlI5UVZSdnlXZzg?oc=5",
-   "source": "Yahoo!ニュース",
-   "at": "2026-12-31T08:00+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "北朝鮮のAI産業育成と電力不足―大規模モデル開発に必要な電力とサイバー攻撃における既存AIの利用 #エキスパートトピ",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMG1yS0Z4aEp2T2tGZkM1VldVRG1qZ0hzd05mbmlXaElScElWQ0VCVktKQVZRSXNKR2xyNzVCdkxOU0RqUjV3WERENi02Z1VmU2pmczlkRlRYV196eVVZNTI2Y0lDb0gxYUoxRHZ2TEhpZEs0eEU3MTczbFFZUGE4QV9ZYnhLYWYy?oc=5",
    "source": "Yahoo!ニュース",
@@ -543,13 +563,6 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNEs0OHhidHRZTEY2MGk0ME1kQ1pIZ3NUQ1pTd0MybE5Xd1JHYm5DTWEtVmZBclNwdG9wb2xZWmxOVXd4a1V1MWVKNkNlemdfTUxZdXNWeHJIQmpZUWdPeEpCNkpoTEloZ05DRjlTSlFHZHI3LURWX3UtbG52M1hvSUJKVkxWN05yTnZBRmZ3?oc=5",
    "source": "スポニチ Sponichi Annex",
    "at": "2026-12-31T05:38+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "金正恩氏、日本は重大脅威 対抗措置で戦力追加配備 米のキューバ攻撃を批判",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX0lra1JUdHBYVjdkTFYwYXFsYVpCcVVMZUNrdjBDZUdQcVFZdmdWeE90emtnbmEza3VyT21IbHE2cEJkdDlxb3FMRDhyZ1lzOU9QWkVZX2xCSjZaRk1JS1ZKcTNjQjZ6RVU2T240Q2Fya1JxanBteUxIeHN2S3M1SEl5NDRtNVZYcko5a0l3?oc=5",
-   "source": "スポニチ Sponichi Annex",
-   "at": "2026-12-31T05:30+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -593,20 +606,13 @@
    "source": "財経新聞",
    "at": "2026-12-31T00:17+09:00",
    "topic": "欧州・NATO"
-  },
-  {
-   "title": "[写真]NATO、ロシアの宇宙核配備に備え―ルッテ事務総長「一歩先を行く」",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQUlBOWG8yOGFSOGFGZU41WFhQNXFKT1dmNUpnSU1HZ1NicmNPdEV4cU5DUFU3Q3ZjVmZ1NDNpa2xiMlBmWks2Q2RQeFloSDJSajFCTA?oc=5",
-   "source": "財経新聞",
-   "at": "2026-12-31T00:17+09:00",
-   "topic": "欧州・NATO"
   }
  ],
  "status": {
   "osaka": {
    "level": "yellow",
    "reasons": [
-    "「西日本１２８信金でシステム障害 決済、ＡＴＭ利用できず」"
+    "「ドコモ障害頻発、信頼に傷 品質改善に影、政府も懸念 | 全国のニュース」"
    ]
   },
   "japan": {
@@ -619,9 +625,9 @@
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「攻撃」「空爆」3件",
-    "中国・台湾：「攻撃」「侵攻」3件",
-    "北朝鮮：「攻撃」4件",
-    "ロシア：「攻撃」「ミサイル」1件",
+    "中国・台湾：「攻撃」「空爆」3件",
+    "北朝鮮：「攻撃」「空爆」4件",
+    "ロシア：「攻撃」「ミサイル」2件",
     "欧州・NATO：「ミサイル」「破壊工作」2件"
    ],
    "items": [
@@ -632,16 +638,16 @@
      "at": "2026-12-31T00:56+09:00"
     },
     {
-     "title": "米国防総省の報告書、「2027年台湾侵攻」記述を削除…中国軍の統合作戦能力向上を指摘",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVDJyQU9UOG5PUHJBS0pQcmI1R1Z1dmdCSXVLRHJsck9iYkEwenFEWExtUXlQUnpxVGU2T2FXS0wwUGF4QktLMXdsVnB5aXliaGtEcjZsWXRNVGlRRUMxWnd5MGtqWDZVMk04LVFVLWZuWkhZYVV5Q0ptN0UxZzZUWXRpTjdEMW_SAYwBQVVfeXFMTURPQVlqSnZmd3l6TjZ1SmU5ZXNVSkE0LUdxa19aRUE1OHFxbnhHazBkcXpvQTRlVXlpVVB3M0laSkYxM2hiRjgxbWlOTFR3azhNN3d6XzNMa05aZUJKQkpOSVVReVh3UmRlRUpGUS1jQ3JFMjhwWVBTV2NfQk12SVpiTVRuYnVfaDR1T1U?oc=5",
+     "title": "米国「中国、キューバでの米軍活動情報収集がほぼ確実」…空爆の背景に別の理由か",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNV0NBUmh3amd3ejRPYlVsdmh3X3loZlpxeEgzREMydkZQNFBpelh0c2otZTVTcE40NVFaajM0UTFKZTZfNE9yeE1EYkhsUF9MTDFLaXItUWh4UjZMY3ZRRWxYQWNXYVdIWF90UUtRNm5MbVFSanpUdE5oTTdsczFrWi14MzRHRDFLT1NYazdlQ1NXTHd2anladXZyaE55YWdxdHdXSkNpOXFYZnhMaWVISVpZNWotbTNXaTU4Z2g0dEkwOTRlUE9jMmx4RjYtZ1FhWi02RUJseUZScWg40gGMAUFVX3lxTE5EZFUwX005QnQ4QTd0WkllOV9WWmptVDlCYUdhRmVHVFd6S0IxbDdYTW5UUkgxV1NybWZpazFEc2oxYzZINUtYZGxTUW02VWdBeTZHYWR3b3R6dldaVVdWYjkySmpjSHdMTG92NTEwbFl0eHY3VzM0b2djSENWWF8wbFFMdmQ2dS1OQW4t?oc=5",
      "source": "ｄメニューニュース",
-     "at": "2026-12-31T08:11+09:00"
+     "at": "2026-12-31T08:57+09:00"
     },
     {
-     "title": "北朝鮮のAI産業育成と電力不足―大規模モデル開発に必要な電力とサイバー攻撃における既存AIの利用 #エキスパートトピ",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMG1yS0Z4aEp2T2tGZkM1VldVRG1qZ0hzd05mbmlXaElScElWQ0VCVktKQVZRSXNKR2xyNzVCdkxOU0RqUjV3WERENi02Z1VmU2pmczlkRlRYV196eVVZNTI2Y0lDb0gxYUoxRHZ2TEhpZEs0eEU3MTczbFFZUGE4QV9ZYnhLYWYy?oc=5",
-     "source": "Yahoo!ニュース",
-     "at": "2026-12-31T07:09+09:00"
+     "title": "キューバ空爆の翌日、金正恩氏が米国に「核保有国間の対話」のシグナル",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IclktRjlGejBGR0VWVmE5RnIzeGIwRXVjRHlsVzczTTA3Wmd1QzZ0aW0tZkp6MGZIeVBkSkFaeXdHRWY1VXRZNDhlWXlmdFZNNTdyRWhWZWJieDJCNDkwWS1mcWFrZw?oc=5",
+     "source": "동아일보",
+     "at": "2026-12-31T09:02+09:00"
     }
    ]
   }
