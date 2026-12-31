@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:00+09:00",
+ "updated": "2027-01-01T04:15+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -108,6 +108,12 @@
    "label": "イラン・アメリカ",
    "items": [
     {
+     "title": "イラン・アラグチ外相「かつてないほど戦争への準備ができている」 軍事攻撃再開を検討と報道の米を強くけん制",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55aTlraHJ4bzlfc0o5dERDN3VRSFY1RzYyNXpRMHJETm1GTkY4Q1pEZTd2QThPeHNiRDdGRDV1YnNhS2l5emd1LWtyYWpYWDkzUXd0aDd3dw?oc=5",
+     "source": "TBS NEWS DIG",
+     "at": "2027-01-01T03:55+09:00"
+    },
+    {
      "title": "トランプ氏がイラン対応めぐり会合 攻撃再開するか検討か",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qMW44dnVhLXdiaVVxWEFZeU9CRlBfTGxOTnJiRE1fbDR1Slk3MXZRcDhtcmZtcExhSUgxVW5rUnJ3blg0THBqSEtsN1ZmREUxOUZ0dHczeEMyWVppSS1PUGlfUQ?oc=5",
      "source": "テレ東BIZ",
@@ -136,12 +142,6 @@
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdTFfeWFFalNsbTEzMUhaTXNSS05PWkplcGFOUm96M2JhYTFVcTVSRm9IbXlUZDF0VUV6MHpLbFl0UUg4QXZaZG1PNU1fUEpWRUZtaUtmTjJhSFphWXdBMWpNSFVyNHNUOXFodlpNYVFWdWJmdDFNV1JBb2xrV2VZZzhIOU5IbTRKazNTZ0tSWmNvdF8tdkc2bTJIYzNVZHgxWVIyN29abw?oc=5",
      "source": "www.razonysaber.com",
      "at": "2026-12-31T21:11+09:00"
-    },
-    {
-     "title": "イラン外相「戦争への準備整う」、米は軍事行動再開含め対応協議",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2o4ajdpZkVUYXFaR1VsX3ZLckg3ckZfUUJUQ1NhTW9NVHdkWGNLNWZfRng0cUltQVFwMFZWUEdpNkdUcDBkU1Ryck5tRk5hcEQ4Sm5IZU9Cc1JFakZpdHpqaGtNRkVLbDI4ekhhdDBLZ2ZuZXMzZFE3d2N4UjFHUjdmSDQ4ODA?oc=5",
-     "source": "Reuters",
-     "at": "2026-12-31T20:31+09:00"
     }
    ]
   },
@@ -340,16 +340,16 @@
    "at": "2026-12-31T11:42+09:00"
   },
   {
-   "title": "南海トラフ想定し６府県警が訓練 津波で多数の漂流者救出",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94WThRcUY5Mm5Bd0xhdjAtaDZzeVdfNEdGQ0RfUm1uMkE0SmFNRVMxVEtpZEp4S09rVXR5Rkx5cnVtdFNSM0lmUndLUXJfejREa0pVVXZyWVk5cm5aU2dBalM2bFNXR1U?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-31T07:26+09:00"
-  },
-  {
    "title": "南海トラフ、特段変化なし 気象庁の評価検討会",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMm9Kejl6NV83YldwTVlHWnM1eld4czNYWjdsQy1ScVhKbldrTGRCbEVJRmdLVk9DV2hoUDluVmNvMUhHZHJrZEhPNkVmeElyMS1TMHlUSFlhc0k?oc=5",
    "source": "山陽新聞",
    "at": "2026-12-30T09:53+09:00"
+  },
+  {
+   "title": "【2025年新想定】南海トラフ地震の死者数ワースト県と早期避難で減らせる人数を元消防士が徹底解説！",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41WWxrWVNUYnlXNDBYTzBaeUZaLXRma2g0S1VzY01OaExKYy11SmZRRHM5V1lwN0lHbGJOdm1WeE1HQThuQTlJMEdwOXlOWG9HR3NCSndOWlF3Tl9HQ0E?oc=5",
+   "source": "JIJICO",
+   "at": "2026-12-30T09:14+09:00"
   }
  ],
  "outage": [],
@@ -393,10 +393,10 @@
    "at": "2026-12-31T14:36+09:00"
   },
   {
-   "title": "メッセージが13倍に急増との予測に「パンクする前に食い止めよう」…通信各社、通信障害との闘い",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xMVlBZ3pMWHRyQkNBdHk1OVVQLUljWGs4MDNZQjY4OEFPVktSb3RaRmZ3UENiWVFBQnhaUS1FSExHNXdZQjNVNTFKQQ?oc=5",
-   "source": "매일경제",
-   "at": "2026-12-31T13:34+09:00"
+   "title": "競輪、不正アクセスで中止 ２５日も一部順延、打ち切り",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Pc19OdXlPeFl6SDJfZm1YaV9NNHQ0eG1ScjhnZE0xbzU4akNnRFZ3aVBJVkxZT2JkamRpMVlJTS01WXViLXpXSmlleHNpS2VoOFE?oc=5",
+   "source": "山陽新聞",
+   "at": "2027-01-01T03:19+09:00"
   },
   {
    "title": "データドッグが下落 システムへの不正アクセスが報じられる＝米国株個別(株探ニュース)",
@@ -405,10 +405,28 @@
    "at": "2027-01-01T03:18+09:00"
   },
   {
+   "title": "画像 | AIは｢システムの裏口｣を狙う…日銀とOpenAIが語る《サイバー攻撃対策基本編》攻撃検証用のAIは\"課題の95%\"を完遂",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XWnlTeXFDTjdhTlBVaDFNbERNRk5HYkVuei0xd3M2aXZDbV9UU2ROeGU5STRJYlc3dVZoemJfSnlDenVxRUlIMGlOaUFPajUyZGJCd0tSWTY2RVh2WnhZ?oc=5",
+   "source": "東洋経済オンライン",
+   "at": "2027-01-01T02:40+09:00"
+  },
+  {
    "title": "米新規失業保険申請、6000件増の18.8万件 サイバー攻撃で実態把握困難",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNGdZTTgyRGdlR2lOanhjR3l6T2RyM1Zsbmw5czBHbkZQbERoOUgxNmNxWjR3dm1SQWdkdUR3RUhpVmdGMkNsQUFESTdBTU5YcmFkME9nU29Ga3ZtbVViWWlfTDIyWC1uckJVSHU3c2gtWmxrWWpJYnFoRmt0LWR1Z1E0S2pmQQ?oc=5",
    "source": "Reuters",
    "at": "2027-01-01T02:05+09:00"
+  },
+  {
+   "title": "タイムズカーで個人情報漏えい 不正アクセスで６６０万件",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbEthYUdndFlqWndrTGZzalVzMTZJOVY5ekRBUmM5YWZoS0UzSzlRbDdVMHY0UzhJRTdqbXBlTXVVVExRa2I5cUhsT09YZjdZUDVjMUN2WjVBQlBGNF9IQlZsaG5qRjJvYWZKNHk3aU5iZDB1MVFIMmQ5WTE0TWlCSElLaHhFcXpu?oc=5",
+   "source": "山陽新聞",
+   "at": "2027-01-01T01:32+09:00"
+  },
+  {
+   "title": "きょうの競輪レースすべて中止 JKAが発表 車両情報システムサーバーに不正アクセス受け 顧客の個人情報漏えいか",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0ybG1QM0lreGt3b0lkQlZpM0tkOEhhbzZ3MVRYUkR4aEpuRW9ILTdtSURaczVLVWhPTzRILWZTckJKdWlKMzRLYmVRd3dnaFA0WkE?oc=5",
+   "source": "山陽新聞",
+   "at": "2027-01-01T01:26+09:00"
   },
   {
    "title": "Anthropicへのハッキング攻撃を撃退、Amodei氏がセキュリティ強化を約束",
@@ -429,12 +447,6 @@
    "at": "2027-01-01T00:15+09:00"
   },
   {
-   "title": "総務省、相次ぐ不正アクセスによる情報漏えいに注意喚起「サイバーセキュリティ対策の一層の強化に取り組んでいただくよう」",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pbURMTlVjVEVxTmdDM1FsMUVGelVsLW9aUjdsbmtlejdLMDdoVVg5bHNxNTVfVmpEUlJKblBNb1FMeTJNYTR4T3Iwel9oblpPXzdFNENncmkxMG5wQ2JqMFhvYw?oc=5",
-   "source": "山陽新聞",
-   "at": "2027-01-01T00:15+09:00"
-  },
-  {
    "title": "経済プラス：サイバー対策は中小企業取引で死活問題に？損保各社が対策支援",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXX2RVUnF0d2hqWG50UWdJM1dwaVJRdUVyQTRtRWpkNDZlME1VeGJObEZsNDJRb3hNRHkwY2xkdFpBZlJ0T1pvcDU1U3JMY0JmOXRjZC14X2hDeGNCeEdBUV9LVlpaMEx0?oc=5",
    "source": "毎日新聞",
@@ -445,23 +457,18 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fMmRCYWJERkczVE5QWUJYcGxNQ0xHNm9ObVhPd2RSeGhvU3VrQy12ZWVvbkZwR1VFRWFqejRZOGZOVFBveURLb0ZWa0c1QkkzTHVmYzdBOGF6bTcyeWtsUFU2b2U2LUdq?oc=5",
    "source": "毎日新聞",
    "at": "2027-01-01T00:00+09:00"
-  },
-  {
-   "title": "アンソロピック、今週のサイバー攻撃による侵害を回避＝米国株個別",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wU25uSjFTd08tclFuSDVlZUZ4aU0xWVhpZllFRVk2c1pSb0FVU0ROeDNWLXk4NWdHT1Rhb3haOXA3bjZPTWQ3VzZDRGJvb0lmNnc?oc=5",
-   "source": "株探",
-   "at": "2026-12-31T23:39+09:00"
-  },
-  {
-   "title": "フランス、サイバー攻撃で税務サイトを1月4日まで停止",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjV0NkdFZ4VjhtZzZ4ZmJ0aHVQcUpHZjg2WEJ5TVVXS2FYaU55a3RraENoXzRyTEdoamdlV2w1dzNzOWFnWk5MNnJNNzlHTjYwQmdNc1huQlhINk9iNGN2M0xEWHpTV2lacnBoNjl4NUR5MWFmenA4V1NrTjg0MGs?oc=5",
-   "source": "Pasquale Pillitteri",
-   "at": "2026-12-31T23:02+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "イラン・アラグチ外相「かつてないほど戦争への準備ができている」 軍事攻撃再開を検討と報道の米を強くけん制",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55aTlraHJ4bzlfc0o5dERDN3VRSFY1RzYyNXpRMHJETm1GTkY4Q1pEZTd2QThPeHNiRDdGRDV1YnNhS2l5emd1LWtyYWpYWDkzUXd0aDd3dw?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2027-01-01T03:55+09:00",
+   "topic": "イラン・アメリカ"
+  },
   {
    "title": "ロシア軍によるハルキウの車両への攻撃、男児１名死亡、２名負傷【詳細】",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT0hkWjdROWd1SmVGYkgxUnl0SE1IVTBLM0Q3dGhoaHJ6T19EQ1dEV1ZvVFF5U1hTNEtjYWtXcFh3b25mRmItcXlaTm90cW1ETDdVeGxiM3BtaE1xUGk2MmdIcGhvWmlBa1VUMkZJb1FTMlF2ZFF3VVZabFhadGx1YUFxdm5rNjNpOVpHVkxyNkhOc3l5UzF5SC1nc0ljamNFU0ZDRDFSYjZGVjduMmotcGRFaUl5ZDNKWElqUmlaa0J4R2pBWEc1MDdtWF9pVUJKZW5v0gHYAUFVX3lxTE5sY05WWWNFNThFSENONTdHbXNPOEdhRnAyRFlfNnoxS1R0anJMMkF0cEZDOE5OMEVUNkRJRUVwV1ZJekVnTHpHWEg5NUNobnhSZndEbHdDQ2R4WmRHVFZQX21LQ0piUjE4WVhHdzlVWk5pX19SUWtzZXJTWi0xMDVOamQ0OUMxNkdUeHBJLUVjWFRwaHRDbmtNMkE3dDdESDlvaGN2ZDBRcXVZR2w5TEx4OFRIbFktT1Q2ZHhkNlBiLXJtZWlvRnVoRURjNzZuWXVOaWhPUlMzTA?oc=5",
@@ -568,13 +575,6 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "イラン外相「戦争への準備整う」、米は軍事行動再開含め対応協議",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2o4ajdpZkVUYXFaR1VsX3ZLckg3ckZfUUJUQ1NhTW9NVHdkWGNLNWZfRng0cUltQVFwMFZWUEdpNkdUcDBkU1Ryck5tRk5hcEQ4Sm5IZU9Cc1JFakZpdHpqaGtNRkVLbDI4ekhhdDBLZ2ZuZXMzZFE3d2N4UjFHUjdmSDQ4ODA?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-31T20:31+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
    "title": "新型軍国主義「強力に阻止」＝安保３文書を批判―中国国防省",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1UEdTT01RSTByWW1nM2g2OTk1azdNaVU2bU9UVGtWa2RKbXZUazZfV1JXczJ5N0QxNGNYa3UtWVdKdTJDSjNRQ2NJTDN4eXByU2JoQQ?oc=5",
    "source": "時事通信ニュース",
@@ -619,7 +619,7 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」5件",
+    "イラン・アメリカ：「攻撃」6件",
     "中国・台湾：「攻撃」「侵攻」2件",
     "北朝鮮：「攻撃」2件",
     "ロシア：「攻撃」「侵攻」5件",
@@ -627,10 +627,10 @@
    ],
    "items": [
     {
-     "title": "トランプ氏がイラン対応めぐり会合 攻撃再開するか検討か",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qMW44dnVhLXdiaVVxWEFZeU9CRlBfTGxOTnJiRE1fbDR1Slk3MXZRcDhtcmZtcExhSUgxVW5rUnJ3blg0THBqSEtsN1ZmREUxOUZ0dHczeEMyWVppSS1PUGlfUQ?oc=5",
-     "source": "テレ東BIZ",
-     "at": "2027-01-01T00:45+09:00"
+     "title": "イラン・アラグチ外相「かつてないほど戦争への準備ができている」 軍事攻撃再開を検討と報道の米を強くけん制",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55aTlraHJ4bzlfc0o5dERDN3VRSFY1RzYyNXpRMHJETm1GTkY4Q1pEZTd2QThPeHNiRDdGRDV1YnNhS2l5emd1LWtyYWpYWDkzUXd0aDd3dw?oc=5",
+     "source": "TBS NEWS DIG",
+     "at": "2027-01-01T03:55+09:00"
     },
     {
      "title": "「中国、朝鮮半島西の黄海に2カ所目の原潜基地を建設中…米本土への攻撃可能範囲が拡大」",
