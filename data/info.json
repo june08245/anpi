@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:15+09:00",
+ "updated": "2026-12-31T18:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -125,10 +125,10 @@
      "at": "2026-12-31T12:30+09:00"
     },
     {
-     "title": "イラン攻撃再開を検討するトランプ氏、主要閣僚を招集 キューバ攻撃から間を置かず",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KbmJENnFmN1RKVlRXRnpDcW11cHhfc2M2dUdkeldRZ2ZoMTgyR2VQY1h6QzZxMmVUUE1kU2tCT25HOHVnUlhoZ3lFU3RzN3Yx?oc=5",
-     "source": "CNN.co.jp",
-     "at": "2026-12-31T11:40+09:00"
+     "title": "トランプ大統領が安全保障担当高官らとイラン対応を協議 米報道 大規模な攻撃の再開を検討",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KWkRIQ3BYSEhXNmNhX2w4ZWQ4eDBYZDVEMFhvanBUMnNyT3FpODdRSE15cWZWUU85SVVxb0VGcm12UndiSkdadkYxdkVpQTR1WlY2YmRaa0s1dlQ3aHhwMEF3SVNlcEZMbWtUY0t4YXNNTTQ?oc=5",
+     "source": "Excite エキサイト",
+     "at": "2026-12-31T11:36+09:00"
     }
    ]
   },
@@ -136,6 +136,12 @@
    "key": "china",
    "label": "中国・台湾",
    "items": [
+    {
+     "title": "【中国が「軍事戦略を変更」、日本が出張れない海域で動きが活発化】中国の標的は、フィリピン",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5USGlrc2J0M1JVcWhYckxlUFo4NkhqcnFXNi1helVYN1FMRndYMnZ4STFQdENoTUdONlBN?oc=5",
+     "source": "Howl.Link",
+     "at": "2026-12-31T18:22+09:00"
+    },
     {
      "title": "中国の核抑止哨戒、南シナ海超え黄海まで…2番目の原潜基地構築が進展",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd2RzV1RjVTdfdEFVWnp2UkNrVGxNMjhuMExhSmN1LWJHLXg0M29ya1J5RDNzM2pleUR0aEVGTzlPellnVW9qcm5IMTBuNWx4Z0U0S193M09Na3BZN09qRkdfVk9MVk9ZY1pHNkpUTVlhWnNkUzRRUG40TWg4Y2x3MUZFRTYzUEHSAYwBQVVfeXFMUDFlWVd1T051TnhoSkFjdUFxOVd1X0dhRGtXcDZ2dkxhTzVKb2NPbGNoc3NrcXFuaUxmU0ZRREdSUWxtUjFOSVdIYTA5U0c1U0JEcDRjR2ZXRGl6SHltWjdGbmllX0J4RmNOclBtLUpBZEtIb3E2SXVHbm5pcjRsTUhlOTY2eXl3bTNCdnE?oc=5",
@@ -165,12 +171,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SLVZLcWw0clpUUjN2VXZoUHpaa0xBeTZLR3hrUGVJWnlZbHh2eEREQUw0MXlzTEN1N0MxN2w2U2J3UlJsN0hiLU5tejlFU2ZBSXNjRndXby1jTmhzSEdZbV9vRW5aLUpIZDlDQlpyLWdZUHp2alUxWUJlYThNTGs?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-31T08:57+09:00"
-    },
-    {
-     "title": "米国防総省の報告書、「2027年台湾侵攻」記述を削除…中国軍の統合作戦能力向上を指摘",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbFAyUVcxYzRUeXM4RWh2NWx4Nm12SEtCaERLbENQa0NOQktqdGhKOUM0dlVWT3BDZWFQb2lZMzVtUlN1S0dzM2g0Z2JnNW83eUlkcXhNQzlnNUowQjlEcC1uWlhBRDdhYldjbFdKN3VKSHFzQnlFOVZKem1YT3BveWV3c3YzZzdEYW9lMDFFZDnSAYwBQVVfeXFMTURPQVlqSnZmd3l6TjZ1SmU5ZXNVSkE0LUdxa19aRUE1OHFxbnhHazBkcXpvQTRlVXlpVVB3M0laSkYxM2hiRjgxbWlOTFR3azhNN3d6XzNMa05aZUJKQkpOSVVReVh3UmRlRUpGUS1jQ3JFMjhwWVBTV2NfQk12SVpiTVRuYnVfaDR1T1U?oc=5",
-     "source": "ｄメニューニュース",
-     "at": "2026-12-31T08:15+09:00"
     }
    ]
   },
@@ -343,15 +343,21 @@
  "japan": [
   {
    "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wR1VGRkVXYi1zMXhfc296M0dUTXVmWUYwYnZSQXZvUXMyejJfSndHcElPQzJfaG1DX1pweWRQMXZqS29fZERfZU03clFiOUlJQUZWczQzbXZJdFRVVTN2NmZSWHFWOXZZanpLTnBDdw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54a08tTjRzTlFEYUhMVnFZWldta0FFcnpJY2h4eUdhbVZlX0NUeXNDXzJjTlZhMWtQZEV0S0RwY00wcDc3N0pxZU1pVy1aaktOTUktMzdJSjc2cWNjVnJ0OW5vSVlYeHZENm5NdlQxOA?oc=5",
    "source": "山陽新聞",
-   "at": "2026-12-31T14:15+09:00"
+   "at": "2026-12-31T12:33+09:00"
   },
   {
    "title": "ロシア・ウクライナ 年末年始にあわせ48時間の一時停戦始まる 開始直前にはキーウなどへ弾道ミサイル攻撃で大規模停電 捕虜350人ずつ交換",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb05fcVozaGI2X1BsaW92TzJHazdPVm1POUUyYW1hSldLSHhaYnJvWWtaX1JHVndKZnJKa05jd1FUUXlBTEVQcUhFclo5VXBNOFFVUktfYzJmd0ctTHdzQ2swWFVtdUpYSEtpN0xwQ0Z5TzJXZGZhdk5seENnZjhpZlNQZE9RN3lqNDRHbA?oc=5",
    "source": "TBS NEWS DIG",
    "at": "2026-12-31T10:06+09:00"
+  },
+  {
+   "title": "ロシア軍がキーウなどへ弾道ミサイル攻撃、停戦前に大規模停電",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Sd0hhU0U1eXA1TkROR1gxNThabWlVVlhkclhiaVFLUDF4enhLWlpDWDJEcncxVHlwenVSWDdOc3BJNGNjYnlHZnZGaXcyZy0wUUpOTkpHTGJkaDRhdTQ2eXpoTkU?oc=5",
+   "source": "Dosya Haber",
+   "at": "2026-12-31T03:52+09:00"
   },
   {
    "title": "ロシア軍がウクライナ･キーウなどを弾道ミサイルで攻撃　年末年始の一時停戦前に攻勢強める　31日から1月2日にかけての48時間",
@@ -378,6 +384,12 @@
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xMVlBZ3pMWHRyQkNBdHk1OVVQLUljWGs4MDNZQjY4OEFPVktSb3RaRmZ3UENiWVFBQnhaUS1FSExHNXdZQjNVNTFKQQ?oc=5",
    "source": "매일경제",
    "at": "2026-12-31T13:34+09:00"
+  },
+  {
+   "title": "ミンカブ、法人向け金融情報サービスで不正アクセス ID・パスワード約28万件流出",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xWlZObDRzUUlodEVBT1B6a2VpYkpkbms3Wk1abUhoUFh6ZURITG84SDlUbUtWblVGb2NYeFFUeTA4S2JXRmp6LVBFZnpPS1FPeXhSVUkzM2FCS203SzA1NnZ6QmRkdjQtSWc?oc=5",
+   "source": "media-innovation.jp",
+   "at": "2026-12-31T18:15+09:00"
   },
   {
    "title": "Brunello Cucinelli SpA、サイバー攻撃後に身代金要求を受ける",
@@ -434,27 +446,28 @@
    "at": "2026-12-31T14:01+09:00"
   },
   {
+   "title": "北朝鮮、サイバー攻撃で外貨獲得 １７億円相当、ＩＴ技術者標的に",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYmg3ZV9mcmdRaUpLbmlRYmxpcUlwOERQVzYzMXZNamdtVjRzdW9qNXhnQ1dOUXdsR1YtX0xRcmF2MjQwWU5YRGJfZHlGclZISGUtS1JiemFwemhvelF4YVFoSUdOQzczVVFrcVdzNW5QeWdJY1d0dk1KWExrdW81Q3NWc1BpX0Vu?oc=5",
+   "source": "山陽新聞",
+   "at": "2026-12-31T13:35+09:00"
+  },
+  {
    "title": "サッカー＝スペイン連盟、ライセンス管理用サイトがサイバー攻撃受ける",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRDdUaGJjdUJNcjBYU0RoczFZdTJpc3A3VU5MZjhtaGJ1UGF1QjViQktQZVRLVnNRalhCNUxZZDlOX3p3X1BCcFRmV2M4dHNNaUhQUzBZcmdWN05IQklDX1hqQ3BRYzJjS0pFcXZWTUIycmltV2FPbEdjUDVUSlV5c0w0TQ?oc=5",
    "source": "Reuters",
    "at": "2026-12-31T13:07+09:00"
-  },
-  {
-   "title": "グーグルに不正アクセス、「ジェミニ」のコード流出 顧客情報は無事 [AIの時代]",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSWE1WR0J0VEt2Szg2RUhqN1p3TDVoeDZ2RWRfTWw3aTNBdE43X1B0VUJoZ1BTMnFTZjFBYXRGWjBfYl83Q0JENHh4aVBSekl1cXdIQ1ZLREhsajZXSklySzE1eUJnR1k?oc=5",
-   "source": "朝日新聞",
-   "at": "2026-12-31T13:00+09:00"
-  },
-  {
-   "title": "豪企業のサイバー被害次々 闇サイトで顧客情報販売か",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GbDc2bkhpT2RpZXNOV3J0aUx3bzBQVFZsN0QxOS1ZQUJHdmJGTmVyRm96VHoxQ212VjJNMWxMTmZNWmpaRW1qRk10NjR3VHZvNnJZbDNuWHRhcmM2SmpUTXg5eTcyWTA?oc=5",
-   "source": "山陽新聞",
-   "at": "2026-12-31T12:41+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "【中国が「軍事戦略を変更」、日本が出張れない海域で動きが活発化】中国の標的は、フィリピン",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5USGlrc2J0M1JVcWhYckxlUFo4NkhqcnFXNi1helVYN1FMRndYMnZ4STFQdENoTUdONlBN?oc=5",
+   "source": "Howl.Link",
+   "at": "2026-12-31T18:22+09:00",
+   "topic": "中国・台湾"
+  },
   {
    "title": "ウクライナ政権幹部、ロシアとの民間人被拘束者の交換協議の進展に言及",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZzVITmNEcWYtVHlPT0Nzd0tONU94TFBaeE9aOUstbXRHQXgyT184ZmtMYkc4YjdVQ1V3ZTMtem9sV1RSSHE3ZzNwSFBRdDYyaURIbFJ3WHFrVjlzaERLRURmRzhEQVQzeHR1dUR6QXNpTFNpQ0N2X3ItekV1akFLbzJzLXhUR1lxSXpYeE4zQjQ1OW54OHktQUZvWkQ0QXk1b0ZFc3VYYlVCZlktYWpEOUd4TXVHNGJfMXN2Y29TeFNQOGw3UXFyYTA4UzVVeFJVaUk2X3Q0M1FjV2FnMDJWR2Z6QUVrX1FyT2FaWjlR0gHzAUFVX3lxTE5fdkNiSjFfdHNqVTBtc1hsaVM1dG9WTVZKZVNFalVIRC1mYkd3ckxCYS1GeE9tM21mVTA0TEZMWktDWE56ZkxYb2VhTHFoV1RBUlBYQkZlVHRFMlp6WlVJZm5OblJ2UVlpVWt0bXJaUmVXYkpqWlIzS2M3SkQxYnB4cWZCbDJoY0RZX0JHM0ZUcmhWYVJBZ3lwQmRvbXhGbWdqUmtkMkpaNjNuVEFlRlpzWE5ocjZJT3Zqa1c4UW4zM1ptbGxTNzgzUGZ4OWRVSjlWYmdmS2FkY05qM2dCa1Bic2ltczB6VndiMFFMekZXdkJCdw?oc=5",
@@ -587,13 +600,6 @@
    "source": "ABEMA TIMES",
    "at": "2026-12-31T12:30+09:00",
    "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "NATO、ウクライナ上空でのロシアミサイル迎撃提案をめぐり深刻な分裂",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX1pUWUtDdUNuRmpwcEF2ZFJjSXl2Ti1rNzlkaVNVM0NvanZRMVJzcW1JNm1KMHplTWJvd3pRYllyOENfeUxhQm9CTE1TckJDcF92MDJoX2hCNzQ4aWlub2UzdnhSUms3aEhVUkgzTjlyQ1E1elhTNmhuc1lhcDBHeEh4al9CdE90U1ZLcXJYdVduUDVwQlJub1k4MENxUzlVbWphUE9laDU0V3JMQmpVWnR1MWxwZzZSWE1Xb2xB?oc=5",
-   "source": "Laodong.vn",
-   "at": "2026-12-31T11:48+09:00",
-   "topic": "欧州・NATO"
   }
  ],
  "status": {
@@ -613,7 +619,7 @@
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「攻撃」5件",
-    "中国・台湾：「空爆」「侵攻」3件",
+    "中国・台湾：「空爆」「侵攻」2件",
     "北朝鮮：「攻撃」「ミサイル」3件",
     "ロシア：「攻撃」2件",
     "欧州・NATO：「攻撃」「ミサイル」4件"
