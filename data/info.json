@@ -1,6 +1,9 @@
 {
- "updated": "2026-12-31T11:45+09:00",
- "errors": [],
+ "updated": "2026-12-31T12:00+09:00",
+ "errors": [
+  "outage",
+  "osaka"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [],
@@ -95,10 +98,16 @@
    "label": "イラン・アメリカ",
    "items": [
     {
+     "title": "イラン攻撃再開を検討するトランプ氏、主要閣僚を招集 キューバ攻撃から間を置かず",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SWW5hcU5TS2ZselBLY0I3R3lzc29LRWxOTjR0Y2h6RUwyTWNDOWpBTjJCeXYwTGdZdlNhVW1tX2oyNENfcGdORjdHdU41MEdRdGEtM2xOQmk4QUZBSnA5eUVFVVNvck4zUlRvQUZB?oc=5",
+     "source": "Excite エキサイト",
+     "at": "2026-12-31T11:41+09:00"
+    },
+    {
      "title": "トランプ大統領が安全保障担当高官らとイラン対応を協議 米報道 大規模な攻撃の再開を検討",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xZ1JvZUs0OGhmUndzMEdLWnJZVFNjZjAyMmRUQ0hiaDNKYXEwVnZFRmFZT1NJZERmZXo5Rnc0X2xxSi13Wkt0cktuQmY5YzFheThZcUl2TQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "at": "2026-12-31T11:30+09:00"
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KWkRIQ3BYSEhXNmNhX2w4ZWQ4eDBYZDVEMFhvanBUMnNyT3FpODdRSE15cWZWUU85SVVxb0VGcm12UndiSkdadkYxdkVpQTR1WlY2YmRaa0s1dlQ3aHhwMEF3SVNlcEZMbWtUY0t4YXNNTTQ?oc=5",
+     "source": "Excite エキサイト",
+     "at": "2026-12-31T11:36+09:00"
     },
     {
      "title": "イランへの本格的な戦闘再開を検討か、トランプ大統領が担当閣僚らと会合",
@@ -123,12 +132,6 @@
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGZ1JLOGJGcEpRQzVsbmRaQnItX2JYZVZTNGJnS1BST2xTRlJSeElVVDYzcEk2YWZkaTNqbWppOENydXE0cnh1Z3YwdnhnQmVDVmkzMjU4Ni1RaVlrVnR5S21kT0pKVXpKVk1zRUxpc9IBd0FVX3lxTFBoYVVWbkhDakJrUDZOZHp2Uks5ek9HWEdILVZrcGw5REhoM3ZWSjRFM0J0cWpyRDNqaE84VXNBT05sVnY4dWt6RDIxek1jQlJQRkpPZ2pDMWZCZnB3MnNqcXZfQlIzTE5hRDVocktELXhETU1XdDln?oc=5",
      "source": "日刊スポーツ",
      "at": "2026-12-30T19:02+09:00"
-    },
-    {
-     "title": "「キューバ空爆、イラン攻撃とは性格異なる…交渉が行き詰まれば米軍再空爆の可能性」",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBad21Hb0J6dHZCbTAzRDRHV1RCRGw2Q0ltb0tqdWtMVWJOQzljel94S0pFUjhMZms5LXVsS2labUNueTdXTHRRemhTR1RXRDQ?oc=5",
-     "source": "매일경제",
-     "at": "2026-12-30T17:23+09:00"
     }
    ]
   },
@@ -197,12 +200,6 @@
      "at": "2026-12-31T09:51+09:00"
     },
     {
-     "title": "2026年最悪のサイバー事故6件…北朝鮮が10兆ウォン奪取、FBI・CIAも被害",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSUE4MnVYdE91S2ZtcnVGU1BKOFBpMUFBUHhhRExqUVZkZnlnZ3QtaVlJVEVWWEFrel9UaExESXFHdm90dFdCV1VLck02MHJEdmMxVzRRY1dmeHBBeEhudmZoQzRyWms5X05fUVNhWWtjTHhMUm1ZX2RxZTM4WnVqeA?oc=5",
-     "source": "조선일보",
-     "at": "2026-12-31T09:45+09:00"
-    },
-    {
      "title": "キューバ空爆の翌日、金正恩氏が米国に「核保有国間の対話」のシグナル",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IclktRjlGejBGR0VWVmE5RnIzeGIwRXVjRHlsVzczTTA3Wmd1QzZ0aW0tZkp6MGZIeVBkSkFaeXdHRWY1VXRZNDhlWXlmdFZNNTdyRWhWZWJieDJCNDkwWS1mcWFrZw?oc=5",
      "source": "동아일보",
@@ -213,6 +210,12 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMG1yS0Z4aEp2T2tGZkM1VldVRG1qZ0hzd05mbmlXaElScElWQ0VCVktKQVZRSXNKR2xyNzVCdkxOU0RqUjV3WERENi02Z1VmU2pmczlkRlRYV196eVVZNTI2Y0lDb0gxYUoxRHZ2TEhpZEs0eEU3MTczbFFZUGE4QV9ZYnhLYWYy?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-31T07:09+09:00"
+    },
+    {
+     "title": "北朝鮮が建設する大規模海軍基地 狙いは日本海への核戦力展開か",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SNGVobXJyLUpKU0p3T2VPM3J1aWJwbXJEeVo2a2k1S3FHS2pRNEVEVUVzUXhtODV4ZUU4M0ZMN0JjOVZHa2R2WVIyWWVxZnV1T0hWbnc5ZVdMdWt2Tzljb25TcFBsajJN?oc=5",
+     "source": "毎日新聞",
+     "at": "2026-12-31T07:00+09:00"
     }
    ]
   },
@@ -220,6 +223,18 @@
    "key": "russia",
    "label": "ロシア",
    "items": [
+    {
+     "title": "ロシア西部に攻撃、１８人死亡",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyX3J5Ym8tcGdRbG4tYXMxdnRtR2hJYlNTaTZxZXRQNnVSM2xOWHNNbHA2OUVidVNMOFBrZ2hzdVRMWHphd0h5djN1VmlZakltaGhtWldmUlhEYjgtQXhXaldLV0NWQjZGQUxCTFNEcG1ScTB0enlFWtIBhAFBVV95cUxPODYzNzVia0pINVBwSGNmbERkekJFTlBKa1BnRFhGY3RYQ0VCOF95eUJ2SFJIdXBfX0FBd0FJR1N3d3AwTzAtYWtTVmJBU21uMVp6cnI0QVQ5M0tMOG5rbGU3ZkFrMmtJbTJJTmVEVGtyS1pKX1hiTWZKa0JldENpdEJzbEk?oc=5",
+     "source": "大分合同新聞",
+     "at": "2026-12-31T11:56+09:00"
+    },
+    {
+     "title": "ウクライナとロシア、2度目の48時間停戦が始まる",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxaDBNdjVZbGJwNE9xd2VUUVN3ekdyU2x4UGVySllQUTQ4bWM2alBwNW1OTHNtSUV4VDk1LWlNY3lVZkhEQ0FIVjdMLUpVeDVzaFYwa05XUUVWOEJnMkZubdIBZkFVX3lxTFBzelp4OEkyOVF3Rnd4eFhMMG1lcXhGM2c5QVJGNV9remZUUm5OZml6QzF4bVZuOGdFRVY5Z1UxS25fVXBLRjVOQ2FvRDZzZzh4ekxfMmhLUzg2OWgtamZPeElFUTBHUQ?oc=5",
+     "source": "BBC",
+     "at": "2026-12-31T11:54+09:00"
+    },
     {
      "title": "トランプ氏「プーチン氏は平和を望んでいる」米露首脳が電話会談 ロシアとウクライナ、年末年始に一時停戦入り",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tWlUtTWxUb0lIc2lHSC1SUktCUG5FZkFvZ3A5VTlLOVg0NU9adkM4QkdCaUlBRFYtRG03cEpHdlkycnRJQ09laXNWZw?oc=5",
@@ -239,22 +254,10 @@
      "at": "2026-12-31T11:25+09:00"
     },
     {
-     "title": "ロシア軍の攻勢はなぜ行き詰まったのか、元陸将が読み解くプーチンの3つの誤算と戦争をやめられない理由（JBpress）",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RNkt1MVNQZ0lZMjNPY2p6YkdhYzBMZVZRaUVCdGMybXlmcE8wREZHWDkzMGhQekFGdXRJeXV3SE5WSWRYQVh1ajVfNFFBQQ?oc=5",
-     "source": "グノシー",
-     "at": "2026-12-31T11:04+09:00"
-    },
-    {
-     "title": "北朝鮮・金正恩総書記、ウクライナ侵攻で「ロシアを全面支援」…ロシアも「全方位で関係発展」と応じる",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14dFpuN1VKbFo3QzJGcUFEMWdTWFhrcHVHc2lKS3dwRjFpSC1PWU1hdEptUkZaTFFfSjFCS2Q3S1NBbTJKb2c4T29mWnhqRVA1VmfSAVRBVV95cUxOZk9nRTBjQ1hTblJINmw4bHlQaTRVcE5fOUR1cWYydDVCQ2lJWGpoWW5ZU1ZjazEtcm5GbWVsbmtYUnBWOU1rRzdmYmtqOWdBbnBiWTk?oc=5",
-     "source": "AFPBB News",
-     "at": "2026-12-31T10:13+09:00"
-    },
-    {
-     "title": "ロシアとウクライナ、1月に和平協議も－年内に3400人超の捕虜解放へ",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wcjFERGprd1VkdlN6R1V1RWVTQ2ZEUWVKUS1mYklzblhXTzRSME0zUXJ3bmtvMzQ3NnJVZlpTcS1RU0JNWEhKMFNQOHRyZzB2YmRWTWhwYlU1T0xsQVRBN0YzRFlxVGs?oc=5",
-     "source": "TBS NEWS DIG",
-     "at": "2026-12-31T09:54+09:00"
+     "title": "ロシアとウクライナ、年末年始の48時間一時停戦始まる…停戦前にキーウなど攻撃 大規模停電も トランプ氏「プーチン氏は戦争を終わらせたがっている」（TBS NEWS DIG Powered by JNN）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tRUJVRkF5X3ZYVVVvdmY2RUR5VkNKY1NPcktXOUhreklYeXF6SGJxMDdFMXpsb1dmZHltNmN2UE1zT3d1Tkt1X1VPUl9DY3Rub21KRlphVFVaQkl3cV9zRGlSaTAzREh2Q0w2OHdwQVFkbHk1VnludVdXNjAwckk?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2026-12-31T11:10+09:00"
     }
    ]
   },
@@ -263,10 +266,10 @@
    "label": "欧州・NATO",
    "items": [
     {
-     "title": "ロシアの指示で破壊工作計画疑い ドイツ防衛企業標的、ラトビア籍の男2人捜査",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkZTExa0Y0cDB1YnRHbDVrdGE4U3BrR0Y0VVNCWjY3NzNEbVV2TUJwbDFfeUtSTThfVjRUdkYwQ09ITkRUUjZEZFVzdURod1paUWhxVVV0MENDMkFQZV9USmxOUVV4V21tUW00bnFqVS1PbUdxckE?oc=5",
-     "source": "産経ニュース",
-     "at": "2026-12-31T07:02+09:00"
+     "title": "NATO、ウクライナ上空でのロシアミサイル迎撃提案をめぐり深刻な分裂",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX1pUWUtDdUNuRmpwcEF2ZFJjSXl2Ti1rNzlkaVNVM0NvanZRMVJzcW1JNm1KMHplTWJvd3pRYllyOENfeUxhQm9CTE1TckJDcF92MDJoX2hCNzQ4aWlub2UzdnhSUms3aEhVUkgzTjlyQ1E1elhTNmhuc1lhcDBHeEh4al9CdE90U1ZLcXJYdVduUDVwQlJub1k4MENxUzlVbWphUE9laDU0V3JMQmpVWnR1MWxwZzZSWE1Xb2xB?oc=5",
+     "source": "Laodong.vn",
+     "at": "2026-12-31T11:48+09:00"
     },
     {
      "title": "フランス、ウクライナ領空のロシアミサイル直接迎撃を検討",
@@ -366,30 +369,18 @@
    "at": "2026-12-30T16:45+09:00"
   },
   {
-   "title": "ロシア軍、キーウを弾道ミサイルで攻撃（共同通信）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XNU1nMDFBckxFejVEMEZVSXE0ZXJINnFGSzlOdmVrdm1VLUx3UEZRbFJHUkRrNE1HSUd3ZDNISlNfVGRmRVZVWTYyMmNfM1VGMnRQMHJmNm1YNTNmZEFDRGRuNDFJWUxxMHRKbUc5MXFrNVJyMU9GRWJBS3VJOWc?oc=5",
-   "source": "Yahoo!ニュース",
+   "title": "ロシア軍、キーウを弾道ミサイルで攻撃",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mdnhKdW1USXZuSTJFTDBBWUtyVjVBNjkwbWFOTlpiNmRlal91bmlvN1dxNktKLXZYX2FQbElOZlE0REpfb29wQTZMcWhDRi1DNExwb3R2cjgxV3dsdkE?oc=5",
+   "source": "沖縄タイムス社",
    "at": "2026-12-30T15:25+09:00"
   }
  ],
  "cyber": [
   {
-   "title": "【イナイレクロス】バグ・不具合報告掲示板【イナズマイレブンクロス】",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fRG1NQS1LcVZPQzU5T0x4MjZjQk5seDZzVWZCd050OEp6aWh2RHBJUWtETi1CSk1teEpJanZNS0diYkhxZWI2M0pKckFWTVhQemhLTw?oc=5",
-   "source": "AppMedia",
-   "at": "2026-12-31T08:25+09:00"
-  },
-  {
    "title": "入社初日、先輩「高卒はいらない」→異動となり、システム障害を解決。数週間後、先輩が青ざめた理由",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PX3c4aWVQN0J2RXR0NGlweFM4YzNzdVdEMDZ4MXFkSnBFb0k2UTNWaWxma1NhN3h5WHdnR2dRMTJyVHJuaUdIN21vX0JrSVE?oc=5",
    "source": "TRILL",
    "at": "2026-12-31T07:50+09:00"
-  },
-  {
-   "title": "スマホを使えない人は「いないもの」なのか 2026年、4つの議会を動かした「アナログは福祉」",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA3QzN1cTZkMEgtOGpwaFVWOEExTnR2RTlrNHlXZTUzLVpBMlRBandKc3lLQk43X05FMXY4?oc=5",
-   "source": "Howl.Link",
-   "at": "2026-12-31T07:32+09:00"
   },
   {
    "title": "ドコモ障害頻発、信頼に傷 品質改善に影、政府も懸念 | 全国のニュース",
@@ -410,10 +401,16 @@
    "at": "2026-12-31T06:00+09:00"
   },
   {
-   "title": "韓国ネイバークラウド、公的機関向けサービスに不正アクセス…メールアドレスや電話番号流出",
-   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPRXhTWEhfcnNBc3pNZ0ZNQ05SME5vMnhJQVhrTThQUkY0b1ZKTlJqTEJZWWx3MmRlRHN4RWtJZU9uWHhvWTVvcVc4d280ZXQ4V2hfdExpcExleGwwSU5PbERDYWdqS0pHTEp6bTI3Vy1XUkdEN1d6cXBVRjZUTjhzaFBub0h6VnVaQ2h2X1JkaWF4UnR2YnN0YUQybzRScDlKV2w3TVRIdl9vb3BQNEd1WExVQzh0TlktMk1ydFloTU1oYU9fTGFqbmI3eEhkQ1IxWXI2ZVZOT3N4RWhTYUJBSGNPR1BFMU0td3ROWmtCaW5tZXFJNFlPT0VFeXRoY1Ixc0NlRWxvZU1tcUZvclZ6STQ2VmpyMXpsUWZ0Z1FMcndCeGhPNHFoak9tVmdVVlh5RnRWdmRLeXlUNGhuOE80WDVB?oc=5",
-   "source": "KOREA WAVE",
-   "at": "2026-12-31T11:40+09:00"
+   "title": "渣打銀行（スタンダードチャータード）で障害、香港の銀行間決済に遅れ 金管局が353億HKドルを供給",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1hNmJhVWxmNlRLYVNOdU5ReUs3bG1tRFRVREdzbGRrTHZxZ2g5LUZRYmkyQjRMYnFnSWhZ?oc=5",
+   "source": "Howl.Link",
+   "at": "2026-12-31T04:40+09:00"
+  },
+  {
+   "title": "韓国ネイバークラウド、公的機関向けサービスに不正アクセス…メールアドレスや電話番号流出（KOREA WAVE）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9neGtwb0MtVE0xMjExVnN0U0VSUmVvQnQ5bVJxVVAzb0ZPQXM5RHl0ZWdPejFLcEVpc0RRMzFHRFhTRjhHWVFPNFdYNUNlWnMxYmxpTU1MVFhmT00yTFNZQVJ1ZGhBYTVaNDc3dGJGNVhZYWNLVkFNTHY3VTg4Tlk?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-31T11:42+09:00"
   },
   {
    "title": "東京電力パワーグリッド、不正アクセスの疑いでWeb申込システムを停止 電気設備の新増設手続きに影響",
@@ -462,17 +459,58 @@
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85bGNXQk5MdzZVZXNJQW5DdTdGWFlzTmVVWXlHZjFjSzR4bEFMUTh2ZVlMMmNMZHJOVzlIemZwRlh3MllQWDdIZ1BuYktBMFFwMml1aFYwdw?oc=5",
    "source": "TBS NEWS DIG",
    "at": "2026-12-31T10:56+09:00"
+  },
+  {
+   "title": "出光興産の問い合わせ管理システムに不正アクセス、最大4,190件の個人情報漏洩の恐れ 一部データは復旧できず",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlV6M3dXc1E4M0IwTE5Fd3dvai1nZno5cWE2LVVJMDFnMDlya3VKZHBYTXVKMkE0Q3YyR3d6RGUyemVSUWRNNXF0N0taZzltYmZxOXdlYVU0dkJ6eVRtNks1OHZ3dnlWdFJ0NFN2dnpIczd3MjhZWFJqa3l6bDZKMHRMWV9hc2lwbDZneUkzOEpIR1ZLMmtyVS1qdjlMdkU?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "at": "2026-12-31T10:54+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
   {
+   "title": "ロシア西部に攻撃、１８人死亡",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyX3J5Ym8tcGdRbG4tYXMxdnRtR2hJYlNTaTZxZXRQNnVSM2xOWHNNbHA2OUVidVNMOFBrZ2hzdVRMWHphd0h5djN1VmlZakltaGhtWldmUlhEYjgtQXhXaldLV0NWQjZGQUxCTFNEcG1ScTB0enlFWtIBhAFBVV95cUxPODYzNzVia0pINVBwSGNmbERkekJFTlBKa1BnRFhGY3RYQ0VCOF95eUJ2SFJIdXBfX0FBd0FJR1N3d3AwTzAtYWtTVmJBU21uMVp6cnI0QVQ5M0tMOG5rbGU3ZkFrMmtJbTJJTmVEVGtyS1pKX1hiTWZKa0JldENpdEJzbEk?oc=5",
+   "source": "大分合同新聞",
+   "at": "2026-12-31T11:56+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "ウクライナとロシア、2度目の48時間停戦が始まる",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxaDBNdjVZbGJwNE9xd2VUUVN3ekdyU2x4UGVySllQUTQ4bWM2alBwNW1OTHNtSUV4VDk1LWlNY3lVZkhEQ0FIVjdMLUpVeDVzaFYwa05XUUVWOEJnMkZubdIBZkFVX3lxTFBzelp4OEkyOVF3Rnd4eFhMMG1lcXhGM2c5QVJGNV9remZUUm5OZml6QzF4bVZuOGdFRVY5Z1UxS25fVXBLRjVOQ2FvRDZzZzh4ekxfMmhLUzg2OWgtamZPeElFUTBHUQ?oc=5",
+   "source": "BBC",
+   "at": "2026-12-31T11:54+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "NATO、ウクライナ上空でのロシアミサイル迎撃提案をめぐり深刻な分裂",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX1pUWUtDdUNuRmpwcEF2ZFJjSXl2Ti1rNzlkaVNVM0NvanZRMVJzcW1JNm1KMHplTWJvd3pRYllyOENfeUxhQm9CTE1TckJDcF92MDJoX2hCNzQ4aWlub2UzdnhSUms3aEhVUkgzTjlyQ1E1elhTNmhuc1lhcDBHeEh4al9CdE90U1ZLcXJYdVduUDVwQlJub1k4MENxUzlVbWphUE9laDU0V3JMQmpVWnR1MWxwZzZSWE1Xb2xB?oc=5",
+   "source": "Laodong.vn",
+   "at": "2026-12-31T11:48+09:00",
+   "topic": "欧州・NATO"
+  },
+  {
+   "title": "イラン攻撃再開を検討するトランプ氏、主要閣僚を招集 キューバ攻撃から間を置かず",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SWW5hcU5TS2ZselBLY0I3R3lzc29LRWxOTjR0Y2h6RUwyTWNDOWpBTjJCeXYwTGdZdlNhVW1tX2oyNENfcGdORjdHdU41MEdRdGEtM2xOQmk4QUZBSnA5eUVFVVNvck4zUlRvQUZB?oc=5",
+   "source": "Excite エキサイト",
+   "at": "2026-12-31T11:41+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
    "title": "トランプ氏「プーチン氏は平和を望んでいる」米露首脳が電話会談 ロシアとウクライナ、年末年始に一時停戦入り",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tWlUtTWxUb0lIc2lHSC1SUktCUG5FZkFvZ3A5VTlLOVg0NU9adkM4QkdCaUlBRFYtRG03cEpHdlkycnRJQ09laXNWZw?oc=5",
    "source": "TVer",
    "at": "2026-12-31T11:39+09:00",
    "topic": "ロシア"
+  },
+  {
+   "title": "トランプ大統領が安全保障担当高官らとイラン対応を協議 米報道 大規模な攻撃の再開を検討",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KWkRIQ3BYSEhXNmNhX2w4ZWQ4eDBYZDVEMFhvanBUMnNyT3FpODdRSE15cWZWUU85SVVxb0VGcm12UndiSkdadkYxdkVpQTR1WlY2YmRaa0s1dlQ3aHhwMEF3SVNlcEZMbWtUY0t4YXNNTTQ?oc=5",
+   "source": "Excite エキサイト",
+   "at": "2026-12-31T11:36+09:00",
+   "topic": "イラン・アメリカ"
   },
   {
    "title": "核兵器研究所を視察する北朝鮮の金正恩朝鮮労働党総書記（左から2人目）＝11月（朝鮮中央通信＝共同）",
@@ -489,17 +527,17 @@
    "topic": "ロシア"
   },
   {
-   "title": "トランプ大統領が安全保障担当高官らとイラン対応を協議 米報道 大規模な攻撃の再開を検討",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xZ1JvZUs0OGhmUndzMEdLWnJZVFNjZjAyMmRUQ0hiaDNKYXEwVnZFRmFZT1NJZERmZXo5Rnc0X2xxSi13Wkt0cktuQmY5YzFheThZcUl2TQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-31T11:30+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
    "title": "ロシア西部に攻撃、１８人死亡 ウクライナ軍、一時停戦前と知事 | | 全国のニュース",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkS09EUUlwT2ljeVRWajhsNmpiZWhoZy0xQmdxTEZMOEFmNXJTRk1kamFGdGY1RUlsaC1CbWpwbHYzRmtHckNUeGFEaG5STERGbGh4TmRR?oc=5",
    "source": "佐賀新聞",
    "at": "2026-12-31T11:25+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "ロシアとウクライナ、年末年始の48時間一時停戦始まる…停戦前にキーウなど攻撃 大規模停電も トランプ氏「プーチン氏は戦争を終わらせたがっている」（TBS NEWS DIG Powered by JNN）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tRUJVRkF5X3ZYVVVvdmY2RUR5VkNKY1NPcktXOUhreklYeXF6SGJxMDdFMXpsb1dmZHltNmN2UE1zT3d1Tkt1X1VPUl9DY3Rub21KRlphVFVaQkl3cV9zRGlSaTAzREh2Q0w2OHdwQVFkbHk1VnludVdXNjAwckk?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2026-12-31T11:10+09:00",
    "topic": "ロシア"
   },
   {
@@ -510,25 +548,11 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "ロシア軍の攻勢はなぜ行き詰まったのか、元陸将が読み解くプーチンの3つの誤算と戦争をやめられない理由（JBpress）",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RNkt1MVNQZ0lZMjNPY2p6YkdhYzBMZVZRaUVCdGMybXlmcE8wREZHWDkzMGhQekFGdXRJeXV3SE5WSWRYQVh1ajVfNFFBQQ?oc=5",
-   "source": "グノシー",
-   "at": "2026-12-31T11:04+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "習氏、台湾侵攻に慎重か　経済・政治リスク重く",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ0NxQ19lNUNSRWoxSHdwOXZxY1hIdXN4OTZ1aWlRc0w1MTlYeE83d2x5eWltUXNDelZlWFRyNzF6Nk9neTZWbE9OZUZOazR3RGlBVHpXeEZ4WTdVT2V1Q0o4dHhpLVNlUXNMQXI2S0NUX0syckJiMExWd0l3ZHBxcUVXaE5SVS1z0gGcAUFVX3lxTE14cEZLQTR2QjRQbHFRU3NfdGhYTk1CQ0w1djF1RnpaUlRkRHBZZ1BvYUx6anhNMU5CSk90eVZYdGIyN21EWUpJcmg1TzdITmdZN0hGajNyWjhaZzd0X2t0X2VXZFdrSDF4WUQ1cGJhTDd2VG1xRmlOUXlzZ01XbmRMUWZ3Yy1YMnNFTGdNbzZteUU4dzlpSXhIUDY4UA?oc=5",
    "source": "Chosunbiz",
    "at": "2026-12-31T10:22+09:00",
    "topic": "中国・台湾"
-  },
-  {
-   "title": "北朝鮮・金正恩総書記、ウクライナ侵攻で「ロシアを全面支援」…ロシアも「全方位で関係発展」と応じる",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14dFpuN1VKbFo3QzJGcUFEMWdTWFhrcHVHc2lKS3dwRjFpSC1PWU1hdEptUkZaTFFfSjFCS2Q3S1NBbTJKb2c4T29mWnhqRVA1VmfSAVRBVV95cUxOZk9nRTBjQ1hTblJINmw4bHlQaTRVcE5fOUR1cWYydDVCQ2lJWGpoWW5ZU1ZjazEtcm5GbWVsbmtYUnBWOU1rRzdmYmtqOWdBbnBiWTk?oc=5",
-   "source": "AFPBB News",
-   "at": "2026-12-31T10:13+09:00",
-   "topic": "ロシア"
   },
   {
    "title": "北朝鮮・金正恩総書記、ウクライナ侵攻で「ロシアを全面支援」…ロシアも「全方位で関係発展」と応じる",
@@ -538,24 +562,10 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "ロシアとウクライナ、1月に和平協議も－年内に3400人超の捕虜解放へ",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wcjFERGprd1VkdlN6R1V1RWVTQ2ZEUWVKUS1mYklzblhXTzRSME0zUXJ3bmtvMzQ3NnJVZlpTcS1RU0JNWEhKMFNQOHRyZzB2YmRWTWhwYlU1T0xsQVRBN0YzRFlxVGs?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2026-12-31T09:54+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "北朝鮮・金正恩総書記が「地下配備型ICBM」に言及…米本土をにらみ戦略核の運用体制再編か（KOREA WAVE）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DTjFGUURqMWpwcFJTeFNhQXNRc2JGa0MwQ0xsYWZnLWVHQ2Y2NFhZdGRZZFUwWFJWWEZMSmhmMVQ5a0FqRHhna19uZ1NvVnh5U09rVXhyeHFudWQzQlhadUtXWjg4WF9xZlliaTVlSnpfQjl5V0N4Q3BqQzJMMzg?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2026-12-31T09:51+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "2026年最悪のサイバー事故6件…北朝鮮が10兆ウォン奪取、FBI・CIAも被害",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSUE4MnVYdE91S2ZtcnVGU1BKOFBpMUFBUHhhRExqUVZkZnlnZ3QtaVlJVEVWWEFrel9UaExESXFHdm90dFdCV1VLck02MHJEdmMxVzRRY1dmeHBBeEhudmZoQzRyWms5X05fUVNhWWtjTHhMUm1ZX2RxZTM4WnVqeA?oc=5",
-   "source": "조선일보",
-   "at": "2026-12-31T09:45+09:00",
    "topic": "北朝鮮"
   },
   {
@@ -594,18 +604,11 @@
    "topic": "北朝鮮"
   },
   {
-   "title": "ロシアの指示で破壊工作計画疑い ドイツ防衛企業標的、ラトビア籍の男2人捜査",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkZTExa0Y0cDB1YnRHbDVrdGE4U3BrR0Y0VVNCWjY3NzNEbVV2TUJwbDFfeUtSTThfVjRUdkYwQ09ITkRUUjZEZFVzdURod1paUWhxVVV0MENDMkFQZV9USmxOUVV4V21tUW00bnFqVS1PbUdxckE?oc=5",
-   "source": "産経ニュース",
-   "at": "2026-12-31T07:02+09:00",
-   "topic": "欧州・NATO"
-  },
-  {
-   "title": "フランス、ウクライナ領空のロシアミサイル直接迎撃を検討",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNDQ2VndRZ0t1eUdDckt6QXp1QkppNzBkWjBIdU4wNDVycmpwNnQ1QnF3TXk0Mm41dzZDOWRmckZuMXJwMjZ1TGFFVGhqWDF2UERtcHUwR180WkhCbzNhSkRoajZFLUZDX2UtMVhwVWxpM0lRRmt6eXFueHJQSDBqVDg5ZTdscGRz?oc=5",
-   "source": "조선일보",
-   "at": "2026-12-31T06:33+09:00",
-   "topic": "欧州・NATO"
+   "title": "北朝鮮が建設する大規模海軍基地 狙いは日本海への核戦力展開か",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SNGVobXJyLUpKU0p3T2VPM3J1aWJwbXJEeVo2a2k1S3FHS2pRNEVEVUVzUXhtODV4ZUU4M0ZMN0JjOVZHa2R2WVIyWWVxZnV1T0hWbnc5ZVdMdWt2Tzljb25TcFBsajJN?oc=5",
+   "source": "毎日新聞",
+   "at": "2026-12-31T07:00+09:00",
+   "topic": "北朝鮮"
   }
  ],
  "status": {
@@ -624,18 +627,18 @@
   "world": {
    "level": "yellow",
    "reasons": [
-    "イラン・アメリカ：「攻撃」「空爆」4件",
+    "イラン・アメリカ：「攻撃」4件",
     "中国・台湾：「攻撃」「空爆」4件",
     "北朝鮮：「攻撃」「空爆」3件",
-    "ロシア：「攻撃」「侵攻」3件",
-    "欧州・NATO：「ミサイル」「破壊工作」2件"
+    "ロシア：「攻撃」4件",
+    "欧州・NATO：「ミサイル」2件"
    ],
    "items": [
     {
-     "title": "トランプ大統領が安全保障担当高官らとイラン対応を協議 米報道 大規模な攻撃の再開を検討",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xZ1JvZUs0OGhmUndzMEdLWnJZVFNjZjAyMmRUQ0hiaDNKYXEwVnZFRmFZT1NJZERmZXo5Rnc0X2xxSi13Wkt0cktuQmY5YzFheThZcUl2TQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "at": "2026-12-31T11:30+09:00"
+     "title": "イラン攻撃再開を検討するトランプ氏、主要閣僚を招集 キューバ攻撃から間を置かず",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SWW5hcU5TS2ZselBLY0I3R3lzc29LRWxOTjR0Y2h6RUwyTWNDOWpBTjJCeXYwTGdZdlNhVW1tX2oyNENfcGdORjdHdU41MEdRdGEtM2xOQmk4QUZBSnA5eUVFVVNvck4zUlRvQUZB?oc=5",
+     "source": "Excite エキサイト",
+     "at": "2026-12-31T11:41+09:00"
     },
     {
      "title": "習氏、台湾侵攻に慎重か　経済・政治リスク重く",
