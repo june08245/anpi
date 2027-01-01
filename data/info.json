@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:30+09:00",
+ "updated": "2027-01-02T03:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -21,6 +21,16 @@
   "reported": "2027-01-01T15:34:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2027-01-02T03:30:00+09:00",
+   "place": "釧路沖",
+   "mag": "3.4",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2027-01-02T02:36:00+09:00",
    "place": "熊本県熊本地方",
@@ -85,16 +95,6 @@
    "at": "2027-01-01T07:52:00+09:00",
    "place": "熊本県天草・芦北地方",
    "mag": "3.3",
-   "maxi": "2",
-   "maxiRank": 2,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2027-01-01T07:19:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "mag": "2.9",
    "maxi": "2",
    "maxiRank": 2,
    "osaka": "",
@@ -259,8 +259,8 @@
     },
     {
      "title": "勝利に自信示すプーチン大統領 ゼレンスキー氏は戦果を強調",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJTE85cnU4X09TbHVZX0FOUmUzVUd5NlV0blpkQTRvcDZndXRtcEh0TmpZX19lSU12RDNzTjdtel93aC1rOWJfTXp0SQ?oc=5",
-     "source": "47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ndF9QN0o4Z2pxYTRQM3RQNXhQZy02aXVRbDd2cUJZTlZmUjNEc1dUbmxFcjN2c1k5dmNxUjY3RHEyVFAtMF9ibU9GUE84V1RKTEtSQ1VvVkM3cHJKTlE?oc=5",
+     "source": "沖縄タイムス社",
      "at": "2027-01-01T19:12+09:00"
     },
     {
@@ -560,8 +560,8 @@
   },
   {
    "title": "勝利に自信示すプーチン大統領 ゼレンスキー氏は戦果を強調",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJTE85cnU4X09TbHVZX0FOUmUzVUd5NlV0blpkQTRvcDZndXRtcEh0TmpZX19lSU12RDNzTjdtel93aC1rOWJfTXp0SQ?oc=5",
-   "source": "47NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ndF9QN0o4Z2pxYTRQM3RQNXhQZy02aXVRbDd2cUJZTlZmUjNEc1dUbmxFcjN2c1k5dmNxUjY3RHEyVFAtMF9ibU9GUE84V1RKTEtSQ1VvVkM3cHJKTlE?oc=5",
+   "source": "沖縄タイムス社",
    "at": "2027-01-01T19:12+09:00",
    "topic": "ロシア"
   },
