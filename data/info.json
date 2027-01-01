@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:30+09:00",
+ "updated": "2027-01-02T05:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -198,12 +198,6 @@
    "label": "北朝鮮",
    "items": [
     {
-     "title": "小泉防衛相が今月中旬に訪韓、日韓防衛相会談へ…安保３文書の改定や北朝鮮巡り意見交換の見通し",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85Mkg1XzJfYzVSVEh2TVA4WXQ0MFBNM2QzRXlnMW9pNFlvXzlJaEhncWVjTkxpS25WNjB5YUxNQmJGcC1VRUVraE5zamJ4enN4YUtDeEd5Yk8wR3Q1VmxVbFJvUnRsZw?oc=5",
-     "source": "読売新聞",
-     "at": "2027-01-02T05:07+09:00"
-    },
-    {
      "title": "北朝鮮 キム総書記 対空ミサイルの生産工場を視察",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByZVkyYVVkc0MybEZUTTNlbDE4WnBQMFd0WDkwWWM1MHFfbVptRUVZZ1owMmxUdVZNalZfZkR5UlVWa1hWVjdCT3VrWF9QemlmNUN0d3JuWWpLUHp4MThJ?oc=5",
      "source": "NHKニュース",
@@ -232,6 +226,12 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CbktyalVGN1pVUWctX1hxMWM2OHMxcDFwRXhyeWdsZWQxdHhCaVR1dEhOeDQ0Y2tHR3F4MU5TR3JZNDdnYVNGWHZsUXBpbmgwNkdkMHFWNzFhQnVPYUNEbjZHWXQzdTQzMVZDZTZlRXRGUU9VVnd0czlaQmdIUlU?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2027-01-01T14:52+09:00"
+    },
+    {
+     "title": "金正恩氏 弾道ミサイルの迎撃実験に「成功」＝軍事工場視察先で",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYaGhDLXpJOG5ucG9MVHd2YkhMazRsQVZEaHZvZWxJeXZ0cFpMRkg1d3AzMVZWVGpRRDRJZVA5LU5TbjhsNHZRU3M3WHU0V2Vud0E4YTlxMzdXSndrdmcwSnI0NlNVNEtVUTAzdlRQWlM?oc=5",
+     "source": "聯合ニュース",
+     "at": "2027-01-01T14:32+09:00"
     }
    ]
   },
@@ -322,10 +322,10 @@
  ],
  "nankai": [
   {
-   "title": "【株式会社ヤマサ】本社を高知県高知市に移転 BCP対策で南海トラフ地震備え高台の工業団地に倉庫・社屋を",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zYjZfejRRdTdDOWVuY2ZFb0U2d2lHNkVXYWU5cGpCbmxkSWJ6Sm5MWEpKaUR1Wm43RDBDd2pKdkNMWlFXRUxfbG94RTJUWERjNWc?oc=5",
+   "title": "南海トラフ想定し連携訓練 防災庁と現地対策本部",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHXzhKakI5U3FLOWdjdGVQeElHS2hDSnUwM0tUSW4tRjJsUFU2MHNIa09WUFlmck9tU0FwZVBqLUNOX0Nya1FjeUUzVk1Hbk81TGE5V3hDQ1VyMmVZU3ZTTkZ5cDF4Q3NnSXdTVXJTT0hDS1pMSjd5eVF3?oc=5",
    "source": "山陽新聞",
-   "at": "2027-01-01T19:31+09:00"
+   "at": "2027-01-01T10:25+09:00"
   },
   {
    "title": "南海トラフ想定域 ３０年推計 ８３市町村が高齢者半数超 高知県は１０市町村",
@@ -371,6 +371,12 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeGpUSlFOOVA5VS1Nc0ZOdTdiVjRyU0ZBRWlLR3BEcWVZR2lfZDhxeFpIYUtLXzQwZ1BqY3VuWnAzS29Qa0ZSM3NiRzAtQTNPNDdCajJKaWpKc3NUMWtUZGEwY2lCUGpyRGhWeEJrbll5bnRQa05UZGJDS3dIZzFYSnUwMV9rUzFmR0MyakhR?oc=5",
    "source": "조선일보",
    "at": "2027-01-01T14:15+09:00"
+  },
+  {
+   "title": "クリスマス停戦終了で攻撃再開 キーウに弾道ミサイル、１人死亡",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ld3NsdnZ0a3pqNXViNkhmdUkwZ0ZBWHc0NmN3NXd4ZmpJRmQ5VGhyOFdPVFFPeDFtUG05eGxkdHJpRm02a09md3QxVEdKSFpUTVE?oc=5",
+   "source": "山陽新聞",
+   "at": "2027-01-01T06:11+09:00"
   }
  ],
  "cyber": [
@@ -379,6 +385,18 @@
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRdk9uMkVscmNjQ0xKU2kyYWMzS3BSZkxwZl9oQl9BMGtZSnZtd3pITmJBQUhhRWN2djJVdUViS0JhSkRUeEhkRnhEVUlxZjhRNDZr?oc=5",
    "source": "東京新聞",
    "at": "2027-01-02T05:00+09:00"
+  },
+  {
+   "title": "【イナイレクロス】バグ・不具合報告掲示板【イナズマイレブンクロス】",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fRG1NQS1LcVZPQzU5T0x4MjZjQk5seDZzVWZCd050OEp6aWh2RHBJUWtETi1CSk1teEpJanZNS0diYkhxZWI2M0pKckFWTVhQemhLTw?oc=5",
+   "source": "AppMedia",
+   "at": "2027-01-01T22:57+09:00"
+  },
+  {
+   "title": "【ほの暮しの庭】アップデート・不具合情報まとめ",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yQlMzZVdsUk1zaFNIbGxySVRMVEpKMjk5VVRoaVdFR3VQS0J0ODZfVjhtOGt5dVp4Z3FMZ1ZkSHNzbzhNcldRbjZnMzh5b0V2MGc?oc=5",
+   "source": "AppMedia",
+   "at": "2027-01-01T16:09+09:00"
   },
   {
    "title": "ビッグテクノロジーの2027年予測：サイバー攻撃、Anthropicへの反発、インターフェースの終焉？｜Big Technology Podcast",
@@ -451,18 +469,6 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVlVPS0NTUU1zRG13TWVRZUFxUU5ETHZVcHNiUkFTRmV2UjZJNDlTR1E2aHpmWGhYZ0p5WnFTOUcxZFVXbGZUa3ZuS2E2MGFZSHhldzFEWVJNV1hBWXVKNnN6N0pKc2pMN21acVRmUllra3psSUs0Ums5amEzX1U3eWM1MnZXZ0tSSjMxUFR3RV90MlhsX09GZ0szN2FaZGhVVXc?oc=5",
    "source": "IDNFinancials",
    "at": "2027-01-01T21:00+09:00"
-  },
-  {
-   "title": "「データ災害復旧」が台頭？セキュリティ企業Rubrik CEO「サイバーセキュリティは終わりのないハンガーゲーム、全員が攻撃される。カギは『どれだけ早く復旧できるか』」",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ELUh6dkFYcmJuLTNBN09ESDNEV1dWVkRRb212elNvUDdmR1Utem5RX3B6M1NqeHVVamhOLWVUdDltclgxNF9WU1d1cG9vU3h0Y3dRbWhraVlHWmhaa2JMNkpEbWhjQk1UUkp3NFYwNzdueHdEamY4SGhqRVNtdlE?oc=5",
-   "source": "PANews",
-   "at": "2027-01-01T20:52+09:00"
-  },
-  {
-   "title": "相次ぐサイバー攻撃に警戒感 岡山商議所 会頭会見 岡山県と岡山市のトップ会談「大変好ましい」",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HQ1cyaWZodTVMdjFWd0dONGNieXhlOXVHUnlGNzVLTUJ0b1RCaUNnZXpPTy0zRGlVY2lPUVZhQ1hseDBsZTN4TVVfNHZtZ1RwOEE?oc=5",
-   "source": "山陽新聞",
-   "at": "2027-01-01T20:11+09:00"
   }
  ],
  "tokyo": [],
@@ -481,13 +487,6 @@
    "source": "NHKニュース",
    "at": "2027-01-02T05:21+09:00",
    "topic": "ロシア"
-  },
-  {
-   "title": "小泉防衛相が今月中旬に訪韓、日韓防衛相会談へ…安保３文書の改定や北朝鮮巡り意見交換の見通し",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85Mkg1XzJfYzVSVEh2TVA4WXQ0MFBNM2QzRXlnMW9pNFlvXzlJaEhncWVjTkxpS25WNjB5YUxNQmJGcC1VRUVraE5zamJ4enN4YUtDeEd5Yk8wR3Q1VmxVbFJvUnRsZw?oc=5",
-   "source": "読売新聞",
-   "at": "2027-01-02T05:07+09:00",
-   "topic": "北朝鮮"
   },
   {
    "title": "イラン情勢で米イスラエル電話会談 仲介国外相が3日にもテヘラン訪問で高官級協議へ",
@@ -607,6 +606,13 @@
    "source": "Yahoo!ニュース",
    "at": "2027-01-01T14:52+09:00",
    "topic": "北朝鮮"
+  },
+  {
+   "title": "台湾周辺の中国軍機出撃半減…習近平氏「戦争なき統一」狙うか",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMC1KdGhHalppaDJqOTlKZDVNV1pXbGxaUGJaLW1Na1BHT2Jmc0tNckFxWFRXOEhlTW5NLWpqTmxRSEN6ekExa3FiTmtuR3pqT2RpSTZTY0xCNnBNNkhUTzU3SXVtT2w2bzViMi1tLU1PRkJFOUUyUjZTY2t1NExUeUQ2VndwV3JT?oc=5",
+   "source": "조선일보",
+   "at": "2027-01-01T14:50+09:00",
+   "topic": "中国・台湾"
   }
  ],
  "status": {
@@ -627,7 +633,7 @@
    "reasons": [
     "イラン・アメリカ：「攻撃」「封鎖」4件",
     "中国・台湾：「侵攻」1件",
-    "北朝鮮：「ミサイル」4件",
+    "北朝鮮：「ミサイル」5件",
     "ロシア：「攻撃」「ミサイル」3件"
    ],
    "items": [
