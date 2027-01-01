@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:15+09:00",
+ "updated": "2027-01-01T13:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -21,6 +21,16 @@
   "reported": "2026-12-31T21:20:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2027-01-01T13:15:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "mag": "2.4",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2027-01-01T12:06:00+09:00",
    "place": "熊本県天草・芦北地方",
@@ -85,16 +95,6 @@
    "at": "2026-12-31T08:59:00+09:00",
    "place": "熊本県天草・芦北地方",
    "mag": "2.2",
-   "maxi": "1",
-   "maxiRank": 1,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
-  },
-  {
-   "at": "2026-12-30T16:32:00+09:00",
-   "place": "宮城県北部",
-   "mag": "4.0",
    "maxi": "1",
    "maxiRank": 1,
    "osaka": "",
@@ -168,12 +168,6 @@
      "at": "2027-01-01T10:05+09:00"
     },
     {
-     "title": "台湾総統、防衛力強化を訴え 中国に対抗、双十節で演説",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYkFhSkE3YjEwU3ZjTmJIemZObm55elQySzdfX3NVYzlSNzlsN18tM3RLSngyRERXRWVzTnlTWFRKSmJrajM1a3ZFQ0RaUGJnYzVEc0xEaUlxdHhwalBGSlo4LTNNVlczOHRqcE5YS2RMelFsRHJBeFlIRG9vNXlFZTBvUEVwUVJB?oc=5",
-     "source": "山陽新聞",
-     "at": "2027-01-01T05:41+09:00"
-    },
-    {
      "title": "新型軍国主義「強力に阻止」＝安保３文書を批判―中国国防省",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1UEdTT01RSTByWW1nM2g2OTk1azdNaVU2bU9UVGtWa2RKbXZUazZfV1JXczJ5N0QxNGNYa3UtWVdKdTJDSjNRQ2NJTDN4eXByU2JoQQ?oc=5",
      "source": "時事通信ニュース",
@@ -184,6 +178,12 @@
      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5USGlrc2J0M1JVcWhYckxlUFo4NkhqcnFXNi1helVYN1FMRndYMnZ4STFQdENoTUdONlBN?oc=5",
      "source": "Howl.Link",
      "at": "2026-12-31T18:22+09:00"
+    },
+    {
+     "title": "「中国、朝鮮半島西の黄海に2カ所目の原潜基地を建設中…米本土への攻撃可能範囲が拡大」",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5WWFqbDZFQ1NrSGdiSElyaHN0TWxiWDBmV1ZoVUU3VTIxamI4c1YzSzE5YUNMaXFkMlZWTFlDYjBIelYyZ2xvNUFSblhEcEE?oc=5",
+     "source": "매일경제",
+     "at": "2026-12-31T17:09+09:00"
     }
    ]
   },
@@ -198,21 +198,9 @@
      "at": "2027-01-01T11:32+09:00"
     },
     {
-     "title": "金正恩氏、国防技術は独力 ミサイル開発でロシア支援否定",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEaGFmN1hxOE0wbDVtczI5Vk4zVDE2c05JSVU4Yy1MVU0wS1Z4TE1oYTFzaE8zUkpkMjdTS3VZVHFFS1h6R1F5V2ZWcUdvX2hQR0RwWFBhOTJiODFQZHRwUGl2MmtWb1hyS0ZYYTduTkcyM1J1RVE?oc=5",
-     "source": "産経ニュース",
-     "at": "2027-01-01T11:18+09:00"
-    },
-    {
      "title": "金正恩氏、国防技術は独力と主張 ミサイル開発、ロシアの支援否定",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zelZrVDI0TUs3SWhPOXdNODFCY19xZktSUUsxUVhLR3lnR0F6NkdDNlZDci1YY3NFdWhGWXgwZE1OZ0Rid3Utc2ViNGtYSm5u?oc=5",
      "source": "www.nnn.co.jp",
-     "at": "2027-01-01T11:05+09:00"
-    },
-    {
-     "title": "金正恩氏、国防技術は独力と主張／ミサイル開発、ロシアの支援否定",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNenJMbkY1elZaS1J4SHZPcUZveEtGc3VBTUFvbTBmM3g4a0hUTmxVeVBUS0F3OC1xaHJXamNILWhQSU4tcHlQdDY1RmhYd3NBWjZGZGtIVW9qaGZ6MEhsZk5Qc25yb0JSVzB6OXd1MmFrRko2anZRR2xQXzdRSktmRzZtM2kteXpmWGhrbg?oc=5",
-     "source": "四国新聞",
      "at": "2027-01-01T11:05+09:00"
     },
     {
@@ -226,6 +214,18 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hY3dMRmUwcF9XM0U5Rm1YZ0tfVUNDbW5Gb01kei1SRnhOMmdFc1VhVXpiUWZlSlB3S3otbTRWUlhmMlBhaVRiclNsZnc2WjBEel81ZkhsX1JDTnlrSjdfclo0RXdnaVNVRjZNcEotNWZ6QdIBVEFVX3lxTE9CVGlSclVBYldWUUJFdWZuRnBtbWFVaHNYRXBQUVI1VkVyZmZTamtEaXZoTmlMcWtMY2d3LV8ybGxrQ1BweG1rVG5PX2xQWFk4Yk9TQw?oc=5",
      "source": "AFPBB News",
      "at": "2027-01-01T08:43+09:00"
+    },
+    {
+     "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1neHhUVGotY2wwd01TanJpVWU4cnFia1pQVjQ0MjdDLTVES2lpSVhKdDEwbi13cktWZFVZemo5MnBiWWdKdHVjbko0Q3owZXJpYWM4SHY2MGtWT1cwaEdpRmdDVQ?oc=5",
+     "source": "山陽新聞",
+     "at": "2027-01-01T01:07+09:00"
+    },
+    {
+     "title": "ＧＭＯ攻撃、北朝鮮系痕跡　不審なＸ、労働党と関係か　海外に感染ソフト拡散｜四国新聞WEB朝刊",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tWXdFS21rQWdhUDJBSTJfQXFCRXpPdmhmVUlOZDF3bXBWUGpyVTBRVjhTaFg2RXhOOHZWUXJOWTU1MU1pUGpuUUw1LTd0TWlFVS1FNXpvRUNOalRuNjZGcWcyZG9GRGxZSktFZUlRRUZ1MWtKNTcw0gF8QVVfeXFMTThKeFEyMHdYa3ZJcFdJUWZZeXNfMVdwaVVsY3ZMTmlBRkZ6bTg1VWR3YmczQjhLSzlFcks2azdfQTF6Tlh2V2t0cUFrdzlsekI5SXcwMXR3Qms3cFpCLTUwTnFFY3cxTkJqWmlUNXRPcnM5ZUFSdml6LWMzVQ?oc=5",
+     "source": "四国新聞",
+     "at": "2027-01-01T00:19+09:00"
     }
    ]
   },
@@ -363,9 +363,9 @@
  "japan": [
   {
    "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1neHhUVGotY2wwd01TanJpVWU4cnFia1pQVjQ0MjdDLTVES2lpSVhKdDEwbi13cktWZFVZemo5MnBiWWdKdHVjbko0Q3owZXJpYWM4SHY2MGtWT1cwaEdpRmdDVQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPemZ1bWVkaTVBVmlxd3VFclhLV3I1Yk90SE8wdHpGRnJKaDd3Z2lWbUVKNXZkWmJZTHVtN1NfbHVFb00yZC1zMVg3WE5BTTF6eTNjb1RWOU5jdmNzSEZXclZGWm93TnB6bXMtaENqdUhiNTB1amR0bFFSQXUxVlBsUDZ0T2V1N2E1?oc=5",
    "source": "山陽新聞",
-   "at": "2027-01-01T01:07+09:00"
+   "at": "2027-01-01T00:58+09:00"
   }
  ],
  "cyber": [
@@ -373,13 +373,19 @@
    "title": "西日本１２８信金でシステム障害 決済、ＡＴＭ利用できず",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfRlNIeGZpUW5JQjF6R0ZzNDJEUEIzNnN6RjZmcGxFWUNBR2dMRDdMZWtvMjJMWFB1ZFpJczZ1aGwwSGNISnBKdTJqUDhqMnVPRGVSNGpoZXFYWHRETE11R0pmU19iN0E?oc=5",
    "source": "山陽新聞",
-   "at": "2027-01-01T10:30+09:00"
+   "at": "2027-01-01T13:24+09:00"
   },
   {
    "title": "【2000（平成12）年1月1日】2000年問題、システム障害を懸念",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjTncyRzhidFJjdlBiUkZId3VicWNfM1Y5WW1SaTBEelR5cjZIbUFhMjc3N19BMWVSeWlUWWRiUzcyVF8wTXplcEFwWUFrYzBxeXNSVnVVMUt6UQ?oc=5",
    "source": "トウシル",
    "at": "2027-01-01T07:30+09:00"
+  },
+  {
+   "title": "ふるさと納税寄付者情報流出か 福山市２１件確認、氏名や電話番号など 佐川急便不正アクセスで",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15ODNmYXgzX0JWbDR4a1p0T08yLWV4a1loSmMyMVRJUHo2alNKdTVHZ2RfTFpvSllUTld2eTRrVDI1LW5NaF9xRWQ4QS1yWW5NVGc?oc=5",
+   "source": "山陽新聞",
+   "at": "2027-01-01T13:27+09:00"
   },
   {
    "title": "スカラコミュニケーションズ「i-entry」へのサイバー攻撃で個人情報が最大2,829万9,546件流出 利用企業の未公表分も集計",
@@ -418,12 +424,6 @@
    "at": "2027-01-01T11:08+09:00"
   },
   {
-   "title": "スペインサッカー連盟、ライセンス管理システムにサイバー攻撃 データ保護当局へ通知",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLNlZQWk1IeGhQb2VwNDBMM2prV05CWS1WeGFJSk5tUVVycVdHSzJkLWR2VWdJaVNiT1RzRWJTcnlLVlF5Mm5qU2hpX3VyWi1QcHNlOTFUVTZ0VWljM1N6WF80aU9BUQ?oc=5",
-   "source": "NOVAIST",
-   "at": "2027-01-01T10:29+09:00"
-  },
-  {
    "title": "なえなの、２年間続く非通知電話と不正アクセスを告白！",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9neDFaTS1Nc19XNlU4czdRa1c4ZkdrMFVHdHdwSGs5REl3VXdWYldhaHgzQVhWOGcySFpIZWFKbFpQZTJ6M1FEOXlSdlQwOFpZMmM3dEhoLUkzYmI1TnVV?oc=5",
    "source": "千葉テレビ放送株式会社",
@@ -454,10 +454,10 @@
    "at": "2027-01-01T09:57+09:00"
   },
   {
-   "title": "仏首相ルコルニュ氏、サイバー攻撃の拡大がフランスの安全保障を脅かすと警告",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSW1HcVZ4VXdQeDFjTWMtQ21iaTRIX0NuS3BsRDgwWlNpeDJpTUlsQXB5blFYTVlDU083NzFvTklJMVJZWmVaVC00dDlkcC1IdDVKdEx5X2dtVHhvR1NXTHpwb0pxS3k5US1EcmE4emI3MlFobXVZTDhJT0FudHhuTFUwQS1MMUtJcEM1TzBHWWk4dDBocm1jQUoyWkF1XzhNa3VrSkdB?oc=5",
-   "source": "IDNFinancials",
-   "at": "2027-01-01T09:00+09:00"
+   "title": "初期アクセスブローカーの台頭：サイバー攻撃、APTグループ、ランサムウェアキャンペーンを助長する脅威アクターたち",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY2FtZnExN240QmFpU1RLVkFxOVpWdWlOUUlvaHRGTXdZSS1IVGdIbGtnSEduRUpsQ1lZNE9hUW02ZXN6OENFdWxmT0hUWU5nVmNNZm10Y2k0TUNySDBmdTZyd1lxd2FWOW9Tb3AzVEx4c2ZkSmpwQXpvQV9BNUdDTkE0U2lQa3pCQ3FTbmhTSzJTck1xRjhqOUNzQ3ZzY19pbXVQeEU4ZDVmUG14YjdqUW5Gc1lZd29pRUo5NlowWk5TTEZHY0ZiWVpKVTZ5V2Z0WUQybjNhV0pfTll2Vjh0TGx5eFhhRDhZSTdYend3?oc=5",
+   "source": "CloudSEK",
+   "at": "2027-01-01T09:30+09:00"
   }
  ],
  "tokyo": [],
@@ -541,23 +541,9 @@
    "topic": "ロシア"
   },
   {
-   "title": "金正恩氏、国防技術は独力 ミサイル開発でロシア支援否定",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEaGFmN1hxOE0wbDVtczI5Vk4zVDE2c05JSVU4Yy1MVU0wS1Z4TE1oYTFzaE8zUkpkMjdTS3VZVHFFS1h6R1F5V2ZWcUdvX2hQR0RwWFBhOTJiODFQZHRwUGl2MmtWb1hyS0ZYYTduTkcyM1J1RVE?oc=5",
-   "source": "産経ニュース",
-   "at": "2027-01-01T11:18+09:00",
-   "topic": "北朝鮮"
-  },
-  {
    "title": "金正恩氏、国防技術は独力と主張 ミサイル開発、ロシアの支援否定",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zelZrVDI0TUs3SWhPOXdNODFCY19xZktSUUsxUVhLR3lnR0F6NkdDNlZDci1YY3NFdWhGWXgwZE1OZ0Rid3Utc2ViNGtYSm5u?oc=5",
    "source": "www.nnn.co.jp",
-   "at": "2027-01-01T11:05+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "金正恩氏、国防技術は独力と主張／ミサイル開発、ロシアの支援否定",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNenJMbkY1elZaS1J4SHZPcUZveEtGc3VBTUFvbTBmM3g4a0hUTmxVeVBUS0F3OC1xaHJXamNILWhQSU4tcHlQdDY1RmhYd3NBWjZGZGtIVW9qaGZ6MEhsZk5Qc25yb0JSVzB6OXd1MmFrRko2anZRR2xQXzdRSktmRzZtM2kteXpmWGhrbg?oc=5",
-   "source": "四国新聞",
    "at": "2027-01-01T11:05+09:00",
    "topic": "北朝鮮"
   },
@@ -602,6 +588,20 @@
    "source": "Excite エキサイト",
    "at": "2027-01-01T07:21+09:00",
    "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "トランプ氏が再開検討 イランに大規模攻撃",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuTmZ6VHNlbkxjTVBVSGZUNDhDbkdpenA5VzlyMU13UUQtX3ZORF9VUXp3U3k2WGdjeU0tc0dzZmc1Ul9TZkNaQ3lmWDhoRWhXYS1tRXg1LWRZMFFMSlY5eFRSTmhMRlJPLWdTZXJ3?oc=5",
+   "source": "au Webポータル",
+   "at": "2027-01-01T07:12+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1neHhUVGotY2wwd01TanJpVWU4cnFia1pQVjQ0MjdDLTVES2lpSVhKdDEwbi13cktWZFVZemo5MnBiWWdKdHVjbko0Q3owZXJpYWM4SHY2MGtWT1cwaEdpRmdDVQ?oc=5",
+   "source": "山陽新聞",
+   "at": "2027-01-01T01:07+09:00",
+   "topic": "北朝鮮"
   }
  ],
  "status": {
@@ -621,7 +621,8 @@
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「攻撃」「報復」6件",
-    "北朝鮮：「ミサイル」4件",
+    "中国・台湾：「攻撃」1件",
+    "北朝鮮：「攻撃」「ミサイル」4件",
     "ロシア：「攻撃」「侵攻」2件",
     "欧州・NATO：「攻撃」「ハイブリッド攻撃」1件"
    ],
@@ -633,16 +634,16 @@
      "at": "2027-01-01T12:15+09:00"
     },
     {
+     "title": "「中国、朝鮮半島西の黄海に2カ所目の原潜基地を建設中…米本土への攻撃可能範囲が拡大」",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5WWFqbDZFQ1NrSGdiSElyaHN0TWxiWDBmV1ZoVUU3VTIxamI4c1YzSzE5YUNMaXFkMlZWTFlDYjBIelYyZ2xvNUFSblhEcEE?oc=5",
+     "source": "매일경제",
+     "at": "2026-12-31T17:09+09:00"
+    },
+    {
      "title": "ミサイルの生産工場を視察する北朝鮮の金正恩朝鮮労働党総書記（前列右）（朝鮮中央通信＝共同） - 金正恩氏、国防技術は独力と主張 ミサイル開発、ロシアの支援否定 - 写真・画像(1/1)",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBRUjdfeTRaUUhfQWp2Q1ljMVZHakdObEh1VjZMejlxb2xDVmF3Tzc4Yy1Ram9wc0ZUVUZKUUxUZ1N5SGU1M0JjRWU4XzI5V2xDM2wyYWpScw?oc=5",
      "source": "西日本新聞me",
      "at": "2027-01-01T11:32+09:00"
-    },
-    {
-     "title": "ロシアとウクライナが年末年始の48時間停戦 双方が多数の違反を主張 12月中旬からの捕虜交換で3404人解放 侵攻開始以来最大規模",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCTTNPSzYtNk5UU3E4Vk8wYjNsV3psbV9FZmhhNkJVZ3pydm1yUnoteUllWUpSMVZWSkl0Wkh0V0tiYlJJRW1WejFaVUU2TXE3ejRRMzVmaDZnUW4zME44?oc=5",
-     "source": "千葉テレビ放送株式会社",
-     "at": "2027-01-01T11:29+09:00"
     }
    ]
   }
