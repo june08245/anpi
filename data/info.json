@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:15+09:00",
+ "updated": "2027-01-02T09:30+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -27,6 +27,16 @@
   "reported": "2027-01-02T04:29:00+09:00"
  },
  "quakes": [
+  {
+   "at": "2027-01-02T09:13:00+09:00",
+   "place": "熊本県熊本地方",
+   "mag": "2.7",
+   "maxi": "1",
+   "maxiRank": 1,
+   "osaka": "",
+   "osakaRank": 0,
+   "title": "震源・震度情報"
+  },
   {
    "at": "2027-01-02T03:30:00+09:00",
    "place": "釧路沖",
@@ -96,16 +106,6 @@
    "osaka": "",
    "osakaRank": 0,
    "title": "震源・震度情報"
-  },
-  {
-   "at": "2027-01-01T07:52:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "mag": "3.3",
-   "maxi": "2",
-   "maxiRank": 2,
-   "osaka": "",
-   "osakaRank": 0,
-   "title": "震源・震度情報"
   }
  ],
  "world_topics": [
@@ -114,40 +114,40 @@
    "label": "イラン・アメリカ",
    "items": [
     {
+     "title": "米とイスラエルがイランを再攻撃　首都や東部で爆発　最高指導者を標的か、反撃の懸念",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWUpIYkFQNHNQYUg0TUF6NXJXNjhTeEc2R2NmbGktZ2pUX09VYUhoTHViOExIRUNqaUd5eW55UEFrbzYtRmM1SVhzcUZET2JUQ3FPc2dMdDVWX3AyME0zdlE0NE15Tjl1bXpYbXZMXzJjOTdQcE5oN1Y5d2FLbTdCTlVVVndqc1NRQ3ZYd0NGRdIBlAFBVV95cUxPM0pqZWlTWjU2cGlVSFpqZzNoYjFOUXV3V3RfSHp3VUVsYmVDVVZ2NjYtajh3cG05dEg2U044QzZCODhlSk0xS3lTRFd6V3BHRmhSVC1QblgwcVZiMC1lMHZVYWhVYXl6RExidXpWU0g4dEk0bl9vbXRNbUhQOHpQb0ZqS1N6RElYX0hxam4yWkpIQml1?oc=5",
+     "source": "Infoseek",
+     "at": "2027-01-02T09:22+09:00"
+    },
+    {
+     "title": "アメリカとイスラエル、イランへの大規模攻撃を再開…複数標的に空爆実施 米ニュースサイト報道",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIUFdVWUR2cW1LckpCU0RENUlBQ21lbXNoOGNpNTdqQmlmUExuN3lIUjdUTzk0bExKYWc1RlNVM0haaTFpRW1aMll2bw?oc=5",
+     "source": "TVer",
+     "at": "2027-01-02T09:18+09:00"
+    },
+    {
+     "title": "イスラエル軍、イランの核施設を攻撃か…米軍と共同で軍事作戦を実行（読売新聞オンライン）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlcHcyZG9CTlN0QzNlcllmOGNtcktyLTNzSW4xVFJjcEFfQlZwQ3dzemtRZ3YyUVVMVFBEdklac1A3N2hGdThDVkNQcTFNUjhpTGF1ZWs3UkQteUxPenFMT052OE5OdXM1YUJRUlhlVVlnMDJ3WWlHdUszWnN1ODQ?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2027-01-02T09:18+09:00"
+    },
+    {
+     "title": "トランプ氏、イラン攻撃の再開を確認 「化学兵器の急速な開発」を理由に",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WOWlKWWRwdVlKNy1yRFBHTzFyWkp5M0d1WFJISm16QjJPQ2RlNU1LOTFIT3ppNVNRRDJwZE5ZczBKYU82akZBV2t6eElRQTFSSGRaUTB1cW5TT3hGbnJ2LURua0MwRnNsaEtCaENB?oc=5",
+     "source": "Excite エキサイト",
+     "at": "2027-01-02T09:11+09:00"
+    },
+    {
      "title": "キューバの次はイラン、米軍とイスラエル軍が大規模なイラン空爆を再開",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdWNBcEJqek9zclRySWtQWWk5RkhpV1hwdUZnNjZVdjE0X1pHQUJwSmlOeXVOQnM0Y0ZrcEthZ0hubi1uN2lfa002anc2bFZOQ3dTaEpUM2ROY3lMS1g1N0pJTXlRWUUwNlZqaUtCZFBKb3BvM3dLdldVanAxcUcwNW9RMW1hX0xERVJTdEhrSFlRUTM0N3F3X2t4ckFTandiZlFsNjJoSGI3N3BLRDZGNU14SWNQcnM?oc=5",
      "source": "航空万能論GF",
      "at": "2027-01-02T09:10+09:00"
     },
     {
-     "title": "トランプ大統領がイランへの大規模攻撃を発表 イスラエルと合同軍事作戦 最高指導者モジタバ・ハメネイ師も標的か イランは報復攻撃",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCT1E4ZVpDZXBReGdTNjhvYWh1QWxiekVBaGw1U2VxVTNwZVJ1SzF1SWZOS2ZxWk9NTzJNak5ieDR2UDE0YWpIWEpEcE1CZw?oc=5",
-     "source": "FNNプライムオンライン",
-     "at": "2027-01-02T08:59+09:00"
-    },
-    {
-     "title": "「イラン高官の暗殺を試みた攻撃」…年明け早々アメリカとイスラエルがイランに対する新たな攻撃を開始(東洋経済オンライン)",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYkpKOTE4QVYwaEpGN3ZvQ1ZEUkZIcDlJTmxyOTNHY3FhMVZJMnlTdzZ6eE1IZEVBTWVvS1UtaXpabDRtV21walhBV2JzYmM3TUI2d2RZdWlaV3RrX1lETkxaSFBYY2JkaDQ4eER3eTZ2d3lsaDNUSWNQdU9QazZId2VYZUJTQXc?oc=5",
-     "source": "Yahoo!ファイナンス",
-     "at": "2027-01-02T08:58+09:00"
-    },
-    {
-     "title": "米軍がイランに対して大規模攻撃、「現代の軍事史上まれに見る規模」…トランプ大統領がＳＮＳ投稿",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xX0ZNdFRsTjg4VGd0R1RmOXFpODlHTGE1NUM5cmxHWEl0dEMwYlhGa3VOajdONUNWekhhVFFRQTNtN0x2M2paSFlrekI4S2NkWnJuWmM5bVdDMmxBQXRuVFFn?oc=5",
-     "source": "読売新聞",
-     "at": "2027-01-02T08:57+09:00"
-    },
-    {
-     "title": "イラン攻撃再開、イスラエル軍の標的はイラン指導部の高官 情報筋",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PV2RIT1hZQWJNUGcwT3hVYmJsN0VLMU9NLURLNUNxVlhuZFV5QTFyQUs4Zl96WkY3b1NwMjI2OW51SEZYNkVQRG5ydXFBZWpOeXR2NkUxa1RWX1hVd0E2aWFiT1VsMmh2VWR4a2JwOA?oc=5",
-     "source": "Excite エキサイト",
-     "at": "2027-01-02T08:56+09:00"
-    },
-    {
-     "title": "軍高官ら標的に米とイラン攻撃とイスラエル",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlZXkwMy1JVjJMcjdHVGc2cFhEVFhkZ294R0FmS0k2dTdYdTdVS1ZEQTlPNXUtcXRsQWNUSndhdEdXWWxhLUIxTFItSTF6M2drcUpBeEprdGpkWXdZN2c?oc=5",
-     "source": "沖縄タイムス社",
-     "at": "2027-01-02T08:52+09:00"
+     "title": "トランプ氏 イランへの大規模攻撃を発表 イランが報復すればインフラなど破壊と警告｜Quebee キュエビー",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzREhBOWFUUjZFd25sVWk4ZjN4WU56NnU3VFZPR2kxc2RqRXl4S1JzTTdXTjZkNXMtNGUxdlhLWnZZdF8tWjNTY3dRc2J4OHlSRjlQbkxMSlg?oc=5",
+     "source": "QAB 琉球朝日放送",
+     "at": "2027-01-02T09:09+09:00"
     }
    ]
   },
@@ -252,12 +252,6 @@
      "at": "2027-01-02T07:29+09:00"
     },
     {
-     "title": "ロシアのプーチン大統領、ウクライナのゼレンスキー大統領（いずれもゲッティ＝共同）",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaGRpZjNFWWtXVHR1T1dyNEtZRC1sY0dMSXpQSnRJMTI3NmUxbkNzWmNGSGdnTFQ0RVp4V1FaXy1iMGIyUTJtZi03NUIzZmFDUUJWUTVfcG5leTVyNlA4RVlneWdkZXAzR0FHVXp6cDhvQy0zbkxuclF6a0JkQm9FY0gyRkZxcnl4cVY2VklqMGtCUElqeHFuX3poZktzMmJUQWc?oc=5",
-     "source": "産経ニュース",
-     "at": "2027-01-02T06:58+09:00"
-    },
-    {
      "title": "ロシアとウクライナ、新年停戦違反で非難応酬―違反の主張1万件近く",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MZjNkRmlNOXh2Q1lLWmpEOWxnckhkaGN2SG1sRFE3enpQTDRROUNhTzNiaUFNbnJYbDludmJMbWgzOWE2Z1VEd0tZNXJyWC1mckFqTHBRaUdYaGFBSi1fU1d0SdIBaEFVX3lxTE9hQmRPTmRvUGU4U1FNdlI2OWRXSjhhY1ZFS24yN0JDNzZ1ODN6bzA2SExfMXJjOGpwRjZBZEt3dlNIb3Fyc2pLcEExNFpSSkFuQUU0S0psdUVNaDMyZ1dfYjRUdl8xS01F?oc=5",
      "source": "財経新聞",
@@ -273,6 +267,12 @@
      "title": "年末年始の４８時間一時停戦終了 ロシア・ウクライナとも違反主張",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjcXNmd3JjUXJrdnJwWWJteDFKNnFfcHdMdEVrN2FmcVZjdEt0Nm93OU8xOHl1dWVvRzhNaFdsTHMweDBONDdqelQwNHAtY0JkdS1pRHdBRXN2VmZtVGc?oc=5",
      "source": "新潟日報",
+     "at": "2027-01-02T06:16+09:00"
+    },
+    {
+     "title": "年末年始の４８時間一時停戦終了／ロシア・ウクライナとも違反主張",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lR1IyOWlMWFRSWl9CN1ZLRDU3WTZKbExDSHZxSnpCdWtMN1lVWFZhNmlrOHJrTllFZG5mMHZmWnZQTlRfeEFhX25kZ3hNVDAzOTRCdVJ4b2l3RnlLMUxWVGx2UjBKcmtPU1p6dEtjZmMzVWs?oc=5",
+     "source": "四国新聞",
      "at": "2027-01-02T06:16+09:00"
     }
    ]
@@ -322,10 +322,16 @@
  ],
  "nankai": [
   {
+   "title": "｢次の地震の準備をしている｣ 専門家が警鐘 “黒い矢印”が示す地盤の動き 南海トラフ沿いで蓄えられるひずみ 30年で地盤が最大1.4m移動",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmY3BYQU5aQVlONWRtbWpDNDhDLVBCYlFhWEtWTW9FQnR4VlVaajZpaGxxX0FjcE5hTDg1VFlVV1VNdWRBNHN5REtyNUNPTW8wMUVhbHNqMEtmMmFKa2sw?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2027-01-02T09:02+09:00"
+  },
+  {
    "title": "「次の地震の準備をしている」 専門家が警鐘 “黒い矢印”が示す地盤の動き 南海トラフ沿いで蓄えられるひずみ 30年で地盤が最大1.4m移動（CBCテレビ）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yQ3Y3MXlBMmVGQzM0OFoyQVMwTjFUd1drNmVKRmFQSUF4U2ktUWV6dzNYY0dXU1oyMWdZU1BCUDY4YlRJcHgtR1l1OEtzQmxLT2F5elRScFBzX3dGS3V6clZ4N3d1dnY2LXZONkhhUnVzQXRBRnNiLW8xOTc1RlE?oc=5",
    "source": "Yahoo!ニュース",
-   "at": "2027-01-02T08:48+09:00"
+   "at": "2027-01-02T08:45+09:00"
   },
   {
    "title": "南海トラフ沿い 30年で地盤最大1.4m移動 専門家が警鐘 (2027年1月2日掲載)",
@@ -334,16 +340,10 @@
    "at": "2027-01-02T08:45+09:00"
   },
   {
-   "title": "｢次の地震の準備をしている｣ 専門家が警鐘 “黒い矢印”が示す地盤の動き 南海トラフ沿いで蓄えられるひずみ 30年で地盤が最大1.4m移動 | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9URFZVNkhnX1NYZ0g4SHZKMFRqVHRUU0F1N1FZb2J6WDd1eGpzOUxKVlBPU1FLdkRMZ28tU01EYXlySUZSYzVId2ViRzJSX2p0UVpkaUhPNmNJdw?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2027-01-02T08:45+09:00"
-  },
-  {
-   "title": "画像3 / 6＞地上300メートルにヘリが着陸！ 陸上自衛隊が南海トラフ地震を想定し､あべのハルカスで災害対処訓練を実施",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3aXRmeHhEM1RxZ2J0UThxS0ozbzE4QW8yQzVla3FlQ2JFWEpXUUhXX0JqbDZTbjJjODdXZDM3eWY5b3BHVk11ZVRzUHhBcUgtcWFtRjJDWUJtUm02YTBlUDI4amZGYzJo?oc=5",
-   "source": "ウォーカープラス",
-   "at": "2027-01-01T22:49+09:00"
+   "title": "【株式会社ヤマサ】本社を高知県高知市に移転 BCP対策で南海トラフ地震備え高台の工業団地に倉庫・社屋を",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zYjZfejRRdTdDOWVuY2ZFb0U2d2lHNkVXYWU5cGpCbmxkSWJ6Sm5MWEpKaUR1Wm43RDBDd2pKdkNMWlFXRUxfbG94RTJUWERjNWc?oc=5",
+   "source": "山陽新聞",
+   "at": "2027-01-01T19:31+09:00"
   },
   {
    "title": "南海トラフ想定域 ３０年推計 ８３市町村が高齢者半数超 高知県は１０市町村",
@@ -385,12 +385,6 @@
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRdk9uMkVscmNjQ0xKU2kyYWMzS3BSZkxwZl9oQl9BMGtZSnZtd3pITmJBQUhhRWN2djJVdUViS0JhSkRUeEhkRnhEVUlxZjhRNDZr?oc=5",
    "source": "東京新聞",
    "at": "2027-01-02T05:00+09:00"
-  },
-  {
-   "title": "赤から、「ハーゲンダッツ食べ放題」早期終了へ 物流障害と想定以上の反響受け在庫がなくなった店舗より順次終了",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcGFqaFd3WWFWYnNTYXFqX1UzNlBDWmROX1pnbk5PV0MyajNWUFMzYktKTnpkcHY1M2VOTUVMQVNsb05LQkVJZ1hGNzd0X3Fod2EwOFNBWkF6M1V1S2pJbDJxa2JOa0ZEcFRKMmFTcFVwRS1QMU93X0k5UHNFU1RPOHphT2oySGFNYi1yUldyU2NNTUN1ckdqNmNKWjJaOHFic1NpODZ0OXRPT1NjNFRjendDbW81YUp6eXhCY1ppNDJCMUlWel9aSkdEbmxmUjlUUFFvdGtlZV9mcVFSa0d4Y0xqbw?oc=5",
-   "source": "山陽新聞",
-   "at": "2027-01-02T01:27+09:00"
   },
   {
    "title": "【イナイレクロス】バグ・不具合報告掲示板【イナズマイレブンクロス】",
@@ -463,11 +457,45 @@
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ld0JjYTNzU0RvT1pKMXJjZGxOaGgtUVpNUEFzS0RJWVZDdnY5Ymw4bmJQeVRsOVdEbDNjTGRNdjlIZDE0UzZVUjJvc0Z4amV3WG5J?oc=5",
    "source": "東京新聞",
    "at": "2027-01-02T05:00+09:00"
+  },
+  {
+   "title": "ビッグテクノロジーの2027年予測：サイバー攻撃、Anthropicへの反発、インターフェースの終焉？｜Big Technology Podcast",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xQ2J2LTRDQmgtTzNIME1oeGVjLTZGanNGS0VYZ1k2aDRKTjN0cEpoSXVpRGxHXy1HSnlOSHE4d01uempSSVdoS1NtWlV4MTJ2SXdaZGJjYW1MaGxBRmc?oc=5",
+   "source": "BigGo ファイナンス",
+   "at": "2027-01-02T02:30+09:00"
   }
  ],
  "tokyo": [],
  "osaka": [],
  "world": [
+  {
+   "title": "米とイスラエルがイランを再攻撃　首都や東部で爆発　最高指導者を標的か、反撃の懸念",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWUpIYkFQNHNQYUg0TUF6NXJXNjhTeEc2R2NmbGktZ2pUX09VYUhoTHViOExIRUNqaUd5eW55UEFrbzYtRmM1SVhzcUZET2JUQ3FPc2dMdDVWX3AyME0zdlE0NE15Tjl1bXpYbXZMXzJjOTdQcE5oN1Y5d2FLbTdCTlVVVndqc1NRQ3ZYd0NGRdIBlAFBVV95cUxPM0pqZWlTWjU2cGlVSFpqZzNoYjFOUXV3V3RfSHp3VUVsYmVDVVZ2NjYtajh3cG05dEg2U044QzZCODhlSk0xS3lTRFd6V3BHRmhSVC1QblgwcVZiMC1lMHZVYWhVYXl6RExidXpWU0g4dEk0bl9vbXRNbUhQOHpQb0ZqS1N6RElYX0hxam4yWkpIQml1?oc=5",
+   "source": "Infoseek",
+   "at": "2027-01-02T09:22+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "アメリカとイスラエル、イランへの大規模攻撃を再開…複数標的に空爆実施 米ニュースサイト報道",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIUFdVWUR2cW1LckpCU0RENUlBQ21lbXNoOGNpNTdqQmlmUExuN3lIUjdUTzk0bExKYWc1RlNVM0haaTFpRW1aMll2bw?oc=5",
+   "source": "TVer",
+   "at": "2027-01-02T09:18+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "イスラエル軍、イランの核施設を攻撃か…米軍と共同で軍事作戦を実行（読売新聞オンライン）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlcHcyZG9CTlN0QzNlcllmOGNtcktyLTNzSW4xVFJjcEFfQlZwQ3dzemtRZ3YyUVVMVFBEdklac1A3N2hGdThDVkNQcTFNUjhpTGF1ZWs3UkQteUxPenFMT052OE5OdXM1YUJRUlhlVVlnMDJ3WWlHdUszWnN1ODQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "at": "2027-01-02T09:18+09:00",
+   "topic": "イラン・アメリカ"
+  },
+  {
+   "title": "トランプ氏、イラン攻撃の再開を確認 「化学兵器の急速な開発」を理由に",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WOWlKWWRwdVlKNy1yRFBHTzFyWkp5M0d1WFJISm16QjJPQ2RlNU1LOTFIT3ppNVNRRDJwZE5ZczBKYU82akZBV2t6eElRQTFSSGRaUTB1cW5TT3hGbnJ2LURua0MwRnNsaEtCaENB?oc=5",
+   "source": "Excite エキサイト",
+   "at": "2027-01-02T09:11+09:00",
+   "topic": "イラン・アメリカ"
+  },
   {
    "title": "キューバの次はイラン、米軍とイスラエル軍が大規模なイラン空爆を再開",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdWNBcEJqek9zclRySWtQWWk5RkhpV1hwdUZnNjZVdjE0X1pHQUJwSmlOeXVOQnM0Y0ZrcEthZ0hubi1uN2lfa002anc2bFZOQ3dTaEpUM2ROY3lMS1g1N0pJTXlRWUUwNlZqaUtCZFBKb3BvM3dLdldVanAxcUcwNW9RMW1hX0xERVJTdEhrSFlRUTM0N3F3X2t4ckFTandiZlFsNjJoSGI3N3BLRDZGNU14SWNQcnM?oc=5",
@@ -476,38 +504,10 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "トランプ大統領がイランへの大規模攻撃を発表 イスラエルと合同軍事作戦 最高指導者モジタバ・ハメネイ師も標的か イランは報復攻撃",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCT1E4ZVpDZXBReGdTNjhvYWh1QWxiekVBaGw1U2VxVTNwZVJ1SzF1SWZOS2ZxWk9NTzJNak5ieDR2UDE0YWpIWEpEcE1CZw?oc=5",
-   "source": "FNNプライムオンライン",
-   "at": "2027-01-02T08:59+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "「イラン高官の暗殺を試みた攻撃」…年明け早々アメリカとイスラエルがイランに対する新たな攻撃を開始(東洋経済オンライン)",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYkpKOTE4QVYwaEpGN3ZvQ1ZEUkZIcDlJTmxyOTNHY3FhMVZJMnlTdzZ6eE1IZEVBTWVvS1UtaXpabDRtV21walhBV2JzYmM3TUI2d2RZdWlaV3RrX1lETkxaSFBYY2JkaDQ4eER3eTZ2d3lsaDNUSWNQdU9QazZId2VYZUJTQXc?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "at": "2027-01-02T08:58+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "米軍がイランに対して大規模攻撃、「現代の軍事史上まれに見る規模」…トランプ大統領がＳＮＳ投稿",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xX0ZNdFRsTjg4VGd0R1RmOXFpODlHTGE1NUM5cmxHWEl0dEMwYlhGa3VOajdONUNWekhhVFFRQTNtN0x2M2paSFlrekI4S2NkWnJuWmM5bVdDMmxBQXRuVFFn?oc=5",
-   "source": "読売新聞",
-   "at": "2027-01-02T08:57+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "イラン攻撃再開、イスラエル軍の標的はイラン指導部の高官 情報筋",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PV2RIT1hZQWJNUGcwT3hVYmJsN0VLMU9NLURLNUNxVlhuZFV5QTFyQUs4Zl96WkY3b1NwMjI2OW51SEZYNkVQRG5ydXFBZWpOeXR2NkUxa1RWX1hVd0E2aWFiT1VsMmh2VWR4a2JwOA?oc=5",
-   "source": "Excite エキサイト",
-   "at": "2027-01-02T08:56+09:00",
-   "topic": "イラン・アメリカ"
-  },
-  {
-   "title": "軍高官ら標的に米とイラン攻撃とイスラエル",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlZXkwMy1JVjJMcjdHVGc2cFhEVFhkZ294R0FmS0k2dTdYdTdVS1ZEQTlPNXUtcXRsQWNUSndhdEdXWWxhLUIxTFItSTF6M2drcUpBeEprdGpkWXdZN2c?oc=5",
-   "source": "沖縄タイムス社",
-   "at": "2027-01-02T08:52+09:00",
+   "title": "トランプ氏 イランへの大規模攻撃を発表 イランが報復すればインフラなど破壊と警告｜Quebee キュエビー",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzREhBOWFUUjZFd25sVWk4ZjN4WU56NnU3VFZPR2kxc2RqRXl4S1JzTTdXTjZkNXMtNGUxdlhLWnZZdF8tWjNTY3dRc2J4OHlSRjlQbkxMSlg?oc=5",
+   "source": "QAB 琉球朝日放送",
+   "at": "2027-01-02T09:09+09:00",
    "topic": "イラン・アメリカ"
   },
   {
@@ -532,13 +532,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "ロシアのプーチン大統領、ウクライナのゼレンスキー大統領（いずれもゲッティ＝共同）",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaGRpZjNFWWtXVHR1T1dyNEtZRC1sY0dMSXpQSnRJMTI3NmUxbkNzWmNGSGdnTFQ0RVp4V1FaXy1iMGIyUTJtZi03NUIzZmFDUUJWUTVfcG5leTVyNlA4RVlneWdkZXAzR0FHVXp6cDhvQy0zbkxuclF6a0JkQm9FY0gyRkZxcnl4cVY2VklqMGtCUElqeHFuX3poZktzMmJUQWc?oc=5",
-   "source": "産経ニュース",
-   "at": "2027-01-02T06:58+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "ロシアとウクライナ、新年停戦違反で非難応酬―違反の主張1万件近く",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MZjNkRmlNOXh2Q1lLWmpEOWxnckhkaGN2SG1sRFE3enpQTDRROUNhTzNiaUFNbnJYbDludmJMbWgzOWE2Z1VEd0tZNXJyWC1mckFqTHBRaUdYaGFBSi1fU1d0SdIBaEFVX3lxTE9hQmRPTmRvUGU4U1FNdlI2OWRXSjhhY1ZFS24yN0JDNzZ1ODN6bzA2SExfMXJjOGpwRjZBZEt3dlNIb3Fyc2pLcEExNFpSSkFuQUU0S0psdUVNaDMyZ1dfYjRUdl8xS01F?oc=5",
    "source": "財経新聞",
@@ -556,6 +549,13 @@
    "title": "年末年始の４８時間一時停戦終了 ロシア・ウクライナとも違反主張",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjcXNmd3JjUXJrdnJwWWJteDFKNnFfcHdMdEVrN2FmcVZjdEt0Nm93OU8xOHl1dWVvRzhNaFdsTHMweDBONDdqelQwNHAtY0JkdS1pRHdBRXN2VmZtVGc?oc=5",
    "source": "新潟日報",
+   "at": "2027-01-02T06:16+09:00",
+   "topic": "ロシア"
+  },
+  {
+   "title": "年末年始の４８時間一時停戦終了／ロシア・ウクライナとも違反主張",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lR1IyOWlMWFRSWl9CN1ZLRDU3WTZKbExDSHZxSnpCdWtMN1lVWFZhNmlrOHJrTllFZG5mMHZmWnZQTlRfeEFhX25kZ3hNVDAzOTRCdVJ4b2l3RnlLMUxWVGx2UjBKcmtPU1p6dEtjZmMzVWs?oc=5",
+   "source": "四国新聞",
    "at": "2027-01-02T06:16+09:00",
    "topic": "ロシア"
   },
@@ -631,10 +631,10 @@
    ],
    "items": [
     {
-     "title": "キューバの次はイラン、米軍とイスラエル軍が大規模なイラン空爆を再開",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdWNBcEJqek9zclRySWtQWWk5RkhpV1hwdUZnNjZVdjE0X1pHQUJwSmlOeXVOQnM0Y0ZrcEthZ0hubi1uN2lfa002anc2bFZOQ3dTaEpUM2ROY3lMS1g1N0pJTXlRWUUwNlZqaUtCZFBKb3BvM3dLdldVanAxcUcwNW9RMW1hX0xERVJTdEhrSFlRUTM0N3F3X2t4ckFTandiZlFsNjJoSGI3N3BLRDZGNU14SWNQcnM?oc=5",
-     "source": "航空万能論GF",
-     "at": "2027-01-02T09:10+09:00"
+     "title": "米とイスラエルがイランを再攻撃　首都や東部で爆発　最高指導者を標的か、反撃の懸念",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWUpIYkFQNHNQYUg0TUF6NXJXNjhTeEc2R2NmbGktZ2pUX09VYUhoTHViOExIRUNqaUd5eW55UEFrbzYtRmM1SVhzcUZET2JUQ3FPc2dMdDVWX3AyME0zdlE0NE15Tjl1bXpYbXZMXzJjOTdQcE5oN1Y5d2FLbTdCTlVVVndqc1NRQ3ZYd0NGRdIBlAFBVV95cUxPM0pqZWlTWjU2cGlVSFpqZzNoYjFOUXV3V3RfSHp3VUVsYmVDVVZ2NjYtajh3cG05dEg2U044QzZCODhlSk0xS3lTRFd6V3BHRmhSVC1QblgwcVZiMC1lMHZVYWhVYXl6RExidXpWU0g4dEk0bl9vbXRNbUhQOHpQb0ZqS1N6RElYX0hxam4yWkpIQml1?oc=5",
+     "source": "Infoseek",
+     "at": "2027-01-02T09:22+09:00"
     },
     {
      "title": "米国のキューバ攻撃、真の標的は中国だったのか、元空将が読み解くトランプの狙い",
