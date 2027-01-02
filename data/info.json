@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-03T02:30+09:00",
+ "updated": "2027-01-03T02:45+09:00",
  "errors": [],
  "warnings": {
   "area": "大阪市",
@@ -156,6 +156,12 @@
    "label": "中国・台湾",
    "items": [
     {
+     "title": "中国、原潜ミサイル発射実験 太平洋に着弾、日本は懸念伝達",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRamNWdlEzRlhIeG9Zd2hqU1lrOTlFUkJOMkdEUDFPUk03S0VTdnVMLTBKMVp3eHVXZGNJVnRadGhiMEV3cVp3RnZJN3BLVTVFZEYxXzRLb2xvWXpzREhXeEJpcm9fTnhoaG13NFpOaw?oc=5",
+     "source": "山陽新聞",
+     "at": "2027-01-02T13:16+09:00"
+    },
+    {
      "title": "台湾有事で在韓米軍派遣、韓国の協力「賛成」41％「反対」45％",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMFljbzdCaC1WX3FLUXE4dFpJVUFveGJmdWNraFBOY3V3UE50Z25xREJCTlAtSmFqT2NESGRDTGVMS09MVmpJdWc4dG5wcm4zaUdOOWlLYzdJOGRtaUFaZllmRjlxSmhZb0t3dnJ3dXptOWZmUHhYUjZ6TDFReWNVUWxRc9IBfEFVX3lxTE9sZkR0SmdwcEdwNTliNVRZTTdsX1R5MEU0ZVFWaDY2V0NvQi02aTZuY0dtXzJqaXdMaE40T04zNG5JelNsX3RWZFhwM1FXc1dJRmg3eHpoekstMERzVXdRV09iVlU0SVd2TjlBZFRBMG5Pemh4X0RIRXNJdnI?oc=5",
      "source": "朝鮮日報",
@@ -184,12 +190,6 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMC1KdGhHalppaDJqOTlKZDVNV1pXbGxaUGJaLW1Na1BHT2Jmc0tNckFxWFRXOEhlTW5NLWpqTmxRSEN6ekExa3FiTmtuR3pqT2RpSTZTY0xCNnBNNkhUTzU3SXVtT2w2bzViMi1tLU1PRkJFOUUyUjZTY2t1NExUeUQ2VndwV3JT?oc=5",
      "source": "조선일보",
      "at": "2027-01-01T14:50+09:00"
-    },
-    {
-     "title": "中国軍機の台湾接近半減 2026年訓練内容変化、エネルギー逼迫の可能性も 香港紙報道",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pWGh2M3lMSGRfam5IbU5hZ3ZZVjhOUlh5emZlS3paV1RqU3ROMDhNZnRaazF5cjdHNXFKVnZlYUdRVkdUMHFaZEVZTnhYbjM5WUtNY0VYa3k1Z1BWb3g5dXFoRGZVT3F5V1llV0NYZmU3OE1XT0E?oc=5",
-     "source": "産経ニュース",
-     "at": "2027-01-01T14:09+09:00"
     }
    ]
   },
@@ -197,18 +197,6 @@
    "key": "nk",
    "label": "北朝鮮",
    "items": [
-    {
-     "title": "ロシア、北朝鮮兵３万人要求か ゼレンスキー大統領が主張",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pbGNKOFhsTnpvazB6U2NpdS12b1RSVW05SFF5SHMwQ0RiNjRpMWNhLWVYaW9nOXZTZHpncVl4UFJYQWR4VW1rbXdydUx3Nmx2MWNIbV9NVU96ZUxFX2djQkZ6am4?oc=5",
-     "source": "山陽新聞",
-     "at": "2027-01-02T13:01+09:00"
-    },
-    {
-     "title": "【独自】ＧＭＯ攻撃、北朝鮮ハッカーか 複数の痕跡、政府に報告",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYTVTbDZpYTM3a2plNVh5YUFEWXA0b2xYOFlyR2ZRVDN6cEEyZFNxcWFmbDFVbEs3NXhrLUJwclBYLTYxSHpod3Rua0VoSDdmYk5wX3RsV3BZVEZtUkhFUWp2UUktWW1oSmMxYmNSdzdzUDJZdG9XMUxfX0dvSHNmVm8zNkdodThf?oc=5",
-     "source": "山陽新聞",
-     "at": "2027-01-02T12:03+09:00"
-    },
     {
      "title": "北朝鮮が進める「要塞化」爆発も相次ぎ…緊迫する南北関係と“米朝首脳会談”の行方 (日テレNEWS NNN)",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb0U2c2RPMmVxZS1qWmhlUENWa1I5M0dxdVQzb1NGSWdONDUtOEFpUC0tZjZaU3lhbld0SjBfcWx1djFvdGlvX3BCNDQ0bE82QWgzc0RxanA2djVtOEllRzhNNkU5T3kzdXNfSDJURG9nNnVnMTR5OWgwNHJUTE45dVVqVXJvZ0FmRUFPeFhR?oc=5",
@@ -222,6 +210,12 @@
      "at": "2027-01-02T10:59+09:00"
     },
     {
+     "title": "【独自】ＧＭＯ攻撃、北朝鮮ハッカーか 複数の痕跡、政府に報告",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16RW5NdElZTUZGdE5mOXJFMDlMSlp4SDJFT0hXYW9GSGV6OTNzUU14RDV1NXY1cERGZ3NaRTBrZVQ2V2ZEbWVXUWpCM0g5X21FdXRBdVg2TXltQVRxeVlv?oc=5",
+     "source": "山陽新聞",
+     "at": "2027-01-02T09:33+09:00"
+    },
+    {
      "title": "米国のキューバ空爆で北朝鮮の核放棄「事実上不可能に」…米専門家が分析 (KOREA WAVE)",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQm9qdjdrdXM2RUQ4c3g2QzB0YXYxdnJtdDVkOW9tUUI3dDdrUVhpOXNXVFRSNkxBYjVSY0ljSkVWdU84SURkdlpmaWhiX3pYR1NrMXNkcV9Qc2ZiMDFnX01JbW9EZDI4VXdDUmp2MjVfbVB0N3U1V05tNEN5cHZ2QmdRV080RllzT3pDX2tR?oc=5",
      "source": "Yahoo!ニュース",
@@ -232,6 +226,12 @@
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yQXdYWFZGeW9jQjFhR2poYU5Oc3hkMUtOaDZuVmZOdXJVZmJQWnRXUzRldHdidGhHNXBOOTNyb2Fvb0RyTzEyUWIzYzdqdTN4N183ZlY1R3Q?oc=5",
      "source": "山陽新聞",
      "at": "2027-01-02T06:03+09:00"
+    },
+    {
+     "title": "金正恩氏、日本は「地域の最も重大な安全保障上の脅威」…キューバへの軍事行動「容認できない」（読売新聞オンライン）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jYlcxZHMwSm1ZMzBjeXgyN0hmYUZkYm5OQWRHLTNyUlkwd2tjRm85Ym1JZWNFWnJKaEtSVjVUVC1Tc3JLb1BBbHRqSzJKSTBPV2xiNTAxSDBVZ1BOQzQyQ01TM3ZfNjg4b3VpRVNnM29qcy1DamRXX2tMUl90b00?oc=5",
+     "source": "Yahoo!ニュース",
+     "at": "2027-01-02T03:06+09:00"
     }
    ]
   },
@@ -258,12 +258,6 @@
      "at": "2027-01-02T20:52+09:00"
     },
     {
-     "title": "【写真・画像】ロシア、大規模攻撃を準備か 年末停戦前とウクライナ大統領 | | 全国のニュース",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wRXpORjhvMWZncUprQUpjMldpZHdvWWFCX3V1Z3U3TENZLWd6SExYTTM5UUc3aE1HWFU5bC1Cd09vS29XeUtGd1E5a1lJVmNNbC04LUhqY2ZweFJuVXhDdEsxdEI?oc=5",
-     "source": "佐賀新聞",
-     "at": "2027-01-02T20:28+09:00"
-    },
-    {
      "title": "キーウ市２地区でロシア軍自爆型無人機の落下",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY1ZOMGlqektlQjVRRjNnS2U1Y2c1cUFUdUNpSGY2R0xMNjRaMkxyTTR1N3NTM2pXWG80WFFRZU5fV0dYWXhPLWlQTTZ1TUdkR1kxZU1SZm5ERWNjZ0wzQmdPeVRna05oV2tlcDVGMC1ld1NzcWVTclk1N0Nza05EVGE4eW1LU1FaZm03aVJ6RjlUbzBPa0s2T0FTdGhaX2Fud1J4eGZ6WFDSAa4BQVVfeXFMTTZqN2FlbEtNRTd0Si03U2RCXzJUTEgwNk1QRVFPRndrNW5lNDFzWnRfeVpxQnZ1LWVrX3N4OXo4Nm5WcEdaenNYY0YxT2taOW8zSC1tbjZ5Q3VkaHl0Sy1WQ3dxejE3Q2U5RjMyc0wxMUc4RkxzTmR6bzBBNzhPb0owSlRhQ3g2TXJvcnM0dmVVb3JOcERyZEdyNFhWSzZnTUNmVTJ3Wm1ENnAtczZ3?oc=5",
      "source": "ウクルインフォルム通信",
@@ -274,6 +268,12 @@
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM0RrVmVZeHFJXzVic2NOUVNjZUNWOUF3VXRPYWdZajJlVlNzbGNaZlhhLVhfYzFmNDRVN3E3cjBNdWxHYmFPVWhQVTNVRFhkaVJ3LXh1ZmZ5eHhMRHFYVktYWGpYVHd2clRmbjE3Y3BPT1BQWm5NN1dScEwxNFFrMG94T1JuU0tNdzVfSjBJcmV1UVd0akhxWTRJY0lQdVN1dC1uY0N4SmdZazZYRWdWeU8wby03czRjWXfSAb8BQVVfeXFMUFpJQUxNVXNpZks4WmVsSTBfUExleVRjSHM3TDdSUWF1elNpd05lNmxvMDJXODBkSDQ0OXR3eFR4XzNSVWVXQzk3aHUyTnhxeW5MQUM1MHp3ckUxM2I5NE5idUxqUFpEOUNYM1ZmZnFPT085VmRPM01lVlVKLWYwRkJjWERZUGUzZUpJQkpoUU8xbW5abzJxbm15REx2OWZRajBJWnJzTkl3bnhsS1RUUENiR1NWUmNsUlNfeDFEcEk?oc=5",
      "source": "ウクルインフォルム通信",
      "at": "2027-01-02T19:40+09:00"
+    },
+    {
+     "title": "ロシア軍、停戦２日目に６９３人の兵力損耗＝ウクライナ軍参謀本部",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObHFybS0yaE0yckVuOW93Rm9DWFQzRW1MN2JiME9LMTJWUDdyXzhsOGVaTHo1T1RQamxXcEZvcnN6VzQ2S2ZIVnB6dlpWZVJVOWZfeUlkQ21vUGMzNlhCNFhxcWt5MlJnM09IZUEwRmRvNzBZZWtZN2Z5V1Vwb01WajY2RlhEMzdOMHJrQm9ZdDZ2Q0wtMm43bk5IVF8xelZEUnlVWW4xREZMZG9iOElVVXZZODZGdkZtVjJHanZNNjBBYnd60gHKAUFVX3lxTFBjVzc3WU95V0ZLbUR2VEpua1FTTmVUdktFRUxVdnc3RDZLMG1FVklTbGFlM096dllWSW1UczZlLVEtUWJ3NFJOUmRHLWJGa0lJX3V5UnFtNFhWcDA1a1JRaGVoWWhud0RXR1FaaWljNWN0Y192VEtiMlNERGhEdjc3ZkQyenl6Si1sa2JUTE4wM3BTRnY3VUdVb2Mtc0JxMFpmQ0RPQ3M5S3VLdmtlUXcyaEQ0QUhwVjE1dmh6R0k3QU5pUmpwQVFXbEE?oc=5",
+     "source": "ウクルインフォルム通信",
+     "at": "2027-01-02T19:30+09:00"
     }
    ]
   },
@@ -294,12 +294,6 @@
      "at": "2027-01-02T15:47+09:00"
     },
     {
-     "title": "ウクライナ上空で撃墜は「自衛」 ロシア攻撃巡り、ポーランド外相",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rSEUteE4ycjItZm5BWXZyRjRhdFIyakxsamV6YmhtUEpyNV9YTzVDWjJsR3NBWmNWT1JCU2JhbzB4QngyeWFZckVXMkFPNnI1TGU0NXZBdWhFbjdiWGlENEZkSQ?oc=5",
-     "source": "山陽新聞",
-     "at": "2027-01-02T06:04+09:00"
-    },
-    {
      "title": "ポーランド「30年前の国境に戻せ」と迫るロシアに「まずウクライナの核弾頭を返還せよ」",
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QNzJoaGx4T2N2Q21BNFpPLWdQZ0ZCbkJrRVdDTGlxUXlMbEpFVXgzSWI4QlJVWkRma3VDdEVTLUxoNkVnQlhUNi1hTEtFdXc?oc=5",
      "source": "매일경제",
@@ -316,28 +310,28 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1paWp0bllMSW9BbFlsTDlDYWozTW53SlloREszTVg5RjBZeVZfMEZkb29xUDdlakZHUTlvSU9FbVZicFJybGlYbVVMb2ZrMXRfOFJXS3ZiMXQ2eGc5b0JhS2hvcjR6VXlHeXR0dFhlT0xDRVFnLVhFTWsyLWp5Q0k?oc=5",
      "source": "Yahoo!ニュース",
      "at": "2026-12-31T14:01+09:00"
+    },
+    {
+     "title": "ロシアの指示で破壊工作計画疑い ドイツ防衛企業標的、ラトビア籍の男2人捜査",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkZTExa0Y0cDB1YnRHbDVrdGE4U3BrR0Y0VVNCWjY3NzNEbVV2TUJwbDFfeUtSTThfVjRUdkYwQ09ITkRUUjZEZFVzdURod1paUWhxVVV0MENDMkFQZV9USmxOUVV4V21tUW00bnFqVS1PbUdxckE?oc=5",
+     "source": "産経ニュース",
+     "at": "2026-12-31T07:02+09:00"
     }
    ]
   }
  ],
  "nankai": [
   {
+   "title": "「津波がくることも頭に入れて」 南海トラフ地震想定した防災訓練 アミュプラザ長崎(3) | 【長崎】21市町いまコレ！",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZR0lOS2JpeU1UQktrX0FvQ0xxdW5aX3JxUU1yTS13RmU4V3pfMHkzYmo2el9VbFVnVnRBQ28yS0RCam9JckFGS3BQcFNhMmNjZ1ZMTklBX2p1ZmtJR09rTXpCbTQwNEhr?oc=5",
+   "source": "NCC長崎文化放送",
+   "at": "2027-01-03T00:20+09:00"
+  },
+  {
    "title": "「南海トラフ地震、その時神戸は」仮想空間にシミュレーション 神戸大 建物倒壊、避難行動を「見える化」",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yaDJCYzZXUWFsUHFzb1B0cElDN2VaMFlHS0hjdm9BRGNTZTNscUoxTG9Jd29ycU9DTS1rZW9xZG5Xc21LY3laQi04ajZtT3kydEVUVTktZUpWQkRYYjRsOVlzMld0aEJsZTIxam84NA?oc=5",
    "source": "神戸新聞",
    "at": "2027-01-02T17:23+09:00"
-  },
-  {
-   "title": "南海トラフ地震、死者２万７千人 愛知県予測、津波・浸水が半数",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HOEY4QjMyajZzZTdBS2lyYmFsWEljSUc5NE5IRnppQXlObHNiOE5wS1l5N0I0NEdVYW1RMFdFUzJqUUw3NjI4bGdiUFEyMm1KcDkxQXhTci01NlFGRHVvaWMyWFFmS0xxSy1ya2RLaw?oc=5",
-   "source": "山陽新聞",
-   "at": "2027-01-02T14:51+09:00"
-  },
-  {
-   "title": "【全国の活断層】地震発生確率「Sランク」はどの断層？そこに『能登半島地震の活断層』がないのはナゼ？南海トラフ巨大地震は70～80％の発生確率【海溝型地震】 | MBSニュース | 関西の最新ニュースを分かりやすく。 (2ページ)",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFTkpuZ2lqaFNpR3d2endfN3dFRVpVcmR2VklVWVhxWGRBeUpEak94Uzd6a1hTc0t4VnlpMWY3ZGZqSzIwNVZtTVJLZV9SQ0ZEc1NCaGlIbUtrczRBbS04V1l3?oc=5",
-   "source": "TBS NEWS DIG",
-   "at": "2027-01-02T14:31+09:00"
   },
   {
    "title": "もしも南海トラフ地震が日中起きたら…？ 専門家が指摘「イオンモール熊本」爆発事故の「警告」 (AERA DIGITAL)",
@@ -346,16 +340,22 @@
    "at": "2027-01-02T14:06+09:00"
   },
   {
-   "title": "「津波がくることも頭に入れて」 南海トラフ地震想定した防災訓練 アミュプラザ長崎(8) | 【長崎】21市町いまコレ！",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HLU1vMXBpamk5QmdUNVdnOVUxWTV5QW1PX1NZLURjeFJySzdxRXFIRGhsYVpRUWk2enFEVXdJd3VZUktmRnNsZS1IQXhPZjNERmVEZjM2YXM2Ym10NlJSMjJWNVhIaTl2?oc=5",
-   "source": "NCC長崎文化放送",
-   "at": "2027-01-02T10:36+09:00"
+   "title": "写真・図版（1枚目）| もしも南海トラフ地震が日中起きたら…？ 専門家が指摘「イオンモール熊本」爆発事故の「警告」",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWZDcwWVc4b1RwRVJZNmNkZ1M2QmxTbmtXX3RqRDlDbi10WHJWTHFMZWp2QTJoQjF3MmdPQ280NjVFUlY1Y3ZZeUNtcUpJVlV4LXJuUEpR?oc=5",
+   "source": "AERA DIGITAL",
+   "at": "2027-01-02T11:41+09:00"
   },
   {
    "title": "南海トラフが引き金？ 富士山の「いつ起こるか全くわからない」大噴火より恐れるべき「山体崩壊」恐怖のシナリオ",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3dXgwTmpUd0xKQWQ3UW9ETTdDQUZyeGlQWnJQaVBwTUZ3alAwTlNBSkF0RGp1R0pFRV95bVFtSkxoUUlkUU5ObW9oc19EZXFFaG5lU2hVaHZKRFhqTkJwb19mcUdDc215bUplSWlodDB5aFZVa1YyWFZXTUJTZEU?oc=5",
    "source": "Yahoo!ニュース",
    "at": "2027-01-02T09:30+09:00"
+  },
+  {
+   "title": "｢次の地震の準備をしている｣ 専門家が警鐘 “黒い矢印”が示す地盤の動き 南海トラフ沿いで蓄えられるひずみ 30年で地盤が最大1.4m移動",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmY3BYQU5aQVlONWRtbWpDNDhDLVBCYlFhWEtWTW9FQnR4VlVaajZpaGxxX0FjcE5hTDg1VFlVV1VNdWRBNHN5REtyNUNPTW8wMUVhbHNqMEtmMmFKa2sw?oc=5",
+   "source": "TBS NEWS DIG",
+   "at": "2027-01-02T09:02+09:00"
   }
  ],
  "outage": [],
@@ -441,10 +441,10 @@
    "at": "2027-01-02T17:56+09:00"
   },
   {
-   "title": "総務省、ＮＴＴドコモ厳重注意 通信障害３度「深刻な影響」",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwbUxkNTJJUkVPdjJKS0djMGozTlI2QU5lMXBCeFFnWkYwMXo5M1VqdVRqdXF0b0x1ZnhMODVQVmJGM01Ob3VvVVJoV0h5eTVzZWxXQnlRYU5vcXNKakRrbmlSbEFEVlVlRS1Kb2tuUmlkdzMzZ2h1YWtjNU0?oc=5",
+   "title": "ペイペイ、クレカ決済に障害 サイバー攻撃は確認されず",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVpOZ3RtTGxROHZMUFd5WUx6QWVzd0lzM3NNU1pBRTlyaFVQR2I3d0VLZC1jR0t5bWlYWTgtTldWZzhNb3MtYXdsYWpUZGp1T1RBdmFmSXB3T3V6MWxSbFY2ZlpGNTFzWEFsYV82QnVMbXNneHNESzJCbXZoNXVTX2E2ZmloWFpK?oc=5",
    "source": "山陽新聞",
-   "at": "2027-01-02T17:21+09:00"
+   "at": "2027-01-02T17:41+09:00"
   },
   {
    "title": "JALシステム障害 宮崎空港でも羽田発着便に遅れや欠航",
@@ -551,13 +551,6 @@
    "topic": "ロシア"
   },
   {
-   "title": "【写真・画像】ロシア、大規模攻撃を準備か 年末停戦前とウクライナ大統領 | | 全国のニュース",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wRXpORjhvMWZncUprQUpjMldpZHdvWWFCX3V1Z3U3TENZLWd6SExYTTM5UUc3aE1HWFU5bC1Cd09vS29XeUtGd1E5a1lJVmNNbC04LUhqY2ZweFJuVXhDdEsxdEI?oc=5",
-   "source": "佐賀新聞",
-   "at": "2027-01-02T20:28+09:00",
-   "topic": "ロシア"
-  },
-  {
    "title": "キーウ市２地区でロシア軍自爆型無人機の落下",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY1ZOMGlqektlQjVRRjNnS2U1Y2c1cUFUdUNpSGY2R0xMNjRaMkxyTTR1N3NTM2pXWG80WFFRZU5fV0dYWXhPLWlQTTZ1TUdkR1kxZU1SZm5ERWNjZ0wzQmdPeVRna05oV2tlcDVGMC1ld1NzcWVTclk1N0Nza05EVGE4eW1LU1FaZm03aVJ6RjlUbzBPa0s2T0FTdGhaX2Fud1J4eGZ6WFDSAa4BQVVfeXFMTTZqN2FlbEtNRTd0Si03U2RCXzJUTEgwNk1QRVFPRndrNW5lNDFzWnRfeVpxQnZ1LWVrX3N4OXo4Nm5WcEdaenNYY0YxT2taOW8zSC1tbjZ5Q3VkaHl0Sy1WQ3dxejE3Q2U5RjMyc0wxMUc4RkxzTmR6bzBBNzhPb0owSlRhQ3g2TXJvcnM0dmVVb3JOcERyZEdyNFhWSzZnTUNmVTJ3Wm1ENnAtczZ3?oc=5",
    "source": "ウクルインフォルム通信",
@@ -572,6 +565,13 @@
    "topic": "ロシア"
   },
   {
+   "title": "ロシア軍、停戦２日目に６９３人の兵力損耗＝ウクライナ軍参謀本部",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObHFybS0yaE0yckVuOW93Rm9DWFQzRW1MN2JiME9LMTJWUDdyXzhsOGVaTHo1T1RQamxXcEZvcnN6VzQ2S2ZIVnB6dlpWZVJVOWZfeUlkQ21vUGMzNlhCNFhxcWt5MlJnM09IZUEwRmRvNzBZZWtZN2Z5V1Vwb01WajY2RlhEMzdOMHJrQm9ZdDZ2Q0wtMm43bk5IVF8xelZEUnlVWW4xREZMZG9iOElVVXZZODZGdkZtVjJHanZNNjBBYnd60gHKAUFVX3lxTFBjVzc3WU95V0ZLbUR2VEpua1FTTmVUdktFRUxVdnc3RDZLMG1FVklTbGFlM096dllWSW1UczZlLVEtUWJ3NFJOUmRHLWJGa0lJX3V5UnFtNFhWcDA1a1JRaGVoWWhud0RXR1FaaWljNWN0Y192VEtiMlNERGhEdjc3ZkQyenl6Si1sa2JUTE4wM3BTRnY3VUdVb2Mtc0JxMFpmQ0RPQ3M5S3VLdmtlUXcyaEQ0QUhwVjE1dmh6R0k3QU5pUmpwQVFXbEE?oc=5",
+   "source": "ウクルインフォルム通信",
+   "at": "2027-01-02T19:30+09:00",
+   "topic": "ロシア"
+  },
+  {
    "title": "米国とイスラエルによるイランへの攻撃を受け、航空会社はルーマニア行きのフライトを欠航または遅延させている",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSVNDanZ4YkhvVUg3N2o4Yll2bFZwS1dBS1NOZDBTdC1yY3BNLVpyS1VNenNfWU1XR0FpWWpaZUVKblB0SllkT0tqdDdwRTlybV9SeUNpWnM0bDRMMnFnTFNKVWlVVGhCbENwbjc4aEpHREdJYTVfZ2t3eEJsZ2NudTlLdkhqY18xS0ZTTENLY2JTenZGeTJYcXJmWkxIZ3BKVFI4RVJsN1pFZWh4Z3loY1hn?oc=5",
    "source": "Informat.ro",
@@ -579,18 +579,11 @@
    "topic": "欧州・NATO"
   },
   {
-   "title": "ロシア、北朝鮮兵３万人要求か ゼレンスキー大統領が主張",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pbGNKOFhsTnpvazB6U2NpdS12b1RSVW05SFF5SHMwQ0RiNjRpMWNhLWVYaW9nOXZTZHpncVl4UFJYQWR4VW1rbXdydUx3Nmx2MWNIbV9NVU96ZUxFX2djQkZ6am4?oc=5",
+   "title": "中国、原潜ミサイル発射実験 太平洋に着弾、日本は懸念伝達",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRamNWdlEzRlhIeG9Zd2hqU1lrOTlFUkJOMkdEUDFPUk03S0VTdnVMLTBKMVp3eHVXZGNJVnRadGhiMEV3cVp3RnZJN3BLVTVFZEYxXzRLb2xvWXpzREhXeEJpcm9fTnhoaG13NFpOaw?oc=5",
    "source": "山陽新聞",
-   "at": "2027-01-02T13:01+09:00",
-   "topic": "北朝鮮"
-  },
-  {
-   "title": "【独自】ＧＭＯ攻撃、北朝鮮ハッカーか 複数の痕跡、政府に報告",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYTVTbDZpYTM3a2plNVh5YUFEWXA0b2xYOFlyR2ZRVDN6cEEyZFNxcWFmbDFVbEs3NXhrLUJwclBYLTYxSHpod3Rua0VoSDdmYk5wX3RsV3BZVEZtUkhFUWp2UUktWW1oSmMxYmNSdzdzUDJZdG9XMUxfX0dvSHNmVm8zNkdodThf?oc=5",
-   "source": "山陽新聞",
-   "at": "2027-01-02T12:03+09:00",
-   "topic": "北朝鮮"
+   "at": "2027-01-02T13:16+09:00",
+   "topic": "中国・台湾"
   },
   {
    "title": "北朝鮮が進める「要塞化」爆発も相次ぎ…緊迫する南北関係と“米朝首脳会談”の行方 (日テレNEWS NNN)",
@@ -619,13 +612,20 @@
    "source": "Howl.link",
    "at": "2027-01-02T10:00+09:00",
    "topic": "中国・台湾"
+  },
+  {
+   "title": "【独自】ＧＭＯ攻撃、北朝鮮ハッカーか 複数の痕跡、政府に報告",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16RW5NdElZTUZGdE5mOXJFMDlMSlp4SDJFT0hXYW9GSGV6OTNzUU14RDV1NXY1cERGZ3NaRTBrZVQ2V2ZEbWVXUWpCM0g5X21FdXRBdVg2TXltQVRxeVlv?oc=5",
+   "source": "山陽新聞",
+   "at": "2027-01-02T09:33+09:00",
+   "topic": "北朝鮮"
   }
  ],
  "status": {
   "osaka": {
-   "level": "yellow",
+   "level": "green",
    "reasons": [
-    "「総務省、ＮＴＴドコモ厳重注意 通信障害３度「深刻な影響」」"
+    "警報なし・大きな揺れや停電の報道なし"
    ]
   },
   "japan": {
@@ -638,10 +638,10 @@
    "level": "yellow",
    "reasons": [
     "イラン・アメリカ：「攻撃」「報復」6件",
-    "中国・台湾：「攻撃」1件",
+    "中国・台湾：「攻撃」「ミサイル」2件",
     "北朝鮮：「攻撃」「空爆」3件",
-    "ロシア：「攻撃」「ミサイル」4件",
-    "欧州・NATO：「攻撃」3件"
+    "ロシア：「攻撃」「ミサイル」3件",
+    "欧州・NATO：「攻撃」2件"
    ],
    "items": [
     {
@@ -651,16 +651,16 @@
      "at": "2027-01-03T01:22+09:00"
     },
     {
-     "title": "米国のキューバ攻撃、真の標的は中国だったのか、元空将が読み解くトランプの狙い",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WR0ZPMG4zaEZaaENINk9DSXFGb2k4TElvdUV4NFFJRC1aRk5mazFJM2FRUzhCUmROZzk4ZTBuYk0zbmUzNXg4a2J2T0FCUFcyWE1IUW53?oc=5",
-     "source": "JBpress",
-     "at": "2027-01-02T06:00+09:00"
+     "title": "中国、原潜ミサイル発射実験 太平洋に着弾、日本は懸念伝達",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRamNWdlEzRlhIeG9Zd2hqU1lrOTlFUkJOMkdEUDFPUk03S0VTdnVMLTBKMVp3eHVXZGNJVnRadGhiMEV3cVp3RnZJN3BLVTVFZEYxXzRLb2xvWXpzREhXeEJpcm9fTnhoaG13NFpOaw?oc=5",
+     "source": "山陽新聞",
+     "at": "2027-01-02T13:16+09:00"
     },
     {
      "title": "【独自】ＧＭＯ攻撃、北朝鮮ハッカーか 複数の痕跡、政府に報告",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYTVTbDZpYTM3a2plNVh5YUFEWXA0b2xYOFlyR2ZRVDN6cEEyZFNxcWFmbDFVbEs3NXhrLUJwclBYLTYxSHpod3Rua0VoSDdmYk5wX3RsV3BZVEZtUkhFUWp2UUktWW1oSmMxYmNSdzdzUDJZdG9XMUxfX0dvSHNmVm8zNkdodThf?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16RW5NdElZTUZGdE5mOXJFMDlMSlp4SDJFT0hXYW9GSGV6OTNzUU14RDV1NXY1cERGZ3NaRTBrZVQ2V2ZEbWVXUWpCM0g5X21FdXRBdVg2TXltQVRxeVlv?oc=5",
      "source": "山陽新聞",
-     "at": "2027-01-02T12:03+09:00"
+     "at": "2027-01-02T09:33+09:00"
     }
    ]
   }
