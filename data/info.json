@@ -1,6 +1,9 @@
 {
- "updated": "2027-01-03T04:45+09:00",
- "errors": [],
+ "updated": "2027-01-03T05:00+09:00",
+ "errors": [
+  "nankai",
+  "outage"
+ ],
  "warnings": {
   "area": "大阪市",
   "items": [
@@ -282,12 +285,6 @@
    "label": "欧州・NATO",
    "items": [
     {
-     "title": "カヤ・カラス氏、欧州外相会合を招集／EU、イランへの攻撃を受け対応を協議",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFJSc2ZkX2xJSDNnTG9YRUZlUG15UFNsRmhKb2dDSFVqcm93Umt0cWoxN3M0NkNMMnZMNU82dm1KM21VUkRva0VIZ200MmI1YWZIemh3YjJsMlItUFRXVEgyUVQ5c0Foa3Q5MkdQbV9PMk02N2ZWRkJSTFdibHdqYjFnekdmS3psNFNvQmRMSXlUbExtb3QtOWdVVjM4Wl82TVE?oc=5",
-     "source": "Informat.ro",
-     "at": "2027-01-03T01:40+09:00"
-    },
-    {
      "title": "米国とイスラエルによるイランへの攻撃を受け、航空会社はルーマニア行きのフライトを欠航または遅延させている",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSVNDanZ4YkhvVUg3N2o4Yll2bFZwS1dBS1NOZDBTdC1yY3BNLVpyS1VNenNfWU1XR0FpWWpaZUVKblB0SllkT0tqdDdwRTlybV9SeUNpWnM0bDRMMnFnTFNKVWlVVGhCbENwbjc4aEpHREdJYTVfZ2t3eEJsZ2NudTlLdkhqY18xS0ZTTENLY2JTenZGeTJYcXJmWkxIZ3BKVFI4RVJsN1pFZWh4Z3loY1hn?oc=5",
      "source": "Informat.ro",
@@ -316,6 +313,12 @@
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkZTExa0Y0cDB1YnRHbDVrdGE4U3BrR0Y0VVNCWjY3NzNEbVV2TUJwbDFfeUtSTThfVjRUdkYwQ09ITkRUUjZEZFVzdURod1paUWhxVVV0MENDMkFQZV9USmxOUVV4V21tUW00bnFqVS1PbUdxckE?oc=5",
      "source": "産経ニュース",
      "at": "2026-12-31T07:02+09:00"
+    },
+    {
+     "title": "フランス、ウクライナ領空でロシアミサイル直接迎撃を検討",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNDQ2VndRZ0t1eUdDckt6QXp1QkppNzBkWjBIdU4wNDVycmpwNnQ1QnF3TXk0Mm41dzZDOWRmckZuMXJwMjZ1TGFFVGhqWDF2UERtcHUwR180WkhCbzNhSkRoajZFLUZDX2UtMVhwVWxpM0lRRmt6eXFueHJQSDBqVDg5ZTdscGRz?oc=5",
+     "source": "조선일보",
+     "at": "2026-12-31T06:33+09:00"
     }
    ]
   }
@@ -361,10 +364,10 @@
  "outage": [],
  "japan": [
   {
-   "title": "イラン、化学兵器運ぶ弾道ミサイル追求か　米国家情報長官",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWVE5Rk1zUkJOUWl5eTdOdmctbzNQNURqcGlIQmVjSFhSX2p4Q3VBVE5lazExbGZjRUNGWkZiUi1VQzNzYlp6dmktU0NXOThoa0xDb1ZUNEI0VmNvekZfVDhSdk1JT1VwdGdYMHVtWkZDb3pmaEZxSEdSaFN5V19ISkFsd3dDWk9Yd3JCVzMzc0d2UdIBlwFBVV95cUxNb0NGamhvXzlDa05nSDhsa1lzWWpycnp2Um85SjNfLWxZeWloVzVkd1lycGF2SmJWc3pjaGt1U191RzB6c0ZudXlWVkQybi1TWlY2WVpRbFM2dFFvVjNZTVQ5b0s3SUFYWEdMYTduNkpQVG14ellfVklrR2g3MnpnTHJGb2VReDZ6NHZkY1oxdmxjaGVfNDRn?oc=5",
-   "source": "ｄメニューニュース",
-   "at": "2027-01-03T01:55+09:00"
+   "title": "イラン、化学兵器運ぶ弾道ミサイル追求か 米国家情報長官",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CQXp6dFYyN2VJQ01pcFcteUdveEcwNVJ2Q2J6TUpiVFNwMUU0Y2NMYjJOeVVVZTg5MlJTQ0hYVTNLUlpsdHZxcjcxRDVaeTR4RjZ2cS1QcHJ3YXdvVTQxbmE2QVlZUWlC?oc=5",
+   "source": "毎日新聞",
+   "at": "2027-01-03T01:50+09:00"
   },
   {
    "title": "サウジアラビア首都リヤドで12人死亡 イランの弾道ミサイル迎撃で破片落下 ドバイでも死者",
@@ -529,13 +532,6 @@
    "topic": "イラン・アメリカ"
   },
   {
-   "title": "カヤ・カラス氏、欧州外相会合を招集／EU、イランへの攻撃を受け対応を協議",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFJSc2ZkX2xJSDNnTG9YRUZlUG15UFNsRmhKb2dDSFVqcm93Umt0cWoxN3M0NkNMMnZMNU82dm1KM21VUkRva0VIZ200MmI1YWZIemh3YjJsMlItUFRXVEgyUVQ5c0Foa3Q5MkdQbV9PMk02N2ZWRkJSTFdibHdqYjFnekdmS3psNFNvQmRMSXlUbExtb3QtOWdVVjM4Wl82TVE?oc=5",
-   "source": "Informat.ro",
-   "at": "2027-01-03T01:40+09:00",
-   "topic": "欧州・NATO"
-  },
-  {
    "title": "ロシアは新たな大規模ミサイル攻撃を準備している＝ゼレンシキー宇大統領",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQandPS04xY2pMbDRsbTNPQW15UXVKaU9GaEZLMGVVaDVqSXRORllJSU5XUEJZdzdyQ1ZvVlljOXNhcDdHMVhrRmVMTEpsWWF2RV9FckhrUkgzUUdfNXRPMk40SGVSRG9HNzlKYjBvdGZVQnhDbUxFd0U4QXZzTEhuQkVobG80bExocTlJdjh2ZlZvZ3JFTTZZVTdTdEx0TlNGWlZFZG94R1I5UC1GT2ZRVk8tX19zZnV2QnE0eGFCRzZ5d1dUMlhaNzg5cjBXRDRqbEdUU0Vn0gHbAUFVX3lxTE1RMXJnTVdBTWFubHl4dFpLY1hBRjJBMDBaYThvVmdneG4yOUlpdG5TT0JpTHFlVTVEaWd0VWdzZDZJYXdadXB3cjd0QURQV29iVm5CTlZ4aVdvMkhzUXI4NWRxdG94Z294QlR3MU16WVd3VXVBcXVTMGNOOFhFZU15bXRKeFlqdHpKQ29POTd4azhuNGFraUcwN29tMTlJdHd3U3NiejRfQkc5TldDaWxoT3ZqZ1JhZ0V0cUNjVEJQX205M0lwRlYzQzEwZHdvc2UzdnZxRmptMUJlRQ?oc=5",
    "source": "ウクルインフォルム通信",
@@ -625,6 +621,13 @@
    "source": "山陽新聞",
    "at": "2027-01-02T09:33+09:00",
    "topic": "北朝鮮"
+  },
+  {
+   "title": "米国のキューバ空爆で北朝鮮の核放棄「事実上不可能に」…米専門家が分析",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pbzBNc2hhaTZiNFZ0Yjc2bTVvZzBjd0xVWUNTWEFLLXFRMWdFQzNnR0pQYUs2TjVCaGVyV0N4dUhwQm1aWDlBNkdjcy1vNVpDSWFtS9IBVEFVX3lxTE43a09adlRmRmYzNzJnc29uRk9jeGJ6QllCOTg4VFpDbTMxcHJ0bXVlSlJNQ2tlclVMVGpsVHZoUEZNVVpzRC1hbTNDbXRzeXpFZnR0WA?oc=5",
+   "source": "AFPBB News",
+   "at": "2027-01-02T08:22+09:00",
+   "topic": "北朝鮮"
   }
  ],
  "status": {
@@ -647,7 +650,7 @@
     "中国・台湾：「攻撃」1件",
     "北朝鮮：「攻撃」「空爆」4件",
     "ロシア：「攻撃」「ミサイル」3件",
-    "欧州・NATO：「攻撃」2件"
+    "欧州・NATO：「攻撃」1件"
    ],
    "items": [
     {
